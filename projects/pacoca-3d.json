@@ -1,0 +1,365 @@
+{
+  "version": "1.0",
+  "title": "O Paçoca 3D (Remaster)",
+  "format": "short-9x16",
+  "fps": 30,
+  "brand": {
+    "primaryColor": "#F59E0B",
+    "secondaryColor": "#EF4444",
+    "accentColor": "#FACC15",
+    "backgroundColor": "#000000",
+    "surfaceColor": "#18181B",
+    "textColor": "#FAFAFA",
+    "mutedTextColor": "#A1A1AA"
+  },
+  "look": {
+    "preset": "cinematic",
+    "contrast": 1.04,
+    "saturation": 1.06,
+    "brightness": 1,
+    "vignette": 0.22,
+    "filmGrain": 0.05,
+    "letterbox": false,
+    "showSafeZones": false
+  },
+  "chrome": {
+    "showProgressBar": true,
+    "progressBarPosition": "top",
+    "showChapterBar": false,
+    "showWatermark": false,
+    "showWaveform": false
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "name": "01 - 0s",
+      "durationSec": 5.9,
+      "backgroundMedia": {
+        "src": "historias/pacoca-3d.mp4",
+        "mediaType": "video",
+        "trimStartSec": 0,
+        "muted": true,
+        "objectFit": "cover",
+        "dimOverlay": 0,
+        "motion": "zoom-out",
+        "motionIntensity": 0.3
+      },
+      "overlays": []
+    },
+    {
+      "id": "s02",
+      "name": "02 - 5.9s",
+      "durationSec": 4.666666666666667,
+      "backgroundMedia": {
+        "src": "historias/pacoca-3d.mp4",
+        "mediaType": "video",
+        "trimStartSec": 5.9,
+        "muted": true,
+        "objectFit": "cover",
+        "dimOverlay": 0,
+        "motion": "punch-in",
+        "motionIntensity": 0.35
+      },
+      "overlays": []
+    },
+    {
+      "id": "s03",
+      "name": "03 - 10.566666666666666s",
+      "durationSec": 0.9333333333333333,
+      "backgroundMedia": {
+        "src": "historias/pacoca-3d.mp4",
+        "mediaType": "video",
+        "trimStartSec": 10.566666666666666,
+        "muted": true,
+        "objectFit": "cover",
+        "dimOverlay": 0,
+        "motion": "zoom-in",
+        "motionIntensity": 0.2
+      },
+      "overlays": []
+    },
+    {
+      "id": "s04",
+      "name": "04 - 11.5s",
+      "durationSec": 2.1,
+      "backgroundMedia": {
+        "src": "historias/pacoca-3d.mp4",
+        "mediaType": "video",
+        "trimStartSec": 11.5,
+        "muted": true,
+        "objectFit": "cover",
+        "dimOverlay": 0,
+        "motion": "punch-in",
+        "motionIntensity": 0.35
+      },
+      "overlays": []
+    },
+    {
+      "id": "s05",
+      "name": "05 - 13.6s",
+      "durationSec": 2.1666666666666665,
+      "backgroundMedia": {
+        "src": "historias/pacoca-3d.mp4",
+        "mediaType": "video",
+        "trimStartSec": 13.6,
+        "muted": true,
+        "objectFit": "cover",
+        "dimOverlay": 0,
+        "motion": "zoom-in",
+        "motionIntensity": 0.2
+      },
+      "overlays": []
+    },
+    {
+      "id": "s06",
+      "name": "06 - 15.766666666666667s",
+      "durationSec": 2.3,
+      "backgroundMedia": {
+        "src": "historias/pacoca-3d.mp4",
+        "mediaType": "video",
+        "trimStartSec": 15.766666666666667,
+        "muted": true,
+        "objectFit": "cover",
+        "dimOverlay": 0,
+        "motion": "punch-in",
+        "motionIntensity": 0.35
+      },
+      "overlays": []
+    },
+    {
+      "id": "s07",
+      "name": "07 - 18.066666666666666s",
+      "durationSec": 2.7666666666666666,
+      "backgroundMedia": {
+        "src": "historias/pacoca-3d.mp4",
+        "mediaType": "video",
+        "trimStartSec": 18.066666666666666,
+        "muted": true,
+        "objectFit": "cover",
+        "dimOverlay": 0,
+        "motion": "zoom-in",
+        "motionIntensity": 0.2
+      },
+      "overlays": []
+    },
+    {
+      "id": "s08",
+      "name": "08 - 20.833333333333332s",
+      "durationSec": 5.2,
+      "backgroundMedia": {
+        "src": "historias/pacoca-3d.mp4",
+        "mediaType": "video",
+        "trimStartSec": 20.833333333333332,
+        "muted": true,
+        "objectFit": "cover",
+        "dimOverlay": 0,
+        "motion": "punch-in",
+        "motionIntensity": 0.35
+      },
+      "overlays": []
+    },
+    {
+      "id": "s09",
+      "name": "09 - 26.033333333333335s",
+      "durationSec": 4.533333333333333,
+      "backgroundMedia": {
+        "src": "historias/pacoca-3d.mp4",
+        "mediaType": "video",
+        "trimStartSec": 26.033333333333335,
+        "muted": true,
+        "objectFit": "cover",
+        "dimOverlay": 0,
+        "motion": "zoom-in",
+        "motionIntensity": 0.2
+      },
+      "overlays": []
+    },
+    {
+      "id": "s10",
+      "name": "10 - 30.566666666666666s",
+      "durationSec": 3.466666666666667,
+      "backgroundMedia": {
+        "src": "historias/pacoca-3d.mp4",
+        "mediaType": "video",
+        "trimStartSec": 30.566666666666666,
+        "muted": true,
+        "objectFit": "cover",
+        "dimOverlay": 0,
+        "motion": "punch-in",
+        "motionIntensity": 0.35
+      },
+      "overlays": []
+    },
+    {
+      "id": "s11",
+      "name": "11 - 34.03333333333333s",
+      "durationSec": 2.3666666666666667,
+      "backgroundMedia": {
+        "src": "historias/pacoca-3d.mp4",
+        "mediaType": "video",
+        "trimStartSec": 34.03333333333333,
+        "muted": true,
+        "objectFit": "cover",
+        "dimOverlay": 0,
+        "motion": "zoom-in",
+        "motionIntensity": 0.2
+      },
+      "overlays": []
+    },
+    {
+      "id": "s12",
+      "name": "12 - 36.4s",
+      "durationSec": 4.966666666666667,
+      "backgroundMedia": {
+        "src": "historias/pacoca-3d.mp4",
+        "mediaType": "video",
+        "trimStartSec": 36.4,
+        "muted": true,
+        "objectFit": "cover",
+        "dimOverlay": 0,
+        "motion": "punch-in",
+        "motionIntensity": 0.35
+      },
+      "overlays": []
+    },
+    {
+      "id": "s13",
+      "name": "13 - 41.36666666666667s",
+      "durationSec": 3.1,
+      "backgroundMedia": {
+        "src": "historias/pacoca-3d.mp4",
+        "mediaType": "video",
+        "trimStartSec": 41.36666666666667,
+        "muted": true,
+        "objectFit": "cover",
+        "dimOverlay": 0,
+        "motion": "zoom-in",
+        "motionIntensity": 0.2
+      },
+      "overlays": []
+    },
+    {
+      "id": "s14",
+      "name": "14 - 44.46666666666667s",
+      "durationSec": 4.5,
+      "backgroundMedia": {
+        "src": "historias/pacoca-3d.mp4",
+        "mediaType": "video",
+        "trimStartSec": 44.266666666666666,
+        "muted": true,
+        "objectFit": "cover",
+        "dimOverlay": 0,
+        "motion": "punch-in",
+        "motionIntensity": 0.35
+      },
+      "overlays": [],
+      "transition": {
+        "type": "flash",
+        "durationSec": 0.2,
+        "sfx": "none"
+      }
+    },
+    {
+      "id": "s15",
+      "name": "15 - 48.766666666666666s",
+      "durationSec": 3.5,
+      "backgroundMedia": {
+        "src": "historias/pacoca-3d.mp4",
+        "mediaType": "video",
+        "trimStartSec": 48.766666666666666,
+        "muted": true,
+        "objectFit": "cover",
+        "dimOverlay": 0,
+        "motion": "none",
+        "motionIntensity": 0
+      },
+      "overlays": []
+    }
+  ],
+  "captions": {
+    "enabled": false,
+    "words": []
+  },
+  "audio": {
+    "voiceover": [
+      {
+        "src": "historias/pacoca-3d.mp4",
+        "startSec": 0,
+        "volume": 0.72,
+        "fadeInSec": 0,
+        "fadeOutSec": 0.3
+      }
+    ],
+    "music": {
+      "src": "music/misterio-ambiente.wav",
+      "startSec": 0,
+      "volume": 0.075,
+      "loop": true,
+      "fadeInSec": 1.5,
+      "fadeOutSec": 2.5,
+      "ducking": {
+        "enabled": false,
+        "duckToVolume": 0.075,
+        "attackSec": 0.22,
+        "releaseSec": 0.45
+      }
+    },
+    "sfx": [
+      {
+        "src": "pop",
+        "startSec": 0.05,
+        "volume": 0.45
+      },
+      {
+        "src": "pop",
+        "startSec": 10.566666666666666,
+        "volume": 0.5
+      },
+      {
+        "src": "whoosh-soft",
+        "startSec": 13.466666666666667,
+        "volume": 0.22
+      },
+      {
+        "src": "boom",
+        "startSec": 15.766666666666667,
+        "volume": 0.4
+      },
+      {
+        "src": "whoosh-soft",
+        "startSec": 17.933333333333334,
+        "volume": 0.22
+      },
+      {
+        "src": "whoosh-soft",
+        "startSec": 25.9,
+        "volume": 0.22
+      },
+      {
+        "src": "whoosh-soft",
+        "startSec": 30.433333333333334,
+        "volume": 0.4
+      },
+      {
+        "src": "whoosh-soft",
+        "startSec": 33.9,
+        "volume": 0.22
+      },
+      {
+        "src": "whoosh-soft",
+        "startSec": 41.233333333333334,
+        "volume": 0.22
+      },
+      {
+        "src": "boom",
+        "startSec": 44.46666666666667,
+        "volume": 0.4
+      },
+      {
+        "src": "chime",
+        "startSec": 48.766666666666666,
+        "volume": 0.45
+      }
+    ]
+  }
+}

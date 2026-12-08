@@ -1,0 +1,333 @@
+{
+  "version": "1.0",
+  "title": "O Carteiro 3D (Remaster)",
+  "format": "short-9x16",
+  "fps": 30,
+  "brand": {
+    "primaryColor": "#F59E0B",
+    "secondaryColor": "#EF4444",
+    "accentColor": "#FACC15",
+    "backgroundColor": "#000000",
+    "surfaceColor": "#18181B",
+    "textColor": "#FAFAFA",
+    "mutedTextColor": "#A1A1AA"
+  },
+  "look": {
+    "preset": "cinematic",
+    "contrast": 1.04,
+    "saturation": 1.06,
+    "brightness": 1,
+    "vignette": 0.22,
+    "filmGrain": 0.05,
+    "letterbox": false,
+    "showSafeZones": false
+  },
+  "chrome": {
+    "showProgressBar": true,
+    "progressBarPosition": "top",
+    "showChapterBar": false,
+    "showWatermark": false,
+    "showWaveform": false
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "name": "Gancho — 11 anos entregando",
+      "durationSec": 4.066666666666666,
+      "backgroundMedia": {
+        "src": "historias/carteiro-3d.mp4",
+        "mediaType": "video",
+        "trimStartSec": 0,
+        "muted": true,
+        "objectFit": "cover",
+        "dimOverlay": 0,
+        "motion": "zoom-out",
+        "motionIntensity": 0.3
+      },
+      "overlays": []
+    },
+    {
+      "id": "s02",
+      "name": "Envelope nº 40",
+      "durationSec": 2.466666666666667,
+      "backgroundMedia": {
+        "src": "historias/carteiro-3d.mp4",
+        "mediaType": "video",
+        "trimStartSec": 4.066666666666666,
+        "muted": true,
+        "objectFit": "cover",
+        "dimOverlay": 0,
+        "motion": "punch-in",
+        "motionIntensity": 0.35
+      },
+      "overlays": []
+    },
+    {
+      "id": "s03",
+      "name": "Terreno baldio",
+      "durationSec": 5.266666666666667,
+      "backgroundMedia": {
+        "src": "historias/carteiro-3d.mp4",
+        "mediaType": "video",
+        "trimStartSec": 6.533333333333333,
+        "muted": true,
+        "objectFit": "cover",
+        "dimOverlay": 0,
+        "motion": "pan-right",
+        "motionIntensity": 0.25
+      },
+      "overlays": []
+    },
+    {
+      "id": "s04",
+      "name": "Sem remetente",
+      "durationSec": 5.8,
+      "backgroundMedia": {
+        "src": "historias/carteiro-3d.mp4",
+        "mediaType": "video",
+        "trimStartSec": 11.8,
+        "muted": true,
+        "objectFit": "cover",
+        "dimOverlay": 0,
+        "motion": "zoom-in",
+        "motionIntensity": 0.2
+      },
+      "overlays": []
+    },
+    {
+      "id": "s05",
+      "name": "Caixa VAZIA",
+      "durationSec": 2.3,
+      "backgroundMedia": {
+        "src": "historias/carteiro-3d.mp4",
+        "mediaType": "video",
+        "trimStartSec": 17.6,
+        "muted": true,
+        "objectFit": "cover",
+        "dimOverlay": 0,
+        "motion": "punch-in",
+        "motionIntensity": 0.35
+      },
+      "overlays": []
+    },
+    {
+      "id": "s06",
+      "name": "Correios não sabem",
+      "durationSec": 2.033333333333333,
+      "backgroundMedia": {
+        "src": "historias/carteiro-3d.mp4",
+        "mediaType": "video",
+        "trimStartSec": 19.9,
+        "muted": true,
+        "objectFit": "cover",
+        "dimOverlay": 0,
+        "motion": "zoom-in",
+        "motionIntensity": 0.2
+      },
+      "overlays": []
+    },
+    {
+      "id": "s07",
+      "name": "Noite de chuva",
+      "durationSec": 4.133333333333334,
+      "backgroundMedia": {
+        "src": "historias/carteiro-3d.mp4",
+        "mediaType": "video",
+        "trimStartSec": 21.633333333333333,
+        "muted": true,
+        "objectFit": "cover",
+        "dimOverlay": 0,
+        "motion": "ken-burns",
+        "motionIntensity": 0.25
+      },
+      "overlays": [],
+      "transition": {
+        "type": "blur",
+        "durationSec": 0.3,
+        "sfx": "none",
+        "sfxVolume": 0.4
+      }
+    },
+    {
+      "id": "s08",
+      "name": "Revelação — minha letra",
+      "durationSec": 8.466666666666667,
+      "backgroundMedia": {
+        "src": "historias/carteiro-3d.mp4",
+        "mediaType": "video",
+        "trimStartSec": 25.766666666666666,
+        "muted": true,
+        "objectFit": "cover",
+        "dimOverlay": 0,
+        "motion": "zoom-in",
+        "motionIntensity": 0.3
+      },
+      "overlays": []
+    },
+    {
+      "id": "s09",
+      "name": "Choque — nunca escrevi",
+      "durationSec": 1.8,
+      "backgroundMedia": {
+        "src": "historias/carteiro-3d.mp4",
+        "mediaType": "video",
+        "trimStartSec": 34.03333333333333,
+        "muted": true,
+        "objectFit": "cover",
+        "dimOverlay": 0,
+        "motion": "punch-in",
+        "motionIntensity": 0.6
+      },
+      "overlays": [],
+      "transition": {
+        "type": "flash",
+        "durationSec": 0.2,
+        "sfx": "none"
+      }
+    },
+    {
+      "id": "s10",
+      "name": "6:58 — o ônibus",
+      "durationSec": 4.066666666666666,
+      "backgroundMedia": {
+        "src": "historias/carteiro-3d.mp4",
+        "mediaType": "video",
+        "trimStartSec": 35.833333333333336,
+        "muted": true,
+        "objectFit": "cover",
+        "dimOverlay": 0,
+        "motion": "pulse",
+        "motionIntensity": 0.6
+      },
+      "overlays": []
+    },
+    {
+      "id": "s11",
+      "name": "Carta FECHADA no bolso",
+      "durationSec": 4,
+      "backgroundMedia": {
+        "src": "historias/carteiro-3d.mp4",
+        "mediaType": "video",
+        "trimStartSec": 39.9,
+        "muted": true,
+        "objectFit": "cover",
+        "dimOverlay": 0,
+        "motion": "zoom-in",
+        "motionIntensity": 0.25
+      },
+      "overlays": []
+    },
+    {
+      "id": "s12",
+      "name": "CTA — Comenta PARTE 2",
+      "durationSec": 3.8333333333333335,
+      "backgroundMedia": {
+        "src": "historias/carteiro-3d.mp4",
+        "mediaType": "video",
+        "trimStartSec": 43.9,
+        "muted": true,
+        "objectFit": "cover",
+        "dimOverlay": 0,
+        "motion": "none",
+        "motionIntensity": 0
+      },
+      "overlays": []
+    }
+  ],
+  "captions": {
+    "enabled": false,
+    "words": []
+  },
+  "audio": {
+    "voiceover": [
+      {
+        "src": "historias/carteiro-3d.mp4",
+        "startSec": 0,
+        "volume": 0.72,
+        "fadeInSec": 0,
+        "fadeOutSec": 0.3
+      }
+    ],
+    "music": {
+      "src": "music/misterio-ambiente.wav",
+      "startSec": 0,
+      "volume": 0.075,
+      "loop": true,
+      "fadeInSec": 1.5,
+      "fadeOutSec": 2.5,
+      "ducking": {
+        "enabled": false,
+        "duckToVolume": 0.075,
+        "attackSec": 0.22,
+        "releaseSec": 0.45
+      }
+    },
+    "sfx": [
+      {
+        "src": "pop",
+        "startSec": 0.05,
+        "volume": 0.45
+      },
+      {
+        "src": "whoosh-soft",
+        "startSec": 6.4,
+        "volume": 0.22
+      },
+      {
+        "src": "whoosh-soft",
+        "startSec": 17.466666666666665,
+        "volume": 0.22
+      },
+      {
+        "src": "boom",
+        "startSec": 17.6,
+        "volume": 0.4
+      },
+      {
+        "src": "pop",
+        "startSec": 19.9,
+        "volume": 0.35
+      },
+      {
+        "src": "whoosh-soft",
+        "startSec": 21.8,
+        "volume": 0.22
+      },
+      {
+        "src": "riser",
+        "startSec": 24.566666666666666,
+        "volume": 0.35
+      },
+      {
+        "src": "boom",
+        "startSec": 34.233333333333334,
+        "volume": 0.4
+      },
+      {
+        "src": "click",
+        "startSec": 35.833333333333336,
+        "volume": 0.55
+      },
+      {
+        "src": "click",
+        "startSec": 36.833333333333336,
+        "volume": 0.4
+      },
+      {
+        "src": "click",
+        "startSec": 37.833333333333336,
+        "volume": 0.4
+      },
+      {
+        "src": "whoosh",
+        "startSec": 43.766666666666666,
+        "volume": 0.4
+      },
+      {
+        "src": "chime",
+        "startSec": 43.9,
+        "volume": 0.4
+      }
+    ]
+  }
+}

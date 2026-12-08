@@ -787,6 +787,10 @@ Commands:
                                         Render keyframe PNGs to out/previews/<name>/ for visual QA
   render <project.json> [--out out/video.mp4] [--quality draft|medium|high]
                                         Render final MP4 video
+  agent-cursor --agent=director|motion|captions|audio|colorist --target=canvas|track:scenes|track:overlays|track:captions|track:audio|scene:<id> --action="Texto" [--project=<nome>] [--frame=N] [--click]
+                                        Send a live multiplayer cursor event to the Live Editor (localhost:3005)
+  agent-play [--project=<nome>] [--frame=0]
+                                        Move Director cursor to Play and start playback in the Live Editor
 `);
 }
 
@@ -1185,6 +1189,56 @@ async function main() {
         2,
       ),
     );
+    return;
+  }
+
+  if (command === "agent-cursor" || command === "agent-play") {
+    const port = Number(process.env.EDITOR_PORT || flags.port || 3005);
+    const endpoint = `http://localhost:${port}/api/agent/event`;
+    const payload =
+      command === "agent-play"
+        ? {
+            command: "play",
+            agentId: flags.agent || "director",
+            projectName: flags.project ? String(flags.project).replace(/\.json$/i, "") : undefined,
+            frame: flags.frame != null ? Number(flags.frame) : 0,
+            action: flags.action || "Edição concluída! Dando Play no preview ▶",
+            target: "play-btn",
+            clicking: true,
+          }
+        : {
+            agentId: flags.agent || "director",
+            name: flags.name || undefined,
+            color: flags.color || undefined,
+            target: flags.target || "canvas",
+            offsetX: flags.x != null ? Number(flags.x) : 0.5,
+            offsetY: flags.y != null ? Number(flags.y) : 0.5,
+            action: flags.action || "Editando projeto...",
+            clicking: Boolean(flags.click),
+            projectName: flags.project ? String(flags.project).replace(/\.json$/i, "") : undefined,
+            seekFrame: flags.frame != null ? Number(flags.frame) : undefined,
+          };
+
+    try {
+      const resp = await fetch(endpoint, {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify(payload),
+      });
+      const json = await resp.json();
+      console.log(JSON.stringify({ ok: resp.ok, endpoint, payload, response: json }, null, 2));
+    } catch {
+      console.log(
+        JSON.stringify(
+          {
+            ok: false,
+            warning: `Live Editor não está aberto em ${endpoint}. Rode 'npm run editor' para ver os cursores ao vivo.`,
+          },
+          null,
+          2,
+        ),
+      );
+    }
     return;
   }
 

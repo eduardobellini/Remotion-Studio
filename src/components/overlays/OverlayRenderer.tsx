@@ -9,6 +9,7 @@ import {
   useCurrentFrame,
   useVideoConfig,
 } from "remotion";
+import { Video } from "@remotion/media";
 import type {
   BrandTheme,
   OverlayPosition,
@@ -37,6 +38,9 @@ function getDefaultPosition(
     case "checklist":
     case "cta":
     case "image-overlay":
+    case "phone-mockup":
+    case "browser-mockup":
+    case "editorial-text":
       return "center";
     case "lower-third":
       return "bottom-left";
@@ -942,6 +946,397 @@ const SingleOverlay: React.FC<{
               src={resolveMediaSrc(overlay.imageSrc)}
               style={{ width: "100%", height: "auto", display: "block" }}
             />
+          </div>
+        );
+      }
+
+      case "editorial-text": {
+        const isLight = overlay.theme === "light";
+        const useSerif = Boolean(overlay.serif);
+        const inkColor = isLight ? "#111827" : "#F8FAFC";
+        const subColor = isLight ? "#4B5563" : "#CBD5E1";
+        const markerColor = overlay.accentColor ?? (isLight ? "#C7D2FE" : `${brand.primaryColor}88`);
+        const markerProgress = interpolate(frame, [6, 26], [0, 100], {
+          extrapolateLeft: "clamp",
+          extrapolateRight: "clamp",
+          easing: Easing.out(Easing.cubic),
+        });
+        const fontFamily = useSerif
+          ? "'Georgia', 'Times New Roman', serif"
+          : brand.displayFont;
+
+        const renderEditorialHighlight = (text: string) => {
+          if (!overlay.highlightWord?.trim()) return text;
+          const escaped = overlay.highlightWord.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+          const parts = text.split(new RegExp(`(${escaped})`, "gi"));
+          return parts.map((part, idx) =>
+            part.toLowerCase() === overlay.highlightWord?.toLowerCase() ? (
+              <span
+                key={idx}
+                style={{
+                  position: "relative",
+                  display: "inline-block",
+                  padding: `0 ${Math.round(12 * scale)}px`,
+                  borderRadius: Math.round(10 * scale),
+                  background: `linear-gradient(90deg, ${markerColor} ${markerProgress.toFixed(1)}%, transparent ${markerProgress.toFixed(1)}%)`,
+                  color: isLight ? "#1E1B4B" : "#FFFFFF",
+                }}
+              >
+                {part}
+              </span>
+            ) : (
+              <React.Fragment key={idx}>{part}</React.Fragment>
+            ),
+          );
+        };
+
+        return (
+          <div
+            style={{
+              maxWidth: isPortrait ? "94%" : "78%",
+              textAlign: "center",
+              padding: `${Math.round(24 * scale)}px ${Math.round(32 * scale)}px`,
+            }}
+          >
+            {overlay.eyebrow ? (
+              <div
+                style={{
+                  display: "inline-block",
+                  padding: `${Math.round(6 * scale)}px ${Math.round(16 * scale)}px`,
+                  borderRadius: 9999,
+                  backgroundColor: isLight
+                    ? "rgba(17, 24, 39, 0.07)"
+                    : "rgba(255, 255, 255, 0.1)",
+                  color: isLight ? "#4F46E5" : accent,
+                  fontFamily: brand.monoFont,
+                  fontSize: Math.round(18 * scale),
+                  fontWeight: 700,
+                  letterSpacing: "0.14em",
+                  textTransform: "uppercase",
+                  marginBottom: Math.round(18 * scale),
+                }}
+              >
+                {overlay.eyebrow}
+              </div>
+            ) : null}
+            {overlay.title ? (
+              <div
+                style={{
+                  fontFamily,
+                  fontSize: Math.round((isPortrait ? 66 : 78) * scale),
+                  fontWeight: useSerif ? 600 : 800,
+                  fontStyle: useSerif ? "italic" : "normal",
+                  lineHeight: 1.12,
+                  letterSpacing: useSerif ? "-0.01em" : "-0.03em",
+                  color: inkColor,
+                  textShadow: isLight ? "none" : "0 8px 34px rgba(0,0,0,0.65)",
+                }}
+              >
+                {renderEditorialHighlight(overlay.title)}
+              </div>
+            ) : null}
+            {overlay.subtitle ? (
+              <div
+                style={{
+                  marginTop: Math.round(20 * scale),
+                  fontFamily: useSerif ? "'Georgia', serif" : brand.bodyFont,
+                  fontSize: Math.round((isPortrait ? 30 : 32) * scale),
+                  fontWeight: 500,
+                  lineHeight: 1.4,
+                  color: subColor,
+                }}
+              >
+                {overlay.subtitle}
+              </div>
+            ) : null}
+          </div>
+        );
+      }
+
+      case "phone-mockup": {
+        const isLight = overlay.theme === "light";
+        const src = overlay.mediaSrc ?? overlay.imageSrc;
+        const isVideo =
+          overlay.mediaType === "video" ||
+          Boolean(src && /\.(mp4|webm|mov)$/i.test(src));
+        const tilt = interpolate(enter, [0, 1], [10, 0]);
+        const phoneW = Math.round((isPortrait ? 380 : 310) * scale);
+        const phoneH = Math.round(phoneW * 1.92);
+
+        return (
+          <div
+            style={{
+              display: "flex",
+              flexDirection: isPortrait ? "column" : "row",
+              alignItems: "center",
+              justifyContent: "center",
+              gap: Math.round((isPortrait ? 28 : 56) * scale),
+              maxWidth: "94%",
+            }}
+          >
+            {/* iPhone Device Frame */}
+            <div
+              style={{
+                width: phoneW,
+                height: phoneH,
+                borderRadius: Math.round(46 * scale),
+                padding: Math.round(12 * scale),
+                background: "linear-gradient(145deg, #27272A, #09090B)",
+                boxShadow:
+                  "0 30px 75px rgba(0,0,0,0.45), inset 0 0 0 2px rgba(255,255,255,0.18)",
+                transform: `perspective(1200px) rotateY(${tilt.toFixed(2)}deg)`,
+                flexShrink: 0,
+                position: "relative",
+              }}
+            >
+              {/* Dynamic Island */}
+              <div
+                style={{
+                  position: "absolute",
+                  top: Math.round(22 * scale),
+                  left: "50%",
+                  transform: "translateX(-50%)",
+                  width: Math.round(92 * scale),
+                  height: Math.round(22 * scale),
+                  borderRadius: 99,
+                  backgroundColor: "#000000",
+                  zIndex: 5,
+                }}
+              />
+              <div
+                style={{
+                  width: "100%",
+                  height: "100%",
+                  borderRadius: Math.round(36 * scale),
+                  overflow: "hidden",
+                  background: `linear-gradient(160deg, ${brand.primaryColor}, ${brand.secondaryColor})`,
+                  position: "relative",
+                  display: "flex",
+                  alignItems: "center",
+                  justifyContent: "center",
+                }}
+              >
+                {src ? (
+                  isVideo ? (
+                    <Video
+                      src={resolveMediaSrc(src)}
+                      muted
+                      loop
+                      objectFit="cover"
+                      style={{
+                        width: "100%",
+                        height: "100%",
+                      }}
+                    />
+                  ) : (
+                    <Img
+                      src={resolveMediaSrc(src)}
+                      style={{
+                        width: "100%",
+                        height: "100%",
+                        objectFit: "cover",
+                      }}
+                    />
+                  )
+                ) : (
+                  <div
+                    style={{
+                      padding: Math.round(24 * scale),
+                      textAlign: "center",
+                      color: "#FFFFFF",
+                      fontFamily: brand.displayFont,
+                      fontWeight: 800,
+                      fontSize: Math.round(26 * scale),
+                    }}
+                  >
+                    {overlay.eyebrow ?? "REELS PREVIEW"}
+                  </div>
+                )}
+              </div>
+            </div>
+
+            {/* Companion Copy Block */}
+            {overlay.title || overlay.subtitle ? (
+              <div
+                style={{
+                  maxWidth: isPortrait ? "92%" : Math.round(540 * scale),
+                  textAlign: isPortrait ? "center" : "left",
+                }}
+              >
+                {overlay.eyebrow ? (
+                  <div
+                    style={{
+                      fontFamily: brand.monoFont,
+                      fontSize: Math.round(18 * scale),
+                      fontWeight: 700,
+                      letterSpacing: "0.14em",
+                      textTransform: "uppercase",
+                      color: isLight ? "#4F46E5" : accent,
+                      marginBottom: Math.round(10 * scale),
+                    }}
+                  >
+                    {overlay.eyebrow}
+                  </div>
+                ) : null}
+                {overlay.title ? (
+                  <div
+                    style={{
+                      fontFamily: brand.displayFont,
+                      fontSize: Math.round((isPortrait ? 48 : 58) * scale),
+                      fontWeight: 900,
+                      lineHeight: 1.08,
+                      letterSpacing: "-0.03em",
+                      color: isLight ? "#111827" : "#FFFFFF",
+                    }}
+                  >
+                    {renderHighlightedTitle(
+                      overlay.title,
+                      overlay.highlightWord,
+                      isLight ? "#4F46E5" : accent,
+                    )}
+                  </div>
+                ) : null}
+                {overlay.subtitle ? (
+                  <div
+                    style={{
+                      marginTop: Math.round(14 * scale),
+                      fontFamily: brand.bodyFont,
+                      fontSize: Math.round(24 * scale),
+                      lineHeight: 1.4,
+                      color: isLight ? "#4B5563" : "#D4D4D8",
+                    }}
+                  >
+                    {overlay.subtitle}
+                  </div>
+                ) : null}
+              </div>
+            ) : null}
+          </div>
+        );
+      }
+
+      case "browser-mockup": {
+        const isLight = overlay.theme === "light";
+        const src = overlay.mediaSrc ?? overlay.imageSrc;
+        const isVideo =
+          overlay.mediaType === "video" ||
+          Boolean(src && /\.(mp4|webm|mov)$/i.test(src));
+        const tilt = interpolate(enter, [0, 1], [6, 0]);
+
+        return (
+          <div
+            style={{
+              width: isPortrait ? "94%" : "78%",
+              borderRadius: Math.round(22 * scale),
+              overflow: "hidden",
+              backgroundColor: isLight ? "#FFFFFF" : "#11131A",
+              border: isLight
+                ? "1px solid rgba(15,23,42,0.12)"
+                : "1px solid rgba(255,255,255,0.16)",
+              boxShadow: "0 32px 90px rgba(0,0,0,0.42)",
+              transform: `perspective(1200px) rotateX(${tilt.toFixed(2)}deg)`,
+            }}
+          >
+            {/* Browser Top Chrome */}
+            <div
+              style={{
+                display: "flex",
+                alignItems: "center",
+                gap: Math.round(14 * scale),
+                padding: `${Math.round(14 * scale)}px ${Math.round(20 * scale)}px`,
+                backgroundColor: isLight ? "#F3F4F6" : "#181B24",
+                borderBottom: isLight
+                  ? "1px solid rgba(15,23,42,0.08)"
+                  : "1px solid rgba(255,255,255,0.08)",
+              }}
+            >
+              <div style={{ display: "flex", gap: Math.round(8 * scale) }}>
+                <span style={{ width: 12 * scale, height: 12 * scale, borderRadius: 99, backgroundColor: "#FF5F56" }} />
+                <span style={{ width: 12 * scale, height: 12 * scale, borderRadius: 99, backgroundColor: "#FFBD2E" }} />
+                <span style={{ width: 12 * scale, height: 12 * scale, borderRadius: 99, backgroundColor: "#27C93F" }} />
+              </div>
+              <div
+                style={{
+                  flex: 1,
+                  padding: `${Math.round(6 * scale)}px ${Math.round(16 * scale)}px`,
+                  borderRadius: 999,
+                  backgroundColor: isLight ? "#FFFFFF" : "rgba(255,255,255,0.06)",
+                  fontFamily: brand.monoFont,
+                  fontSize: Math.round(16 * scale),
+                  color: isLight ? "#6B7280" : "#9CA3AF",
+                  textAlign: "center",
+                }}
+              >
+                {overlay.url ?? "studio.remotion.ai"}
+              </div>
+            </div>
+
+            {/* Browser Viewport */}
+            {src ? (
+              <div style={{ width: "100%", aspectRatio: "16 / 9", overflow: "hidden" }}>
+                {isVideo ? (
+                  <Video
+                    src={resolveMediaSrc(src)}
+                    muted
+                    loop
+                    objectFit="cover"
+                    style={{ width: "100%", height: "100%" }}
+                  />
+                ) : (
+                  <Img
+                    src={resolveMediaSrc(src)}
+                    style={{ width: "100%", height: "100%", objectFit: "cover" }}
+                  />
+                )}
+              </div>
+            ) : (
+              <div
+                style={{
+                  padding: `${Math.round(42 * scale)}px ${Math.round(44 * scale)}px`,
+                  textAlign: "left",
+                }}
+              >
+                {overlay.eyebrow ? (
+                  <div
+                    style={{
+                      fontFamily: brand.monoFont,
+                      fontSize: Math.round(16 * scale),
+                      fontWeight: 700,
+                      color: brand.primaryColor,
+                      textTransform: "uppercase",
+                      letterSpacing: "0.12em",
+                      marginBottom: Math.round(10 * scale),
+                    }}
+                  >
+                    {overlay.eyebrow}
+                  </div>
+                ) : null}
+                <div
+                  style={{
+                    fontFamily: brand.displayFont,
+                    fontSize: Math.round((isPortrait ? 38 : 48) * scale),
+                    fontWeight: 900,
+                    color: isLight ? "#111827" : "#FFFFFF",
+                    lineHeight: 1.12,
+                  }}
+                >
+                  {overlay.title ?? "AI Video Workspace"}
+                </div>
+                {overlay.body || overlay.subtitle ? (
+                  <div
+                    style={{
+                      marginTop: Math.round(14 * scale),
+                      fontFamily: brand.bodyFont,
+                      fontSize: Math.round(24 * scale),
+                      color: isLight ? "#4B5563" : "#A1A1AA",
+                      lineHeight: 1.45,
+                    }}
+                  >
+                    {overlay.body ?? overlay.subtitle}
+                  </div>
+                ) : null}
+              </div>
+            )}
           </div>
         );
       }

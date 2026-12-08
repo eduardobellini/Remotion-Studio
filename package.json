@@ -12,6 +12,7 @@
     "@remotion/captions": "4.0.549",
     "@remotion/cli": "4.0.549",
     "@remotion/media": "4.0.549",
+    "@remotion/player": "4.0.549",
     "@remotion/zod-types": "4.0.549",
     "react": "19.3.1",
     "react-dom": "19.3.1",
@@ -28,6 +29,7 @@
   },
   "scripts": {
     "dev": "remotion studio",
+    "editor": "node --no-warnings scripts/editor-server.mjs",
     "build": "remotion bundle",
     "upgrade": "remotion upgrade",
     "lint": "eslint src && tsc",

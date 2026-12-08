@@ -94,10 +94,10 @@ This studio is a **declarative, multi-track NLE (Non-Linear Video Editor)** buil
 | **Scene Layouts** | `full`, `split-vertical`, `split-horizontal`, `pip-top-right`, `pip-bottom-right`, `pip-top-left`, `pip-bottom-left`, `card-float` |
 | **Transitions** | `cut`, `fade`, `slide-left`, `slide-right`, `slide-up`, `slide-down`, `wipe-left`, `wipe-right`, `zoom-in`, `zoom-out`, `flash`, `blur` |
 | **Camera Motion** | `none`, `zoom-in`, `zoom-out`, `pan-left`, `pan-right`, `ken-burns`, `punch-in`, `pulse` |
-| **Overlays (10)** | `hook`, `title-card`, `lower-third`, `stat-card`, `callout`, `checklist`, `code-block`, `social-card`, `cta`, `image-overlay` |
+| **Overlays (13)** | `hook`, `title-card`, `lower-third`, `stat-card`, `callout`, `checklist`, `code-block`, `social-card`, `cta`, `image-overlay`, `phone-mockup`, `browser-mockup`, `editorial-text` (supports `theme: "light"|"dark"`, `serif: true`, animated highlighter marker on `highlightWord`) |
 | **Caption Styles (6)** | `hormozi`, `mrbeast`, `minimal`, `karaoke-glow`, `cinema`, `typewriter` |
 | **Color Grades (8)** | `none`, `cinematic`, `warm-film`, `noir`, `vibrant-shorts`, `clean-tech`, `moody-dark`, `vintage` + vignette, grain, letterbox |
-| **Procedural BGs (6)** | `mesh-gradient`, `dark-grid`, `spotlight`, `particles`, `solid`, `aurora` |
+| **Procedural BGs (9)** | `mesh-gradient`, `dark-grid`, `spotlight`, `particles`, `solid`, `aurora`, `globe-3d` (3D rotating planet), `cinema-shards` (volumetric 3D crystals & light beam), `editorial-paper` (light Apple/SaaS canvas) |
 | **Built-In SFX (8)** | `whoosh`, `whoosh-soft`, `pop`, `ding`, `riser`, `click`, `boom`, `chime` (in `public/sfx/`) |
 | **Audio Engine** | Multi-track `voiceover[]`, `music` with automatic speech-window ducking, and manual + auto-triggered `sfx[]` |
 

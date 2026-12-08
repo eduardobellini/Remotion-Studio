@@ -11,10 +11,28 @@ import {
   SHORT_VIRAL_DEMO,
   SQUARE_PROMO_DEMO,
 } from "./presets/demos";
+import { loadLiveProjects } from "./utils/liveProjects";
 
 export const RemotionRoot: React.FC = () => {
+  const liveProjects = loadLiveProjects();
+
   return (
     <>
+      {liveProjects.length > 0 ? (
+        <Folder name="Live-Projects">
+          {liveProjects.map((entry) => (
+            <Composition
+              key={entry.id}
+              id={entry.id}
+              component={TimelineComposition}
+              schema={TimelineProjectSchema}
+              defaultProps={entry.project}
+              calculateMetadata={calculateTimelineMetadata}
+            />
+          ))}
+        </Folder>
+      ) : null}
+
       <Folder name="AI-Studio-Engine">
         <Composition
           id="Studio-Short-9x16"

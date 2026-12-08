@@ -1,0 +1,215 @@
+{
+  "version": "1.0",
+  "title": "Prisma & 3D Cinema Showcase",
+  "format": "long-16x9",
+  "fps": 30,
+  "brand": {
+    "primaryColor": "#6366F1",
+    "secondaryColor": "#EC4899",
+    "accentColor": "#F59E0B",
+    "backgroundColor": "#060812",
+    "surfaceColor": "#111827",
+    "textColor": "#FAFAFA",
+    "mutedTextColor": "#94A3B8",
+    "channelName": "Remotion AI Studio",
+    "channelHandle": "@remotionstudio"
+  },
+  "look": {
+    "preset": "none",
+    "brightness": 1,
+    "contrast": 1,
+    "saturation": 1,
+    "vignette": 0.14,
+    "filmGrain": 0,
+    "letterbox": false,
+    "showSafeZones": false
+  },
+  "chrome": {
+    "showProgressBar": false,
+    "showChapterBar": true,
+    "chapterBarPosition": "top",
+    "showWatermark": false,
+    "showWaveform": false
+  },
+  "scenes": [
+    {
+      "id": "editorial-hook",
+      "name": "01 - Editorial Light Hook",
+      "chapterTitle": "Editorial SaaS",
+      "durationSec": 3.8,
+      "proceduralBackground": {
+        "preset": "editorial-paper",
+        "colorA": "#6366F1",
+        "colorB": "#F59E0B",
+        "colorC": "#F6F5F0",
+        "speed": 1
+      },
+      "overlays": [
+        {
+          "type": "editorial-text",
+          "startSec": 0.1,
+          "position": "center",
+          "animation": "slide-up",
+          "theme": "light",
+          "eyebrow": "AI MOTION ENGINE",
+          "title": "Eu mando a ideia, e o Studio faz o resto.",
+          "highlightWord": "Studio",
+          "accentColor": "#C7D2FE",
+          "subtitle": "Cortes, legendas, mockups e 3D sem abrir editor tradicional",
+          "sfx": "pop"
+        }
+      ]
+    },
+    {
+      "id": "phone-demo",
+      "name": "02 - iPhone Reels Showcase",
+      "chapterTitle": "Mockups",
+      "durationSec": 4.2,
+      "transition": {
+        "type": "slide-left",
+        "durationSec": 0.4,
+        "sfx": "whoosh",
+        "sfxVolume": 0.5
+      },
+      "proceduralBackground": {
+        "preset": "editorial-paper",
+        "colorA": "#EC4899",
+        "colorB": "#6366F1",
+        "colorC": "#F5F4EE",
+        "speed": 1
+      },
+      "overlays": [
+        {
+          "type": "phone-mockup",
+          "startSec": 0.1,
+          "position": "center",
+          "animation": "pop",
+          "theme": "light",
+          "eyebrow": "REELS AUTOMÁTICO",
+          "title": "Seu vídeo já sai pronto em 9:16",
+          "highlightWord": "pronto",
+          "subtitle": "Pausas cortadas, legendas Hormozi e enquadramento perfeito."
+        }
+      ]
+    },
+    {
+      "id": "browser-demo",
+      "name": "03 - SaaS App Window",
+      "chapterTitle": "Mockups",
+      "durationSec": 4.0,
+      "transition": {
+        "type": "wipe-left",
+        "durationSec": 0.4,
+        "sfx": "whoosh-soft",
+        "sfxVolume": 0.5
+      },
+      "proceduralBackground": {
+        "preset": "dark-grid",
+        "colorA": "#6366F1",
+        "colorB": "#06B6D4",
+        "colorC": "#070912",
+        "speed": 1
+      },
+      "overlays": [
+        {
+          "type": "browser-mockup",
+          "startSec": 0.15,
+          "position": "center",
+          "animation": "slide-up",
+          "theme": "dark",
+          "url": "localhost:3005 · Remotion AI Live Editor",
+          "eyebrow": "MULTIPLAYER AI TIMELINE",
+          "title": "Acompanhe 5 agentes editando sua timeline ao vivo",
+          "body": "Diretor, Motion, Legendas, Áudio e Cor trabalhando em tempo real com curvas de easing e diff de JSON."
+        }
+      ]
+    },
+    {
+      "id": "globe-scene",
+      "name": "04 - 3D Planet Orbit",
+      "chapterTitle": "3D Cinema",
+      "durationSec": 4.5,
+      "transition": {
+        "type": "fade",
+        "durationSec": 0.5,
+        "sfx": "riser",
+        "sfxVolume": 0.5
+      },
+      "proceduralBackground": {
+        "preset": "globe-3d",
+        "colorA": "#2563EB",
+        "colorB": "#F59E0B",
+        "colorC": "#040712",
+        "speed": 1.1
+      },
+      "overlays": [
+        {
+          "type": "editorial-text",
+          "startSec": 0.3,
+          "position": "center",
+          "animation": "fade",
+          "theme": "dark",
+          "serif": true,
+          "eyebrow": "CENA 3D DETERMINÍSTICA",
+          "title": "Mundos em 3D sincronizados frame a frame.",
+          "highlightWord": "3D",
+          "accentColor": "#2563EBAA"
+        }
+      ]
+    },
+    {
+      "id": "shards-finale",
+      "name": "05 - Cinema Shards Finale",
+      "chapterTitle": "3D Cinema",
+      "durationSec": 4.5,
+      "transition": {
+        "type": "blur",
+        "durationSec": 0.5,
+        "sfx": "chime",
+        "sfxVolume": 0.55
+      },
+      "proceduralBackground": {
+        "preset": "cinema-shards",
+        "colorA": "#3B82F6",
+        "colorB": "#6366F1",
+        "colorC": "#04081A",
+        "speed": 1.1
+      },
+      "overlays": [
+        {
+          "type": "editorial-text",
+          "startSec": 0.25,
+          "position": "center",
+          "animation": "scale",
+          "theme": "dark",
+          "serif": true,
+          "eyebrow": "REMOTION AI STUDIO PRO",
+          "title": "Bem-vindo ao futuro da edição com IA.",
+          "subtitle": "Criado, animado e dirigido por agentes em tempo real."
+        }
+      ]
+    }
+  ],
+  "captions": {
+    "enabled": true,
+    "style": "minimal",
+    "position": "bottom",
+    "maxWordsPerGroup": 7,
+    "words": [
+      { "text": "Eu", "startSec": 0.2, "endSec": 0.5 },
+      { "text": "mando", "startSec": 0.5, "endSec": 0.9 },
+      { "text": "a", "startSec": 0.9, "endSec": 1.1 },
+      { "text": "ideia,", "startSec": 1.1, "endSec": 1.6, "emphasis": true },
+      { "text": "e", "startSec": 1.7, "endSec": 1.9 },
+      { "text": "o", "startSec": 1.9, "endSec": 2.1 },
+      { "text": "Studio", "startSec": 2.1, "endSec": 2.6, "emphasis": true },
+      { "text": "faz", "startSec": 2.6, "endSec": 2.9 },
+      { "text": "o", "startSec": 2.9, "endSec": 3.1 },
+      { "text": "resto.", "startSec": 3.1, "endSec": 3.6 }
+    ]
+  },
+  "audio": {
+    "voiceover": [],
+    "sfx": []
+  }
+}

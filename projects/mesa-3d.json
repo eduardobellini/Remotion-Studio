@@ -1,0 +1,286 @@
+{
+  "version": "1.0",
+  "title": "A Mesa Única 3D (Remaster)",
+  "format": "short-9x16",
+  "fps": 30,
+  "brand": {
+    "primaryColor": "#F59E0B",
+    "secondaryColor": "#EF4444",
+    "accentColor": "#FACC15",
+    "backgroundColor": "#000000",
+    "surfaceColor": "#18181B",
+    "textColor": "#FAFAFA",
+    "mutedTextColor": "#A1A1AA"
+  },
+  "look": {
+    "preset": "warm-film",
+    "contrast": 1.02,
+    "saturation": 1.04,
+    "brightness": 1,
+    "vignette": 0.22,
+    "filmGrain": 0.05,
+    "letterbox": false,
+    "showSafeZones": false
+  },
+  "chrome": {
+    "showProgressBar": true,
+    "progressBarPosition": "top",
+    "showChapterBar": false,
+    "showWatermark": false,
+    "showWaveform": false
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "name": "01 - 0s",
+      "durationSec": 2.6333333333333333,
+      "backgroundMedia": {
+        "src": "historias/mesa-3d.mp4",
+        "mediaType": "video",
+        "trimStartSec": 0,
+        "muted": true,
+        "objectFit": "cover",
+        "dimOverlay": 0,
+        "motion": "zoom-out",
+        "motionIntensity": 0.3
+      },
+      "overlays": []
+    },
+    {
+      "id": "s02",
+      "name": "02 - 2.6333333333333333s",
+      "durationSec": 5.366666666666666,
+      "backgroundMedia": {
+        "src": "historias/mesa-3d.mp4",
+        "mediaType": "video",
+        "trimStartSec": 2.6333333333333333,
+        "muted": true,
+        "objectFit": "cover",
+        "dimOverlay": 0,
+        "motion": "punch-in",
+        "motionIntensity": 0.35
+      },
+      "overlays": []
+    },
+    {
+      "id": "s03",
+      "name": "03 - 8s",
+      "durationSec": 4.833333333333333,
+      "backgroundMedia": {
+        "src": "historias/mesa-3d.mp4",
+        "mediaType": "video",
+        "trimStartSec": 8,
+        "muted": true,
+        "objectFit": "cover",
+        "dimOverlay": 0,
+        "motion": "zoom-in",
+        "motionIntensity": 0.2
+      },
+      "overlays": []
+    },
+    {
+      "id": "s04",
+      "name": "04 - 12.833333333333334s",
+      "durationSec": 3.1666666666666665,
+      "backgroundMedia": {
+        "src": "historias/mesa-3d.mp4",
+        "mediaType": "video",
+        "trimStartSec": 12.833333333333334,
+        "muted": true,
+        "objectFit": "cover",
+        "dimOverlay": 0,
+        "motion": "punch-in",
+        "motionIntensity": 0.35
+      },
+      "overlays": []
+    },
+    {
+      "id": "s05",
+      "name": "05 - 16s",
+      "durationSec": 3.3,
+      "backgroundMedia": {
+        "src": "historias/mesa-3d.mp4",
+        "mediaType": "video",
+        "trimStartSec": 16,
+        "muted": true,
+        "objectFit": "cover",
+        "dimOverlay": 0,
+        "motion": "zoom-in",
+        "motionIntensity": 0.2
+      },
+      "overlays": []
+    },
+    {
+      "id": "s06",
+      "name": "06 - 19.3s",
+      "durationSec": 4.033333333333333,
+      "backgroundMedia": {
+        "src": "historias/mesa-3d.mp4",
+        "mediaType": "video",
+        "trimStartSec": 19.3,
+        "muted": true,
+        "objectFit": "cover",
+        "dimOverlay": 0,
+        "motion": "punch-in",
+        "motionIntensity": 0.35
+      },
+      "overlays": []
+    },
+    {
+      "id": "s07",
+      "name": "07 - 23.333333333333332s",
+      "durationSec": 6.3,
+      "backgroundMedia": {
+        "src": "historias/mesa-3d.mp4",
+        "mediaType": "video",
+        "trimStartSec": 23.333333333333332,
+        "muted": true,
+        "objectFit": "cover",
+        "dimOverlay": 0,
+        "motion": "zoom-in",
+        "motionIntensity": 0.2
+      },
+      "overlays": []
+    },
+    {
+      "id": "s08",
+      "name": "08 - 29.633333333333333s",
+      "durationSec": 5,
+      "backgroundMedia": {
+        "src": "historias/mesa-3d.mp4",
+        "mediaType": "video",
+        "trimStartSec": 29.633333333333333,
+        "muted": true,
+        "objectFit": "cover",
+        "dimOverlay": 0,
+        "motion": "punch-in",
+        "motionIntensity": 0.35
+      },
+      "overlays": []
+    },
+    {
+      "id": "s09",
+      "name": "09 - 34.63333333333333s",
+      "durationSec": 3.5,
+      "backgroundMedia": {
+        "src": "historias/mesa-3d.mp4",
+        "mediaType": "video",
+        "trimStartSec": 34.63333333333333,
+        "muted": true,
+        "objectFit": "cover",
+        "dimOverlay": 0,
+        "motion": "zoom-in",
+        "motionIntensity": 0.2
+      },
+      "overlays": []
+    },
+    {
+      "id": "s10",
+      "name": "10 - 38.13333333333333s",
+      "durationSec": 2.7333333333333334,
+      "backgroundMedia": {
+        "src": "historias/mesa-3d.mp4",
+        "mediaType": "video",
+        "trimStartSec": 38.13333333333333,
+        "muted": true,
+        "objectFit": "cover",
+        "dimOverlay": 0,
+        "motion": "punch-in",
+        "motionIntensity": 0.35
+      },
+      "overlays": []
+    },
+    {
+      "id": "s11",
+      "name": "11 - 40.86666666666667s",
+      "durationSec": 6.9,
+      "backgroundMedia": {
+        "src": "historias/mesa-3d.mp4",
+        "mediaType": "video",
+        "trimStartSec": 40.86666666666667,
+        "muted": true,
+        "objectFit": "cover",
+        "dimOverlay": 0,
+        "motion": "none",
+        "motionIntensity": 0
+      },
+      "overlays": []
+    }
+  ],
+  "captions": {
+    "enabled": false,
+    "words": []
+  },
+  "audio": {
+    "voiceover": [
+      {
+        "src": "historias/mesa-3d.mp4",
+        "startSec": 0,
+        "volume": 0.72,
+        "fadeInSec": 0,
+        "fadeOutSec": 0.3
+      }
+    ],
+    "music": {
+      "src": "music/afetivo-caixinha.wav",
+      "startSec": 0,
+      "volume": 0.075,
+      "loop": true,
+      "fadeInSec": 1.5,
+      "fadeOutSec": 2.5,
+      "ducking": {
+        "enabled": false,
+        "duckToVolume": 0.075,
+        "attackSec": 0.22,
+        "releaseSec": 0.45
+      }
+    },
+    "sfx": [
+      {
+        "src": "pop",
+        "startSec": 0.05,
+        "volume": 0.45
+      },
+      {
+        "src": "whoosh-soft",
+        "startSec": 2.5,
+        "volume": 0.45
+      },
+      {
+        "src": "whoosh-soft",
+        "startSec": 7.866666666666666,
+        "volume": 0.22
+      },
+      {
+        "src": "whoosh-soft",
+        "startSec": 15.866666666666667,
+        "volume": 0.22
+      },
+      {
+        "src": "whoosh-soft",
+        "startSec": 23.2,
+        "volume": 0.22
+      },
+      {
+        "src": "ding",
+        "startSec": 29.633333333333333,
+        "volume": 0.45
+      },
+      {
+        "src": "whoosh-soft",
+        "startSec": 34.5,
+        "volume": 0.22
+      },
+      {
+        "src": "chime",
+        "startSec": 38.13333333333333,
+        "volume": 0.4
+      },
+      {
+        "src": "pop",
+        "startSec": 40.86666666666667,
+        "volume": 0.5
+      }
+    ]
+  }
+}

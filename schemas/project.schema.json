@@ -499,7 +499,10 @@
                   "spotlight",
                   "particles",
                   "solid",
-                  "aurora"
+                  "aurora",
+                  "globe-3d",
+                  "cinema-shards",
+                  "editorial-paper"
                 ]
               },
               "colorA": {
@@ -698,7 +701,10 @@
                     "code-block",
                     "social-card",
                     "cta",
-                    "image-overlay"
+                    "image-overlay",
+                    "phone-mockup",
+                    "browser-mockup",
+                    "editorial-text"
                   ]
                 },
                 "startSec": {
@@ -738,6 +744,16 @@
                 },
                 "variant": {
                   "type": "string"
+                },
+                "theme": {
+                  "type": "string",
+                  "enum": [
+                    "dark",
+                    "light"
+                  ]
+                },
+                "serif": {
+                  "type": "boolean"
                 },
                 "eyebrow": {
                   "type": "string"
@@ -802,6 +818,19 @@
                   "type": "string"
                 },
                 "imageSrc": {
+                  "type": "string"
+                },
+                "mediaSrc": {
+                  "type": "string"
+                },
+                "mediaType": {
+                  "type": "string",
+                  "enum": [
+                    "video",
+                    "image"
+                  ]
+                },
+                "url": {
                   "type": "string"
                 },
                 "imageWidthPct": {

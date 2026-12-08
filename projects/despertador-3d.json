@@ -1,0 +1,307 @@
+{
+  "version": "1.0",
+  "title": "O Despertador 3D (Remaster)",
+  "format": "short-9x16",
+  "fps": 30,
+  "brand": {
+    "primaryColor": "#F59E0B",
+    "secondaryColor": "#EF4444",
+    "accentColor": "#FACC15",
+    "backgroundColor": "#000000",
+    "surfaceColor": "#18181B",
+    "textColor": "#FAFAFA",
+    "mutedTextColor": "#A1A1AA"
+  },
+  "look": {
+    "preset": "cinematic",
+    "contrast": 1.04,
+    "saturation": 1.06,
+    "brightness": 1,
+    "vignette": 0.22,
+    "filmGrain": 0.05,
+    "letterbox": false,
+    "showSafeZones": false
+  },
+  "chrome": {
+    "showProgressBar": true,
+    "progressBarPosition": "top",
+    "showChapterBar": false,
+    "showWatermark": false,
+    "showWaveform": false
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "name": "01 - 0s",
+      "durationSec": 5.5,
+      "backgroundMedia": {
+        "src": "historias/despertador-3d.mp4",
+        "mediaType": "video",
+        "trimStartSec": 0,
+        "muted": true,
+        "objectFit": "cover",
+        "dimOverlay": 0,
+        "motion": "zoom-out",
+        "motionIntensity": 0.3
+      },
+      "overlays": []
+    },
+    {
+      "id": "s02",
+      "name": "02 - 5.5s",
+      "durationSec": 2.3333333333333335,
+      "backgroundMedia": {
+        "src": "historias/despertador-3d.mp4",
+        "mediaType": "video",
+        "trimStartSec": 5.5,
+        "muted": true,
+        "objectFit": "cover",
+        "dimOverlay": 0,
+        "motion": "punch-in",
+        "motionIntensity": 0.35
+      },
+      "overlays": []
+    },
+    {
+      "id": "s03",
+      "name": "03 - 7.833333333333333s",
+      "durationSec": 5.1,
+      "backgroundMedia": {
+        "src": "historias/despertador-3d.mp4",
+        "mediaType": "video",
+        "trimStartSec": 7.833333333333333,
+        "muted": true,
+        "objectFit": "cover",
+        "dimOverlay": 0,
+        "motion": "zoom-in",
+        "motionIntensity": 0.2
+      },
+      "overlays": []
+    },
+    {
+      "id": "s04",
+      "name": "04 - 12.933333333333334s",
+      "durationSec": 2.7666666666666666,
+      "backgroundMedia": {
+        "src": "historias/despertador-3d.mp4",
+        "mediaType": "video",
+        "trimStartSec": 12.933333333333334,
+        "muted": true,
+        "objectFit": "cover",
+        "dimOverlay": 0,
+        "motion": "punch-in",
+        "motionIntensity": 0.35
+      },
+      "overlays": []
+    },
+    {
+      "id": "s05",
+      "name": "05 - 15.7s",
+      "durationSec": 4.233333333333333,
+      "backgroundMedia": {
+        "src": "historias/despertador-3d.mp4",
+        "mediaType": "video",
+        "trimStartSec": 15.7,
+        "muted": true,
+        "objectFit": "cover",
+        "dimOverlay": 0,
+        "motion": "zoom-in",
+        "motionIntensity": 0.2
+      },
+      "overlays": []
+    },
+    {
+      "id": "s06",
+      "name": "06 - 19.933333333333334s",
+      "durationSec": 4.2,
+      "backgroundMedia": {
+        "src": "historias/despertador-3d.mp4",
+        "mediaType": "video",
+        "trimStartSec": 19.933333333333334,
+        "muted": true,
+        "objectFit": "cover",
+        "dimOverlay": 0,
+        "motion": "punch-in",
+        "motionIntensity": 0.35
+      },
+      "overlays": []
+    },
+    {
+      "id": "s07",
+      "name": "07 - 24.133333333333333s",
+      "durationSec": 6.1,
+      "backgroundMedia": {
+        "src": "historias/despertador-3d.mp4",
+        "mediaType": "video",
+        "trimStartSec": 24.133333333333333,
+        "muted": true,
+        "objectFit": "cover",
+        "dimOverlay": 0,
+        "motion": "zoom-in",
+        "motionIntensity": 0.2
+      },
+      "overlays": []
+    },
+    {
+      "id": "s08",
+      "name": "08 - 30.233333333333334s",
+      "durationSec": 3.6333333333333333,
+      "backgroundMedia": {
+        "src": "historias/despertador-3d.mp4",
+        "mediaType": "video",
+        "trimStartSec": 30.233333333333334,
+        "muted": true,
+        "objectFit": "cover",
+        "dimOverlay": 0,
+        "motion": "punch-in",
+        "motionIntensity": 0.35
+      },
+      "overlays": []
+    },
+    {
+      "id": "s09",
+      "name": "09 - 33.86666666666667s",
+      "durationSec": 2.1333333333333333,
+      "backgroundMedia": {
+        "src": "historias/despertador-3d.mp4",
+        "mediaType": "video",
+        "trimStartSec": 33.86666666666667,
+        "muted": true,
+        "objectFit": "cover",
+        "dimOverlay": 0,
+        "motion": "zoom-in",
+        "motionIntensity": 0.2
+      },
+      "overlays": []
+    },
+    {
+      "id": "s10",
+      "name": "10 - 36s",
+      "durationSec": 7.5,
+      "backgroundMedia": {
+        "src": "historias/despertador-3d.mp4",
+        "mediaType": "video",
+        "trimStartSec": 36,
+        "muted": true,
+        "objectFit": "cover",
+        "dimOverlay": 0,
+        "motion": "punch-in",
+        "motionIntensity": 0.35
+      },
+      "overlays": []
+    },
+    {
+      "id": "s11",
+      "name": "11 - 43.5s",
+      "durationSec": 3.8,
+      "backgroundMedia": {
+        "src": "historias/despertador-3d.mp4",
+        "mediaType": "video",
+        "trimStartSec": 43.3,
+        "muted": true,
+        "objectFit": "cover",
+        "dimOverlay": 0,
+        "motion": "zoom-in",
+        "motionIntensity": 0.2
+      },
+      "overlays": [],
+      "transition": {
+        "type": "flash",
+        "durationSec": 0.2,
+        "sfx": "none"
+      }
+    },
+    {
+      "id": "s12",
+      "name": "12 - 47.1s",
+      "durationSec": 3.433333333333333,
+      "backgroundMedia": {
+        "src": "historias/despertador-3d.mp4",
+        "mediaType": "video",
+        "trimStartSec": 47.1,
+        "muted": true,
+        "objectFit": "cover",
+        "dimOverlay": 0,
+        "motion": "none",
+        "motionIntensity": 0
+      },
+      "overlays": []
+    }
+  ],
+  "captions": {
+    "enabled": false,
+    "words": []
+  },
+  "audio": {
+    "voiceover": [
+      {
+        "src": "historias/despertador-3d.mp4",
+        "startSec": 0,
+        "volume": 0.72,
+        "fadeInSec": 0,
+        "fadeOutSec": 0.3
+      }
+    ],
+    "music": {
+      "src": "music/misterio-ambiente.wav",
+      "startSec": 0,
+      "volume": 0.075,
+      "loop": true,
+      "fadeInSec": 1.5,
+      "fadeOutSec": 2.5,
+      "ducking": {
+        "enabled": false,
+        "duckToVolume": 0.075,
+        "attackSec": 0.22,
+        "releaseSec": 0.45
+      }
+    },
+    "sfx": [
+      {
+        "src": "pop",
+        "startSec": 0.05,
+        "volume": 0.45
+      },
+      {
+        "src": "whoosh-soft",
+        "startSec": 7.7,
+        "volume": 0.22
+      },
+      {
+        "src": "ding",
+        "startSec": 15.7,
+        "volume": 0.5
+      },
+      {
+        "src": "boom",
+        "startSec": 19.933333333333334,
+        "volume": 0.4
+      },
+      {
+        "src": "whoosh-soft",
+        "startSec": 24,
+        "volume": 0.22
+      },
+      {
+        "src": "whoosh-soft",
+        "startSec": 33.733333333333334,
+        "volume": 0.22
+      },
+      {
+        "src": "riser",
+        "startSec": 34.8,
+        "volume": 0.35
+      },
+      {
+        "src": "boom",
+        "startSec": 43.5,
+        "volume": 0.4
+      },
+      {
+        "src": "chime",
+        "startSec": 47.1,
+        "volume": 0.45
+      }
+    ]
+  }
+}

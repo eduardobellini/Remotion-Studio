@@ -162,6 +162,9 @@ export const ProceduralBackgroundSchema = z.object({
       "particles",
       "solid",
       "aurora",
+      "globe-3d",
+      "cinema-shards",
+      "editorial-paper",
     ])
     .default("mesh-gradient"),
   colorA: z.string().optional(),
@@ -223,12 +226,17 @@ export const SceneOverlaySchema = z.object({
     "social-card",
     "cta",
     "image-overlay",
+    "phone-mockup",
+    "browser-mockup",
+    "editorial-text",
   ]),
   startSec: z.number().min(0).default(0),
   durationSec: z.number().min(0.2).optional(),
   position: OverlayPositionSchema.optional(),
   animation: OverlayAnimationSchema.default("pop"),
   variant: z.string().optional(),
+  theme: z.enum(["dark", "light"]).optional(),
+  serif: z.boolean().optional(),
   // Shared text fields
   eyebrow: z.string().optional(),
   title: z.string().optional(),
@@ -253,8 +261,11 @@ export const SceneOverlaySchema = z.object({
   metricText: z.string().optional(),
   // CTA fields
   buttonText: z.string().optional(),
-  // Image overlay fields
+  // Image / Mockup media fields
   imageSrc: z.string().optional(),
+  mediaSrc: z.string().optional(),
+  mediaType: z.enum(["video", "image"]).optional(),
+  url: z.string().optional(),
   imageWidthPct: z.number().min(10).max(95).optional(),
   sfx: SfxPresetSchema.optional(),
 });
