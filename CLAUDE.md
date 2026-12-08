@@ -22,7 +22,7 @@
 4. **Editor Visual Ao Vivo com Cursores Multiplayer (`npm run editor` → `http://localhost:3005`)**:
    - O usuário acompanha seu trabalho ao vivo no navegador vendo **cursores coloridos de IA** (`director`, `motion`, `captions`, `audio`, `colorist`) mexendo na timeline e no canvas em tempo real.
    - Sempre que você salva `projects/<nome>.json`, o servidor detecta o diff e move os cursores automaticamente.
-   - **Regra Obrigatória de Fluidez Contínua (`flow`)**: TODO vídeo criado no estúdio deve ser fluido e contínuo, sem cortes secos visíveis. Mantenha `flow.enabled: true` (`cameraDrift: 0.45–0.65`) e use transições cinematográficas sobrepostas de **`0.75s` a `1.0s`** (`morph-zoom`, `cross-blur`, `whip-left`, `whip-right`, `whip-up`, `smooth-fade`) entre todas as cenas.
+   - **Regra Obrigatória de Fluidez Contínua (`flow` + 60fps)**: TODO vídeo criado no estúdio deve ser fluido e contínuo, sem cortes secos visíveis. Prefira `fps: 60`, mantenha `flow.enabled: true` (`cameraDrift: 0.45–0.65`) e use transições cinematográficas sobrepostas de **`0.75s` a `1.0s`** (`morph-zoom`, `cross-blur`, `whip-left`, `whip-right`, `whip-up`, `smooth-fade`) entre todas as cenas.
    - **Para vídeos estilo comercial Apple/SaaS ou 3D cinematográfico**, aproveite os presets avançados:
      - Fundos procedurais: `editorial-paper` (claro minimalista), `globe-3d` (planeta 3D giratório) e `cinema-shards` (fragmentos 3D luminosos com feixe de luz).
      - Overlays: `editorial-text` (`theme: "light"|"dark"`, `serif: true`, marca-texto animado no `highlightWord`), `phone-mockup` (celular iPhone com mídia + texto) e `browser-mockup` (janela macOS/app flutuante).
