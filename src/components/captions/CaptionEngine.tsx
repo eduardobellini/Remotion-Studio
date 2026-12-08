@@ -163,7 +163,7 @@ export const CaptionEngine: React.FC<CaptionEngineProps> = ({
             flexWrap: "wrap",
             justifyContent: "center",
             alignItems: "baseline",
-            columnGap: `${Math.round(baseFontSize * 0.36)}px`,
+            columnGap: `${Math.round(baseFontSize * 0.46)}px`,
             rowGap: `${Math.round(baseFontSize * 0.14)}px`,
             maxWidth: "100%",
             transform: containerTransform,
@@ -245,7 +245,7 @@ export const CaptionEngine: React.FC<CaptionEngineProps> = ({
 
             if (config.style === "hormozi") {
               const wordScale = isActive
-                ? interpolate(wordSpring, [0, 1], [1.18, 1.08])
+                ? interpolate(wordSpring, [0, 1], [1.12, 1.05])
                 : 1;
               wordStyle = {
                 ...wordStyle,

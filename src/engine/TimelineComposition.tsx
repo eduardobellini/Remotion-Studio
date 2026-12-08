@@ -76,7 +76,11 @@ const SceneCanvas: React.FC<{
   const primaryBg = scene.backgroundMedia ? (
     <MediaLayer media={scene.backgroundMedia} durationInFrames={durationInFrames} />
   ) : (
-    <ProceduralBackground config={scene.proceduralBackground} brand={brand} />
+    <ProceduralBackground
+      config={scene.proceduralBackground}
+      brand={brand}
+      durationInFrames={durationInFrames}
+    />
   );
 
   const bRollEntrance = spring({

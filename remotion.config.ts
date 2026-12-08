@@ -11,3 +11,5 @@ Config.setRspack(true);
 Config.setVideoImageFormat("jpeg");
 Config.setOverwriteOutput(true);
 Config.setDefaultPremountInSeconds(2);
+// WebGL (Three.js / space-3d scenes) needs a GPU-backed GL renderer in headless Chrome
+Config.setChromiumOpenGlRenderer("angle");

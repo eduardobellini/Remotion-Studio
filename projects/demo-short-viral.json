@@ -2,7 +2,7 @@
   "version": "1.0",
   "title": "AI Studio Viral Short",
   "format": "short-9x16",
-  "fps": 30,
+  "fps": 60,
   "brand": {
     "primaryColor": "#6366F1",
     "secondaryColor": "#EC4899",
@@ -11,19 +11,33 @@
     "surfaceColor": "#18181B",
     "textColor": "#FAFAFA",
     "mutedTextColor": "#A1A1AA",
+    "displayFont": "'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif",
+    "bodyFont": "'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif",
+    "monoFont": "'JetBrains Mono', 'Cascadia Code', 'Consolas', monospace",
     "channelHandle": "@yourhandle"
   },
   "look": {
     "preset": "vibrant-shorts",
+    "brightness": 1,
+    "contrast": 1,
+    "saturation": 1,
     "vignette": 0.28,
     "filmGrain": 0.12,
     "letterbox": false,
     "showSafeZones": false
   },
+  "flow": {
+    "enabled": true,
+    "defaultTransition": "morph-zoom",
+    "defaultTransitionDurationSec": 0.8,
+    "overrideCuts": false,
+    "cameraDrift": 0.45
+  },
   "chrome": {
     "showProgressBar": true,
     "progressBarPosition": "top",
     "showChapterBar": false,
+    "chapterBarPosition": "top",
     "showWatermark": true,
     "watermarkPosition": "top-right",
     "showWaveform": false,
@@ -38,6 +52,7 @@
         "preset": "dark-grid",
         "speed": 1.2
       },
+      "layout": "full",
       "overlays": [
         {
           "type": "hook",
@@ -46,8 +61,8 @@
           "animation": "pop",
           "eyebrow": "STOP SCROLLING",
           "title": "Your Viral Hook Goes Here",
-          "highlightWord": "Viral Hook",
           "subtitle": "Make the first 3 seconds impossible to skip",
+          "highlightWord": "Viral Hook",
           "sfx": "boom"
         }
       ]
@@ -66,6 +81,7 @@
         "preset": "mesh-gradient",
         "speed": 1
       },
+      "layout": "full",
       "overlays": [
         {
           "type": "checklist",
@@ -96,6 +112,7 @@
         "preset": "aurora",
         "speed": 1.1
       },
+      "layout": "full",
       "overlays": [
         {
           "type": "cta",

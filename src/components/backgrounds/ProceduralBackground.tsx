@@ -4,10 +4,12 @@ import type {
   BrandTheme,
   ProceduralBackground as ProceduralBgConfig,
 } from "../../schema/project";
+import { SpaceScene3D } from "../three/SpaceScene3D";
 
 interface ProceduralBackgroundProps {
   config?: ProceduralBgConfig;
   brand: BrandTheme;
+  durationInFrames?: number;
 }
 
 const PARTICLES = Array.from({ length: 28 }, (_, i) => ({
@@ -239,9 +241,14 @@ const GlobeCanvas: React.FC<{
 export const ProceduralBackground: React.FC<ProceduralBackgroundProps> = ({
   config,
   brand,
+  durationInFrames,
 }) => {
   const frame = useCurrentFrame();
   const { fps, width, height } = useVideoConfig();
+
+  if (config?.preset === "space-3d") {
+    return <SpaceScene3D shot={config.shot ?? "devour"} durationInFrames={durationInFrames} />;
+  }
 
   const preset = config?.preset ?? "mesh-gradient";
   const colorA = config?.colorA ?? brand.primaryColor;

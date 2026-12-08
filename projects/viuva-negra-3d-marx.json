@@ -1,0 +1,1109 @@
+{
+  "version": "1.0",
+  "title": "Viuva Negra 3D - voz Marx",
+  "format": "short-9x16",
+  "fps": 60,
+  "brand": {
+    "primaryColor": "#38BDF8",
+    "secondaryColor": "#F97316",
+    "accentColor": "#FACC15",
+    "backgroundColor": "#01020A",
+    "surfaceColor": "#0B1220",
+    "textColor": "#FAFAFA",
+    "mutedTextColor": "#94A3B8"
+  },
+  "look": {
+    "preset": "cinematic",
+    "brightness": 1.05,
+    "contrast": 1.06,
+    "saturation": 1.1,
+    "vignette": 0.3,
+    "filmGrain": 0.04,
+    "letterbox": false,
+    "showSafeZones": false
+  },
+  "flow": {
+    "enabled": true,
+    "defaultTransition": "morph-zoom",
+    "defaultTransitionDurationSec": 0.8,
+    "overrideCuts": false,
+    "cameraDrift": 0.5
+  },
+  "chrome": {
+    "showProgressBar": true,
+    "progressBarPosition": "top",
+    "showChapterBar": false,
+    "showWatermark": false,
+    "showWaveform": false
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "name": "Mergulho na Via Lactea",
+      "durationSec": 2.96,
+      "proceduralBackground": {
+        "preset": "space-3d",
+        "shot": "galaxy-zoom",
+        "speed": 1
+      },
+      "overlays": [
+        {
+          "id": "o1-1",
+          "startSec": 0.15,
+          "durationSec": 2.76,
+          "animation": "pop",
+          "type": "hook",
+          "position": "upper-third",
+          "eyebrow": "VIA LÁCTEA",
+          "title": "Essa estrela está DEVORANDO a companheira",
+          "highlightWord": "DEVORANDO",
+          "sfx": "boom"
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "name": "Devorando a companheira",
+      "durationSec": 3.48,
+      "proceduralBackground": {
+        "preset": "space-3d",
+        "shot": "devour",
+        "speed": 1
+      },
+      "overlays": [],
+      "transition": {
+        "type": "morph-zoom",
+        "durationSec": 0.8,
+        "sfx": "whoosh-soft",
+        "sfxVolume": 0.35
+      }
+    },
+    {
+      "id": "s03",
+      "name": "Do tamanho de uma cidade",
+      "durationSec": 4.32,
+      "proceduralBackground": {
+        "preset": "space-3d",
+        "shot": "city",
+        "speed": 1
+      },
+      "overlays": [
+        {
+          "id": "o3-1",
+          "startSec": 1.9,
+          "durationSec": 2.02,
+          "animation": "pop",
+          "type": "stat-card",
+          "position": "top",
+          "eyebrow": "DIÂMETRO",
+          "value": 20,
+          "prefix": "≈ ",
+          "suffix": " km",
+          "title": "do tamanho de uma cidade",
+          "sfx": "pop"
+        }
+      ],
+      "transition": {
+        "type": "cross-blur",
+        "durationSec": 0.8,
+        "sfx": "whoosh-soft",
+        "sfxVolume": 0.35
+      }
+    },
+    {
+      "id": "s04",
+      "name": "Farol de 707 voltas/s",
+      "durationSec": 4.14,
+      "proceduralBackground": {
+        "preset": "space-3d",
+        "shot": "lighthouse",
+        "speed": 1
+      },
+      "overlays": [
+        {
+          "id": "o4-1",
+          "startSec": 0.84,
+          "durationSec": 2.8,
+          "animation": "pop",
+          "type": "stat-card",
+          "position": "top",
+          "eyebrow": "ROTAÇÃO",
+          "value": 707,
+          "suffix": "×/s",
+          "title": "voltas por segundo",
+          "sfx": "ding"
+        }
+      ],
+      "transition": {
+        "type": "whip-left",
+        "durationSec": 0.8,
+        "sfx": "whoosh-soft",
+        "sfxVolume": 0.35
+      }
+    },
+    {
+      "id": "s05",
+      "name": "Colher afunda o chao",
+      "durationSec": 4.22,
+      "proceduralBackground": {
+        "preset": "space-3d",
+        "shot": "spoon-drop",
+        "speed": 1
+      },
+      "overlays": [
+        {
+          "id": "o5-1",
+          "startSec": 2.06,
+          "durationSec": 1.76,
+          "animation": "pop",
+          "type": "callout",
+          "position": "top",
+          "title": "1 colher = bilhões de toneladas",
+          "sfx": "boom"
+        }
+      ],
+      "transition": {
+        "type": "whip-up",
+        "durationSec": 0.8,
+        "sfx": "whoosh-soft",
+        "sfxVolume": 0.35
+      }
+    },
+    {
+      "id": "s06",
+      "name": "Viagem no fluxo de gas",
+      "durationSec": 5.88,
+      "proceduralBackground": {
+        "preset": "space-3d",
+        "shot": "chunk-ride",
+        "speed": 1
+      },
+      "overlays": [],
+      "transition": {
+        "type": "smooth-fade",
+        "durationSec": 0.8,
+        "sfx": "whoosh-soft",
+        "sfxVolume": 0.35
+      }
+    },
+    {
+      "id": "s07",
+      "name": "Orbita vista de cima",
+      "durationSec": 3.2,
+      "proceduralBackground": {
+        "preset": "space-3d",
+        "shot": "orbit-top",
+        "speed": 1
+      },
+      "overlays": [
+        {
+          "id": "o7-1",
+          "startSec": 0.44,
+          "durationSec": 2.26,
+          "animation": "pop",
+          "type": "callout",
+          "position": "top",
+          "title": "1 volta a cada 6,4 horas",
+          "sfx": "pop"
+        }
+      ],
+      "transition": {
+        "type": "morph-zoom",
+        "durationSec": 0.8,
+        "sfx": "whoosh-soft",
+        "sfxVolume": 0.35
+      }
+    },
+    {
+      "id": "s08",
+      "name": "Aranha viuva-negra",
+      "durationSec": 6.613,
+      "proceduralBackground": {
+        "preset": "space-3d",
+        "shot": "spider",
+        "speed": 1
+      },
+      "overlays": [
+        {
+          "id": "o8-1",
+          "startSec": 2.58,
+          "durationSec": 3.534,
+          "animation": "pop",
+          "type": "hook",
+          "position": "upper-third",
+          "eyebrow": "APELIDO",
+          "title": "Sistema VIÚVA NEGRA",
+          "highlightWord": "VIÚVA",
+          "sfx": "boom"
+        }
+      ],
+      "transition": {
+        "type": "cross-blur",
+        "durationSec": 0.8,
+        "sfx": "whoosh-soft",
+        "sfxVolume": 0.35
+      }
+    },
+    {
+      "id": "s09",
+      "name": "2 sois numa cidade",
+      "durationSec": 4.186,
+      "proceduralBackground": {
+        "preset": "space-3d",
+        "shot": "compress",
+        "speed": 1
+      },
+      "overlays": [
+        {
+          "id": "o9-1",
+          "startSec": 1.346,
+          "durationSec": 2.44,
+          "animation": "pop",
+          "type": "stat-card",
+          "position": "top",
+          "eyebrow": "MASSA",
+          "value": 2,
+          "prefix": "+ de ",
+          "suffix": "× o Sol",
+          "title": "espremido em 20 km",
+          "sfx": "ding"
+        }
+      ],
+      "transition": {
+        "type": "whip-right",
+        "durationSec": 0.8,
+        "sfx": "whoosh-soft",
+        "sfxVolume": 0.35
+      }
+    },
+    {
+      "id": "s10",
+      "name": "A mais pesada ja vista",
+      "durationSec": 4.34,
+      "proceduralBackground": {
+        "preset": "space-3d",
+        "shot": "gravity-well",
+        "speed": 1
+      },
+      "overlays": [
+        {
+          "id": "o10-1",
+          "startSec": 0.86,
+          "durationSec": 3.08,
+          "animation": "pop",
+          "type": "callout",
+          "position": "top",
+          "title": "Recorde: a estrela de nêutrons mais pesada",
+          "sfx": "pop"
+        }
+      ],
+      "transition": {
+        "type": "morph-zoom",
+        "durationSec": 0.8,
+        "sfx": "whoosh-soft",
+        "sfxVolume": 0.35
+      }
+    },
+    {
+      "id": "s11",
+      "name": "Colapso",
+      "durationSec": 5.36,
+      "proceduralBackground": {
+        "preset": "space-3d",
+        "shot": "collapse",
+        "speed": 1
+      },
+      "overlays": [],
+      "transition": {
+        "type": "cross-blur",
+        "durationSec": 0.8,
+        "sfx": "riser",
+        "sfxVolume": 0.35
+      }
+    },
+    {
+      "id": "s12",
+      "name": "Buraco negro em silencio",
+      "durationSec": 4.06,
+      "proceduralBackground": {
+        "preset": "space-3d",
+        "shot": "black-hole",
+        "speed": 1
+      },
+      "overlays": [],
+      "transition": {
+        "type": "flash",
+        "durationSec": 0.8,
+        "sfx": "boom",
+        "sfxVolume": 0.35
+      }
+    },
+    {
+      "id": "s13",
+      "name": "E a gente? CTA Parte 2",
+      "durationSec": 7.08,
+      "proceduralBackground": {
+        "preset": "space-3d",
+        "shot": "earth",
+        "speed": 1
+      },
+      "overlays": [
+        {
+          "id": "o13-1",
+          "startSec": 3.49,
+          "durationSec": 3.49,
+          "animation": "pop",
+          "type": "cta",
+          "position": "top",
+          "title": "Comenta PARTE 2",
+          "highlightWord": "PARTE 2",
+          "subtitle": "que eu te conto o que acontece com a gente",
+          "buttonText": "PARTE 2",
+          "sfx": "chime"
+        }
+      ],
+      "transition": {
+        "type": "smooth-fade",
+        "durationSec": 0.8,
+        "sfx": "whoosh-soft",
+        "sfxVolume": 0.35
+      }
+    }
+  ],
+  "captions": {
+    "enabled": true,
+    "style": "hormozi",
+    "position": "bottom",
+    "maxWordsPerGroup": 3,
+    "highlightColor": "#FACC15",
+    "words": [
+      {
+        "text": "Existe",
+        "startSec": 0.08,
+        "endSec": 0.48
+      },
+      {
+        "text": "uma",
+        "startSec": 0.56,
+        "endSec": 0.64
+      },
+      {
+        "text": "estrela",
+        "startSec": 0.8,
+        "endSec": 1.24
+      },
+      {
+        "text": "aqui",
+        "startSec": 1.28,
+        "endSec": 1.44
+      },
+      {
+        "text": "na",
+        "startSec": 1.52,
+        "endSec": 1.6
+      },
+      {
+        "text": "nossa",
+        "startSec": 1.64,
+        "endSec": 1.84
+      },
+      {
+        "text": "galáxia",
+        "startSec": 1.92,
+        "endSec": 2.48
+      },
+      {
+        "text": "que",
+        "startSec": 2.64,
+        "endSec": 2.68
+      },
+      {
+        "text": "está",
+        "startSec": 2.72,
+        "endSec": 2.96
+      },
+      {
+        "text": "devorando",
+        "startSec": 3.08,
+        "endSec": 3.52,
+        "emphasis": true
+      },
+      {
+        "text": "a",
+        "startSec": 3.64,
+        "endSec": 3.76
+      },
+      {
+        "text": "própria",
+        "startSec": 3.84,
+        "endSec": 4.16
+      },
+      {
+        "text": "companheira.",
+        "startSec": 4.32,
+        "endSec": 5.12
+      },
+      {
+        "text": "Ela",
+        "startSec": 5.424,
+        "endSec": 5.52
+      },
+      {
+        "text": "é",
+        "startSec": 5.547,
+        "endSec": 5.573
+      },
+      {
+        "text": "uma",
+        "startSec": 5.6,
+        "endSec": 5.68
+      },
+      {
+        "text": "estrela",
+        "startSec": 5.76,
+        "endSec": 6.16
+      },
+      {
+        "text": "de",
+        "startSec": 6.24,
+        "endSec": 6.32
+      },
+      {
+        "text": "nêutrons",
+        "startSec": 6.4,
+        "endSec": 6.8,
+        "emphasis": true
+      },
+      {
+        "text": "do",
+        "startSec": 6.88,
+        "endSec": 6.96
+      },
+      {
+        "text": "tamanho",
+        "startSec": 7.04,
+        "endSec": 7.44
+      },
+      {
+        "text": "de",
+        "startSec": 7.48,
+        "endSec": 7.52
+      },
+      {
+        "text": "uma",
+        "startSec": 7.6,
+        "endSec": 7.68
+      },
+      {
+        "text": "cidade,",
+        "startSec": 7.76,
+        "endSec": 8.64,
+        "emphasis": true
+      },
+      {
+        "text": "e",
+        "startSec": 8.68,
+        "endSec": 8.72
+      },
+      {
+        "text": "gira",
+        "startSec": 8.8,
+        "endSec": 9.12
+      },
+      {
+        "text": "707",
+        "startSec": 9.2,
+        "endSec": 10.32,
+        "emphasis": true
+      },
+      {
+        "text": "vezes",
+        "startSec": 10.4,
+        "endSec": 10.8
+      },
+      {
+        "text": "por",
+        "startSec": 10.84,
+        "endSec": 10.88
+      },
+      {
+        "text": "segundo.",
+        "startSec": 11.04,
+        "endSec": 12.08
+      },
+      {
+        "text": "Uma",
+        "startSec": 12.12,
+        "endSec": 12.24
+      },
+      {
+        "text": "colher",
+        "startSec": 12.32,
+        "endSec": 12.56
+      },
+      {
+        "text": "de",
+        "startSec": 12.64,
+        "endSec": 12.72
+      },
+      {
+        "text": "chá",
+        "startSec": 12.8,
+        "endSec": 12.96
+      },
+      {
+        "text": "dela",
+        "startSec": 13.04,
+        "endSec": 13.36
+      },
+      {
+        "text": "pesaria",
+        "startSec": 13.44,
+        "endSec": 13.84
+      },
+      {
+        "text": "bilhões",
+        "startSec": 13.96,
+        "endSec": 14.4,
+        "emphasis": true
+      },
+      {
+        "text": "de",
+        "startSec": 14.44,
+        "endSec": 14.48
+      },
+      {
+        "text": "toneladas.",
+        "startSec": 14.56,
+        "endSec": 15.44,
+        "emphasis": true
+      },
+      {
+        "text": "E",
+        "startSec": 15.669,
+        "endSec": 15.68
+      },
+      {
+        "text": "ela",
+        "startSec": 15.8,
+        "endSec": 15.92
+      },
+      {
+        "text": "só",
+        "startSec": 15.96,
+        "endSec": 16.08
+      },
+      {
+        "text": "fica",
+        "startSec": 16.16,
+        "endSec": 16.4
+      },
+      {
+        "text": "mais",
+        "startSec": 16.44,
+        "endSec": 16.64
+      },
+      {
+        "text": "pesada,",
+        "startSec": 16.84,
+        "endSec": 17.52,
+        "emphasis": true
+      },
+      {
+        "text": "porque",
+        "startSec": 17.6,
+        "endSec": 17.76
+      },
+      {
+        "text": "vai",
+        "startSec": 17.84,
+        "endSec": 18
+      },
+      {
+        "text": "sugando,",
+        "startSec": 18.08,
+        "endSec": 18.8,
+        "emphasis": true
+      },
+      {
+        "text": "pedaço",
+        "startSec": 18.92,
+        "endSec": 19.44
+      },
+      {
+        "text": "por",
+        "startSec": 19.52,
+        "endSec": 19.6
+      },
+      {
+        "text": "pedaço,",
+        "startSec": 19.68,
+        "endSec": 20.48
+      },
+      {
+        "text": "a",
+        "startSec": 20.52,
+        "endSec": 20.56
+      },
+      {
+        "text": "estrelinha",
+        "startSec": 20.64,
+        "endSec": 21.28
+      },
+      {
+        "text": "que",
+        "startSec": 21.36,
+        "endSec": 21.44
+      },
+      {
+        "text": "gira",
+        "startSec": 21.52,
+        "endSec": 21.68
+      },
+      {
+        "text": "em",
+        "startSec": 21.72,
+        "endSec": 21.76
+      },
+      {
+        "text": "volta",
+        "startSec": 21.84,
+        "endSec": 22.08
+      },
+      {
+        "text": "dela.",
+        "startSec": 22.12,
+        "endSec": 22.96
+      },
+      {
+        "text": "Por",
+        "startSec": 23.04,
+        "endSec": 23.12
+      },
+      {
+        "text": "isso",
+        "startSec": 23.2,
+        "endSec": 23.32
+      },
+      {
+        "text": "os",
+        "startSec": 23.36,
+        "endSec": 23.44
+      },
+      {
+        "text": "cientistas",
+        "startSec": 23.6,
+        "endSec": 24.08
+      },
+      {
+        "text": "chamam",
+        "startSec": 24.12,
+        "endSec": 24.32
+      },
+      {
+        "text": "esse",
+        "startSec": 24.44,
+        "endSec": 24.56
+      },
+      {
+        "text": "sistema",
+        "startSec": 24.6,
+        "endSec": 25.04
+      },
+      {
+        "text": "de",
+        "startSec": 25.12,
+        "endSec": 25.2
+      },
+      {
+        "text": "viúva",
+        "startSec": 25.28,
+        "endSec": 25.76,
+        "emphasis": true
+      },
+      {
+        "text": "negra,",
+        "startSec": 25.84,
+        "endSec": 26.56,
+        "emphasis": true
+      },
+      {
+        "text": "igual",
+        "startSec": 26.68,
+        "endSec": 26.96
+      },
+      {
+        "text": "à",
+        "startSec": 27,
+        "endSec": 27.04
+      },
+      {
+        "text": "aranha",
+        "startSec": 27.2,
+        "endSec": 27.44
+      },
+      {
+        "text": "que",
+        "startSec": 27.48,
+        "endSec": 27.52
+      },
+      {
+        "text": "devora",
+        "startSec": 27.6,
+        "endSec": 27.84
+      },
+      {
+        "text": "o",
+        "startSec": 27.92,
+        "endSec": 28
+      },
+      {
+        "text": "parceiro.",
+        "startSec": 28.08,
+        "endSec": 28.8
+      },
+      {
+        "text": "Hoje",
+        "startSec": 28.933,
+        "endSec": 29.12
+      },
+      {
+        "text": "ela",
+        "startSec": 29.2,
+        "endSec": 29.28
+      },
+      {
+        "text": "já",
+        "startSec": 29.32,
+        "endSec": 29.44
+      },
+      {
+        "text": "tem",
+        "startSec": 29.52,
+        "endSec": 29.6
+      },
+      {
+        "text": "mais",
+        "startSec": 29.64,
+        "endSec": 29.84
+      },
+      {
+        "text": "de",
+        "startSec": 29.96,
+        "endSec": 30.08
+      },
+      {
+        "text": "duas",
+        "startSec": 30.16,
+        "endSec": 30.48,
+        "emphasis": true
+      },
+      {
+        "text": "vezes",
+        "startSec": 30.56,
+        "endSec": 30.88
+      },
+      {
+        "text": "a",
+        "startSec": 30.92,
+        "endSec": 30.96
+      },
+      {
+        "text": "massa",
+        "startSec": 31.04,
+        "endSec": 31.28
+      },
+      {
+        "text": "do",
+        "startSec": 31.32,
+        "endSec": 31.36
+      },
+      {
+        "text": "Sol,",
+        "startSec": 31.52,
+        "endSec": 32.08,
+        "emphasis": true
+      },
+      {
+        "text": "e",
+        "startSec": 32.12,
+        "endSec": 32.16
+      },
+      {
+        "text": "é",
+        "startSec": 32.24,
+        "endSec": 32.267
+      },
+      {
+        "text": "a",
+        "startSec": 32.293,
+        "endSec": 32.32
+      },
+      {
+        "text": "estrela",
+        "startSec": 32.44,
+        "endSec": 32.76
+      },
+      {
+        "text": "de",
+        "startSec": 32.8,
+        "endSec": 32.88
+      },
+      {
+        "text": "nêutrons",
+        "startSec": 32.96,
+        "endSec": 33.44,
+        "emphasis": true
+      },
+      {
+        "text": "mais",
+        "startSec": 33.52,
+        "endSec": 33.76
+      },
+      {
+        "text": "pesada",
+        "startSec": 33.84,
+        "endSec": 34.32,
+        "emphasis": true
+      },
+      {
+        "text": "que",
+        "startSec": 34.4,
+        "endSec": 34.48
+      },
+      {
+        "text": "a",
+        "startSec": 34.507,
+        "endSec": 34.533
+      },
+      {
+        "text": "gente",
+        "startSec": 34.56,
+        "endSec": 34.72
+      },
+      {
+        "text": "já",
+        "startSec": 34.8,
+        "endSec": 34.907
+      },
+      {
+        "text": "encontrou.",
+        "startSec": 34.933,
+        "endSec": 35.64
+      },
+      {
+        "text": "Se",
+        "startSec": 35.92,
+        "endSec": 36
+      },
+      {
+        "text": "ela",
+        "startSec": 36.04,
+        "endSec": 36.08
+      },
+      {
+        "text": "engolir",
+        "startSec": 36.16,
+        "endSec": 36.56
+      },
+      {
+        "text": "só",
+        "startSec": 36.64,
+        "endSec": 36.8
+      },
+      {
+        "text": "mais",
+        "startSec": 36.84,
+        "endSec": 37.04
+      },
+      {
+        "text": "um",
+        "startSec": 37.12,
+        "endSec": 37.2
+      },
+      {
+        "text": "pouquinho,",
+        "startSec": 37.28,
+        "endSec": 38.16
+      },
+      {
+        "text": "pode",
+        "startSec": 38.24,
+        "endSec": 38.4
+      },
+      {
+        "text": "desabar",
+        "startSec": 38.48,
+        "endSec": 38.88
+      },
+      {
+        "text": "sobre",
+        "startSec": 38.96,
+        "endSec": 39.2
+      },
+      {
+        "text": "si",
+        "startSec": 39.28,
+        "endSec": 39.36
+      },
+      {
+        "text": "mesma",
+        "startSec": 39.44,
+        "endSec": 39.84
+      },
+      {
+        "text": "e",
+        "startSec": 40.16,
+        "endSec": 40.24
+      },
+      {
+        "text": "virar",
+        "startSec": 40.36,
+        "endSec": 40.56
+      },
+      {
+        "text": "um",
+        "startSec": 40.6,
+        "endSec": 40.64
+      },
+      {
+        "text": "buraco",
+        "startSec": 40.72,
+        "endSec": 41.04,
+        "emphasis": true
+      },
+      {
+        "text": "negro,",
+        "startSec": 41.12,
+        "endSec": 41.76,
+        "emphasis": true
+      },
+      {
+        "text": "em",
+        "startSec": 41.84,
+        "endSec": 41.92
+      },
+      {
+        "text": "completo",
+        "startSec": 42,
+        "endSec": 42.56
+      },
+      {
+        "text": "silêncio.",
+        "startSec": 42.64,
+        "endSec": 43.44,
+        "emphasis": true
+      },
+      {
+        "text": "E",
+        "startSec": 43.744,
+        "endSec": 43.76
+      },
+      {
+        "text": "o",
+        "startSec": 43.8,
+        "endSec": 43.84
+      },
+      {
+        "text": "que",
+        "startSec": 43.92,
+        "endSec": 43.96
+      },
+      {
+        "text": "acontece",
+        "startSec": 44,
+        "endSec": 44.48
+      },
+      {
+        "text": "com",
+        "startSec": 44.56,
+        "endSec": 44.64
+      },
+      {
+        "text": "a",
+        "startSec": 44.68,
+        "endSec": 44.72
+      },
+      {
+        "text": "gente",
+        "startSec": 44.8,
+        "endSec": 45.12
+      },
+      {
+        "text": "quando",
+        "startSec": 45.2,
+        "endSec": 45.36
+      },
+      {
+        "text": "isso",
+        "startSec": 45.4,
+        "endSec": 45.52
+      },
+      {
+        "text": "acontecer?",
+        "startSec": 45.6,
+        "endSec": 46.32
+      },
+      {
+        "text": "Comenta",
+        "startSec": 46.8,
+        "endSec": 47.12
+      },
+      {
+        "text": "PARTE",
+        "startSec": 47.2,
+        "endSec": 47.44,
+        "emphasis": true
+      },
+      {
+        "text": "2",
+        "startSec": 47.52,
+        "endSec": 47.68,
+        "emphasis": true
+      },
+      {
+        "text": "que",
+        "startSec": 47.76,
+        "endSec": 47.8
+      },
+      {
+        "text": "eu",
+        "startSec": 47.84,
+        "endSec": 47.88
+      },
+      {
+        "text": "te",
+        "startSec": 47.92,
+        "endSec": 48
+      },
+      {
+        "text": "conto.",
+        "startSec": 48.2,
+        "endSec": 48.64
+      }
+    ]
+  },
+  "audio": {
+    "voiceover": [
+      {
+        "src": "voz/viuva-negra-marx.mp3",
+        "startSec": 0,
+        "volume": 1
+      }
+    ],
+    "music": {
+      "src": "music/misterio-ambiente.wav",
+      "volume": 0.22,
+      "loop": true,
+      "fadeInSec": 1,
+      "fadeOutSec": 2,
+      "ducking": {
+        "enabled": true,
+        "duckToVolume": 0.08,
+        "attackSec": 0.22,
+        "releaseSec": 0.45
+      }
+    },
+    "sfx": []
+  }
+}
