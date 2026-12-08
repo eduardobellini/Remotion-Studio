@@ -77,6 +77,12 @@ export type LookConfig = z.infer<typeof LookConfigSchema>;
 export const TransitionTypeSchema = z.enum([
   "cut",
   "fade",
+  "smooth-fade",
+  "morph-zoom",
+  "cross-blur",
+  "whip-left",
+  "whip-right",
+  "whip-up",
   "slide-left",
   "slide-right",
   "slide-up",
@@ -90,6 +96,16 @@ export const TransitionTypeSchema = z.enum([
 ]);
 
 export type TransitionType = z.infer<typeof TransitionTypeSchema>;
+
+export const FlowConfigSchema = z.object({
+  enabled: z.boolean().default(true),
+  defaultTransition: TransitionTypeSchema.default("morph-zoom"),
+  defaultTransitionDurationSec: z.number().min(0.2).max(2.0).default(0.8),
+  overrideCuts: z.boolean().default(false),
+  cameraDrift: z.number().min(0).max(1).default(0.45),
+});
+
+export type FlowConfig = z.infer<typeof FlowConfigSchema>;
 
 export const SfxPresetSchema = z.enum([
   "none",
@@ -106,8 +122,8 @@ export const SfxPresetSchema = z.enum([
 export type SfxPreset = z.infer<typeof SfxPresetSchema>;
 
 export const SceneTransitionSchema = z.object({
-  type: TransitionTypeSchema.default("cut"),
-  durationSec: z.number().min(0).max(2.5).default(0.35),
+  type: TransitionTypeSchema.default("morph-zoom"),
+  durationSec: z.number().min(0).max(2.5).default(0.8),
   sfx: SfxPresetSchema.default("none"),
   sfxVolume: z.number().min(0).max(1.5).default(0.55),
 });
@@ -420,6 +436,13 @@ export const TimelineProjectSchema = z.object({
     filmGrain: 0,
     letterbox: false,
     showSafeZones: false,
+  }),
+  flow: FlowConfigSchema.default({
+    enabled: true,
+    defaultTransition: "morph-zoom",
+    defaultTransitionDurationSec: 0.8,
+    overrideCuts: false,
+    cameraDrift: 0.45,
   }),
   chrome: ChromeConfigSchema.default({
     showProgressBar: false,

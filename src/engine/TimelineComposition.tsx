@@ -1,7 +1,9 @@
 import React, { useMemo } from "react";
 import {
   AbsoluteFill,
+  Easing,
   Sequence,
+  interpolate,
   spring,
   useCurrentFrame,
   useVideoConfig,
@@ -40,13 +42,36 @@ export const calculateTimelineMetadata: CalculateMetadataFunction<
 
 const SceneCanvas: React.FC<{
   scene: Scene;
+  sceneIndex: number;
   durationInFrames: number;
   brand: BrandTheme;
-}> = ({ scene, durationInFrames, brand }) => {
+  cameraDrift: number;
+}> = ({ scene, sceneIndex, durationInFrames, brand, cameraDrift }) => {
   const frame = useCurrentFrame();
   const { fps, width, height } = useVideoConfig();
   const scale = getUiScale(width, height);
   const isPortrait = height > width;
+
+  // Continuous subtle camera drift keeps every frame alive & cinematic
+  const progress = interpolate(frame, [0, Math.max(1, durationInFrames)], [0, 1], {
+    extrapolateLeft: "clamp",
+    extrapolateRight: "clamp",
+    easing: Easing.inOut(Easing.sin),
+  });
+  const driftZoom =
+    cameraDrift > 0
+      ? sceneIndex % 2 === 0
+        ? 1 + progress * 0.045 * cameraDrift
+        : 1 + (1 - progress) * 0.045 * cameraDrift
+      : 1;
+  const driftPanX =
+    cameraDrift > 0
+      ? (sceneIndex % 2 === 0 ? 1 : -1) * (progress - 0.5) * 1.4 * cameraDrift
+      : 0;
+  const driftTransform =
+    cameraDrift > 0
+      ? `scale(${driftZoom.toFixed(4)}) translate3d(${driftPanX.toFixed(2)}%, 0, 0)`
+      : undefined;
 
   const primaryBg = scene.backgroundMedia ? (
     <MediaLayer media={scene.backgroundMedia} durationInFrames={durationInFrames} />
@@ -203,8 +228,10 @@ const SceneCanvas: React.FC<{
   }
 
   return (
-    <AbsoluteFill>
-      {visualLayer}
+    <AbsoluteFill style={{ overflow: "hidden" }}>
+      <AbsoluteFill style={{ transform: driftTransform }}>
+        {visualLayer}
+      </AbsoluteFill>
       <OverlayRenderer
         overlays={scene.overlays}
         sceneDurationFrames={durationInFrames}
@@ -233,12 +260,17 @@ export const TimelineComposition: React.FC<TimelineProject> = (rawProps) => {
       }}
     >
       {/* Graded Video & Scene Stack */}
-      <AbsoluteFill style={{ filter: grade.filter }}>
+      <AbsoluteFill
+        style={{
+          filter: grade.filter && grade.filter !== "none" ? grade.filter : undefined,
+        }}
+      >
         {timeline.scenes.map((cs) => (
           <Sequence
             key={cs.scene.id}
             from={cs.startFrame}
             durationInFrames={cs.durationInFrames}
+            premountFor={cs.index > 0 ? Math.round(timeline.fps * 1.5) : 0}
             name={cs.scene.name ?? cs.scene.id}
           >
             <SceneTransition
@@ -250,8 +282,10 @@ export const TimelineComposition: React.FC<TimelineProject> = (rawProps) => {
             >
               <SceneCanvas
                 scene={cs.scene}
+                sceneIndex={cs.index}
                 durationInFrames={cs.durationInFrames}
                 brand={project.brand}
+                cameraDrift={project.flow.enabled ? project.flow.cameraDrift : 0}
               />
             </SceneTransition>
           </Sequence>

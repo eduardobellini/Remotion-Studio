@@ -73,6 +73,7 @@ export const AudioEngine: React.FC<AudioEngineProps> = ({
             key={`vo-${idx}`}
             from={startFrame}
             durationInFrames={durationInFrames}
+            premountFor={startFrame > 0 ? Math.round(fps * 1.5) : 0}
             name={`Voiceover ${idx + 1}`}
           >
             <Audio
@@ -121,6 +122,7 @@ export const AudioEngine: React.FC<AudioEngineProps> = ({
           <Sequence
             from={startFrame}
             durationInFrames={durationInFrames}
+            premountFor={startFrame > 0 ? Math.round(fps * 1.5) : 0}
             name="Background Music"
           >
             <Audio
@@ -176,6 +178,7 @@ export const AudioEngine: React.FC<AudioEngineProps> = ({
               Math.round(3 * fps),
               totalDurationInFrames - evt.startFrame,
             )}
+            premountFor={evt.startFrame > 0 ? Math.round(fps * 1.5) : 0}
             name={`SFX: ${evt.src}`}
           >
             <Audio

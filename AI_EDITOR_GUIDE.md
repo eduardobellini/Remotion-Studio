@@ -58,6 +58,7 @@ This studio is a **declarative, multi-track NLE (Non-Linear Video Editor)** buil
 ## 2. Pro Directing Rules for Short-Form Videos (`short-9x16`, 1080×1920)
 
 - **0–3s Visual Hook**: Always open with a high-contrast `hook` overlay (`highlightWord` set to the strongest 1–2 words) + `boom` or `pop` SFX.
+- **Fluid Motion First (MANDATORY)**: NEVER leave abrupt hard cuts between scenes unless the user explicitly asks for raw jump cuts. Always keep `flow.enabled: true` (`cameraDrift: 0.45–0.65`) and use generous overlapping transitions (`0.75s–1.0s`) such as `morph-zoom`, `whip-left`, `whip-right`, `cross-blur`, and `smooth-fade` so the entire video feels like one continuous, silky shot.
 - **Pacing / Pattern Interrupts**: Keep individual scenes between **2.0s and 4.5s**. Change layout, motion (`punch-in`, `zoom-in`, `ken-burns`), B-roll, or overlay card every 2–4 seconds.
 - **Safe Zones**:
   - Top 10% = status bar / notch (avoid text).
@@ -92,7 +93,8 @@ This studio is a **declarative, multi-track NLE (Non-Linear Video Editor)** buil
 |---|---|
 | **Formats** | `short-9x16` (1080×1920), `long-16x9` (1920×1080), `long-4k` (3840×2160), `square-1x1` (1080×1080), `feed-4x5` (1080×1350) |
 | **Scene Layouts** | `full`, `split-vertical`, `split-horizontal`, `pip-top-right`, `pip-bottom-right`, `pip-top-left`, `pip-bottom-left`, `card-float` |
-| **Transitions** | `cut`, `fade`, `slide-left`, `slide-right`, `slide-up`, `slide-down`, `wipe-left`, `wipe-right`, `zoom-in`, `zoom-out`, `flash`, `blur` |
+| **Transitions** | `morph-zoom` (recommended seamless default), `cross-blur`, `smooth-fade`, `whip-left`, `whip-right`, `whip-up`, `slide-left`, `slide-right`, `slide-up`, `slide-down`, `wipe-left`, `wipe-right`, `zoom-in`, `zoom-out`, `flash`, `blur`, `fade`, `cut` |
+| **Fluidity Engine (`flow`)** | `enabled: true` (default), `defaultTransition: "morph-zoom"`, `defaultTransitionDurationSec: 0.8`, `overrideCuts`, `cameraDrift: 0.45` (continuous breathing camera motion + zero hard cuts) |
 | **Camera Motion** | `none`, `zoom-in`, `zoom-out`, `pan-left`, `pan-right`, `ken-burns`, `punch-in`, `pulse` |
 | **Overlays (13)** | `hook`, `title-card`, `lower-third`, `stat-card`, `callout`, `checklist`, `code-block`, `social-card`, `cta`, `image-overlay`, `phone-mockup`, `browser-mockup`, `editorial-text` (supports `theme: "light"|"dark"`, `serif: true`, animated highlighter marker on `highlightWord`) |
 | **Caption Styles (6)** | `hormozi`, `mrbeast`, `minimal`, `karaoke-glow`, `cinema`, `typewriter` |

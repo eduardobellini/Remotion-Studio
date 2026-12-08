@@ -1,0 +1,265 @@
+{
+  "version": "1.0",
+  "title": "Edição Fluida Ao Vivo · 60fps Flow Engine",
+  "format": "long-16x9",
+  "fps": 60,
+  "brand": {
+    "primaryColor": "#6366F1",
+    "secondaryColor": "#EC4899",
+    "accentColor": "#F59E0B",
+    "backgroundColor": "#050711",
+    "surfaceColor": "#111827",
+    "textColor": "#FAFAFA",
+    "mutedTextColor": "#94A3B8",
+    "channelName": "Remotion AI Studio",
+    "channelHandle": "@remotionstudio"
+  },
+  "look": {
+    "preset": "cinematic",
+    "brightness": 1.01,
+    "contrast": 1.04,
+    "saturation": 1.06,
+    "vignette": 0.16,
+    "filmGrain": 0,
+    "letterbox": false,
+    "showSafeZones": false
+  },
+  "flow": {
+    "enabled": true,
+    "defaultTransition": "morph-zoom",
+    "defaultTransitionDurationSec": 0.9,
+    "overrideCuts": true,
+    "cameraDrift": 0.6
+  },
+  "chrome": {
+    "showProgressBar": true,
+    "progressBarPosition": "bottom",
+    "showChapterBar": true,
+    "chapterBarPosition": "top",
+    "showWatermark": false,
+    "showWaveform": false
+  },
+  "scenes": [
+    {
+      "id": "fluido-abertura",
+      "name": "01 - Abertura Fluida",
+      "chapterTitle": "Flow Engine",
+      "durationSec": 4.0,
+      "proceduralBackground": {
+        "preset": "editorial-paper",
+        "colorA": "#6366F1",
+        "colorB": "#F59E0B",
+        "colorC": "#F6F5F0",
+        "speed": 1.15
+      },
+      "overlays": [
+        {
+          "type": "editorial-text",
+          "startSec": 0.12,
+          "position": "center",
+          "animation": "slide-up",
+          "theme": "light",
+          "eyebrow": "NOVO MOTOR DE FLUIDEZ",
+          "title": "Zero cortes secos. Movimento contínuo.",
+          "highlightWord": "contínuo",
+          "accentColor": "#C7D2FE",
+          "subtitle": "Cada cena desliza e se funde suavemente na próxima."
+        }
+      ]
+    },
+    {
+      "id": "fluido-phone",
+      "name": "02 - Whip Pan iPhone",
+      "chapterTitle": "Transições",
+      "durationSec": 4.2,
+      "transition": {
+        "type": "whip-left",
+        "durationSec": 0.85,
+        "sfx": "whoosh",
+        "sfxVolume": 0.55
+      },
+      "proceduralBackground": {
+        "preset": "editorial-paper",
+        "colorA": "#EC4899",
+        "colorB": "#6366F1",
+        "colorC": "#F4F3EE",
+        "speed": 1.1
+      },
+      "overlays": [
+        {
+          "type": "phone-mockup",
+          "startSec": 0.25,
+          "position": "center",
+          "animation": "pop",
+          "theme": "light",
+          "eyebrow": "WHIP PAN + MOTION BLUR",
+          "title": "Transições que parecem um plano contínuo",
+          "highlightWord": "contínuo",
+          "subtitle": "Curvas sincronizadas inOut sem trancos e sem queda para preto.",
+          "sfx": "pop"
+        }
+      ]
+    },
+    {
+      "id": "fluido-browser",
+      "name": "03 - Morph Zoom SaaS",
+      "chapterTitle": "Transições",
+      "durationSec": 4.2,
+      "transition": {
+        "type": "morph-zoom",
+        "durationSec": 0.95,
+        "sfx": "whoosh-soft",
+        "sfxVolume": 0.5
+      },
+      "proceduralBackground": {
+        "preset": "dark-grid",
+        "colorA": "#6366F1",
+        "colorB": "#06B6D4",
+        "colorC": "#070914",
+        "speed": 1.15
+      },
+      "overlays": [
+        {
+          "type": "browser-mockup",
+          "startSec": 0.25,
+          "position": "center",
+          "animation": "slide-up",
+          "theme": "dark",
+          "url": "localhost:3005 · Flow Engine Ativo",
+          "eyebrow": "MORPH ZOOM + CAMERA DRIFT",
+          "title": "Câmera viva em cada segundo do vídeo",
+          "body": "Zoom orgânico contínuo, overlays com flutuação sutil e saída amortecida."
+        }
+      ]
+    },
+    {
+      "id": "fluido-globe",
+      "name": "04 - Cross Blur 3D",
+      "chapterTitle": "3D Cinema",
+      "durationSec": 4.6,
+      "transition": {
+        "type": "cross-blur",
+        "durationSec": 0.95,
+        "sfx": "riser",
+        "sfxVolume": 0.55
+      },
+      "proceduralBackground": {
+        "preset": "globe-3d",
+        "colorA": "#2563EB",
+        "colorB": "#F59E0B",
+        "colorC": "#040712",
+        "speed": 1.2
+      },
+      "overlays": [
+        {
+          "type": "editorial-text",
+          "startSec": 0.35,
+          "position": "center",
+          "animation": "fade",
+          "theme": "dark",
+          "serif": true,
+          "eyebrow": "CROSS-BLUR CINEMATOGRÁFICO",
+          "title": "Fusão óptica em 3D sem nenhum corte seco.",
+          "highlightWord": "3D",
+          "accentColor": "#2563EBAA"
+        }
+      ]
+    },
+    {
+      "id": "fluido-finale",
+      "name": "05 - Whip Up Cinema",
+      "chapterTitle": "3D Cinema",
+      "durationSec": 4.6,
+      "transition": {
+        "type": "whip-up",
+        "durationSec": 0.9,
+        "sfx": "chime",
+        "sfxVolume": 0.6
+      },
+      "proceduralBackground": {
+        "preset": "cinema-shards",
+        "colorA": "#3B82F6",
+        "colorB": "#A855F7",
+        "colorC": "#04081A",
+        "speed": 1.2
+      },
+      "overlays": [
+        {
+          "type": "editorial-text",
+          "startSec": 0.3,
+          "position": "center",
+          "animation": "scale",
+          "theme": "dark",
+          "serif": true,
+          "eyebrow": "PADRÃO GLOBAL DO ESTÚDIO",
+          "title": "Todo vídeo daqui pra frente nasce fluido.",
+          "subtitle": "Pronto para YouTube, Reels, Shorts e comerciais em 4K."
+        }
+      ]
+    }
+  ],
+  "captions": {
+    "enabled": true,
+    "style": "minimal",
+    "position": "bottom",
+    "maxWordsPerGroup": 5,
+    "words": [
+      { "text": "Zero", "startSec": 0.2, "endSec": 0.6, "emphasis": true },
+      { "text": "cortes", "startSec": 0.6, "endSec": 1.1 },
+      { "text": "secos:", "startSec": 1.1, "endSec": 1.7 },
+      { "text": "movimento", "startSec": 1.7, "endSec": 2.4 },
+      { "text": "contínuo.", "startSec": 2.4, "endSec": 3.1, "emphasis": true },
+      { "text": "Whip", "startSec": 3.7, "endSec": 4.1, "emphasis": true },
+      { "text": "pan", "startSec": 4.1, "endSec": 4.5, "emphasis": true },
+      { "text": "com", "startSec": 4.5, "endSec": 4.8 },
+      { "text": "motion", "startSec": 4.8, "endSec": 5.4 },
+      { "text": "blur.", "startSec": 5.4, "endSec": 6.1 },
+      { "text": "Morph", "startSec": 7.0, "endSec": 7.5, "emphasis": true },
+      { "text": "zoom", "startSec": 7.5, "endSec": 8.0, "emphasis": true },
+      { "text": "e", "startSec": 8.0, "endSec": 8.3 },
+      { "text": "câmera", "startSec": 8.3, "endSec": 8.9 },
+      { "text": "viva.", "startSec": 8.9, "endSec": 9.5 },
+      { "text": "Fusão", "startSec": 10.3, "endSec": 10.9 },
+      { "text": "óptica", "startSec": 10.9, "endSec": 11.6 },
+      { "text": "em", "startSec": 11.6, "endSec": 12.0 },
+      { "text": "3D.", "startSec": 12.0, "endSec": 13.0, "emphasis": true },
+      { "text": "Todo", "startSec": 14.0, "endSec": 14.5 },
+      { "text": "vídeo", "startSec": 14.5, "endSec": 15.1 },
+      { "text": "agora", "startSec": 15.1, "endSec": 15.6 },
+      { "text": "nasce", "startSec": 15.6, "endSec": 16.2 },
+      { "text": "fluido.", "startSec": 16.2, "endSec": 17.4, "emphasis": true }
+    ]
+  },
+  "audio": {
+    "voiceover": [],
+    "music": {
+      "src": "music/afetivo-caixinha.wav",
+      "startSec": 0,
+      "trimStartSec": 0,
+      "volume": 0.3,
+      "loop": true,
+      "fadeInSec": 1.0,
+      "fadeOutSec": 2.0,
+      "ducking": {
+        "enabled": true,
+        "duckToVolume": 0.12,
+        "attackSec": 0.25,
+        "releaseSec": 0.5
+      }
+    },
+    "sfx": [
+      {
+        "src": "boom",
+        "startSec": 0.05,
+        "volume": 0.5,
+        "playbackRate": 1
+      },
+      {
+        "src": "ding",
+        "startSec": 6.8,
+        "volume": 0.45,
+        "playbackRate": 1
+      }
+    ]
+  }
+}

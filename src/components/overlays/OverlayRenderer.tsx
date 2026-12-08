@@ -147,57 +147,86 @@ const SingleOverlay: React.FC<{
   const enter = spring({
     frame,
     fps,
-    config: { damping: 16, stiffness: 200, mass: 0.75 },
+    config: { damping: 18, stiffness: 150, mass: 0.85 },
   });
 
-  const exitFrames = Math.min(Math.round(0.28 * fps), Math.floor(durationInFrames / 3));
-  const exitOpacity =
+  const exitFrames = Math.min(Math.round(0.42 * fps), Math.floor(durationInFrames / 3));
+  const exitProgress =
     exitFrames > 0
       ? interpolate(
           frame,
           [durationInFrames - exitFrames, durationInFrames],
-          [1, 0],
-          { extrapolateLeft: "clamp", extrapolateRight: "clamp" },
+          [0, 1],
+          {
+            extrapolateLeft: "clamp",
+            extrapolateRight: "clamp",
+            easing: Easing.bezier(0.65, 0, 0.35, 1),
+          },
         )
-      : 1;
+      : 0;
+  const exitOpacity = 1 - exitProgress;
+
+  // Subtle living float so overlays glide smoothly instead of feeling static
+  const liveFloatY = Math.sin((frame / fps) * 1.45) * (3.5 * scale);
+  const exitLiftY = -exitProgress * (16 * scale);
+  const exitScale = 1 - exitProgress * 0.03;
 
   let animOpacity = exitOpacity;
-  let animTransform = "";
+  const transformParts: string[] = [];
 
   switch (overlay.animation) {
     case "pop":
-      animOpacity *= interpolate(enter, [0, 0.4], [0, 1], {
+      animOpacity *= interpolate(enter, [0, 0.45], [0, 1], {
         extrapolateRight: "clamp",
       });
-      animTransform = `scale(${interpolate(enter, [0, 1], [0.84, 1]).toFixed(4)})`;
+      transformParts.push(
+        `translate3d(0, ${(liveFloatY + exitLiftY).toFixed(1)}px, 0)`,
+        `scale(${(interpolate(enter, [0, 1], [0.88, 1]) * exitScale).toFixed(4)})`,
+      );
       break;
     case "slide-up":
-      animOpacity *= interpolate(enter, [0, 0.5], [0, 1], {
+      animOpacity *= interpolate(enter, [0, 0.55], [0, 1], {
         extrapolateRight: "clamp",
       });
-      animTransform = `translateY(${interpolate(enter, [0, 1], [48 * scale, 0]).toFixed(1)}px)`;
+      transformParts.push(
+        `translate3d(0, ${(interpolate(enter, [0, 1], [44 * scale, 0]) + liveFloatY + exitLiftY).toFixed(1)}px, 0)`,
+        `scale(${exitScale.toFixed(4)})`,
+      );
       break;
     case "slide-left":
-      animOpacity *= interpolate(enter, [0, 0.5], [0, 1], {
+      animOpacity *= interpolate(enter, [0, 0.55], [0, 1], {
         extrapolateRight: "clamp",
       });
-      animTransform = `translateX(${interpolate(enter, [0, 1], [-64 * scale, 0]).toFixed(1)}px)`;
+      transformParts.push(
+        `translate3d(${interpolate(enter, [0, 1], [-58 * scale, 0]).toFixed(1)}px, ${(liveFloatY + exitLiftY).toFixed(1)}px, 0)`,
+        `scale(${exitScale.toFixed(4)})`,
+      );
       break;
     case "fade":
-      animOpacity *= interpolate(frame, [0, Math.round(0.35 * fps)], [0, 1], {
+      animOpacity *= interpolate(frame, [0, Math.round(0.45 * fps)], [0, 1], {
         extrapolateLeft: "clamp",
         extrapolateRight: "clamp",
+        easing: Easing.out(Easing.cubic),
       });
+      transformParts.push(
+        `translate3d(0, ${(liveFloatY + exitLiftY).toFixed(1)}px, 0)`,
+        `scale(${exitScale.toFixed(4)})`,
+      );
       break;
     case "scale":
-      animOpacity *= interpolate(enter, [0, 0.4], [0, 1], {
+      animOpacity *= interpolate(enter, [0, 0.45], [0, 1], {
         extrapolateRight: "clamp",
       });
-      animTransform = `scale(${interpolate(enter, [0, 1], [1.14, 1]).toFixed(4)})`;
+      transformParts.push(
+        `translate3d(0, ${(liveFloatY + exitLiftY).toFixed(1)}px, 0)`,
+        `scale(${(interpolate(enter, [0, 1], [1.12, 1]) * exitScale).toFixed(4)})`,
+      );
       break;
     case "none":
       break;
   }
+
+  const animTransform = transformParts.join(" ");
 
   const pos = overlay.position ?? getDefaultPosition(overlay.type, isPortrait);
   const wrapperStyle = getPositionWrapperStyle(pos, isPortrait, scale);

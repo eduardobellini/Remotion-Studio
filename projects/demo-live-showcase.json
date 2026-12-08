@@ -1,0 +1,269 @@
+{
+  "version": "1.0",
+  "title": "Demo Ao Vivo · 5 Agentes IA",
+  "format": "long-16x9",
+  "fps": 30,
+  "brand": {
+    "primaryColor": "#6366F1",
+    "secondaryColor": "#EC4899",
+    "accentColor": "#F59E0B",
+    "backgroundColor": "#060812",
+    "surfaceColor": "#111827",
+    "textColor": "#FAFAFA",
+    "mutedTextColor": "#94A3B8",
+    "channelName": "Remotion AI Studio",
+    "channelHandle": "@remotionstudio"
+  },
+  "look": {
+    "preset": "clean-tech",
+    "brightness": 1.02,
+    "contrast": 1.05,
+    "saturation": 1.08,
+    "vignette": 0.16,
+    "filmGrain": 0,
+    "letterbox": false,
+    "showSafeZones": false
+  },
+  "flow": {
+    "enabled": true,
+    "defaultTransition": "morph-zoom",
+    "defaultTransitionDurationSec": 0.85,
+    "overrideCuts": true,
+    "cameraDrift": 0.55
+  },
+  "chrome": {
+    "showProgressBar": true,
+    "progressBarPosition": "bottom",
+    "showChapterBar": true,
+    "chapterBarPosition": "top",
+    "showWatermark": false,
+    "showWaveform": false
+  },
+  "scenes": [
+    {
+      "id": "live-hook",
+      "name": "01 - Gancho Editorial",
+      "chapterTitle": "Abertura",
+      "durationSec": 3.6,
+      "proceduralBackground": {
+        "preset": "editorial-paper",
+        "colorA": "#6366F1",
+        "colorB": "#F59E0B",
+        "colorC": "#F6F5F0",
+        "speed": 1
+      },
+      "overlays": [
+        {
+          "type": "editorial-text",
+          "startSec": 0.1,
+          "position": "center",
+          "animation": "slide-up",
+          "theme": "light",
+          "eyebrow": "AO VIVO NO STUDIO",
+          "title": "A IA está montando este vídeo agora.",
+          "highlightWord": "agora",
+          "accentColor": "#C7D2FE",
+          "subtitle": "Cortes, mockups, legendas e 3D montados ao vivo por agentes",
+          "sfx": "pop"
+        }
+      ]
+    },
+    {
+      "id": "live-phone",
+      "name": "02 - Mockup iPhone",
+      "chapterTitle": "Comercial",
+      "durationSec": 4.0,
+      "transition": {
+        "type": "whip-left",
+        "durationSec": 0.8,
+        "sfx": "whoosh",
+        "sfxVolume": 0.5
+      },
+      "proceduralBackground": {
+        "preset": "editorial-paper",
+        "colorA": "#EC4899",
+        "colorB": "#6366F1",
+        "colorC": "#F5F4EE",
+        "speed": 1
+      },
+      "overlays": [
+        {
+          "type": "phone-mockup",
+          "startSec": 0.1,
+          "position": "center",
+          "animation": "pop",
+          "theme": "light",
+          "eyebrow": "REELS & SHORTS 9:16",
+          "title": "Mockups animados em segundos",
+          "highlightWord": "animados",
+          "subtitle": "Enquadramento automático, Dynamic Island e tipografia editorial.",
+          "sfx": "ding"
+        }
+      ]
+    },
+    {
+      "id": "live-browser",
+      "name": "03 - Janela SaaS",
+      "chapterTitle": "Comercial",
+      "durationSec": 4.2,
+      "transition": {
+        "type": "morph-zoom",
+        "durationSec": 0.9,
+        "sfx": "whoosh-soft",
+        "sfxVolume": 0.5
+      },
+      "proceduralBackground": {
+        "preset": "dark-grid",
+        "colorA": "#6366F1",
+        "colorB": "#06B6D4",
+        "colorC": "#070912",
+        "speed": 1
+      },
+      "overlays": [
+        {
+          "type": "browser-mockup",
+          "startSec": 0.12,
+          "position": "center",
+          "animation": "slide-up",
+          "theme": "dark",
+          "url": "localhost:3005 · Remotion AI Live Editor",
+          "eyebrow": "MULTIPLAYER TIMELINE",
+          "title": "5 agentes editando sua timeline ao vivo",
+          "body": "Waveform, zoom da timeline, curva spring e diff de JSON em tempo real."
+        }
+      ]
+    },
+    {
+      "id": "live-globe",
+      "name": "04 - Globo 3D",
+      "chapterTitle": "3D Cinema",
+      "durationSec": 4.5,
+      "transition": {
+        "type": "cross-blur",
+        "durationSec": 0.95,
+        "sfx": "riser",
+        "sfxVolume": 0.55
+      },
+      "proceduralBackground": {
+        "preset": "globe-3d",
+        "colorA": "#2563EB",
+        "colorB": "#F59E0B",
+        "colorC": "#040712",
+        "speed": 1.1
+      },
+      "overlays": [
+        {
+          "type": "editorial-text",
+          "startSec": 0.25,
+          "position": "center",
+          "animation": "fade",
+          "theme": "dark",
+          "serif": true,
+          "eyebrow": "3D DETERMINÍSTICO",
+          "title": "Mundos em 3D sincronizados ao frame.",
+          "highlightWord": "3D",
+          "accentColor": "#2563EBAA"
+        }
+      ]
+    },
+    {
+      "id": "live-finale",
+      "name": "05 - Shards Finale",
+      "chapterTitle": "3D Cinema",
+      "durationSec": 4.5,
+      "transition": {
+        "type": "morph-zoom",
+        "durationSec": 0.95,
+        "sfx": "chime",
+        "sfxVolume": 0.6
+      },
+      "proceduralBackground": {
+        "preset": "cinema-shards",
+        "colorA": "#3B82F6",
+        "colorB": "#8B5CF6",
+        "colorC": "#04081A",
+        "speed": 1.15
+      },
+      "overlays": [
+        {
+          "type": "editorial-text",
+          "startSec": 0.2,
+          "position": "center",
+          "animation": "scale",
+          "theme": "dark",
+          "serif": true,
+          "eyebrow": "REMOTION AI STUDIO PRO",
+          "title": "Edição cinematográfica dirigida por IA.",
+          "subtitle": "Pronto para exportar em 1080p ou 4K."
+        }
+      ]
+    }
+  ],
+  "captions": {
+    "enabled": true,
+    "style": "minimal",
+    "position": "bottom",
+    "maxWordsPerGroup": 5,
+    "words": [
+      { "text": "A", "startSec": 0.2, "endSec": 0.4 },
+      { "text": "IA", "startSec": 0.4, "endSec": 0.8, "emphasis": true },
+      { "text": "está", "startSec": 0.8, "endSec": 1.1 },
+      { "text": "montando", "startSec": 1.1, "endSec": 1.6 },
+      { "text": "este", "startSec": 1.6, "endSec": 1.9 },
+      { "text": "vídeo", "startSec": 1.9, "endSec": 2.3 },
+      { "text": "ao", "startSec": 2.3, "endSec": 2.6 },
+      { "text": "vivo.", "startSec": 2.6, "endSec": 3.2, "emphasis": true },
+      { "text": "Mockups", "startSec": 3.6, "endSec": 4.2, "emphasis": true },
+      { "text": "comerciais,", "startSec": 4.2, "endSec": 4.9 },
+      { "text": "timeline", "startSec": 4.9, "endSec": 5.5 },
+      { "text": "multiplayer,", "startSec": 5.5, "endSec": 6.4, "emphasis": true },
+      { "text": "cenas", "startSec": 7.2, "endSec": 7.7 },
+      { "text": "em", "startSec": 7.7, "endSec": 8.0 },
+      { "text": "3D", "startSec": 8.0, "endSec": 8.6, "emphasis": true },
+      { "text": "e", "startSec": 8.6, "endSec": 8.9 },
+      { "text": "mixagem", "startSec": 8.9, "endSec": 9.6 },
+      { "text": "automática.", "startSec": 9.6, "endSec": 10.4, "emphasis": true },
+      { "text": "Tudo", "startSec": 11.2, "endSec": 11.7 },
+      { "text": "sincronizado", "startSec": 11.7, "endSec": 12.6, "emphasis": true },
+      { "text": "frame", "startSec": 12.6, "endSec": 13.1 },
+      { "text": "a", "startSec": 13.1, "endSec": 13.3 },
+      { "text": "frame", "startSec": 13.3, "endSec": 13.9, "emphasis": true },
+      { "text": "no", "startSec": 13.9, "endSec": 14.2 },
+      { "text": "Remotion", "startSec": 14.2, "endSec": 15.0, "emphasis": true },
+      { "text": "AI", "startSec": 15.0, "endSec": 15.5, "emphasis": true },
+      { "text": "Studio.", "startSec": 15.5, "endSec": 16.6 }
+    ]
+  },
+  "audio": {
+    "voiceover": [],
+    "music": {
+      "src": "music/misterio-ambiente.wav",
+      "startSec": 0,
+      "trimStartSec": 0,
+      "volume": 0.28,
+      "loop": true,
+      "fadeInSec": 0.8,
+      "fadeOutSec": 1.8,
+      "ducking": {
+        "enabled": true,
+        "duckToVolume": 0.1,
+        "attackSec": 0.2,
+        "releaseSec": 0.45
+      }
+    },
+    "sfx": [
+      {
+        "src": "boom",
+        "startSec": 0.05,
+        "volume": 0.55,
+        "playbackRate": 1
+      },
+      {
+        "src": "click",
+        "startSec": 7.4,
+        "volume": 0.5,
+        "playbackRate": 1
+      }
+    ]
+  }
+}

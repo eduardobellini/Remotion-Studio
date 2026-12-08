@@ -1,4 +1,4 @@
-import React from "react";
+import React, { useLayoutEffect, useRef } from "react";
 import { AbsoluteFill, useCurrentFrame, useVideoConfig } from "remotion";
 import type {
   BrandTheme,
@@ -33,7 +33,7 @@ const SHARDS = Array.from({ length: 22 }, (_, i) => ({
 }));
 
 interface Facet {
-  points: string;
+  coords: Array<[number, number]>;
   depth: number;
   fill: string;
   stroke: string;
@@ -80,7 +80,6 @@ function buildGlobeFacets(
   };
 
   const facets: Facet[] = [];
-  // Light direction (top-left-front)
   const lx = -0.42;
   const ly = 0.55;
   const lz = 0.72;
@@ -110,7 +109,6 @@ function buildGlobeFacets(
       const avgNz = (p00.nz + p10.nz + p11.nz + p01.nz) * 0.25;
       const diffuse = Math.max(0.14, avgNx * lx + avgNy * ly + avgNz * lz);
 
-      // Deterministic pseudo-continent elevation
       const landSignal =
         Math.sin(midLon * 2.1 + 0.6) * Math.cos(midLat * 2.3) +
         0.5 * Math.cos(midLon * 3.7 - midLat * 1.9);
@@ -125,13 +123,11 @@ function buildGlobeFacets(
         g = Math.round(215 + 38 * diffuse);
         b = Math.round(240 + 15 * diffuse);
       } else if (isLand) {
-        // Stylized terracotta/amber/emerald continents
         const warm = landSignal > 0.58;
         r = Math.round((warm ? 215 : 72) * (0.45 + 0.65 * diffuse));
         g = Math.round((warm ? 142 : 162) * (0.45 + 0.65 * diffuse));
         b = Math.round((warm ? 76 : 118) * (0.45 + 0.65 * diffuse));
       } else {
-        // Deep luminous sapphire ocean
         r = Math.round(24 + 46 * diffuse);
         g = Math.round(78 + 108 * diffuse);
         b = Math.round(158 + 92 * diffuse);
@@ -139,7 +135,12 @@ function buildGlobeFacets(
 
       facets.push({
         depth: avgZ,
-        points: `${p00.x.toFixed(1)},${p00.y.toFixed(1)} ${p10.x.toFixed(1)},${p10.y.toFixed(1)} ${p11.x.toFixed(1)},${p11.y.toFixed(1)} ${p01.x.toFixed(1)},${p01.y.toFixed(1)}`,
+        coords: [
+          [p00.x, p00.y],
+          [p10.x, p10.y],
+          [p11.x, p11.y],
+          [p01.x, p01.y],
+        ],
         fill: `rgb(${Math.min(255, r)}, ${Math.min(255, g)}, ${Math.min(255, b)})`,
         stroke: `rgba(255, 255, 255, ${(0.08 + diffuse * 0.14).toFixed(2)})`,
       });
@@ -149,6 +150,91 @@ function buildGlobeFacets(
   facets.sort((a, b) => a.depth - b.depth);
   return facets;
 }
+
+const GlobeCanvas: React.FC<{
+  width: number;
+  height: number;
+  t: number;
+  colorA: string;
+  accentColor: string;
+}> = ({ width, height, t, colorA, accentColor }) => {
+  const canvasRef = useRef<HTMLCanvasElement | null>(null);
+  // Render at crisp internal resolution capped to 960px on longest side for 60fps butter speed
+  const renderScale = Math.min(1, 960 / Math.max(width, height));
+  const cw = Math.round(width * renderScale);
+  const ch = Math.round(height * renderScale);
+
+  useLayoutEffect(() => {
+    const canvas = canvasRef.current;
+    if (!canvas) return;
+    const ctx = canvas.getContext("2d");
+    if (!ctx) return;
+
+    ctx.clearRect(0, 0, cw, ch);
+    const cx = cw * 0.5;
+    const cy = ch * 0.5;
+    const radius = Math.min(cw, ch) * 0.33;
+
+    // Atmospheric outer halo
+    const grad = ctx.createRadialGradient(cx, cy, radius * 0.82, cx, cy, radius * 1.42);
+    grad.addColorStop(0, `${colorA}70`);
+    grad.addColorStop(1, "rgba(0,0,0,0)");
+    ctx.fillStyle = grad;
+    ctx.beginPath();
+    ctx.arc(cx, cy, radius * 1.42, 0, Math.PI * 2);
+    ctx.fill();
+
+    // Tilted orbital ring
+    ctx.save();
+    ctx.translate(cx, cy);
+    ctx.rotate(((-18 + Math.sin(t * 0.3) * 4) * Math.PI) / 180);
+    ctx.strokeStyle = `${accentColor}66`;
+    ctx.lineWidth = Math.max(1.2, 2 * renderScale);
+    ctx.setLineDash([8 * renderScale, 8 * renderScale]);
+    ctx.beginPath();
+    ctx.ellipse(0, 0, radius * 1.48, radius * 0.36, 0, 0, Math.PI * 2);
+    ctx.stroke();
+    ctx.restore();
+
+    // 3D Low-Poly Sphere Facets
+    const facets = buildGlobeFacets(
+      t * 0.42,
+      0.28 + Math.sin(t * 0.3) * 0.08,
+      radius,
+      cx,
+      cy,
+    );
+    ctx.lineWidth = Math.max(0.75, renderScale);
+    ctx.lineJoin = "round";
+    for (let i = 0; i < facets.length; i++) {
+      const f = facets[i];
+      ctx.beginPath();
+      ctx.moveTo(f.coords[0][0], f.coords[0][1]);
+      ctx.lineTo(f.coords[1][0], f.coords[1][1]);
+      ctx.lineTo(f.coords[2][0], f.coords[2][1]);
+      ctx.lineTo(f.coords[3][0], f.coords[3][1]);
+      ctx.closePath();
+      ctx.fillStyle = f.fill;
+      ctx.fill();
+      ctx.strokeStyle = f.stroke;
+      ctx.stroke();
+    }
+  }, [cw, ch, t, colorA, accentColor, renderScale]);
+
+  return (
+    <canvas
+      ref={canvasRef}
+      width={cw}
+      height={ch}
+      style={{
+        position: "absolute",
+        inset: 0,
+        width: "100%",
+        height: "100%",
+      }}
+    />
+  );
+};
 
 export const ProceduralBackground: React.FC<ProceduralBackgroundProps> = ({
   config,
@@ -198,11 +284,6 @@ export const ProceduralBackground: React.FC<ProceduralBackgroundProps> = ({
   }
 
   if (preset === "globe-3d") {
-    const radius = Math.min(width, height) * 0.33;
-    const cx = width * 0.5;
-    const cy = height * 0.5;
-    const facets = buildGlobeFacets(t * 0.42, 0.28 + Math.sin(t * 0.3) * 0.08, radius, cx, cy);
-
     return (
       <AbsoluteFill
         style={{
@@ -228,48 +309,14 @@ export const ProceduralBackground: React.FC<ProceduralBackgroundProps> = ({
           />
         ))}
 
-        {/* Orbital Rings & 3D Projected Faceted Planet */}
-        <svg
+        {/* High-FPS Deterministic 2D Canvas 3D Globe */}
+        <GlobeCanvas
           width={width}
           height={height}
-          viewBox={`0 0 ${width} ${height}`}
-          style={{ position: "absolute", inset: 0 }}
-        >
-          <defs>
-            <radialGradient id="globe-halo" cx="50%" cy="50%" r="50%">
-              <stop offset="68%" stopColor={colorA} stopOpacity="0.45" />
-              <stop offset="100%" stopColor={colorA} stopOpacity="0" />
-            </radialGradient>
-          </defs>
-
-          {/* Atmospheric outer halo */}
-          <circle cx={cx} cy={cy} r={radius * 1.38} fill="url(#globe-halo)" />
-
-          {/* Tilted orbital ring */}
-          <ellipse
-            cx={cx}
-            cy={cy}
-            rx={radius * 1.48}
-            ry={radius * 0.36}
-            fill="none"
-            stroke={`${brand.accentColor}66`}
-            strokeWidth={2}
-            strokeDasharray="10 10"
-            transform={`rotate(${(-18 + Math.sin(t * 0.3) * 4).toFixed(2)} ${cx} ${cy})`}
-          />
-
-          {/* 3D Low-Poly Sphere Facets */}
-          {facets.map((f, idx) => (
-            <polygon
-              key={idx}
-              points={f.points}
-              fill={f.fill}
-              stroke={f.stroke}
-              strokeWidth={1}
-              strokeLinejoin="round"
-            />
-          ))}
-        </svg>
+          t={t}
+          colorA={colorA}
+          accentColor={brand.accentColor}
+        />
       </AbsoluteFill>
     );
   }
@@ -287,13 +334,12 @@ export const ProceduralBackground: React.FC<ProceduralBackgroundProps> = ({
           overflow: "hidden",
         }}
       >
-        {/* Volumetric Diagonal Light Shafts */}
+        {/* Volumetric Diagonal Light Shafts (pure soft gradient — zero GPU blur cost) */}
         <div
           style={{
             position: "absolute",
             inset: "-20%",
-            background: `linear-gradient(${118 + Math.sin(t * 0.25) * 6}deg, transparent 28%, rgba(147,197,253,0.16) 48%, rgba(255,255,255,0.22) 51%, transparent 68%)`,
-            filter: "blur(32px)",
+            background: `linear-gradient(${118 + Math.sin(t * 0.25) * 6}deg, transparent 16%, rgba(147,197,253,0.06) 34%, rgba(147,197,253,0.16) 47%, rgba(255,255,255,0.2) 51%, rgba(147,197,253,0.1) 58%, transparent 76%)`,
           }}
         />
 
@@ -315,26 +361,24 @@ export const ProceduralBackground: React.FC<ProceduralBackgroundProps> = ({
                 height: s.size * 1.45,
                 transform: `translate3d(${xOffset.toFixed(1)}px, ${yOffset.toFixed(1)}px, 0) rotate(${rot.toFixed(1)}deg) skewY(14deg)`,
                 clipPath: "polygon(50% 0%, 100% 38%, 74% 100%, 16% 84%, 0% 28%)",
-                background: `linear-gradient(145deg, rgba(255,255,255,${(0.7 * glint).toFixed(2)}) 0%, ${colorA}CC 45%, ${colorB}88 100%)`,
-                opacity: s.depth * 0.85,
-                boxShadow: `0 0 ${Math.round(s.size * 0.9)}px ${colorA}88`,
+                background: `linear-gradient(145deg, rgba(255,255,255,${(0.75 * glint).toFixed(2)}) 0%, ${colorA}CC 45%, ${colorB}88 100%)`,
+                opacity: s.depth * 0.88,
               }}
             />
           );
         })}
 
-        {/* Horizon Glow */}
+        {/* Horizon Glow (pure radial gradient — zero GPU blur cost) */}
         <div
           style={{
             position: "absolute",
-            left: "12%",
-            right: "12%",
-            bottom: "12%",
-            height: 6,
+            left: "8%",
+            right: "8%",
+            bottom: "9%",
+            height: 26,
             borderRadius: 99,
-            background: `linear-gradient(90deg, transparent, #93C5FD, #FFFFFF, ${colorA}, transparent)`,
-            filter: "blur(6px)",
-            opacity: 0.75,
+            background: `radial-gradient(ellipse 50% 50% at 50% 50%, rgba(255,255,255,0.72) 0%, ${colorA}66 42%, transparent 76%)`,
+            opacity: 0.85,
           }}
         />
       </AbsoluteFill>

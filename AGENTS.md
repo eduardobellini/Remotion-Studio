@@ -14,6 +14,7 @@ When asked to create a short video, edit a long video, add captions, cut silence
    - `validate <project.json>` — validate schema, local asset paths, and pacing warnings.
    - `preview <project.json> --count=4 --safe-zones` — render PNG keyframes to `out/previews/` for visual inspection before final render.
    - `render <project.json> --quality=draft|medium|high` — render MP4 output.
-4. **Always run Visual QA**: validate the JSON, render preview frames with `--safe-zones`, inspect the PNG images visually, fix any overlap/framing issues, then render the final MP4.
-5. **Media placement**: All local videos, images, audio, and voiceovers referenced by a project must live inside `public/`. Built-in SFX (`whoosh`, `whoosh-soft`, `pop`, `ding`, `riser`, `click`, `boom`, `chime`) are already in `public/sfx/`.
-6. After modifying any TypeScript/React code under `src/`, run `npm run lint` and verify zero errors.
+4. **Always make videos fluid (Zero Hard Cuts)**: Always keep `flow.enabled: true` (`cameraDrift: 0.45–0.65`) and use smooth overlapping transitions (`0.75s–1.0s`, e.g. `morph-zoom`, `cross-blur`, `whip-left`, `whip-right`, `whip-up`, `smooth-fade`) between every scene so the entire edit flows like one seamless continuous shot.
+5. **Always run Visual QA**: validate the JSON, render preview frames with `--safe-zones`, inspect the PNG images visually, fix any overlap/framing issues, then render the final MP4.
+6. **Media placement**: All local videos, images, audio, and voiceovers referenced by a project must live inside `public/`. Built-in SFX (`whoosh`, `whoosh-soft`, `pop`, `ding`, `riser`, `click`, `boom`, `chime`) are already in `public/sfx/`.
+7. After modifying any TypeScript/React code under `src/`, run `npm run lint` and verify zero errors.

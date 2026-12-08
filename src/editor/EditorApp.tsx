@@ -5,6 +5,7 @@ import {
   type CaptionStyle,
   type ColorGradePreset,
   type TimelineProject,
+  type TransitionType,
 } from "../schema/project";
 import { TimelineComposition } from "../engine/TimelineComposition";
 import { computeTimeline } from "../utils/timeline";
@@ -20,6 +21,59 @@ function formatTimecode(frame: number, fps: number): string {
   const remFrames = Math.floor(frame % fps);
   return `${String(mins).padStart(2, "0")}:${String(secs).padStart(2, "0")}.${String(remFrames).padStart(2, "0")}`;
 }
+
+const MemoizedPlayerStage = React.memo<{
+  playerRef: React.RefObject<PlayerRef | null>;
+  project: TimelineProject;
+  durationInFrames: number;
+  fps: number;
+  compositionWidth: number;
+  compositionHeight: number;
+  playbackRate: number;
+  boxWidth: number;
+  boxHeight: number;
+  canvasAiFocused: boolean;
+}>(
+  ({
+    playerRef,
+    project,
+    durationInFrames,
+    fps,
+    compositionWidth,
+    compositionHeight,
+    playbackRate,
+    boxWidth,
+    boxHeight,
+    canvasAiFocused,
+  }) => {
+    const playerStyle = useMemo(
+      () => ({ width: boxWidth, height: boxHeight }),
+      [boxWidth, boxHeight],
+    );
+
+    return (
+      <div
+        data-cursor-target="canvas"
+        className={`player-frame ${canvasAiFocused ? "ai-focused" : ""}`}
+        style={playerStyle}
+      >
+        <Player
+          ref={playerRef}
+          component={TimelineComposition}
+          inputProps={project}
+          durationInFrames={durationInFrames}
+          fps={fps}
+          compositionWidth={compositionWidth}
+          compositionHeight={compositionHeight}
+          playbackRate={playbackRate}
+          style={playerStyle}
+          controls={false}
+          loop
+        />
+      </div>
+    );
+  },
+);
 
 export const EditorApp: React.FC = () => {
   const playerRef = useRef<PlayerRef | null>(null);
@@ -197,16 +251,25 @@ export const EditorApp: React.FC = () => {
     [project],
   );
 
-  // Sync Player frame & play state
+  // Sync Player frame & play state (throttle React UI ticks to ~10fps during playback
+  // so the Player runs at locked 60fps with near-zero main-thread React overhead!)
   useEffect(() => {
     const player = playerRef.current;
     if (!player) return;
 
+    let lastSyncMs = 0;
     const onFrame = (e: { detail: { frame: number } }) => {
-      setCurrentFrame(e.detail.frame);
+      const now = performance.now();
+      if (!player.isPlaying() || now - lastSyncMs >= 95) {
+        lastSyncMs = now;
+        setCurrentFrame(e.detail.frame);
+      }
     };
     const onPlay = () => setPlaying(true);
-    const onPause = () => setPlaying(false);
+    const onPause = () => {
+      setPlaying(false);
+      setCurrentFrame(player.getCurrentFrame());
+    };
     const onEnded = () => setPlaying(false);
 
     player.addEventListener("frameupdate", onFrame);
@@ -220,7 +283,7 @@ export const EditorApp: React.FC = () => {
       player.removeEventListener("pause", onPause);
       player.removeEventListener("ended", onEnded);
     };
-  }, [activeName, project?.format]);
+  }, [activeName, project?.format, project?.fps]);
 
   // Spacebar / Arrow keys shortcuts
   useEffect(() => {
@@ -671,28 +734,18 @@ export const EditorApp: React.FC = () => {
         <main className="stage-area">
           <div className="stage-viewport" ref={viewportRef}>
             {project && timeline ? (
-              <div
-                data-cursor-target="canvas"
-                className={`player-frame ${canvasAiFocused ? "ai-focused" : ""}`}
-                style={{ width: playerBox.width, height: playerBox.height }}
-              >
-                <Player
-                  ref={playerRef}
-                  component={TimelineComposition}
-                  inputProps={project}
-                  durationInFrames={timeline.totalDurationInFrames}
-                  fps={timeline.fps}
-                  compositionWidth={timeline.width}
-                  compositionHeight={timeline.height}
-                  playbackRate={playbackRate}
-                  style={{
-                    width: playerBox.width,
-                    height: playerBox.height,
-                  }}
-                  controls={false}
-                  loop
-                />
-              </div>
+              <MemoizedPlayerStage
+                playerRef={playerRef}
+                project={project}
+                durationInFrames={timeline.totalDurationInFrames}
+                fps={timeline.fps}
+                compositionWidth={timeline.width}
+                compositionHeight={timeline.height}
+                playbackRate={playbackRate}
+                boxWidth={playerBox.width}
+                boxHeight={playerBox.height}
+                canvasAiFocused={canvasAiFocused}
+              />
             ) : (
               <div style={{ color: "#a1a1aa", fontSize: 14 }}>
                 Nenhum projeto encontrado em <code>projects/</code>
@@ -885,6 +938,124 @@ export const EditorApp: React.FC = () => {
                 </div>
 
                 <div className="inspector-group">
+                  <span className="inspector-label">Fluidez & Transições</span>
+                  <div className="inspector-row">
+                    <span>Taxa (FPS)</span>
+                    <select
+                      className="select-input"
+                      value={project.fps}
+                      onChange={(e) =>
+                        void persistProjectUpdate({
+                          ...project,
+                          fps: Number(e.target.value),
+                        })
+                      }
+                    >
+                      <option value={30}>30 fps</option>
+                      <option value={60}>60 fps (ultra fluido)</option>
+                    </select>
+                  </div>
+                  <div className="inspector-row">
+                    <span>Modo Fluido</span>
+                    <input
+                      type="checkbox"
+                      checked={project.flow.enabled}
+                      onChange={(e) =>
+                        void persistProjectUpdate({
+                          ...project,
+                          flow: {
+                            ...project.flow,
+                            enabled: e.target.checked,
+                          },
+                        })
+                      }
+                    />
+                  </div>
+                  <div className="inspector-row">
+                    <span>Transição Padrão</span>
+                    <select
+                      className="select-input"
+                      value={project.flow.defaultTransition}
+                      onChange={(e) =>
+                        void persistProjectUpdate({
+                          ...project,
+                          flow: {
+                            ...project.flow,
+                            defaultTransition: e.target.value as TransitionType,
+                          },
+                        })
+                      }
+                    >
+                      <option value="morph-zoom">morph-zoom</option>
+                      <option value="cross-blur">cross-blur</option>
+                      <option value="smooth-fade">smooth-fade</option>
+                      <option value="whip-left">whip-left</option>
+                      <option value="whip-right">whip-right</option>
+                      <option value="whip-up">whip-up</option>
+                      <option value="slide-left">slide-left</option>
+                      <option value="wipe-left">wipe-left</option>
+                      <option value="zoom-in">zoom-in</option>
+                    </select>
+                  </div>
+                  <div className="inspector-row">
+                    <span>Suavizar Cortes</span>
+                    <input
+                      type="checkbox"
+                      checked={project.flow.overrideCuts}
+                      onChange={(e) =>
+                        void persistProjectUpdate({
+                          ...project,
+                          flow: {
+                            ...project.flow,
+                            overrideCuts: e.target.checked,
+                          },
+                        })
+                      }
+                    />
+                  </div>
+                  <div className="inspector-row">
+                    <span>Duração ({project.flow.defaultTransitionDurationSec.toFixed(2)}s)</span>
+                    <input
+                      type="range"
+                      min={0.4}
+                      max={1.4}
+                      step={0.05}
+                      value={project.flow.defaultTransitionDurationSec}
+                      onChange={(e) =>
+                        void persistProjectUpdate({
+                          ...project,
+                          flow: {
+                            ...project.flow,
+                            defaultTransitionDurationSec: Number(e.target.value),
+                          },
+                        })
+                      }
+                      style={{ width: 96 }}
+                    />
+                  </div>
+                  <div className="inspector-row">
+                    <span>Camera Drift ({Math.round(project.flow.cameraDrift * 100)}%)</span>
+                    <input
+                      type="range"
+                      min={0}
+                      max={1}
+                      step={0.05}
+                      value={project.flow.cameraDrift}
+                      onChange={(e) =>
+                        void persistProjectUpdate({
+                          ...project,
+                          flow: {
+                            ...project.flow,
+                            cameraDrift: Number(e.target.value),
+                          },
+                        })
+                      }
+                      style={{ width: 96 }}
+                    />
+                  </div>
+                </div>
+
+                <div className="inspector-group">
                   <span className="inspector-label">Color Grade & Look</span>
                   <div className="inspector-row">
                     <span>Preset</span>
@@ -995,6 +1166,7 @@ export const EditorApp: React.FC = () => {
           project={project}
           timeline={timeline}
           currentFrame={currentFrame}
+          playerRef={playerRef}
           selectedSceneId={selectedSceneId ?? activeScene?.scene.id ?? null}
           activeCursors={activeCursors}
           onSeek={handleSeek}

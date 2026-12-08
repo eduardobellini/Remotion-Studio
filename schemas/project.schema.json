@@ -193,6 +193,70 @@
       ],
       "additionalProperties": false
     },
+    "flow": {
+      "default": {
+        "enabled": true,
+        "defaultTransition": "morph-zoom",
+        "defaultTransitionDurationSec": 0.8,
+        "overrideCuts": false,
+        "cameraDrift": 0.45
+      },
+      "type": "object",
+      "properties": {
+        "enabled": {
+          "default": true,
+          "type": "boolean"
+        },
+        "defaultTransition": {
+          "default": "morph-zoom",
+          "type": "string",
+          "enum": [
+            "cut",
+            "fade",
+            "smooth-fade",
+            "morph-zoom",
+            "cross-blur",
+            "whip-left",
+            "whip-right",
+            "whip-up",
+            "slide-left",
+            "slide-right",
+            "slide-up",
+            "slide-down",
+            "wipe-left",
+            "wipe-right",
+            "zoom-in",
+            "zoom-out",
+            "flash",
+            "blur"
+          ]
+        },
+        "defaultTransitionDurationSec": {
+          "default": 0.8,
+          "type": "number",
+          "minimum": 0.2,
+          "maximum": 2
+        },
+        "overrideCuts": {
+          "default": false,
+          "type": "boolean"
+        },
+        "cameraDrift": {
+          "default": 0.45,
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        }
+      },
+      "required": [
+        "enabled",
+        "defaultTransition",
+        "defaultTransitionDurationSec",
+        "overrideCuts",
+        "cameraDrift"
+      ],
+      "additionalProperties": false
+    },
     "chrome": {
       "default": {
         "showProgressBar": false,
@@ -295,11 +359,17 @@
             "type": "object",
             "properties": {
               "type": {
-                "default": "cut",
+                "default": "morph-zoom",
                 "type": "string",
                 "enum": [
                   "cut",
                   "fade",
+                  "smooth-fade",
+                  "morph-zoom",
+                  "cross-blur",
+                  "whip-left",
+                  "whip-right",
+                  "whip-up",
                   "slide-left",
                   "slide-right",
                   "slide-up",
@@ -313,7 +383,7 @@
                 ]
               },
               "durationSec": {
-                "default": 0.35,
+                "default": 0.8,
                 "type": "number",
                 "minimum": 0,
                 "maximum": 2.5
@@ -1173,6 +1243,7 @@
     "fps",
     "brand",
     "look",
+    "flow",
     "chrome",
     "scenes",
     "captions",

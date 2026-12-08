@@ -95,20 +95,36 @@ export function computeTimeline(project: TimelineProject): ComputedTimeline {
   const computedScenes: ComputedScene[] = [];
   let cursorFrame = 0;
 
+  const flow = project.flow;
+
   for (let i = 0; i < project.scenes.length; i++) {
     const scene = project.scenes[i];
     const durationInFrames = Math.max(1, Math.round(scene.durationSec * fps));
-    const enterTransition =
-      i > 0 && scene.transition && scene.transition.type !== "cut"
-        ? scene.transition
-        : null;
+
+    let enterTransition: SceneTransition | null = null;
+    if (i > 0) {
+      if (scene.transition && scene.transition.type !== "cut") {
+        enterTransition = scene.transition;
+      } else if (
+        flow.enabled &&
+        flow.defaultTransition !== "cut" &&
+        (!scene.transition || flow.overrideCuts)
+      ) {
+        enterTransition = {
+          type: flow.defaultTransition,
+          durationSec: flow.defaultTransitionDurationSec,
+          sfx: scene.transition?.sfx ?? "whoosh-soft",
+          sfxVolume: scene.transition?.sfxVolume ?? 0.35,
+        };
+      }
+    }
 
     let overlapFrames = 0;
     if (enterTransition && i > 0) {
       const prev = computedScenes[i - 1];
       const requested = Math.round(enterTransition.durationSec * fps);
       const maxAllowed = Math.floor(
-        Math.min(prev.durationInFrames, durationInFrames) * 0.45,
+        Math.min(prev.durationInFrames, durationInFrames) * 0.48,
       );
       overlapFrames = Math.max(0, Math.min(requested, maxAllowed));
       prev.exitTransition = enterTransition;

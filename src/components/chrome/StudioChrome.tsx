@@ -139,8 +139,10 @@ export const StudioChrome: React.FC<StudioChromeProps> = ({
                   >
                     <div
                       style={{
-                        width: `${(chProgress * 100).toFixed(2)}%`,
+                        width: "100%",
                         height: "100%",
+                        transformOrigin: "left center",
+                        transform: `scaleX(${chProgress.toFixed(4)})`,
                         background: isCurrent
                           ? `linear-gradient(90deg, ${brand.primaryColor}, ${brand.accentColor})`
                           : "rgba(255,255,255,0.8)",
@@ -188,8 +190,10 @@ export const StudioChrome: React.FC<StudioChromeProps> = ({
         >
           <div
             style={{
-              width: `${(globalProgress * 100).toFixed(2)}%`,
+              width: "100%",
               height: "100%",
+              transformOrigin: "left center",
+              transform: `scaleX(${globalProgress.toFixed(4)})`,
               background: `linear-gradient(90deg, ${brand.primaryColor}, ${brand.secondaryColor}, ${brand.accentColor})`,
             }}
           />
