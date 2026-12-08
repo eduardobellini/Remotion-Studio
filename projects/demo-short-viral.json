@@ -1,0 +1,140 @@
+{
+  "version": "1.0",
+  "title": "AI Studio Viral Short",
+  "format": "short-9x16",
+  "fps": 30,
+  "brand": {
+    "primaryColor": "#6366F1",
+    "secondaryColor": "#EC4899",
+    "accentColor": "#FACC15",
+    "backgroundColor": "#09090B",
+    "surfaceColor": "#18181B",
+    "textColor": "#FAFAFA",
+    "mutedTextColor": "#A1A1AA",
+    "channelHandle": "@yourhandle"
+  },
+  "look": {
+    "preset": "vibrant-shorts",
+    "vignette": 0.28,
+    "filmGrain": 0.12,
+    "letterbox": false,
+    "showSafeZones": false
+  },
+  "chrome": {
+    "showProgressBar": true,
+    "progressBarPosition": "top",
+    "showChapterBar": false,
+    "showWatermark": true,
+    "watermarkPosition": "top-right",
+    "showWaveform": false,
+    "waveformPosition": "bottom"
+  },
+  "scenes": [
+    {
+      "id": "hook",
+      "name": "01 - Hook (0-3s)",
+      "durationSec": 3.2,
+      "proceduralBackground": {
+        "preset": "dark-grid",
+        "speed": 1.2
+      },
+      "overlays": [
+        {
+          "type": "hook",
+          "startSec": 0,
+          "position": "center",
+          "animation": "pop",
+          "eyebrow": "STOP SCROLLING",
+          "title": "Your Viral Hook Goes Here",
+          "highlightWord": "Viral Hook",
+          "subtitle": "Make the first 3 seconds impossible to skip",
+          "sfx": "boom"
+        }
+      ]
+    },
+    {
+      "id": "body",
+      "name": "02 - Core Value",
+      "durationSec": 4.5,
+      "transition": {
+        "type": "slide-left",
+        "durationSec": 0.35,
+        "sfx": "whoosh",
+        "sfxVolume": 0.55
+      },
+      "proceduralBackground": {
+        "preset": "mesh-gradient",
+        "speed": 1
+      },
+      "overlays": [
+        {
+          "type": "checklist",
+          "startSec": 0.15,
+          "position": "center",
+          "animation": "slide-up",
+          "title": "3 Key Takeaways",
+          "items": [
+            "Lead with visual tension",
+            "Change visuals every 2-4s",
+            "End with a clear CTA"
+          ],
+          "sfx": "pop"
+        }
+      ]
+    },
+    {
+      "id": "cta",
+      "name": "03 - CTA",
+      "durationSec": 3,
+      "transition": {
+        "type": "zoom-in",
+        "durationSec": 0.35,
+        "sfx": "chime",
+        "sfxVolume": 0.5
+      },
+      "proceduralBackground": {
+        "preset": "aurora",
+        "speed": 1.1
+      },
+      "overlays": [
+        {
+          "type": "cta",
+          "startSec": 0.1,
+          "position": "center",
+          "animation": "pop",
+          "title": "Follow For Part 2",
+          "buttonText": "Follow & Save"
+        }
+      ]
+    }
+  ],
+  "captions": {
+    "enabled": true,
+    "style": "hormozi",
+    "position": "bottom",
+    "maxWordsPerGroup": 3,
+    "words": [
+      {
+        "text": "Hook",
+        "startSec": 0.1,
+        "endSec": 0.5,
+        "emphasis": true
+      },
+      {
+        "text": "viewers",
+        "startSec": 0.5,
+        "endSec": 0.95
+      },
+      {
+        "text": "fast.",
+        "startSec": 0.95,
+        "endSec": 1.5,
+        "emphasis": true
+      }
+    ]
+  },
+  "audio": {
+    "voiceover": [],
+    "sfx": []
+  }
+}

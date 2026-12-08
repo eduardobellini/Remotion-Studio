@@ -1,0 +1,1153 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "version": {
+      "default": "1.0",
+      "type": "string",
+      "const": "1.0"
+    },
+    "title": {
+      "default": "Untitled Studio Project",
+      "type": "string",
+      "minLength": 1
+    },
+    "format": {
+      "default": "short-9x16",
+      "type": "string",
+      "enum": [
+        "short-9x16",
+        "long-16x9",
+        "long-4k",
+        "square-1x1",
+        "feed-4x5"
+      ]
+    },
+    "fps": {
+      "default": 30,
+      "type": "integer",
+      "minimum": 12,
+      "maximum": 120
+    },
+    "width": {
+      "type": "integer",
+      "minimum": 320,
+      "maximum": 7680
+    },
+    "height": {
+      "type": "integer",
+      "minimum": 320,
+      "maximum": 7680
+    },
+    "brand": {
+      "default": {
+        "primaryColor": "#6366F1",
+        "secondaryColor": "#EC4899",
+        "accentColor": "#FACC15",
+        "backgroundColor": "#09090B",
+        "surfaceColor": "#18181B",
+        "textColor": "#FAFAFA",
+        "mutedTextColor": "#A1A1AA",
+        "displayFont": "'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif",
+        "bodyFont": "'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif",
+        "monoFont": "'JetBrains Mono', 'Cascadia Code', 'Consolas', monospace"
+      },
+      "type": "object",
+      "properties": {
+        "primaryColor": {
+          "default": "#6366F1",
+          "type": "string"
+        },
+        "secondaryColor": {
+          "default": "#EC4899",
+          "type": "string"
+        },
+        "accentColor": {
+          "default": "#FACC15",
+          "type": "string"
+        },
+        "backgroundColor": {
+          "default": "#09090B",
+          "type": "string"
+        },
+        "surfaceColor": {
+          "default": "#18181B",
+          "type": "string"
+        },
+        "textColor": {
+          "default": "#FAFAFA",
+          "type": "string"
+        },
+        "mutedTextColor": {
+          "default": "#A1A1AA",
+          "type": "string"
+        },
+        "displayFont": {
+          "default": "'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif",
+          "type": "string"
+        },
+        "bodyFont": {
+          "default": "'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif",
+          "type": "string"
+        },
+        "monoFont": {
+          "default": "'JetBrains Mono', 'Cascadia Code', 'Consolas', monospace",
+          "type": "string"
+        },
+        "channelName": {
+          "type": "string"
+        },
+        "channelHandle": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "primaryColor",
+        "secondaryColor",
+        "accentColor",
+        "backgroundColor",
+        "surfaceColor",
+        "textColor",
+        "mutedTextColor",
+        "displayFont",
+        "bodyFont",
+        "monoFont"
+      ],
+      "additionalProperties": false
+    },
+    "look": {
+      "default": {
+        "preset": "none",
+        "brightness": 1,
+        "contrast": 1,
+        "saturation": 1,
+        "vignette": 0.25,
+        "filmGrain": 0,
+        "letterbox": false,
+        "showSafeZones": false
+      },
+      "type": "object",
+      "properties": {
+        "preset": {
+          "default": "none",
+          "type": "string",
+          "enum": [
+            "none",
+            "cinematic",
+            "warm-film",
+            "noir",
+            "vibrant-shorts",
+            "clean-tech",
+            "moody-dark",
+            "vintage"
+          ]
+        },
+        "brightness": {
+          "default": 1,
+          "type": "number",
+          "minimum": 0.4,
+          "maximum": 1.8
+        },
+        "contrast": {
+          "default": 1,
+          "type": "number",
+          "minimum": 0.4,
+          "maximum": 2
+        },
+        "saturation": {
+          "default": 1,
+          "type": "number",
+          "minimum": 0,
+          "maximum": 2.2
+        },
+        "vignette": {
+          "default": 0.25,
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        },
+        "filmGrain": {
+          "default": 0,
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        },
+        "letterbox": {
+          "default": false,
+          "type": "boolean"
+        },
+        "showSafeZones": {
+          "default": false,
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "preset",
+        "brightness",
+        "contrast",
+        "saturation",
+        "vignette",
+        "filmGrain",
+        "letterbox",
+        "showSafeZones"
+      ],
+      "additionalProperties": false
+    },
+    "chrome": {
+      "default": {
+        "showProgressBar": false,
+        "progressBarPosition": "top",
+        "showChapterBar": false,
+        "chapterBarPosition": "top",
+        "showWatermark": false,
+        "watermarkPosition": "top-right",
+        "showWaveform": false,
+        "waveformPosition": "bottom"
+      },
+      "type": "object",
+      "properties": {
+        "showProgressBar": {
+          "default": false,
+          "type": "boolean"
+        },
+        "progressBarPosition": {
+          "default": "top",
+          "type": "string",
+          "enum": [
+            "top",
+            "bottom"
+          ]
+        },
+        "showChapterBar": {
+          "default": false,
+          "type": "boolean"
+        },
+        "chapterBarPosition": {
+          "default": "top",
+          "type": "string",
+          "enum": [
+            "top",
+            "bottom"
+          ]
+        },
+        "showWatermark": {
+          "default": false,
+          "type": "boolean"
+        },
+        "watermarkPosition": {
+          "default": "top-right",
+          "type": "string",
+          "enum": [
+            "top-left",
+            "top-right",
+            "bottom-left",
+            "bottom-right"
+          ]
+        },
+        "showWaveform": {
+          "default": false,
+          "type": "boolean"
+        },
+        "waveformPosition": {
+          "default": "bottom",
+          "type": "string",
+          "enum": [
+            "bottom",
+            "center",
+            "top"
+          ]
+        }
+      },
+      "required": [
+        "showProgressBar",
+        "progressBarPosition",
+        "showChapterBar",
+        "chapterBarPosition",
+        "showWatermark",
+        "watermarkPosition",
+        "showWaveform",
+        "waveformPosition"
+      ],
+      "additionalProperties": false
+    },
+    "scenes": {
+      "minItems": 1,
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "name": {
+            "type": "string"
+          },
+          "durationSec": {
+            "type": "number",
+            "minimum": 0.4,
+            "maximum": 3600
+          },
+          "chapterTitle": {
+            "type": "string"
+          },
+          "transition": {
+            "type": "object",
+            "properties": {
+              "type": {
+                "default": "cut",
+                "type": "string",
+                "enum": [
+                  "cut",
+                  "fade",
+                  "slide-left",
+                  "slide-right",
+                  "slide-up",
+                  "slide-down",
+                  "wipe-left",
+                  "wipe-right",
+                  "zoom-in",
+                  "zoom-out",
+                  "flash",
+                  "blur"
+                ]
+              },
+              "durationSec": {
+                "default": 0.35,
+                "type": "number",
+                "minimum": 0,
+                "maximum": 2.5
+              },
+              "sfx": {
+                "default": "none",
+                "type": "string",
+                "enum": [
+                  "none",
+                  "whoosh",
+                  "whoosh-soft",
+                  "pop",
+                  "ding",
+                  "riser",
+                  "click",
+                  "boom",
+                  "chime"
+                ]
+              },
+              "sfxVolume": {
+                "default": 0.55,
+                "type": "number",
+                "minimum": 0,
+                "maximum": 1.5
+              }
+            },
+            "required": [
+              "type",
+              "durationSec",
+              "sfx",
+              "sfxVolume"
+            ],
+            "additionalProperties": false
+          },
+          "backgroundMedia": {
+            "type": "object",
+            "properties": {
+              "src": {
+                "type": "string",
+                "minLength": 1
+              },
+              "mediaType": {
+                "default": "video",
+                "type": "string",
+                "enum": [
+                  "video",
+                  "image"
+                ]
+              },
+              "trimStartSec": {
+                "default": 0,
+                "type": "number",
+                "minimum": 0
+              },
+              "playbackRate": {
+                "default": 1,
+                "type": "number",
+                "minimum": 0.25,
+                "maximum": 4
+              },
+              "preservePitch": {
+                "default": true,
+                "type": "boolean"
+              },
+              "volume": {
+                "default": 1,
+                "type": "number",
+                "minimum": 0,
+                "maximum": 2
+              },
+              "muted": {
+                "default": false,
+                "type": "boolean"
+              },
+              "loop": {
+                "default": false,
+                "type": "boolean"
+              },
+              "objectFit": {
+                "default": "cover",
+                "type": "string",
+                "enum": [
+                  "cover",
+                  "contain"
+                ]
+              },
+              "focalPoint": {
+                "default": {
+                  "x": 0.5,
+                  "y": 0.5
+                },
+                "type": "object",
+                "properties": {
+                  "x": {
+                    "default": 0.5,
+                    "type": "number",
+                    "minimum": 0,
+                    "maximum": 1
+                  },
+                  "y": {
+                    "default": 0.5,
+                    "type": "number",
+                    "minimum": 0,
+                    "maximum": 1
+                  }
+                },
+                "required": [
+                  "x",
+                  "y"
+                ],
+                "additionalProperties": false
+              },
+              "scale": {
+                "default": 1,
+                "type": "number",
+                "minimum": 0.5,
+                "maximum": 2.5
+              },
+              "motion": {
+                "default": "none",
+                "type": "string",
+                "enum": [
+                  "none",
+                  "zoom-in",
+                  "zoom-out",
+                  "pan-left",
+                  "pan-right",
+                  "ken-burns",
+                  "punch-in",
+                  "pulse"
+                ]
+              },
+              "motionIntensity": {
+                "default": 0.5,
+                "type": "number",
+                "minimum": 0,
+                "maximum": 1
+              },
+              "blurPx": {
+                "default": 0,
+                "type": "number",
+                "minimum": 0,
+                "maximum": 40
+              },
+              "dimOverlay": {
+                "default": 0.2,
+                "type": "number",
+                "minimum": 0,
+                "maximum": 0.92
+              },
+              "label": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "src",
+              "mediaType",
+              "trimStartSec",
+              "playbackRate",
+              "preservePitch",
+              "volume",
+              "muted",
+              "loop",
+              "objectFit",
+              "focalPoint",
+              "scale",
+              "motion",
+              "motionIntensity",
+              "blurPx",
+              "dimOverlay"
+            ],
+            "additionalProperties": false
+          },
+          "proceduralBackground": {
+            "type": "object",
+            "properties": {
+              "preset": {
+                "default": "mesh-gradient",
+                "type": "string",
+                "enum": [
+                  "mesh-gradient",
+                  "dark-grid",
+                  "spotlight",
+                  "particles",
+                  "solid",
+                  "aurora"
+                ]
+              },
+              "colorA": {
+                "type": "string"
+              },
+              "colorB": {
+                "type": "string"
+              },
+              "colorC": {
+                "type": "string"
+              },
+              "speed": {
+                "default": 1,
+                "type": "number",
+                "minimum": 0,
+                "maximum": 3
+              }
+            },
+            "required": [
+              "preset",
+              "speed"
+            ],
+            "additionalProperties": false
+          },
+          "layout": {
+            "default": "full",
+            "type": "string",
+            "enum": [
+              "full",
+              "split-vertical",
+              "split-horizontal",
+              "pip-top-right",
+              "pip-bottom-right",
+              "pip-top-left",
+              "pip-bottom-left",
+              "card-float"
+            ]
+          },
+          "bRoll": {
+            "type": "object",
+            "properties": {
+              "src": {
+                "type": "string",
+                "minLength": 1
+              },
+              "mediaType": {
+                "default": "video",
+                "type": "string",
+                "enum": [
+                  "video",
+                  "image"
+                ]
+              },
+              "trimStartSec": {
+                "default": 0,
+                "type": "number",
+                "minimum": 0
+              },
+              "playbackRate": {
+                "default": 1,
+                "type": "number",
+                "minimum": 0.25,
+                "maximum": 4
+              },
+              "preservePitch": {
+                "default": true,
+                "type": "boolean"
+              },
+              "volume": {
+                "default": 1,
+                "type": "number",
+                "minimum": 0,
+                "maximum": 2
+              },
+              "muted": {
+                "default": false,
+                "type": "boolean"
+              },
+              "loop": {
+                "default": false,
+                "type": "boolean"
+              },
+              "objectFit": {
+                "default": "cover",
+                "type": "string",
+                "enum": [
+                  "cover",
+                  "contain"
+                ]
+              },
+              "focalPoint": {
+                "default": {
+                  "x": 0.5,
+                  "y": 0.5
+                },
+                "type": "object",
+                "properties": {
+                  "x": {
+                    "default": 0.5,
+                    "type": "number",
+                    "minimum": 0,
+                    "maximum": 1
+                  },
+                  "y": {
+                    "default": 0.5,
+                    "type": "number",
+                    "minimum": 0,
+                    "maximum": 1
+                  }
+                },
+                "required": [
+                  "x",
+                  "y"
+                ],
+                "additionalProperties": false
+              },
+              "scale": {
+                "default": 1,
+                "type": "number",
+                "minimum": 0.5,
+                "maximum": 2.5
+              },
+              "motion": {
+                "default": "none",
+                "type": "string",
+                "enum": [
+                  "none",
+                  "zoom-in",
+                  "zoom-out",
+                  "pan-left",
+                  "pan-right",
+                  "ken-burns",
+                  "punch-in",
+                  "pulse"
+                ]
+              },
+              "motionIntensity": {
+                "default": 0.5,
+                "type": "number",
+                "minimum": 0,
+                "maximum": 1
+              },
+              "blurPx": {
+                "default": 0,
+                "type": "number",
+                "minimum": 0,
+                "maximum": 40
+              },
+              "dimOverlay": {
+                "default": 0.2,
+                "type": "number",
+                "minimum": 0,
+                "maximum": 0.92
+              },
+              "label": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "src",
+              "mediaType",
+              "trimStartSec",
+              "playbackRate",
+              "preservePitch",
+              "volume",
+              "muted",
+              "loop",
+              "objectFit",
+              "focalPoint",
+              "scale",
+              "motion",
+              "motionIntensity",
+              "blurPx",
+              "dimOverlay"
+            ],
+            "additionalProperties": false
+          },
+          "overlays": {
+            "default": [],
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "id": {
+                  "type": "string"
+                },
+                "type": {
+                  "type": "string",
+                  "enum": [
+                    "hook",
+                    "title-card",
+                    "lower-third",
+                    "stat-card",
+                    "callout",
+                    "checklist",
+                    "code-block",
+                    "social-card",
+                    "cta",
+                    "image-overlay"
+                  ]
+                },
+                "startSec": {
+                  "default": 0,
+                  "type": "number",
+                  "minimum": 0
+                },
+                "durationSec": {
+                  "type": "number",
+                  "minimum": 0.2
+                },
+                "position": {
+                  "type": "string",
+                  "enum": [
+                    "top",
+                    "upper-third",
+                    "center",
+                    "lower-third",
+                    "bottom",
+                    "top-left",
+                    "top-right",
+                    "bottom-left",
+                    "bottom-right"
+                  ]
+                },
+                "animation": {
+                  "default": "pop",
+                  "type": "string",
+                  "enum": [
+                    "pop",
+                    "slide-up",
+                    "slide-left",
+                    "fade",
+                    "scale",
+                    "none"
+                  ]
+                },
+                "variant": {
+                  "type": "string"
+                },
+                "eyebrow": {
+                  "type": "string"
+                },
+                "title": {
+                  "type": "string"
+                },
+                "subtitle": {
+                  "type": "string"
+                },
+                "body": {
+                  "type": "string"
+                },
+                "highlightWord": {
+                  "type": "string"
+                },
+                "accentColor": {
+                  "type": "string"
+                },
+                "value": {
+                  "type": "number"
+                },
+                "prefix": {
+                  "type": "string"
+                },
+                "suffix": {
+                  "type": "string"
+                },
+                "trend": {
+                  "type": "string"
+                },
+                "items": {
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  }
+                },
+                "code": {
+                  "type": "string"
+                },
+                "language": {
+                  "type": "string"
+                },
+                "highlightLines": {
+                  "type": "array",
+                  "items": {
+                    "type": "integer",
+                    "minimum": 1,
+                    "maximum": 9007199254740991
+                  }
+                },
+                "authorName": {
+                  "type": "string"
+                },
+                "authorHandle": {
+                  "type": "string"
+                },
+                "metricText": {
+                  "type": "string"
+                },
+                "buttonText": {
+                  "type": "string"
+                },
+                "imageSrc": {
+                  "type": "string"
+                },
+                "imageWidthPct": {
+                  "type": "number",
+                  "minimum": 10,
+                  "maximum": 95
+                },
+                "sfx": {
+                  "type": "string",
+                  "enum": [
+                    "none",
+                    "whoosh",
+                    "whoosh-soft",
+                    "pop",
+                    "ding",
+                    "riser",
+                    "click",
+                    "boom",
+                    "chime"
+                  ]
+                }
+              },
+              "required": [
+                "type",
+                "startSec",
+                "animation"
+              ],
+              "additionalProperties": false
+            }
+          }
+        },
+        "required": [
+          "id",
+          "durationSec",
+          "layout",
+          "overlays"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "captions": {
+      "default": {
+        "enabled": true,
+        "style": "hormozi",
+        "position": "bottom",
+        "maxWordsPerGroup": 3,
+        "words": []
+      },
+      "type": "object",
+      "properties": {
+        "enabled": {
+          "default": true,
+          "type": "boolean"
+        },
+        "style": {
+          "default": "hormozi",
+          "type": "string",
+          "enum": [
+            "hormozi",
+            "mrbeast",
+            "minimal",
+            "karaoke-glow",
+            "cinema",
+            "typewriter"
+          ]
+        },
+        "position": {
+          "default": "bottom",
+          "type": "string",
+          "enum": [
+            "bottom",
+            "center",
+            "upper-third"
+          ]
+        },
+        "maxWordsPerGroup": {
+          "default": 3,
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 16
+        },
+        "highlightColor": {
+          "type": "string"
+        },
+        "fontSize": {
+          "type": "number",
+          "minimum": 20,
+          "maximum": 120
+        },
+        "uppercase": {
+          "type": "boolean"
+        },
+        "words": {
+          "default": [],
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "text": {
+                "type": "string"
+              },
+              "startSec": {
+                "type": "number",
+                "minimum": 0
+              },
+              "endSec": {
+                "type": "number",
+                "minimum": 0
+              },
+              "emphasis": {
+                "type": "boolean"
+              }
+            },
+            "required": [
+              "text",
+              "startSec",
+              "endSec"
+            ],
+            "additionalProperties": false
+          }
+        }
+      },
+      "required": [
+        "enabled",
+        "style",
+        "position",
+        "maxWordsPerGroup",
+        "words"
+      ],
+      "additionalProperties": false
+    },
+    "audio": {
+      "default": {
+        "voiceover": [],
+        "sfx": []
+      },
+      "type": "object",
+      "properties": {
+        "voiceover": {
+          "default": [],
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "src": {
+                "type": "string",
+                "minLength": 1
+              },
+              "startSec": {
+                "default": 0,
+                "type": "number",
+                "minimum": 0
+              },
+              "durationSec": {
+                "type": "number",
+                "minimum": 0.1
+              },
+              "trimStartSec": {
+                "default": 0,
+                "type": "number",
+                "minimum": 0
+              },
+              "volume": {
+                "default": 1,
+                "type": "number",
+                "minimum": 0,
+                "maximum": 2
+              },
+              "playbackRate": {
+                "default": 1,
+                "type": "number",
+                "minimum": 0.5,
+                "maximum": 2
+              },
+              "fadeInSec": {
+                "default": 0.05,
+                "type": "number",
+                "minimum": 0,
+                "maximum": 3
+              },
+              "fadeOutSec": {
+                "default": 0.1,
+                "type": "number",
+                "minimum": 0,
+                "maximum": 3
+              }
+            },
+            "required": [
+              "src",
+              "startSec",
+              "trimStartSec",
+              "volume",
+              "playbackRate",
+              "fadeInSec",
+              "fadeOutSec"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "music": {
+          "type": "object",
+          "properties": {
+            "src": {
+              "type": "string",
+              "minLength": 1
+            },
+            "startSec": {
+              "default": 0,
+              "type": "number",
+              "minimum": 0
+            },
+            "trimStartSec": {
+              "default": 0,
+              "type": "number",
+              "minimum": 0
+            },
+            "volume": {
+              "default": 0.28,
+              "type": "number",
+              "minimum": 0,
+              "maximum": 1.5
+            },
+            "loop": {
+              "default": true,
+              "type": "boolean"
+            },
+            "fadeInSec": {
+              "default": 1,
+              "type": "number",
+              "minimum": 0,
+              "maximum": 6
+            },
+            "fadeOutSec": {
+              "default": 1.8,
+              "type": "number",
+              "minimum": 0,
+              "maximum": 8
+            },
+            "ducking": {
+              "default": {
+                "enabled": true,
+                "duckToVolume": 0.09,
+                "attackSec": 0.22,
+                "releaseSec": 0.45
+              },
+              "type": "object",
+              "properties": {
+                "enabled": {
+                  "default": true,
+                  "type": "boolean"
+                },
+                "duckToVolume": {
+                  "default": 0.09,
+                  "type": "number",
+                  "minimum": 0,
+                  "maximum": 1
+                },
+                "attackSec": {
+                  "default": 0.22,
+                  "type": "number",
+                  "minimum": 0.05,
+                  "maximum": 1.5
+                },
+                "releaseSec": {
+                  "default": 0.45,
+                  "type": "number",
+                  "minimum": 0.05,
+                  "maximum": 2
+                }
+              },
+              "required": [
+                "enabled",
+                "duckToVolume",
+                "attackSec",
+                "releaseSec"
+              ],
+              "additionalProperties": false
+            }
+          },
+          "required": [
+            "src",
+            "startSec",
+            "trimStartSec",
+            "volume",
+            "loop",
+            "fadeInSec",
+            "fadeOutSec",
+            "ducking"
+          ],
+          "additionalProperties": false
+        },
+        "sfx": {
+          "default": [],
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "src": {
+                "type": "string",
+                "minLength": 1
+              },
+              "startSec": {
+                "type": "number",
+                "minimum": 0
+              },
+              "volume": {
+                "default": 0.65,
+                "type": "number",
+                "minimum": 0,
+                "maximum": 1.5
+              },
+              "playbackRate": {
+                "default": 1,
+                "type": "number",
+                "minimum": 0.5,
+                "maximum": 2
+              }
+            },
+            "required": [
+              "src",
+              "startSec",
+              "volume",
+              "playbackRate"
+            ],
+            "additionalProperties": false
+          }
+        }
+      },
+      "required": [
+        "voiceover",
+        "sfx"
+      ],
+      "additionalProperties": false
+    }
+  },
+  "required": [
+    "version",
+    "title",
+    "format",
+    "fps",
+    "brand",
+    "look",
+    "chrome",
+    "scenes",
+    "captions",
+    "audio"
+  ],
+  "additionalProperties": false
+}

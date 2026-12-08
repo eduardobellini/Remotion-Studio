@@ -9,10 +9,14 @@
   },
   "private": true,
   "dependencies": {
+    "@remotion/captions": "4.0.549",
     "@remotion/cli": "4.0.549",
+    "@remotion/media": "4.0.549",
+    "@remotion/zod-types": "4.0.549",
     "react": "19.3.1",
     "react-dom": "19.3.1",
-    "remotion": "4.0.549"
+    "remotion": "4.0.549",
+    "zod": "4.6.7"
   },
   "devDependencies": {
     "@remotion/eslint-config-flat": "4.0.549",
@@ -26,7 +30,10 @@
     "dev": "remotion studio",
     "build": "remotion bundle",
     "upgrade": "remotion upgrade",
-    "lint": "eslint src && tsc"
+    "lint": "eslint src && tsc",
+    "studio": "node --no-warnings scripts/studio.mjs",
+    "studio:sfx": "node scripts/generate-sfx.mjs",
+    "studio:schema": "node scripts/studio.mjs schema"
   },
   "allowScripts": {
     "esbuild": false

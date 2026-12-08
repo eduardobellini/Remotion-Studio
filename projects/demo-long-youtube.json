@@ -1,0 +1,130 @@
+{
+  "version": "1.0",
+  "title": "AI Studio Pro Long-Form",
+  "format": "long-16x9",
+  "fps": 30,
+  "brand": {
+    "primaryColor": "#3B82F6",
+    "secondaryColor": "#8B5CF6",
+    "accentColor": "#38BDF8",
+    "backgroundColor": "#06080F",
+    "surfaceColor": "#111827",
+    "textColor": "#F8FAFC",
+    "mutedTextColor": "#94A3B8",
+    "channelName": "Your Channel",
+    "channelHandle": "@yourchannel"
+  },
+  "look": {
+    "preset": "clean-tech",
+    "vignette": 0.3,
+    "filmGrain": 0.08,
+    "letterbox": false,
+    "showSafeZones": false
+  },
+  "chrome": {
+    "showProgressBar": false,
+    "showChapterBar": true,
+    "chapterBarPosition": "top",
+    "showWatermark": true,
+    "watermarkPosition": "bottom-right",
+    "showWaveform": false
+  },
+  "scenes": [
+    {
+      "id": "intro",
+      "name": "01 - Cold Open & Title",
+      "chapterTitle": "Intro",
+      "durationSec": 4.5,
+      "proceduralBackground": {
+        "preset": "spotlight",
+        "speed": 0.8
+      },
+      "overlays": [
+        {
+          "type": "title-card",
+          "startSec": 0.1,
+          "position": "center",
+          "animation": "scale",
+          "eyebrow": "DEEP DIVE",
+          "title": "AI Studio Pro Long-Form",
+          "subtitle": "Replace with your A-roll, B-roll, and voiceover",
+          "sfx": "riser"
+        }
+      ]
+    },
+    {
+      "id": "chapter-1",
+      "name": "02 - Speaker & Context",
+      "chapterTitle": "Context",
+      "durationSec": 5.5,
+      "transition": {
+        "type": "fade",
+        "durationSec": 0.45,
+        "sfx": "whoosh-soft",
+        "sfxVolume": 0.45
+      },
+      "proceduralBackground": {
+        "preset": "dark-grid",
+        "speed": 0.7
+      },
+      "overlays": [
+        {
+          "type": "lower-third",
+          "startSec": 0.5,
+          "durationSec": 4.2,
+          "position": "bottom-left",
+          "animation": "slide-left",
+          "eyebrow": "HOST",
+          "title": "Speaker Name",
+          "subtitle": "Role or Channel Tagline"
+        },
+        {
+          "type": "callout",
+          "startSec": 0.6,
+          "position": "top-right",
+          "animation": "slide-left",
+          "eyebrow": "KEY POINT",
+          "title": "Keep pacing dynamic",
+          "body": "Add B-roll or graphic callouts every 8–15 seconds to hold retention."
+        }
+      ]
+    },
+    {
+      "id": "outro",
+      "name": "03 - Outro CTA",
+      "chapterTitle": "Next Steps",
+      "durationSec": 4.5,
+      "transition": {
+        "type": "fade",
+        "durationSec": 0.45,
+        "sfx": "chime",
+        "sfxVolume": 0.5
+      },
+      "proceduralBackground": {
+        "preset": "aurora",
+        "speed": 0.85
+      },
+      "overlays": [
+        {
+          "type": "cta",
+          "startSec": 0.2,
+          "position": "center",
+          "animation": "pop",
+          "title": "Watch the Next Episode",
+          "buttonText": "Subscribe"
+        }
+      ]
+    }
+  ],
+  "captions": {
+    "enabled": true,
+    "style": "cinema",
+    "position": "bottom",
+    "maxWordsPerGroup": 9,
+    "words": []
+  },
+  "audio": {
+    "voiceover": [],
+    "sfx": []
+  }
+}

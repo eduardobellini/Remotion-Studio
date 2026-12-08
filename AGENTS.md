@@ -1,0 +1,19 @@
+# Agent Instructions — Remotion AI Video Studio
+
+When asked to create a short video, edit a long video, add captions, cut silences, or render videos in this repository:
+
+1. **Read `AI_EDITOR_GUIDE.md` first** for the full editing workflow, short-form/long-form directing standards, and component reference.
+2. **Prefer the Declarative Timeline Engine** (`projects/*.json` validated by `src/schema/project.ts` and `schemas/project.schema.json`) over writing one-off React compositions from scratch.
+3. **Use the built-in AI Studio CLI** (`npm run studio -- <command>`):
+   - `probe <file>` — inspect media resolution, fps, duration, audio.
+   - `detect-silences <file>` — find dead air & generate jump-cut segments.
+   - `auto-cut <public/video.mp4>` — automatically cut silences and build an edited project JSON.
+   - `clip <public/video.mp4> --start=S --end=E --format=short-9x16` — slice highlights from long videos into vertical Shorts.
+   - `import-captions <file.srt|vtt|json> --into=projects/<name>.json` — import word-level synced captions.
+   - `create <preset> <name>` — scaffold a new project (`short-viral`, `short-podcast`, `long-youtube`, `long-tutorial`, `square-promo`).
+   - `validate <project.json>` — validate schema, local asset paths, and pacing warnings.
+   - `preview <project.json> --count=4 --safe-zones` — render PNG keyframes to `out/previews/` for visual inspection before final render.
+   - `render <project.json> --quality=draft|medium|high` — render MP4 output.
+4. **Always run Visual QA**: validate the JSON, render preview frames with `--safe-zones`, inspect the PNG images visually, fix any overlap/framing issues, then render the final MP4.
+5. **Media placement**: All local videos, images, audio, and voiceovers referenced by a project must live inside `public/`. Built-in SFX (`whoosh`, `whoosh-soft`, `pop`, `ding`, `riser`, `click`, `boom`, `chime`) are already in `public/sfx/`.
+6. After modifying any TypeScript/React code under `src/`, run `npm run lint` and verify zero errors.
