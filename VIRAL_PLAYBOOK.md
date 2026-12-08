@@ -115,3 +115,42 @@ Aprendizados consolidados da produção dos vídeos animados virais (7 e 8 de de
 - Adicionar trilha em alta, bem suave com auto-ducking, por baixo da narração.
 - No vídeo do despertador (vídeo 3), revelar o bilhete **linha por linha no tempo exato da fala**.
 - Testar A/B das versões **2D vs 3D** da mesma história para medir retenção e compartilhamento.
+
+---
+
+## 9. Vídeos de Curiosidade (formato validado em 08/12/2026)
+
+Primeiro vídeo aprovado ("ficou muito bom, bem profissional"): **estrela viúva negra (PSR J0952-0607)**. Arquivos: `projects/viuva-negra-3d-paulo.json`, `projects/viuva-negra-3d-marx.json`, `out/ViuvaNegra3D-Paulo.mp4`, `out/ViuvaNegra3D-Marx.mp4`.
+
+### 9.1 Escolher a curiosidade
+Quando o usuário mandar uma lista, escolha a que tiver: (1) um fato que soa impossível, (2) um "vilão" ou perigo, (3) uma consequência que dá para deixar em aberto (Parte 2), (4) coisas que dá para MOSTRAR em várias cenas diferentes. Diga ao usuário por que escolheu.
+
+### 9.2 Estrutura do roteiro (~130–150 palavras, 40–50 s)
+1. **Gancho (0–3 s):** fato estranho + verbo forte, sem "você sabia". Ex.: *"Existe uma estrela aqui na nossa galáxia que está devorando a própria companheira."*
+2. **Escala que dá para imaginar (3–12 s):** traduzir números em coisas do dia a dia (tamanho de uma cidade; uma colher de chá pesa bilhões de toneladas; 707 voltas por segundo).
+3. **Apelido / imagem mental (12–25 s):** algo que vira cena e meme ("viúva negra, igual à aranha que devora o parceiro").
+4. **Recorde / prova (25–35 s):** "a mais pesada que a gente já encontrou" — todo número tem que ser verdade e vir de fonte.
+5. **Virada / perigo (35–45 s):** o que pode acontecer ("pode desabar e virar um buraco negro, em completo silêncio").
+6. **Final aberto + CTA:** pergunta que puxa para nós ("E o que acontece com a gente quando isso acontecer?") + **"Comenta PARTE 2 que eu te conto."**
+- Tags de emoção do `eleven_v4` no início de cada bloco: `[mysterious]`, `[tense]`, `[whispering]`, `[emotional, quiet]`. Elas também servem de âncora para os cortes.
+- Escrever números por extenso na narração ("setecentas e sete") e juntar de novo na legenda ("707").
+
+### 9.3 Vozes aprovadas (ElevenLabs, `eleven_v4`, `generations_count: 1`)
+- **Paulo Radames** (`Qrdut83w0Cr152Yb4Xn3`) e **Marx Voice** (`r0pww5Dxn03F2O4cVXZU`) — preferidas pelo usuário; Micael (`DDQwwYQ5htFHhLVJu0HS`) também serve.
+- `creative_get_flow_run_status` já devolve os tempos de cada palavra: salvar em `public/voz/words/<slug>.json` no formato `[[texto, inicio, fim], ...]`.
+
+### 9.4 Montagem (editor + 3D)
+- Base = editor declarativo (legendas, transições, cards, ducking, render). O 3D real vem do preset `proceduralBackground: { preset: "space-3d", shot: "<nome>" }` (`src/components/three/SpaceScene3D.tsx`).
+- Shots prontos: `galaxy-zoom`, `devour`, `city`, `lighthouse`, `spoon-drop`, `chunk-ride`, `orbit-top`, `spider`, `compress`, `gravity-well`, `collapse`, `black-hole`, `earth`. Tema novo = criar shots novos no mesmo arquivo (e adicionar ao enum em `src/schema/project.ts` + `npm run studio:schema`).
+- **Antes de modelar algo real, pesquisar referência** (NASA/ESA, fotos, artigos) e dizer ao usuário o que a referência mudou.
+- Gerar o projeto com `scripts/build-anchored.mjs` (copiar o `plan` e adaptar): cada corte de cena cai no meio da pausa antes de uma palavra-âncora; cards aparecem na palavra exata. Funciona com qualquer voz.
+
+### 9.5 Regra de variedade (feedback do usuário)
+O usuário reclamou de "uma animação só, muitas cenas repetidas da estrela girando". Portanto:
+- **Cada cena = ação diferente** (câmera, objeto e movimento novos). Nunca repetir o mesmo objeto girando com outro ângulo.
+- ~1 cena nova a cada 3–4 s (13 cenas em 46 s funcionou).
+- Misturar tipos: mergulho de câmera, comparação de escala (cidade, colher), câmera "pegando carona" num objeto, vista de cima, metáfora visual (aranha), transformação (dois Sóis espremidos → estrela), diagrama (malha de gravidade), explosão/colapso, plano final com a Terra.
+- Cards curtos com números (`stat-card`/`callout`) só no topo, sincronizados à fala.
+
+### 9.6 QA que pegou problemas reais
+Ver uma prévia de CADA cena (`preview --frames=...`), não só 4. Problemas encontrados e corrigidos: galáxia rala demais (câmera perto demais), flash branco deixando a tela cinza (flash curto, ≤ 0,3 s), polo branco da Terra virado para a câmera, objeto preto sumindo no fundo preto (usar luz de contorno / brilho atrás).
