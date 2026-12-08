@@ -2,7 +2,7 @@
 
 When asked to create a short video, edit a long video, add captions, cut silences, or render videos in this repository:
 
-1. **Read `AI_EDITOR_GUIDE.md` first** for the full editing workflow, short-form/long-form directing standards, and component reference.
+1. **Read `AI_EDITOR_GUIDE.md` and `VIRAL_PLAYBOOK.md` first** for the full editing workflow, viral storytelling formula, ElevenLabs narration settings (`generations_count: 1`, `eleven_scribe_v1`), short-form/long-form directing standards, and component reference.
 2. **Prefer the Declarative Timeline Engine** (`projects/*.json` validated by `src/schema/project.ts` and `schemas/project.schema.json`) over writing one-off React compositions from scratch.
 3. **Use the built-in AI Studio CLI** (`npm run studio -- <command>`):
    - `probe <file>` — inspect media resolution, fps, duration, audio.

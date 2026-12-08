@@ -3,7 +3,7 @@ Crie um vídeo curto profissional e ultra-fluido (9:16, 1080x1920, 60fps) para R
 $ARGUMENTS
 
 Siga exatamente o fluxo do estúdio:
-1. Leia `AI_EDITOR_GUIDE.md` se ainda não tiver lido nesta sessão.
+1. Leia `AI_EDITOR_GUIDE.md` e `VIRAL_PLAYBOOK.md` se ainda não tiver lido nesta sessão (aplique a fórmula viral: fato estranho na 1ª frase → pessoal em <10s → virada → final aberto / "Comenta PARTE 2", revelação de textos sincronizada à fala e nomes de arquivo sem acento).
 2. Crie o projeto com `npm run studio -- create short-viral <slug>` (ou use mídia fornecida em `public/` após rodar `probe`).
 3. Edite `projects/<slug>.json` em etapas incrementais (cenas → overlays → legendas → áudio → look) para o usuário ver os agentes trabalhando ao vivo em `http://localhost:3005`:
    - Use `fps: 60` e `flow: { enabled: true, defaultTransition: "morph-zoom", defaultTransitionDurationSec: 0.85, overrideCuts: true, cameraDrift: 0.55 }`.

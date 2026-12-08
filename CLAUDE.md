@@ -1,6 +1,7 @@
 # Remotion AI Video Studio — Claude Code Instructions
 
 @AI_EDITOR_GUIDE.md
+@VIRAL_PLAYBOOK.md
 
 ## Regras Rápidas para o Claude Code
 
