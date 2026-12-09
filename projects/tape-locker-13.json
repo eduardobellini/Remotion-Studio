@@ -1,0 +1,1062 @@
+{
+  "version": "1.0",
+  "title": "The Tape in Locker 13",
+  "format": "short-9x16",
+  "fps": 60,
+  "brand": {
+    "primaryColor": "#E5484D",
+    "secondaryColor": "#3B82F6",
+    "accentColor": "#FACC15",
+    "backgroundColor": "#05070A",
+    "surfaceColor": "#0D1117",
+    "textColor": "#FAFAFA",
+    "mutedTextColor": "#C9D1D9"
+  },
+  "look": {
+    "preset": "moody-dark",
+    "brightness": 1.08,
+    "contrast": 1.08,
+    "saturation": 0.95,
+    "vignette": 0.45,
+    "filmGrain": 0.07,
+    "letterbox": false,
+    "showSafeZones": false
+  },
+  "flow": {
+    "enabled": true,
+    "defaultTransition": "cross-blur",
+    "defaultTransitionDurationSec": 0.75,
+    "overrideCuts": false,
+    "cameraDrift": 0.45
+  },
+  "chrome": {
+    "showProgressBar": true,
+    "progressBarPosition": "top",
+    "showChapterBar": false,
+    "showWatermark": false,
+    "showWaveform": false
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "name": "Gancho: a regra",
+      "durationSec": 6.21,
+      "proceduralBackground": {
+        "preset": "locker-3d",
+        "shot": "hall-wide",
+        "speed": 1,
+        "faces": {},
+        "beats": []
+      },
+      "overlays": [
+        {
+          "id": "o1-1",
+          "startSec": 0.15,
+          "durationSec": 5.535,
+          "animation": "pop",
+          "type": "hook",
+          "position": "upper-third",
+          "eyebrow": "MY SCHOOL HAS ONE RULE",
+          "title": "Never play the tape in locker 13.",
+          "highlightWord": "tape",
+          "sfx": "boom"
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "name": "A fita no chao",
+      "durationSec": 3.089,
+      "proceduralBackground": {
+        "preset": "locker-3d",
+        "shot": "tape-floor",
+        "speed": 1,
+        "faces": {},
+        "beats": []
+      },
+      "overlays": [],
+      "transition": {
+        "type": "cross-blur",
+        "durationSec": 0.75,
+        "sfx": "whoosh-soft",
+        "sfxVolume": 0.08
+      }
+    },
+    {
+      "id": "s03",
+      "name": "Play",
+      "durationSec": 2.575,
+      "proceduralBackground": {
+        "preset": "locker-3d",
+        "shot": "walkman-play",
+        "speed": 1,
+        "faces": {},
+        "beats": [
+          1.195
+        ]
+      },
+      "overlays": [],
+      "transition": {
+        "type": "morph-zoom",
+        "durationSec": 0.75,
+        "sfx": "whoosh-soft",
+        "sfxVolume": 0.08
+      }
+    },
+    {
+      "id": "s04",
+      "name": "Fita: Don't open the locker",
+      "durationSec": 2.815,
+      "proceduralBackground": {
+        "preset": "locker-3d",
+        "shot": "walkman-reels",
+        "speed": 1,
+        "faces": {},
+        "beats": []
+      },
+      "overlays": [],
+      "transition": {
+        "type": "smooth-fade",
+        "durationSec": 0.75,
+        "sfx": "whoosh-soft",
+        "sfxVolume": 0.08
+      }
+    },
+    {
+      "id": "s05",
+      "name": "E a minha voz",
+      "durationSec": 2.962,
+      "proceduralBackground": {
+        "preset": "locker-3d",
+        "shot": "mia-voice",
+        "speed": 1,
+        "faces": {
+          "mia": "sad"
+        },
+        "beats": [],
+        "talk": [
+          {
+            "who": "mia",
+            "startSec": 0.715,
+            "endSec": 1.177
+          },
+          {
+            "who": "mia",
+            "startSec": 1.217,
+            "endSec": 1.457
+          },
+          {
+            "who": "mia",
+            "startSec": 1.737,
+            "endSec": 2.297
+          }
+        ]
+      },
+      "overlays": [],
+      "transition": {
+        "type": "whip-left",
+        "durationSec": 0.75,
+        "sfx": "whoosh-soft",
+        "sfxVolume": 0.08
+      }
+    },
+    {
+      "id": "s06",
+      "name": "Gravei ontem",
+      "durationSec": 2.98,
+      "proceduralBackground": {
+        "preset": "locker-3d",
+        "shot": "mia-listen",
+        "speed": 1,
+        "faces": {
+          "mia": "surprised"
+        },
+        "beats": [],
+        "talk": [
+          {
+            "who": "mia",
+            "startSec": -0.475,
+            "endSec": 0.085
+          }
+        ]
+      },
+      "overlays": [],
+      "transition": {
+        "type": "cross-blur",
+        "durationSec": 0.75,
+        "sfx": "whoosh-soft",
+        "sfxVolume": 0.08
+      }
+    },
+    {
+      "id": "s07",
+      "name": "Voce nao vai lembrar (POV do armario)",
+      "durationSec": 3.005,
+      "proceduralBackground": {
+        "preset": "locker-3d",
+        "shot": "from-inside-tape",
+        "speed": 1,
+        "faces": {},
+        "beats": []
+      },
+      "overlays": [],
+      "transition": {
+        "type": "morph-zoom",
+        "durationSec": 0.75,
+        "sfx": "whoosh-soft",
+        "sfxVolume": 0.08
+      }
+    },
+    {
+      "id": "s08",
+      "name": "A etiqueta: amanha",
+      "durationSec": 3.229,
+      "proceduralBackground": {
+        "preset": "locker-3d",
+        "shot": "tape-label",
+        "speed": 1,
+        "faces": {},
+        "beats": []
+      },
+      "overlays": [
+        {
+          "id": "o8-1",
+          "startSec": 1.739,
+          "durationSec": 1.315,
+          "animation": "pop",
+          "type": "callout",
+          "position": "top",
+          "title": "Today is DEC 8."
+        }
+      ],
+      "transition": {
+        "type": "cross-blur",
+        "durationSec": 0.75,
+        "sfx": "whoosh-soft",
+        "sfxVolume": 0.08
+      }
+    },
+    {
+      "id": "s09",
+      "name": "Quando o sinal tocar",
+      "durationSec": 2.801,
+      "proceduralBackground": {
+        "preset": "locker-3d",
+        "shot": "locker13",
+        "speed": 1,
+        "faces": {},
+        "beats": []
+      },
+      "overlays": [],
+      "transition": {
+        "type": "whip-up",
+        "durationSec": 0.75,
+        "sfx": "whoosh-soft",
+        "sfxVolume": 0.08
+      }
+    },
+    {
+      "id": "s10",
+      "name": "Nao olhe a escada",
+      "durationSec": 2.44,
+      "proceduralBackground": {
+        "preset": "locker-3d",
+        "shot": "stairs-door",
+        "speed": 1,
+        "faces": {},
+        "beats": []
+      },
+      "overlays": [],
+      "transition": {
+        "type": "smooth-fade",
+        "durationSec": 0.75,
+        "sfx": "whoosh-soft",
+        "sfxVolume": 0.08
+      }
+    },
+    {
+      "id": "s11",
+      "name": "O sinal toca",
+      "durationSec": 1.44,
+      "proceduralBackground": {
+        "preset": "locker-3d",
+        "shot": "bell",
+        "speed": 1,
+        "faces": {},
+        "beats": [
+          0.675
+        ]
+      },
+      "overlays": [],
+      "transition": {
+        "type": "whip-up",
+        "durationSec": 0.75,
+        "sfx": "whoosh",
+        "sfxVolume": 0.18
+      }
+    },
+    {
+      "id": "s12",
+      "name": "Meia-noite",
+      "durationSec": 4.83,
+      "proceduralBackground": {
+        "preset": "locker-3d",
+        "shot": "look-around",
+        "speed": 1,
+        "faces": {},
+        "beats": []
+      },
+      "overlays": [],
+      "transition": {
+        "type": "whip-right",
+        "durationSec": 0.75,
+        "sfx": "whoosh-soft",
+        "sfxVolume": 0.08
+      }
+    },
+    {
+      "id": "s13",
+      "name": "Terceira vez",
+      "durationSec": 4.845,
+      "proceduralBackground": {
+        "preset": "locker-3d",
+        "shot": "run",
+        "speed": 1,
+        "faces": {
+          "mia": "cry"
+        },
+        "beats": []
+      },
+      "overlays": [
+        {
+          "id": "o13-1",
+          "startSec": 3.275,
+          "durationSec": 1.395,
+          "animation": "pop",
+          "type": "callout",
+          "position": "top",
+          "title": "ATTEMPT #3"
+        }
+      ],
+      "transition": {
+        "type": "whip-left",
+        "durationSec": 0.75,
+        "sfx": "whoosh",
+        "sfxVolume": 0.18
+      }
+    },
+    {
+      "id": "s14",
+      "name": "Sapatos com lama",
+      "durationSec": 3.205,
+      "proceduralBackground": {
+        "preset": "locker-3d",
+        "shot": "shoes",
+        "speed": 1,
+        "faces": {
+          "mia": "sad"
+        },
+        "beats": []
+      },
+      "overlays": [],
+      "transition": {
+        "type": "cross-blur",
+        "durationSec": 0.75,
+        "sfx": "whoosh-soft",
+        "sfxVolume": 0.08
+      }
+    },
+    {
+      "id": "s15",
+      "name": "Olhe o bolso",
+      "durationSec": 2.6,
+      "proceduralBackground": {
+        "preset": "locker-3d",
+        "shot": "mia-pocket",
+        "speed": 1,
+        "faces": {
+          "mia": "surprised"
+        },
+        "beats": [
+          1.115
+        ]
+      },
+      "overlays": [],
+      "transition": {
+        "type": "morph-zoom",
+        "durationSec": 0.75,
+        "sfx": "whoosh-soft",
+        "sfxVolume": 0.08
+      }
+    },
+    {
+      "id": "s16",
+      "name": "Minha letra",
+      "durationSec": 5.695,
+      "proceduralBackground": {
+        "preset": "locker-3d",
+        "shot": "pocket-tape",
+        "speed": 1,
+        "faces": {},
+        "beats": []
+      },
+      "overlays": [],
+      "transition": {
+        "type": "morph-zoom",
+        "durationSec": 0.75,
+        "sfx": "whoosh-soft",
+        "sfxVolume": 0.08
+      }
+    },
+    {
+      "id": "s17",
+      "name": "O armario abre sozinho",
+      "durationSec": 3.65,
+      "proceduralBackground": {
+        "preset": "locker-3d",
+        "shot": "locker-tapes",
+        "speed": 1,
+        "faces": {},
+        "beats": [
+          0.825
+        ]
+      },
+      "overlays": [],
+      "transition": {
+        "type": "smooth-fade",
+        "durationSec": 0.75
+      }
+    },
+    {
+      "id": "s18",
+      "name": "Dezenas de fitas + silencio",
+      "durationSec": 9.875,
+      "proceduralBackground": {
+        "preset": "locker-3d",
+        "shot": "tapes-close",
+        "speed": 1,
+        "faces": {},
+        "beats": [
+          3.675
+        ]
+      },
+      "overlays": [
+        {
+          "id": "o18-1",
+          "startSec": 5.275,
+          "durationSec": 4.5,
+          "animation": "pop",
+          "type": "cta",
+          "position": "top",
+          "title": "Would you play the next one?",
+          "highlightWord": "play",
+          "subtitle": "Comment PLAY or BURN IT.",
+          "buttonText": "PART 2?",
+          "sfx": "boom"
+        }
+      ],
+      "transition": {
+        "type": "smooth-fade",
+        "durationSec": 0.75
+      }
+    }
+  ],
+  "captions": {
+    "enabled": true,
+    "style": "hormozi",
+    "position": "bottom",
+    "maxWordsPerGroup": 3,
+    "highlightColor": "#FACC15",
+    "words": [
+      {
+        "text": "My",
+        "startSec": 0.36,
+        "endSec": 0.52
+      },
+      {
+        "text": "school",
+        "startSec": 0.6,
+        "endSec": 1
+      },
+      {
+        "text": "has",
+        "startSec": 1.08,
+        "endSec": 1.32
+      },
+      {
+        "text": "one",
+        "startSec": 1.48,
+        "endSec": 1.64
+      },
+      {
+        "text": "rule:",
+        "startSec": 1.8,
+        "endSec": 2.68,
+        "emphasis": true
+      },
+      {
+        "text": "never",
+        "startSec": 2.92,
+        "endSec": 3.24,
+        "emphasis": true
+      },
+      {
+        "text": "play",
+        "startSec": 3.32,
+        "endSec": 3.48,
+        "emphasis": true
+      },
+      {
+        "text": "the",
+        "startSec": 3.56,
+        "endSec": 3.64
+      },
+      {
+        "text": "tape",
+        "startSec": 3.8,
+        "endSec": 3.96,
+        "emphasis": true
+      },
+      {
+        "text": "in",
+        "startSec": 4.04,
+        "endSec": 4.12
+      },
+      {
+        "text": "locker",
+        "startSec": 4.2,
+        "endSec": 4.52,
+        "emphasis": true
+      },
+      {
+        "text": "13.",
+        "startSec": 4.6,
+        "endSec": 5.52,
+        "emphasis": true
+      },
+      {
+        "text": "Tonight,",
+        "startSec": 6.15,
+        "endSec": 6.394
+      },
+      {
+        "text": "I",
+        "startSec": 6.594,
+        "endSec": 6.634
+      },
+      {
+        "text": "found",
+        "startSec": 6.674,
+        "endSec": 6.834
+      },
+      {
+        "text": "it",
+        "startSec": 6.914,
+        "endSec": 6.994
+      },
+      {
+        "text": "on",
+        "startSec": 7.034,
+        "endSec": 7.074
+      },
+      {
+        "text": "the",
+        "startSec": 7.154,
+        "endSec": 7.234
+      },
+      {
+        "text": "floor.",
+        "startSec": 7.314,
+        "endSec": 7.994
+      },
+      {
+        "text": "So",
+        "startSec": 8.354,
+        "endSec": 8.434
+      },
+      {
+        "text": "I",
+        "startSec": 8.594,
+        "endSec": 8.701
+      },
+      {
+        "text": "pressed",
+        "startSec": 8.807,
+        "endSec": 8.914
+      },
+      {
+        "text": "play.",
+        "startSec": 8.994,
+        "endSec": 9.634,
+        "emphasis": true
+      },
+      {
+        "text": "Don't",
+        "startSec": 10.364,
+        "endSec": 10.604
+      },
+      {
+        "text": "open",
+        "startSec": 10.764,
+        "endSec": 11.004
+      },
+      {
+        "text": "the",
+        "startSec": 11.084,
+        "endSec": 11.124
+      },
+      {
+        "text": "locker.",
+        "startSec": 11.164,
+        "endSec": 11.724,
+        "emphasis": true
+      },
+      {
+        "text": "That's...",
+        "startSec": 12.404,
+        "endSec": 12.866
+      },
+      {
+        "text": "my",
+        "startSec": 12.906,
+        "endSec": 13.146
+      },
+      {
+        "text": "voice.",
+        "startSec": 13.426,
+        "endSec": 13.986,
+        "emphasis": true
+      },
+      {
+        "text": "I",
+        "startSec": 14.566,
+        "endSec": 14.646
+      },
+      {
+        "text": "recorded",
+        "startSec": 14.846,
+        "endSec": 15.126
+      },
+      {
+        "text": "this",
+        "startSec": 15.206,
+        "endSec": 15.366
+      },
+      {
+        "text": "yesterday.",
+        "startSec": 15.446,
+        "endSec": 16.366,
+        "emphasis": true
+      },
+      {
+        "text": "You",
+        "startSec": 16.646,
+        "endSec": 16.806
+      },
+      {
+        "text": "won't",
+        "startSec": 16.846,
+        "endSec": 17.046
+      },
+      {
+        "text": "remember",
+        "startSec": 17.126,
+        "endSec": 17.526,
+        "emphasis": true
+      },
+      {
+        "text": "recording",
+        "startSec": 17.646,
+        "endSec": 18.006
+      },
+      {
+        "text": "it.",
+        "startSec": 18.086,
+        "endSec": 18.446
+      },
+      {
+        "text": "The",
+        "startSec": 19.076,
+        "endSec": 19.085
+      },
+      {
+        "text": "label",
+        "startSec": 19.165,
+        "endSec": 19.485
+      },
+      {
+        "text": "says",
+        "startSec": 19.645,
+        "endSec": 19.885
+      },
+      {
+        "text": "tomorrow.",
+        "startSec": 20.125,
+        "endSec": 20.925,
+        "emphasis": true
+      },
+      {
+        "text": "When",
+        "startSec": 21.555,
+        "endSec": 21.571
+      },
+      {
+        "text": "the",
+        "startSec": 21.651,
+        "endSec": 21.731
+      },
+      {
+        "text": "bell",
+        "startSec": 21.851,
+        "endSec": 21.971,
+        "emphasis": true
+      },
+      {
+        "text": "rings,",
+        "startSec": 22.051,
+        "endSec": 22.531
+      },
+      {
+        "text": "run.",
+        "startSec": 22.691,
+        "endSec": 23.171,
+        "emphasis": true
+      },
+      {
+        "text": "Don't",
+        "startSec": 23.411,
+        "endSec": 23.651
+      },
+      {
+        "text": "look",
+        "startSec": 23.691,
+        "endSec": 23.731
+      },
+      {
+        "text": "at",
+        "startSec": 23.811,
+        "endSec": 23.851
+      },
+      {
+        "text": "the",
+        "startSec": 23.891,
+        "endSec": 23.971
+      },
+      {
+        "text": "stairs.",
+        "startSec": 24.051,
+        "endSec": 24.731,
+        "emphasis": true
+      },
+      {
+        "text": "It's",
+        "startSec": 26.611,
+        "endSec": 26.771
+      },
+      {
+        "text": "midnight.",
+        "startSec": 26.851,
+        "endSec": 27.491,
+        "emphasis": true
+      },
+      {
+        "text": "Nobody",
+        "startSec": 27.731,
+        "endSec": 28.051,
+        "emphasis": true
+      },
+      {
+        "text": "rings",
+        "startSec": 28.131,
+        "endSec": 28.291
+      },
+      {
+        "text": "the",
+        "startSec": 28.331,
+        "endSec": 28.371
+      },
+      {
+        "text": "bell",
+        "startSec": 28.451,
+        "endSec": 28.531,
+        "emphasis": true
+      },
+      {
+        "text": "at",
+        "startSec": 28.611,
+        "endSec": 28.691
+      },
+      {
+        "text": "midnight.",
+        "startSec": 28.771,
+        "endSec": 29.411,
+        "emphasis": true
+      },
+      {
+        "text": "You",
+        "startSec": 30.091,
+        "endSec": 30.171
+      },
+      {
+        "text": "already",
+        "startSec": 30.251,
+        "endSec": 30.651,
+        "emphasis": true
+      },
+      {
+        "text": "ran",
+        "startSec": 30.811,
+        "endSec": 30.971
+      },
+      {
+        "text": "once.",
+        "startSec": 31.051,
+        "endSec": 31.691
+      },
+      {
+        "text": "This",
+        "startSec": 31.931,
+        "endSec": 32.011
+      },
+      {
+        "text": "is",
+        "startSec": 32.091,
+        "endSec": 32.251
+      },
+      {
+        "text": "the",
+        "startSec": 32.371,
+        "endSec": 32.491
+      },
+      {
+        "text": "third",
+        "startSec": 32.651,
+        "endSec": 32.811,
+        "emphasis": true
+      },
+      {
+        "text": "time.",
+        "startSec": 32.891,
+        "endSec": 33.531
+      },
+      {
+        "text": "My",
+        "startSec": 34.161,
+        "endSec": 34.321
+      },
+      {
+        "text": "shoes",
+        "startSec": 34.401,
+        "endSec": 34.641
+      },
+      {
+        "text": "were",
+        "startSec": 34.721,
+        "endSec": 34.881
+      },
+      {
+        "text": "already",
+        "startSec": 34.961,
+        "endSec": 35.361,
+        "emphasis": true
+      },
+      {
+        "text": "muddy.",
+        "startSec": 35.441,
+        "endSec": 35.961,
+        "emphasis": true
+      },
+      {
+        "text": "Check",
+        "startSec": 36.641,
+        "endSec": 36.801
+      },
+      {
+        "text": "your",
+        "startSec": 36.881,
+        "endSec": 36.961
+      },
+      {
+        "text": "pocket.",
+        "startSec": 37.041,
+        "endSec": 37.761,
+        "emphasis": true
+      },
+      {
+        "text": "There",
+        "startSec": 38.541,
+        "endSec": 38.556
+      },
+      {
+        "text": "was",
+        "startSec": 38.636,
+        "endSec": 38.716
+      },
+      {
+        "text": "another",
+        "startSec": 38.796,
+        "endSec": 39.116,
+        "emphasis": true
+      },
+      {
+        "text": "tape.",
+        "startSec": 39.196,
+        "endSec": 39.796,
+        "emphasis": true
+      },
+      {
+        "text": "Dated",
+        "startSec": 40.076,
+        "endSec": 40.316
+      },
+      {
+        "text": "tomorrow.",
+        "startSec": 40.396,
+        "endSec": 41.316,
+        "emphasis": true
+      },
+      {
+        "text": "In",
+        "startSec": 41.356,
+        "endSec": 41.516
+      },
+      {
+        "text": "my",
+        "startSec": 41.596,
+        "endSec": 41.836
+      },
+      {
+        "text": "handwriting.",
+        "startSec": 41.916,
+        "endSec": 42.796,
+        "emphasis": true
+      }
+    ]
+  },
+  "audio": {
+    "voiceover": [
+      {
+        "src": "voz/tape-mia.mp3",
+        "startSec": 0.3,
+        "trimStartSec": 0.1,
+        "durationSec": 5.44,
+        "volume": 1,
+        "fadeInSec": 0.03,
+        "fadeOutSec": 0.08
+      },
+      {
+        "src": "voz/tape-mia.mp3",
+        "startSec": 6.09,
+        "trimStartSec": 5.976,
+        "durationSec": 3.764,
+        "volume": 1,
+        "fadeInSec": 0.03,
+        "fadeOutSec": 0.08
+      },
+      {
+        "src": "voz/tape-fita.wav",
+        "startSec": 10.304,
+        "trimStartSec": 0.1,
+        "durationSec": 1.64,
+        "volume": 0.95,
+        "fadeInSec": 0.03,
+        "fadeOutSec": 0.08
+      },
+      {
+        "src": "voz/tape-mia.mp3",
+        "startSec": 12.344,
+        "trimStartSec": 9.918,
+        "durationSec": 1.862,
+        "volume": 1,
+        "fadeInSec": 0.03,
+        "fadeOutSec": 0.08
+      },
+      {
+        "src": "voz/tape-fita.wav",
+        "startSec": 14.506,
+        "trimStartSec": 2.18,
+        "durationSec": 4.16,
+        "volume": 0.95,
+        "fadeInSec": 0.03,
+        "fadeOutSec": 0.08
+      },
+      {
+        "src": "voz/tape-mia.mp3",
+        "startSec": 19.016,
+        "trimStartSec": 11.851,
+        "durationSec": 2.129,
+        "volume": 1,
+        "fadeInSec": 0.03,
+        "fadeOutSec": 0.08
+      },
+      {
+        "src": "voz/tape-fita.wav",
+        "startSec": 21.495,
+        "trimStartSec": 6.324,
+        "durationSec": 3.456,
+        "volume": 0.95,
+        "fadeInSec": 0.03,
+        "fadeOutSec": 0.08
+      },
+      {
+        "src": "voz/tape-mia.mp3",
+        "startSec": 26.551,
+        "trimStartSec": 14.02,
+        "durationSec": 3.08,
+        "volume": 1,
+        "fadeInSec": 0.03,
+        "fadeOutSec": 0.08
+      },
+      {
+        "src": "voz/tape-fita.wav",
+        "startSec": 30.031,
+        "trimStartSec": 9.86,
+        "durationSec": 3.72,
+        "volume": 0.95,
+        "fadeInSec": 0.03,
+        "fadeOutSec": 0.08
+      },
+      {
+        "src": "voz/tape-mia.mp3",
+        "startSec": 34.101,
+        "trimStartSec": 17.14,
+        "durationSec": 2.08,
+        "volume": 1,
+        "fadeInSec": 0.03,
+        "fadeOutSec": 0.08
+      },
+      {
+        "src": "voz/tape-fita.wav",
+        "startSec": 36.581,
+        "trimStartSec": 13.62,
+        "durationSec": 1.4,
+        "volume": 0.95,
+        "fadeInSec": 0.03,
+        "fadeOutSec": 0.08
+      },
+      {
+        "src": "voz/tape-mia.mp3",
+        "startSec": 38.481,
+        "trimStartSec": 19.285,
+        "durationSec": 4.535,
+        "volume": 1,
+        "fadeInSec": 0.03,
+        "fadeOutSec": 0.08
+      }
+    ],
+    "music": {
+      "src": "music/tape-trilha.wav",
+      "volume": 0.95,
+      "loop": false,
+      "fadeInSec": 0.1,
+      "fadeOutSec": 0.8,
+      "ducking": {
+        "enabled": true,
+        "duckToVolume": 0.72,
+        "attackSec": 0.15,
+        "releaseSec": 0.4
+      }
+    },
+    "sfx": []
+  }
+}

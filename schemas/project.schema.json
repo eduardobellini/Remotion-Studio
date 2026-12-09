@@ -671,7 +671,24 @@
                   "last-line",
                   "pocket",
                   "book-back",
-                  "end-wide"
+                  "end-wide",
+                  "tape-floor",
+                  "walkman-play",
+                  "mia-listen",
+                  "mia-voice",
+                  "walkman-reels",
+                  "tape-label",
+                  "stairs-door",
+                  "bell",
+                  "run",
+                  "shoes",
+                  "mia-pocket",
+                  "pocket-tape",
+                  "locker-tapes",
+                  "tapes-close",
+                  "from-inside-tape",
+                  "v-empty",
+                  "v-lights"
                 ]
               },
               "faces": {

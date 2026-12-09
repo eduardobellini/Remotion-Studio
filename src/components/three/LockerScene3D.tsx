@@ -29,7 +29,26 @@ export type LockerShot =
   | "from-inside"
   | "turn-around"
   | "door-slam"
-  | "end-dark";
+  | "end-dark"
+  // "The Tape in Locker 13"
+  | "tape-floor"
+  | "walkman-play"
+  | "mia-listen"
+  | "mia-voice"
+  | "walkman-reels"
+  | "tape-label"
+  | "stairs-door"
+  | "bell"
+  | "run"
+  | "shoes"
+  | "mia-pocket"
+  | "pocket-tape"
+  | "locker-tapes"
+  | "tapes-close"
+  | "from-inside-tape"
+  // "The Voice in Locker 13"
+  | "v-empty"
+  | "v-lights";
 
 const clamp = { extrapolateLeft: "clamp", extrapolateRight: "clamp" } as const;
 const v = (x: number, y: number, z: number) => new THREE.Vector3(x, y, z);
@@ -249,6 +268,88 @@ const phoneTex = (kind: Screen) =>
     }
   });
 
+const HAND = "'Segoe Script', 'Brush Script MT', 'Comic Sans MS', cursive";
+const tapeLabelTex = (main: string, sub = "", scratches = 0) =>
+  canvasTex(`tl${main}${sub}${scratches}`, 256, 104, (g) => {
+    g.fillStyle = "#efe6cf";
+    g.fillRect(0, 0, 256, 104);
+    g.fillStyle = "#c8323a";
+    g.fillRect(0, 0, 256, 14);
+    g.strokeStyle = "rgba(60,60,90,0.35)";
+    g.lineWidth = 1;
+    [44, 70].forEach((y) => {
+      g.beginPath();
+      g.moveTo(10, y);
+      g.lineTo(246, y);
+      g.stroke();
+    });
+    g.fillStyle = "#1d2a6b";
+    g.textAlign = "center";
+    g.font = `bold ${sub ? 40 : 50}px ${HAND}`;
+    g.fillText(main, 128, sub ? 56 : 72);
+    if (sub) {
+      g.font = `26px ${HAND}`;
+      g.fillText(sub, scratches ? 92 : 128, 92);
+    }
+    // tally scratches gouged across the label (one per restarted day)
+    g.strokeStyle = "#7a1d22";
+    g.lineWidth = 5;
+    g.lineCap = "round";
+    for (let k = 0; k < scratches; k++) {
+      g.beginPath();
+      g.moveTo(186 + k * 15, 72);
+      g.lineTo(180 + k * 15, 100);
+      g.stroke();
+    }
+  });
+
+const stairsTex = () =>
+  canvasTex("stairs", 256, 80, (g) => {
+    g.fillStyle = "#1c2a3a";
+    g.fillRect(0, 0, 256, 80);
+    g.fillStyle = "#e9eef7";
+    g.font = "bold 44px Arial";
+    g.textAlign = "center";
+    g.textBaseline = "middle";
+    g.fillText("STAIRS", 128, 44);
+  });
+
+/** cassette tape, label facing local +z */
+const Cassette: React.FC<{ label: string; sub?: string; scratches?: number; p?: V3; rot?: V3; s?: number }> = ({ label, sub, scratches = 0, p, rot, s = 1 }) => (
+  <group position={p} rotation={rot} scale={[s, s, s]}>
+    <RB s={[0.1, 0.064, 0.012]} r={0.004} c="#16171b" />
+    <Plane w={0.088} h={0.036} m={std(`tl${label}${sub ?? ""}${scratches}`, tapeLabelTex(label, sub, scratches), { roughness: 0.8 })} p={[0, 0.008, 0.0063]} />
+    {[-1, 1].map((sd) => (
+      <Ball key={sd} r={0.007} c="#050505" p={[sd * 0.022, -0.017, 0.0055]} s={[1, 1, 0.2]} />
+    ))}
+  </group>
+);
+
+/** yellow sports walkman; front window shows the reels */
+const Walkman: React.FC<{ t: number; playing: number; pressed: number; p?: V3; rot?: V3; s?: number; label?: string }> = ({ t, playing, pressed, p, rot, s = 1, label = "DEC 9" }) => (
+  <group position={p} rotation={rot} scale={[s, s, s]}>
+    <RB s={[0.12, 0.085, 0.034]} r={0.01} c="#e3b521" />
+    <RB s={[0.084, 0.044, 0.004]} r={0.004} m={clay("#2a2f38", "#0d1a2a", 0.25, 0.25)} p={[0, 0.006, 0.0175]} />
+    <Plane w={0.07} h={0.022} m={std(`wmlabel${label}`, tapeLabelTex(label), { roughness: 0.8 })} p={[0, 0.016, 0.0182]} />
+    {[-1, 1].map((sd) => (
+      <group key={sd} position={[sd * 0.021, -0.006, 0.0185]} rotation={[0, 0, -t * 9 * playing]}>
+        <mesh rotation={[Math.PI / 2, 0, 0]} material={clay("#f2f2f2")}>
+          <cylinderGeometry args={[0.009, 0.009, 0.003, 12]} />
+        </mesh>
+        {[0, 1, 2].map((k) => (
+          <RB key={k} s={[0.003, 0.012, 0.004]} r={0.001} c="#222" rot={[0, 0, (k * Math.PI * 2) / 3]} />
+        ))}
+      </group>
+    ))}
+    {[-0.036, -0.012, 0.012, 0.036].map((x, i) => (
+      <RB key={x} s={[0.02, 0.012, 0.022]} r={0.003} c={i === 1 ? "#3aa856" : "#9aa1ab"} p={[x, 0.047 - (i === 1 ? pressed * 0.006 : 0), 0]} />
+    ))}
+    <Ball r={0.006} c="#ff3b3b" m={clay("#ff3b3b", "#ff2020", playing * 1.5)} p={[0.048, 0.032, 0.0175]} />
+  </group>
+);
+
+const TAPE_DATES = Array.from({ length: 66 }).map((_, i) => (i < 22 ? `DEC ${10 + i}` : i < 53 ? `JAN ${i - 21}` : `FEB ${i - 52}`));
+
 // ---------------------------------------------------------------- props
 const Phone: React.FC<{ screen: Screen; p: V3; rot?: V3; s?: number; light?: number }> = ({ screen, p, rot, s = 1, light = 1 }) => (
   <group position={p} rotation={rot} scale={[s, s, s]}>
@@ -267,7 +368,7 @@ const Locker: React.FC<{ n?: number; base: string }> = ({ n, base }) => (
 );
 
 /** locker 13: hollow body, real vent slats, hinged door, phone inside */
-const Locker13: React.FC<{ open: number; jolt: number; screen: Screen; ring: number; t: number }> = ({ open, jolt, screen, ring, t }) => {
+const Locker13: React.FC<{ open: number; jolt: number; screen: Screen; ring: number; t: number; tapes?: boolean; empty?: boolean }> = ({ open, jolt, screen, ring, t, tapes = false, empty = false }) => {
   const col = "#2f5468";
   const m = clay(col, "#000", 0, 0.55);
   const inner = clay("#0c0f13", "#000", 0, 0.9);
@@ -289,11 +390,21 @@ const Locker13: React.FC<{ open: number; jolt: number; screen: Screen; ring: num
       <RB s={[W, 0.02, LD]} r={0.005} m={m} p={[0, 0.1 + LH, 0]} />
       <RB s={[W, 0.02, LD]} r={0.005} m={inner} p={[0, 0.12, 0]} />
       <RB s={[W - 0.04, 0.015, LD - 0.04]} r={0.005} m={inner} p={[0, 1.5, 0]} />
+      {tapes
+        ? TAPE_DATES.map((d, i) => {
+            const row = Math.floor(i / 3);
+            const col = i % 3;
+            const y = row < 18 ? 0.17 + row * 0.074 : 1.56 + (row - 18) * 0.074;
+            return <Cassette key={d} label={d} p={[(col - 1) * 0.112, y, -LD / 2 + 0.06 + (row % 2) * 0.02]} rot={[-0.08, 0, ((i * 37) % 7) * 0.012 - 0.036]} />;
+          })
+        : null}
+      {tapes ? <pointLight position={[0, 1.0, LD / 2 + 0.25]} color="#ffd9a0" intensity={0.9} distance={1.6} /> : null}
+      {empty && open > 0.3 ? <pointLight position={[0, 1.2, LD / 2 + 0.3]} color="#9fb4ff" intensity={1.1} distance={1.4} /> : null}
       {/* phone leaning against the back wall */}
-      <group position={[Math.sin(t * 60) * 0.004 * ring, 0, 0]}>
+      <group position={[Math.sin(t * 60) * 0.004 * ring, 0, 0]} visible={!tapes && !empty}>
         <Phone screen={screen} p={[0, 0.98, -LD / 2 + 0.06]} rot={[-0.18, 0, 0]} light={0.4 + ring * 0.8} />
       </group>
-      {screen !== "off" ? <Glow tex={glowT} position={[0, 0.98, -LD / 2 + 0.1]} size={0.35 + ring * 0.15 * (1 + Math.sin(t * 10))} color="#9ec5ff" opacity={0.5} /> : null}
+      {screen !== "off" && !tapes && !empty ? <Glow tex={glowT} position={[0, 0.98, -LD / 2 + 0.1]} size={0.35 + ring * 0.15 * (1 + Math.sin(t * 10))} color="#9ec5ff" opacity={0.5} /> : null}
       {/* door, hinged on the local -x edge */}
       <group position={[-W / 2, 0, LD / 2]} rotation={[0, -open * 1.85 - shake, 0]}>
         <group position={[W / 2, 0, 0.01]}>
@@ -324,7 +435,7 @@ const flicker = (t: number, seed: number) => {
   return a > 1.6 ? 0.15 : 1;
 };
 
-const Corridor: React.FC<{ t: number; lightsOff: number }> = ({ t, lightsOff }) => {
+const Corridor: React.FC<{ t: number; lightsOff: number; bellK?: number; morning?: boolean }> = ({ t, lightsOff, bellK = 0, morning = false }) => {
   const panelGlow = makeGlowTexture("rgba(255,255,255,1)", "rgba(170,200,255,0.25)", "lkpanel");
   const exitGlow = makeGlowTexture("rgba(255,255,255,1)", "rgba(80,255,130,0.35)", "lkexit");
   const lockers = useMemo(() => {
@@ -353,6 +464,29 @@ const Corridor: React.FC<{ t: number; lightsOff: number }> = ({ t, lightsOff }) 
       <Glow tex={exitGlow} position={[0, 2.35, -17.3]} size={1.6} color="#5dff8a" opacity={0.55} />
       <pointLight position={[0, 2.2, -16.8]} color="#40ff80" intensity={1.6} distance={4} />
       <RB s={[HALF * 2, 3.2, 0.1]} r={0.02} c="#3d4552" p={[0, 1.5, 5.6]} />
+      {/* stairwell door on the right wall, ajar, pitch black behind */}
+      <group position={[HALF - 0.06, 0, -14.4]} rotation={[0, -Math.PI / 2, 0]}>
+        <RB s={[1.0, 2.25, 0.08]} r={0.01} c="#1c2026" p={[0, 1.12, -0.02]} />
+        <mesh position={[0, 1.08, 0.025]}>
+          <planeGeometry args={[0.86, 2.1]} />
+          <meshBasicMaterial color="#000000" />
+        </mesh>
+        <group position={[-0.43, 0, 0.04]} rotation={[0, 0.55, 0]}>
+          <RB s={[0.86, 2.1, 0.05]} r={0.01} c="#6f7b8c" p={[0.43, 1.06, 0]} />
+          <RB s={[0.06, 0.12, 0.03]} r={0.008} c="#9aa1ab" p={[0.78, 1.0, 0.04]} />
+        </group>
+        <Plane w={0.5} h={0.16} m={basic("stairs", stairsTex())} p={[0, 2.42, 0.03]} />
+      </group>
+      {/* school bell on the left wall */}
+      <group position={[-HALF + 0.06, 2.62, -8.2]} rotation={[0, Math.PI / 2, 0]}>
+        <RB s={[0.16, 0.16, 0.04]} r={0.01} c="#2a2a2a" />
+        <mesh position={[0, 0, 0.07]} rotation={[Math.PI / 2, 0, 0]} material={clay("#c42a2a", "#300000", 0.2, 0.35)}>
+          <sphereGeometry args={[0.12, 24, 12, 0, Math.PI * 2, 0, Math.PI / 2]} />
+        </mesh>
+        <group position={[0, -0.11, 0.07]} rotation={[0, 0, Math.sin(t * 70) * 0.5 * bellK]}>
+          <Ball r={0.025} c="#9aa1ab" p={[0, 0.02, 0.05]} />
+        </group>
+      </group>
       {/* lockers */}
       {lockers.map((l) => (
         <group key={`${l.side}${l.z}`} position={[l.side * LX, 0, l.z]} rotation={[0, (-l.side * Math.PI) / 2, 0]}>
@@ -361,17 +495,17 @@ const Corridor: React.FC<{ t: number; lightsOff: number }> = ({ t, lightsOff }) 
       ))}
       {/* fluorescent panels: most dead, a couple flickering */}
       {panels.map((z, i) => {
-        const on = (i === 1 || i === 3 ? flicker(t, i) : i === 4 ? 0 : i === 0 ? 0.6 : 0.85) * (1 - lightsOff);
+        const on = (morning ? 1 : i === 1 || i === 3 ? flicker(t, i) : i === 4 ? 0 : i === 0 ? 0.6 : 0.85) * (1 - lightsOff);
         return (
           <group key={z} position={[0, 2.94, z]}>
             <RB s={[0.5, 0.04, 1.2]} r={0.01} m={clay("#dfe8f5", "#cfe0ff", on * 1.4)} />
             {on > 0.2 ? <Glow tex={panelGlow} position={[0, -0.1, 0]} size={1.8} color="#cfe0ff" opacity={0.35 * on} /> : null}
-            {on > 0 ? <pointLight position={[0, -0.4, 0]} color="#b9ccff" intensity={2.2 * on} distance={5.5} decay={1.5} /> : null}
+            {on > 0 ? <pointLight position={[0, -0.4, 0]} color={morning ? "#e8eef8" : "#b9ccff"} intensity={(morning ? 3.4 : 2.2) * on} distance={morning ? 8 : 5.5} decay={1.5} /> : null}
           </group>
         );
       })}
       {/* moonlight from a high window */}
-      <directionalLight position={[3, 5, 2]} intensity={0.25 * (1 - lightsOff * 0.6)} color="#7f9cff" />
+      <directionalLight position={[3, 5, 2]} intensity={(morning ? 0.9 : 0.25) * (1 - lightsOff * 0.6)} color={morning ? "#c9d6ea" : "#7f9cff"} />
     </group>
   );
 };
@@ -397,6 +531,15 @@ export const LockerScene3D: React.FC<{
   const b = (i: number, d: number) => beats[i] ?? durSec * d;
   const ramp = (at: number, len: number) => interpolate(t, [at, at + len], [0, 1], { ...clamp, easing: Easing.out(Easing.cubic) });
   const fM = (faces?.mia ?? "surprised") as Face;
+  // episode flags (carried in `faces` so the schema stays the same):
+  // mood "morning" = restarted day, all lights on; prop "none" = no phone in hand; empty "1" = locker 13 empty;
+  // label/sub/scratches = what the cassette label says
+  const morning = faces?.mood === "morning";
+  const noPhone = faces?.prop === "none";
+  const empty13 = faces?.empty === "1" || shot === "v-empty";
+  const LABEL = faces?.label ?? "DEC 9";
+  const SUB = faces?.sub ?? (faces?.label ? undefined : "play me · M.");
+  const SCR = Number(faces?.scratches ?? 0);
   const talking = talk.some((w) => t >= w.startSec && t <= w.endSec) ? 0.5 + 0.5 * Math.abs(Math.sin(t * 15)) : 0;
 
   const ASPECT = width / height;
@@ -417,10 +560,18 @@ export const LockerScene3D: React.FC<{
         ? 1
         : shot === "door-slam"
           ? 1 - interpolate(t, [b(0, 0.7), b(0, 0.7) + 0.16], [0, 1], { ...clamp, easing: Easing.in(Easing.quad) })
-          : 0;
-  const ringing = ["open", "inside-phone"].includes(shot) ? 1 : 0;
+          : shot === "locker-tapes"
+            ? interpolate(t, [b(0, 0.3), b(0, 0.3) + 1.6], [0, 1], { ...clamp, easing: Easing.inOut(Easing.cubic) })
+            : shot === "tapes-close" || shot === "v-empty"
+              ? 1
+              : 0;
+  const ringing = ["open", "inside-phone"].includes(shot) && !empty13 ? 1 : 0;
   const screen13: Screen = shot === "photo-reveal" ? "photo" : ["open", "inside-phone"].includes(shot) ? "ring" : shot === "turn-around" || shot === "door-slam" ? "photo" : "off";
-  const lightsOff = shot === "end-dark" ? ramp(b(0, 0.25), 0.15) : 0;
+  const lightsOff = shot === "end-dark" || shot === "tapes-close" || shot === "v-lights" ? ramp(b(0, shot === "tapes-close" ? 0.6 : 0.25), shot === "v-lights" ? 0.5 : 0.15) : 0;
+  const tapesIn = ["locker-tapes", "tapes-close"].includes(shot);
+  const bellK = shot === "bell" ? (t > b(0, 0.3) ? 1 : 0) : 0;
+  const runZ = (k: number) => L13Z + 0.6 + k * 4.2;
+  const SHOES_Z = runZ(1);
 
   // ---- camera
   const DOOR13 = v(FACE_X, 1.25, L13Z);
@@ -429,6 +580,7 @@ export const LockerScene3D: React.FC<{
   let cam: Cam;
   switch (shot) {
     case "hall-wide":
+    case "v-lights":
       cam = lerpCam([v(0.35, 1.55, 4.6), v(-0.7, 1.15, -12), 52], [v(0.2, 1.5, 2.4), v(-0.7, 1.1, -12), 46], p);
       break;
     case "locker13":
@@ -473,6 +625,7 @@ export const LockerScene3D: React.FC<{
       cam = frameBy(v(-LX - 0.155, 0.985, L13Z), v(-LX - 0.155, 0.985, L13Z), v(1, 0.18, 0.0), 0.19, 0.16, 45);
       break;
     case "from-inside":
+    case "from-inside-tape":
       cam = lerpCam([v(-LX - 0.2, 1.5, L13Z), v(-0.55, 1.6, L13Z), 64], [v(-LX - 0.16, 1.5, L13Z), v(-0.55, 1.62, L13Z), 58], p);
       break;
     case "turn-around":
@@ -480,6 +633,49 @@ export const LockerScene3D: React.FC<{
       break;
     case "door-slam":
       cam = frameBy(miaHead.clone().add(v(-0.15, -0.1, 0)), miaHead.clone().add(v(-0.15, -0.05, 0)), v(1, 0.02, 0.45), 1.15, 0.9, 65);
+      break;
+    case "tape-floor":
+      cam = frameBy(v(FACE_X + 0.4, 0.05, L13Z + 0.1), v(FACE_X + 0.4, 0.05, L13Z + 0.1), v(0.9, 1.1, 0.7), 0.7, 0.42, 55);
+      break;
+    case "walkman-play":
+    case "tape-label":
+      cam = frameBy(v(0, 1.2, 0.55), v(0, 1.2, 0.55), v(0, 0.45, 1), shot === "tape-label" ? 0.22 : 0.34, shot === "tape-label" ? 0.17 : 0.27);
+      break;
+    case "walkman-reels":
+      cam = frameBy(v(0, 1.2, 0.565), v(0, 1.2, 0.565), v(0.15, 0.2, 1), 0.2, 0.15);
+      break;
+    case "mia-listen":
+      cam = frameBy(miaHead.clone().add(v(0, -0.2, 0)), miaHead.clone().add(v(0, -0.15, 0)), v(-0.45, 0.12, 1), 0.95, 0.8, 66);
+      break;
+    case "mia-voice":
+      cam = frameBy(miaHead.clone().add(v(0, -0.05, 0)), miaHead.clone().add(v(0, -0.03, 0)), v(-0.9, 0.04, 1), 0.72, 0.56, 62);
+      break;
+    case "stairs-door":
+      cam = lerpCam([v(-0.4, 1.55, -9.2), v(HALF, 1.2, -14.4), 48], [v(-0.2, 1.5, -11.2), v(HALF, 1.15, -14.4), 44], p);
+      break;
+    case "bell":
+      cam = frameBy(v(-HALF + 0.15, 2.58, -8.2), v(-HALF + 0.15, 2.6, -8.2), v(1, -0.35, 0.45), 0.75, 0.55);
+      break;
+    case "run": {
+      const z = runZ(p);
+      cam = { pos: v(0.25, 1.45, z + 2.6), look: v(-0.2, 1.25, z - 0.5), fov: 52 };
+      break;
+    }
+    case "shoes":
+      cam = frameBy(v(-0.15, 0.12, SHOES_Z + 0.45), v(-0.15, 0.1, SHOES_Z + 0.55), v(0.7, 0.55, 1), 1.05, 0.85);
+      break;
+    case "mia-pocket":
+      cam = frameBy(v(-0.15, 1.15, SHOES_Z), v(-0.15, 1.2, SHOES_Z), v(0.25, 0.05, 1), 1.25, 1.05, 55);
+      break;
+    case "pocket-tape":
+      cam = frameBy(v(-0.15, 1.15, SHOES_Z + 0.4), v(-0.15, 1.15, SHOES_Z + 0.4), v(0.05, 0.3, 1), 0.24, 0.19);
+      break;
+    case "locker-tapes":
+      cam = lerpCam([v(0.75, 1.7, L13Z + 1.9), v(-1.2, 1.15, L13Z), 52], [v(0.45, 1.6, L13Z + 1.2), v(-1.25, 1.1, L13Z), 46], p);
+      break;
+    case "tapes-close":
+    case "v-empty":
+      cam = frameBy(v(-LX - 0.08, 1.05, L13Z), v(-LX - 0.1, 1.15, L13Z), v(1, 0.1, 0.15), 0.62, 0.46);
       break;
     case "end-dark":
     default:
@@ -489,7 +685,7 @@ export const LockerScene3D: React.FC<{
 
   // ---- Mia
   const people: React.ReactNode[] = [];
-  const handPhone = (screen: Screen, light = 1) => <Phone screen={screen} p={[0.05, 1.18, 0.33]} rot={[-0.9, 0, 0]} s={0.92} light={light} />;
+  const handPhone = (screen: Screen, light = 1) => noPhone ? null : <Phone screen={screen} p={[0.05, 1.18, 0.33]} rot={[-0.9, 0, 0]} s={0.92} light={light} />;
   if (shot === "mia-phone") {
     people.push(
       <group key="m" position={[0, 0, 1.0]} rotation={[0, Math.PI, 0]}>
@@ -527,14 +723,14 @@ export const LockerScene3D: React.FC<{
       </group>,
     );
   }
-  const atLocker = ["stop-front", "mia-ask", "open", "from-inside"].includes(shot);
+  const atLocker = ["stop-front", "mia-ask", "open", "from-inside", "from-inside-tape"].includes(shot);
   if (atLocker) {
     const reach = shot === "open" ? ramp(b(0, 0.35) - 0.5, 0.45) * (1 - ramp(b(0, 0.35) + 0.5, 0.5)) : 0;
     const arm: ArmPose = { sx: PHONE_ARM.sx + (REACH.sx - PHONE_ARM.sx) * reach, sz: 0.1, ex: PHONE_ARM.ex + (REACH.ex - PHONE_ARM.ex) * reach };
     people.push(
       <group key="m" position={MIA_AT} rotation={[0, -Math.PI / 2, 0]}>
         <Person cfg={MIA} t={t} face={fM} armR={arm} armL={{ sx: -0.25, sz: 0.15, ex: -0.4 }} headPitch={shot === "stop-front" ? -0.05 : 0.02} talk={talking} />
-        {handPhone("off", 0)}
+        {shot === "from-inside-tape" ? <Walkman t={t} playing={1} pressed={1} p={[0.03, 1.2, 0.34]} rot={[-0.5, 0, 0]} s={1.1} label={LABEL} /> : handPhone("off", 0)}
         <pointLight position={[0.05, 1.25, 0.6]} color="#cfe0ff" intensity={1.8} distance={2.2} />
       </group>,
     );
@@ -550,16 +746,98 @@ export const LockerScene3D: React.FC<{
     );
   }
 
+  // ---- "The Tape in Locker 13"
+  const MIA_MUD: PersonCfg = { ...MIA, shoes: "#6b4a2e" };
+  const playing = shot === "walkman-play" ? (t > b(0, 0.35) ? 1 : 0) : ["walkman-reels", "mia-listen", "mia-voice", "tape-label"].includes(shot) ? 1 : 0;
+  if (shot === "tape-floor") {
+    people.push(
+      <group key="tf">
+        <Cassette label={LABEL} sub={faces?.label ? SUB : undefined} p={[FACE_X + 0.4, 0.008, L13Z + 0.1]} rot={[-Math.PI / 2, 0, 0.5]} s={1.2} />
+        <pointLight position={[FACE_X + 0.6, 0.7, L13Z + 0.4]} color="#dfe9ff" intensity={3.2} distance={2.6} />
+        <pointLight position={[FACE_X + 0.2, 1.6, L13Z + 1.2]} color="#8fa6ff" intensity={1.2} distance={4} />
+      </group>,
+    );
+  }
+  if (["walkman-play", "walkman-reels", "tape-label"].includes(shot)) {
+    const pressed = shot === "walkman-play" ? ramp(b(0, 0.35) - 0.08, 0.08) : 1;
+    people.push(
+      <group key="wm" position={[0, 1.2, 0.55]} rotation={[-0.35, 0, 0]}>
+        {shot === "tape-label" ? <Cassette label={LABEL} sub={faces?.label ? SUB : undefined} scratches={SCR} p={[0, 0, 0.01]} s={1.5} /> : <Walkman t={t} playing={playing} pressed={pressed} s={1.5} label={LABEL} />}
+        {[-1, 1].map((sd) => (
+          <Ball key={sd} r={0.032} c={MIA.skin} p={[sd * 0.1, -0.03, 0.01]} s={[0.8, 1.4, 0.8]} />
+        ))}
+        {shot === "walkman-play" ? <Ball r={0.022} c={MIA.skin} p={[-0.018, 0.085 - pressed * 0.008, 0.01]} s={[0.8, 1.2, 0.8]} /> : null}
+        <pointLight position={[0, 0.15, 0.35]} color="#dfe9ff" intensity={1.4} distance={1.2} />
+      </group>,
+    );
+  }
+  if (shot === "mia-listen" || shot === "mia-voice") {
+    people.push(
+      <group key="m" position={MIA_AT} rotation={[0, -Math.PI / 2, 0]}>
+        <Person cfg={MIA} t={t} face={fM} armR={PHONE_ARM} armL={{ sx: -0.9, sz: 0.25, ex: -1.1 }} headPitch={shot === "mia-voice" ? 0.05 : 0.15} talk={talking} />
+        <Walkman t={t} playing={playing} pressed={1} p={[0.03, 1.2, 0.34]} rot={[-0.5, 0, 0]} s={1.1} label={LABEL} />
+        <pointLight position={[0.05, 1.3, 0.6]} color="#cfe0ff" intensity={1.8} distance={2.2} />
+      </group>,
+    );
+  }
+  if (shot === "run") {
+    const z = runZ(p);
+    people.push(
+      <group key="m" position={[-0.2, 0, z]} rotation={[0.12, 0, 0]}>
+        <Person cfg={MIA_MUD} t={t * 1.6} face={fM} walk={1} armR={{ sx: -0.8, sz: 0.1, ex: -1.2 }} seed={4} />
+        <pointLight position={[0.2, 1.6, 0.9]} color="#cfe0ff" intensity={2.0} distance={2.6} />
+      </group>,
+    );
+  }
+  if (["shoes", "mia-pocket", "pocket-tape"].includes(shot)) {
+    const reach = shot === "mia-pocket" ? ramp(b(0, 0.45), 0.5) : shot === "pocket-tape" ? 1 : 0;
+    const armR: ArmPose = shot === "pocket-tape" ? { sx: -1.25, sz: 0.1, ex: -0.9 } : { sx: -0.1 - 0.3 * reach, sz: 0.25, ex: -0.2 - 1.2 * reach };
+    people.push(
+      <group key="m" position={[-0.15, 0, SHOES_Z]}>
+        <Person cfg={MIA_MUD} t={t} face={fM} armR={armR} headPitch={shot === "shoes" ? 0.55 : 0.2} seed={5} />
+        <pointLight position={[0.3, 1.5, 0.9]} color="#cfe0ff" intensity={1.8} distance={2.6} />
+        {shot === "shoes" ? <pointLight position={[0.2, 0.4, 0.8]} color="#cfe0ff" intensity={1.2} distance={1.6} /> : null}
+      </group>,
+    );
+    // muddy footprints that were already there, going on ahead of her
+    if (shot === "shoes") {
+      for (let k = 0; k < 7; k++) {
+        const sd = k % 2 ? 1 : -1;
+        people.push(
+          <mesh key={`fp${k}`} position={[-0.15 + sd * 0.11, 0.004, SHOES_Z + 0.55 + k * 0.42]} rotation={[-Math.PI / 2, 0, 0]}>
+            <circleGeometry args={[0.07, 16]} />
+            <meshStandardMaterial color="#3d2a18" transparent opacity={0.85} roughness={1} />
+          </mesh>,
+        );
+      }
+    }
+    if (shot === "pocket-tape") {
+      people.push(
+        <group key="pt" position={[-0.15, 1.15, SHOES_Z + 0.4]} rotation={[-0.3, 0, 0.08]}>
+          <Cassette label={LABEL} sub={SUB} scratches={SCR} s={1.5} />
+          <Ball r={0.03} c={MIA.skin} p={[0.09, -0.03, 0.01]} s={[0.8, 1.4, 0.8]} />
+          <pointLight position={[0, 0.15, 0.35]} color="#dfe9ff" intensity={1.4} distance={1.2} />
+        </group>,
+      );
+    }
+  }
+  if (shot === "stairs-door") {
+    people.push(<pointLight key="sd" position={[HALF - 0.7, 1.7, -13.6]} color="#9fb4ff" intensity={3.2} distance={2.8} />);
+    people.push(<pointLight key="sd2" position={[-0.6, 1.6, -11.0]} color="#7f95ff" intensity={1.4} distance={5} />);
+  }
+  if (shot === "bell") people.push(<pointLight key="bl" position={[-0.9, 2.4, -7.7]} color="#cfe0ff" intensity={3.2} distance={3} />);
+  if (shot === "look-around") people.push(<pointLight key="la" position={[0, 1.9, 1.0]} color="#9fb4ff" intensity={2.4} distance={6} decay={1.2} />);
+
   return (
-    <ThreeCanvas width={width} height={height} style={{ backgroundColor: "#05070a" }} gl={{ antialias: true }}>
+    <ThreeCanvas width={width} height={height} style={{ backgroundColor: morning ? "#3c4554" : "#05070a" }} gl={{ antialias: true }}>
       <CameraRig pos={cam.pos} look={cam.look} fov={cam.fov} />
-      <ambientLight intensity={0.45 * (1 - lightsOff * 0.75)} color="#7a8cc0" />
-      <hemisphereLight args={["#5a6a90", "#0b0d12", 0.55 * (1 - lightsOff * 0.75)]} />
+      <ambientLight intensity={(morning ? 1.0 : 0.45) * (1 - lightsOff * 0.75)} color={morning ? "#c4cedd" : "#7a8cc0"} />
+      <hemisphereLight args={[morning ? "#dfe6f0" : "#5a6a90", morning ? "#3a3f48" : "#0b0d12", (morning ? 1.1 : 0.55) * (1 - lightsOff * 0.75)]} />
       <pointLight position={[FACE_X + 0.9, 2.2, L13Z + 0.3]} color="#9fb4ff" intensity={1.6 * (1 - lightsOff * 0.8)} distance={3.5} />
-      <fog attach="fog" args={["#05070a", 8, 24]} />
-      <Corridor t={t} lightsOff={lightsOff} />
+      <fog attach="fog" args={morning ? ["#56606f", 10, 34] : ["#05070a", 8, 24]} />
+      <Corridor t={t} lightsOff={lightsOff} bellK={bellK} morning={morning} />
       <group position={[-LX, 0, L13Z]} rotation={[0, Math.PI / 2, 0]}>
-        <Locker13 open={open13} jolt={jolt} screen={screen13} ring={ringing} t={t} />
+        <Locker13 open={open13} jolt={jolt} screen={tapesIn ? "off" : screen13} ring={tapesIn ? 0 : ringing} t={t} tapes={tapesIn} empty={empty13} />
       </group>
       {/* a sick red glow around locker 13 */}
       <pointLight position={[FACE_X + 0.35, 1.9, L13Z]} color="#ff3030" intensity={shot === "end-dark" ? 0.6 + lightsOff * 1.5 : 0.7} distance={1.8} />

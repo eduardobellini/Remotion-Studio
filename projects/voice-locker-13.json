@@ -1,0 +1,1422 @@
+{
+  "version": "1.0",
+  "title": "The Voice in Locker 13",
+  "format": "short-9x16",
+  "fps": 60,
+  "brand": {
+    "primaryColor": "#E5484D",
+    "secondaryColor": "#3B82F6",
+    "accentColor": "#FACC15",
+    "backgroundColor": "#05070A",
+    "surfaceColor": "#0D1117",
+    "textColor": "#FAFAFA",
+    "mutedTextColor": "#C9D1D9"
+  },
+  "look": {
+    "preset": "moody-dark",
+    "brightness": 1.08,
+    "contrast": 1.08,
+    "saturation": 0.95,
+    "vignette": 0.45,
+    "filmGrain": 0.07,
+    "letterbox": false,
+    "showSafeZones": false
+  },
+  "flow": {
+    "enabled": true,
+    "defaultTransition": "smooth-fade",
+    "defaultTransitionDurationSec": 0.35,
+    "overrideCuts": false,
+    "cameraDrift": 0.35
+  },
+  "chrome": {
+    "showProgressBar": true,
+    "progressBarPosition": "top",
+    "showChapterBar": false,
+    "showWatermark": false,
+    "showWaveform": false
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "name": "Gancho: a regra",
+      "durationSec": 5.25,
+      "proceduralBackground": {
+        "preset": "locker-3d",
+        "shot": "hall-wide",
+        "speed": 1,
+        "faces": {
+          "prop": "none",
+          "empty": "1",
+          "label": "PLAY ME",
+          "sub": "— M.",
+          "scratches": "4"
+        },
+        "beats": []
+      },
+      "overlays": [
+        {
+          "id": "o1-1",
+          "startSec": 0.15,
+          "durationSec": 4.825,
+          "animation": "pop",
+          "type": "hook",
+          "position": "upper-third",
+          "eyebrow": "MY SCHOOL HAS ONE RULE",
+          "title": "Never open locker 13.",
+          "highlightWord": "Never",
+          "sfx": "boom"
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "name": "Ontem eu abri",
+      "durationSec": 3.035,
+      "proceduralBackground": {
+        "preset": "locker-3d",
+        "shot": "open",
+        "speed": 1,
+        "faces": {
+          "prop": "none",
+          "empty": "1",
+          "label": "PLAY ME",
+          "sub": "— M.",
+          "scratches": "4",
+          "mia": "surprised"
+        },
+        "beats": [
+          1.47
+        ]
+      },
+      "overlays": [],
+      "transition": {
+        "type": "smooth-fade",
+        "durationSec": 0.35
+      }
+    },
+    {
+      "id": "s03",
+      "name": "Estava vazio",
+      "durationSec": 1.755,
+      "proceduralBackground": {
+        "preset": "locker-3d",
+        "shot": "v-empty",
+        "speed": 1,
+        "faces": {
+          "prop": "none",
+          "empty": "1",
+          "label": "PLAY ME",
+          "sub": "— M.",
+          "scratches": "4"
+        },
+        "beats": []
+      },
+      "overlays": [],
+      "transition": {
+        "type": "smooth-fade",
+        "durationSec": 0.35
+      }
+    },
+    {
+      "id": "s04",
+      "name": "As luzes apagam",
+      "durationSec": 2.26,
+      "proceduralBackground": {
+        "preset": "locker-3d",
+        "shot": "v-lights",
+        "speed": 1,
+        "faces": {
+          "prop": "none",
+          "empty": "1",
+          "label": "PLAY ME",
+          "sub": "— M.",
+          "scratches": "4"
+        },
+        "beats": [
+          1.39
+        ]
+      },
+      "overlays": [],
+      "transition": {
+        "type": "smooth-fade",
+        "durationSec": 0.35
+      }
+    },
+    {
+      "id": "s05",
+      "name": "Manha de novo (o dia recomeca)",
+      "durationSec": 4.935,
+      "proceduralBackground": {
+        "preset": "locker-3d",
+        "shot": "walk-behind",
+        "speed": 1,
+        "faces": {
+          "prop": "none",
+          "empty": "1",
+          "label": "PLAY ME",
+          "sub": "— M.",
+          "scratches": "4",
+          "mood": "morning"
+        },
+        "beats": []
+      },
+      "overlays": [
+        {
+          "id": "o5-1",
+          "startSec": 1.97,
+          "durationSec": 1.615,
+          "animation": "pop",
+          "type": "callout",
+          "position": "top",
+          "title": "Yesterday. Again."
+        }
+      ],
+      "transition": {
+        "type": "flash",
+        "durationSec": 0.3,
+        "sfx": "boom",
+        "sfxVolume": 0.25
+      }
+    },
+    {
+      "id": "s06",
+      "name": "Mesmo sinal",
+      "durationSec": 1.59,
+      "proceduralBackground": {
+        "preset": "locker-3d",
+        "shot": "bell",
+        "speed": 1,
+        "faces": {
+          "prop": "none",
+          "empty": "1",
+          "label": "PLAY ME",
+          "sub": "— M.",
+          "scratches": "4",
+          "mood": "morning"
+        },
+        "beats": [
+          0.585
+        ]
+      },
+      "overlays": [],
+      "transition": {
+        "type": "smooth-fade",
+        "durationSec": 0.35
+      }
+    },
+    {
+      "id": "s07",
+      "name": "A fita no bolso",
+      "durationSec": 2.83,
+      "proceduralBackground": {
+        "preset": "locker-3d",
+        "shot": "mia-pocket",
+        "speed": 1,
+        "faces": {
+          "prop": "none",
+          "empty": "1",
+          "label": "PLAY ME",
+          "sub": "— M.",
+          "scratches": "4",
+          "mood": "morning",
+          "mia": "surprised"
+        },
+        "beats": [
+          0.935
+        ]
+      },
+      "overlays": [],
+      "transition": {
+        "type": "smooth-fade",
+        "durationSec": 0.35
+      }
+    },
+    {
+      "id": "s08",
+      "name": "Na minha letra",
+      "durationSec": 2.25,
+      "proceduralBackground": {
+        "preset": "locker-3d",
+        "shot": "pocket-tape",
+        "speed": 1,
+        "faces": {
+          "prop": "none",
+          "empty": "1",
+          "label": "PLAY ME",
+          "sub": "— M.",
+          "scratches": "4",
+          "mood": "morning"
+        },
+        "beats": []
+      },
+      "overlays": [],
+      "transition": {
+        "type": "smooth-fade",
+        "durationSec": 0.35
+      }
+    },
+    {
+      "id": "s09",
+      "name": "Play",
+      "durationSec": 2.41,
+      "proceduralBackground": {
+        "preset": "locker-3d",
+        "shot": "walkman-play",
+        "speed": 1,
+        "faces": {
+          "prop": "none",
+          "empty": "1",
+          "label": "PLAY ME",
+          "sub": "— M.",
+          "scratches": "4",
+          "mood": "morning"
+        },
+        "beats": [
+          0.325
+        ]
+      },
+      "overlays": [],
+      "transition": {
+        "type": "smooth-fade",
+        "durationSec": 0.35
+      }
+    },
+    {
+      "id": "s10",
+      "name": "A regra: o dia recomeca",
+      "durationSec": 4.31,
+      "proceduralBackground": {
+        "preset": "locker-3d",
+        "shot": "mia-listen",
+        "speed": 1,
+        "faces": {
+          "prop": "none",
+          "empty": "1",
+          "label": "PLAY ME",
+          "sub": "— M.",
+          "scratches": "4",
+          "mood": "morning",
+          "mia": "surprised"
+        },
+        "beats": [],
+        "talk": []
+      },
+      "overlays": [],
+      "transition": {
+        "type": "smooth-fade",
+        "durationSec": 0.35
+      }
+    },
+    {
+      "id": "s11",
+      "name": "So fica o que esta no bolso",
+      "durationSec": 4.57,
+      "proceduralBackground": {
+        "preset": "locker-3d",
+        "shot": "walkman-reels",
+        "speed": 1,
+        "faces": {
+          "prop": "none",
+          "empty": "1",
+          "label": "PLAY ME",
+          "sub": "— M.",
+          "scratches": "4",
+          "mood": "morning"
+        },
+        "beats": []
+      },
+      "overlays": [],
+      "transition": {
+        "type": "smooth-fade",
+        "durationSec": 0.35
+      }
+    },
+    {
+      "id": "s12",
+      "name": "Quatro riscos",
+      "durationSec": 4.12,
+      "proceduralBackground": {
+        "preset": "locker-3d",
+        "shot": "tape-label",
+        "speed": 1,
+        "faces": {
+          "prop": "none",
+          "empty": "1",
+          "label": "PLAY ME",
+          "sub": "— M.",
+          "scratches": "4",
+          "mood": "morning"
+        },
+        "beats": []
+      },
+      "overlays": [
+        {
+          "id": "o12-1",
+          "startSec": 2.975,
+          "durationSec": 1.07,
+          "animation": "pop",
+          "type": "callout",
+          "position": "top",
+          "title": "DAY 4"
+        }
+      ],
+      "transition": {
+        "type": "morph-zoom",
+        "durationSec": 0.6
+      }
+    },
+    {
+      "id": "s13",
+      "name": "Por que a gente abre (mesmo quadro do flashback)",
+      "durationSec": 3.016,
+      "proceduralBackground": {
+        "preset": "locker-3d",
+        "shot": "stop-front",
+        "speed": 1,
+        "faces": {
+          "prop": "none",
+          "empty": "1",
+          "label": "PLAY ME",
+          "sub": "— M.",
+          "scratches": "4",
+          "mood": "morning",
+          "mia": "sad"
+        },
+        "beats": []
+      },
+      "overlays": [],
+      "transition": {
+        "type": "smooth-fade",
+        "durationSec": 0.35
+      }
+    },
+    {
+      "id": "s14",
+      "name": "Ouvimos nossa voz la dentro",
+      "durationSec": 4.32,
+      "proceduralBackground": {
+        "preset": "locker-3d",
+        "shot": "locker13",
+        "speed": 1,
+        "faces": {
+          "prop": "none",
+          "empty": "1",
+          "label": "PLAY ME",
+          "sub": "— M.",
+          "scratches": "4",
+          "mood": "morning"
+        },
+        "beats": []
+      },
+      "overlays": [],
+      "transition": {
+        "type": "smooth-fade",
+        "durationSec": 0.35
+      }
+    },
+    {
+      "id": "s15",
+      "name": "Eu conhecia aquela voz",
+      "durationSec": 2.395,
+      "proceduralBackground": {
+        "preset": "locker-3d",
+        "shot": "mia-voice",
+        "speed": 1,
+        "faces": {
+          "prop": "none",
+          "empty": "1",
+          "label": "PLAY ME",
+          "sub": "— M.",
+          "scratches": "4",
+          "mood": "morning",
+          "mia": "sad"
+        },
+        "beats": [],
+        "talk": [
+          {
+            "who": "mia",
+            "startSec": 0.465,
+            "endSec": 0.625
+          },
+          {
+            "who": "mia",
+            "startSec": 0.705,
+            "endSec": 0.865
+          },
+          {
+            "who": "mia",
+            "startSec": 0.945,
+            "endSec": 1.105
+          },
+          {
+            "who": "mia",
+            "startSec": 1.185,
+            "endSec": 1.825
+          },
+          {
+            "who": "mia",
+            "startSec": 2.065,
+            "endSec": 2.305
+          },
+          {
+            "who": "mia",
+            "startSec": 2.385,
+            "endSec": 2.465
+          }
+        ]
+      },
+      "overlays": [],
+      "transition": {
+        "type": "smooth-fade",
+        "durationSec": 0.35
+      }
+    },
+    {
+      "id": "s16",
+      "name": "Flashback: foi por isso que abri",
+      "durationSec": 2.96,
+      "proceduralBackground": {
+        "preset": "locker-3d",
+        "shot": "stop-front",
+        "speed": 1,
+        "faces": {
+          "prop": "none",
+          "empty": "1",
+          "label": "PLAY ME",
+          "sub": "— M.",
+          "scratches": "4",
+          "mia": "sad"
+        },
+        "beats": []
+      },
+      "overlays": [],
+      "transition": {
+        "type": "cross-blur",
+        "durationSec": 0.9
+      }
+    },
+    {
+      "id": "s17",
+      "name": "Revelacao: nao somos nos",
+      "durationSec": 5.805,
+      "proceduralBackground": {
+        "preset": "locker-3d",
+        "shot": "mia-ask",
+        "speed": 1,
+        "faces": {
+          "prop": "none",
+          "empty": "1",
+          "label": "PLAY ME",
+          "sub": "— M.",
+          "scratches": "4",
+          "mood": "morning",
+          "mia": "surprised"
+        },
+        "beats": [],
+        "talk": []
+      },
+      "overlays": [],
+      "transition": {
+        "type": "cross-blur",
+        "durationSec": 0.9
+      }
+    },
+    {
+      "id": "s18",
+      "name": "De dentro do armario... (POV da coisa)",
+      "durationSec": 3.68,
+      "proceduralBackground": {
+        "preset": "locker-3d",
+        "shot": "from-inside-tape",
+        "speed": 1,
+        "faces": {
+          "prop": "none",
+          "empty": "1",
+          "label": "PLAY ME",
+          "sub": "— M.",
+          "scratches": "4",
+          "mood": "morning"
+        },
+        "beats": []
+      },
+      "overlays": [],
+      "transition": {
+        "type": "smooth-fade",
+        "durationSec": 0.35
+      }
+    },
+    {
+      "id": "s19",
+      "name": "Batidas + a voz",
+      "durationSec": 6.81,
+      "proceduralBackground": {
+        "preset": "locker-3d",
+        "shot": "knock",
+        "speed": 1,
+        "faces": {
+          "prop": "none",
+          "empty": "1",
+          "label": "PLAY ME",
+          "sub": "— M.",
+          "scratches": "4",
+          "mood": "morning"
+        },
+        "beats": [
+          0.475,
+          999
+        ]
+      },
+      "overlays": [],
+      "transition": {
+        "type": "whip-left",
+        "durationSec": 0.35,
+        "sfx": "whoosh",
+        "sfxVolume": 0.2
+      }
+    },
+    {
+      "id": "s20",
+      "name": "Silencio + luzes apagam",
+      "durationSec": 8.075,
+      "proceduralBackground": {
+        "preset": "locker-3d",
+        "shot": "end-dark",
+        "speed": 1,
+        "faces": {
+          "prop": "none",
+          "empty": "1",
+          "label": "PLAY ME",
+          "sub": "— M.",
+          "scratches": "4",
+          "mood": "morning"
+        },
+        "beats": [
+          1.075
+        ]
+      },
+      "overlays": [
+        {
+          "id": "o20-1",
+          "startSec": 4.075,
+          "durationSec": 3.9,
+          "animation": "pop",
+          "type": "cta",
+          "position": "top",
+          "title": "Which voice do you trust?",
+          "highlightWord": "trust",
+          "subtitle": "Comment OPEN or DON'T.",
+          "buttonText": "PART 2?",
+          "sfx": "boom"
+        }
+      ],
+      "transition": {
+        "type": "smooth-fade",
+        "durationSec": 0.35
+      }
+    }
+  ],
+  "captions": {
+    "enabled": true,
+    "style": "hormozi",
+    "position": "bottom",
+    "maxWordsPerGroup": 3,
+    "highlightColor": "#FACC15",
+    "words": [
+      {
+        "text": "My",
+        "startSec": 0.36,
+        "endSec": 0.52
+      },
+      {
+        "text": "school",
+        "startSec": 0.6,
+        "endSec": 1
+      },
+      {
+        "text": "has",
+        "startSec": 1.16,
+        "endSec": 1.32
+      },
+      {
+        "text": "one",
+        "startSec": 1.48,
+        "endSec": 1.64
+      },
+      {
+        "text": "rule:",
+        "startSec": 1.8,
+        "endSec": 2.68,
+        "emphasis": true
+      },
+      {
+        "text": "never",
+        "startSec": 2.84,
+        "endSec": 3.24,
+        "emphasis": true
+      },
+      {
+        "text": "open",
+        "startSec": 3.4,
+        "endSec": 3.64
+      },
+      {
+        "text": "locker",
+        "startSec": 3.72,
+        "endSec": 4.04
+      },
+      {
+        "text": "13.",
+        "startSec": 4.12,
+        "endSec": 4.76,
+        "emphasis": true
+      },
+      {
+        "text": "Yesterday,",
+        "startSec": 5.39,
+        "endSec": 6.43,
+        "emphasis": true
+      },
+      {
+        "text": "I",
+        "startSec": 6.51,
+        "endSec": 6.59
+      },
+      {
+        "text": "opened",
+        "startSec": 6.67,
+        "endSec": 6.99,
+        "emphasis": true
+      },
+      {
+        "text": "it.",
+        "startSec": 7.11,
+        "endSec": 7.47
+      },
+      {
+        "text": "It",
+        "startSec": 8.05,
+        "endSec": 8.13
+      },
+      {
+        "text": "was",
+        "startSec": 8.21,
+        "endSec": 8.29
+      },
+      {
+        "text": "empty.",
+        "startSec": 8.37,
+        "endSec": 8.85,
+        "emphasis": true
+      },
+      {
+        "text": "Then",
+        "startSec": 9.48,
+        "endSec": 9.64
+      },
+      {
+        "text": "the",
+        "startSec": 9.68,
+        "endSec": 9.72
+      },
+      {
+        "text": "lights",
+        "startSec": 9.8,
+        "endSec": 10.04
+      },
+      {
+        "text": "went",
+        "startSec": 10.12,
+        "endSec": 10.2
+      },
+      {
+        "text": "out...",
+        "startSec": 10.28,
+        "endSec": 11.08,
+        "emphasis": true
+      },
+      {
+        "text": "and",
+        "startSec": 11.12,
+        "endSec": 11.16
+      },
+      {
+        "text": "it",
+        "startSec": 11.24,
+        "endSec": 11.28
+      },
+      {
+        "text": "was",
+        "startSec": 11.32,
+        "endSec": 11.4
+      },
+      {
+        "text": "morning",
+        "startSec": 11.48,
+        "endSec": 11.8,
+        "emphasis": true
+      },
+      {
+        "text": "again.",
+        "startSec": 12,
+        "endSec": 12.56
+      },
+      {
+        "text": "Yesterday",
+        "startSec": 12.92,
+        "endSec": 13.4,
+        "emphasis": true
+      },
+      {
+        "text": "morning.",
+        "startSec": 13.48,
+        "endSec": 14.12,
+        "emphasis": true
+      },
+      {
+        "text": "Same",
+        "startSec": 14.75,
+        "endSec": 14.99
+      },
+      {
+        "text": "rain.",
+        "startSec": 15.07,
+        "endSec": 15.47
+      },
+      {
+        "text": "Same",
+        "startSec": 15.95,
+        "endSec": 16.19
+      },
+      {
+        "text": "bell.",
+        "startSec": 16.27,
+        "endSec": 16.67
+      },
+      {
+        "text": "But",
+        "startSec": 17.23,
+        "endSec": 17.31
+      },
+      {
+        "text": "in",
+        "startSec": 17.35,
+        "endSec": 17.39
+      },
+      {
+        "text": "my",
+        "startSec": 17.47,
+        "endSec": 17.63
+      },
+      {
+        "text": "pocket,",
+        "startSec": 17.71,
+        "endSec": 18.35,
+        "emphasis": true
+      },
+      {
+        "text": "there",
+        "startSec": 18.39,
+        "endSec": 18.43
+      },
+      {
+        "text": "was",
+        "startSec": 18.51,
+        "endSec": 18.59
+      },
+      {
+        "text": "a",
+        "startSec": 18.67,
+        "endSec": 18.75
+      },
+      {
+        "text": "tape.",
+        "startSec": 18.95,
+        "endSec": 19.23,
+        "emphasis": true
+      },
+      {
+        "text": "In",
+        "startSec": 19.63,
+        "endSec": 19.71
+      },
+      {
+        "text": "my",
+        "startSec": 19.87,
+        "endSec": 20.11
+      },
+      {
+        "text": "handwriting.",
+        "startSec": 20.19,
+        "endSec": 21.03,
+        "emphasis": true
+      },
+      {
+        "text": "It's",
+        "startSec": 22.21,
+        "endSec": 22.45
+      },
+      {
+        "text": "you.",
+        "startSec": 22.53,
+        "endSec": 23.21
+      },
+      {
+        "text": "Every",
+        "startSec": 23.57,
+        "endSec": 23.81
+      },
+      {
+        "text": "time",
+        "startSec": 23.89,
+        "endSec": 24.05
+      },
+      {
+        "text": "you",
+        "startSec": 24.13,
+        "endSec": 24.21
+      },
+      {
+        "text": "open",
+        "startSec": 24.29,
+        "endSec": 24.53
+      },
+      {
+        "text": "locker",
+        "startSec": 24.69,
+        "endSec": 24.85
+      },
+      {
+        "text": "13,",
+        "startSec": 24.93,
+        "endSec": 25.65,
+        "emphasis": true
+      },
+      {
+        "text": "the",
+        "startSec": 25.81,
+        "endSec": 25.89
+      },
+      {
+        "text": "day",
+        "startSec": 25.97,
+        "endSec": 26.13
+      },
+      {
+        "text": "starts",
+        "startSec": 26.21,
+        "endSec": 26.53,
+        "emphasis": true
+      },
+      {
+        "text": "over.",
+        "startSec": 26.61,
+        "endSec": 27.21,
+        "emphasis": true
+      },
+      {
+        "text": "You",
+        "startSec": 27.49,
+        "endSec": 27.65
+      },
+      {
+        "text": "only",
+        "startSec": 27.73,
+        "endSec": 27.97,
+        "emphasis": true
+      },
+      {
+        "text": "keep",
+        "startSec": 28.05,
+        "endSec": 28.21
+      },
+      {
+        "text": "what's",
+        "startSec": 28.29,
+        "endSec": 28.45
+      },
+      {
+        "text": "in",
+        "startSec": 28.49,
+        "endSec": 28.53
+      },
+      {
+        "text": "your",
+        "startSec": 28.61,
+        "endSec": 28.69
+      },
+      {
+        "text": "pocket.",
+        "startSec": 28.77,
+        "endSec": 29.45,
+        "emphasis": true
+      },
+      {
+        "text": "That's",
+        "startSec": 29.73,
+        "endSec": 29.97
+      },
+      {
+        "text": "why",
+        "startSec": 30.05,
+        "endSec": 30.13
+      },
+      {
+        "text": "I'm",
+        "startSec": 30.21,
+        "endSec": 30.29
+      },
+      {
+        "text": "on",
+        "startSec": 30.33,
+        "endSec": 30.37
+      },
+      {
+        "text": "a",
+        "startSec": 30.45,
+        "endSec": 30.53
+      },
+      {
+        "text": "tape.",
+        "startSec": 30.61,
+        "endSec": 31.13,
+        "emphasis": true
+      },
+      {
+        "text": "Four",
+        "startSec": 31.76,
+        "endSec": 31.88,
+        "emphasis": true
+      },
+      {
+        "text": "scratches",
+        "startSec": 31.96,
+        "endSec": 32.52,
+        "emphasis": true
+      },
+      {
+        "text": "on",
+        "startSec": 32.56,
+        "endSec": 32.6
+      },
+      {
+        "text": "the",
+        "startSec": 32.68,
+        "endSec": 32.72
+      },
+      {
+        "text": "label.",
+        "startSec": 32.76,
+        "endSec": 33.24
+      },
+      {
+        "text": "Four",
+        "startSec": 33.8,
+        "endSec": 33.96,
+        "emphasis": true
+      },
+      {
+        "text": "days.",
+        "startSec": 34.12,
+        "endSec": 34.8,
+        "emphasis": true
+      },
+      {
+        "text": "You'll",
+        "startSec": 35.38,
+        "endSec": 35.556
+      },
+      {
+        "text": "wonder",
+        "startSec": 35.596,
+        "endSec": 35.956
+      },
+      {
+        "text": "why",
+        "startSec": 36.036,
+        "endSec": 36.116
+      },
+      {
+        "text": "we",
+        "startSec": 36.196,
+        "endSec": 36.276
+      },
+      {
+        "text": "keep",
+        "startSec": 36.356,
+        "endSec": 36.596
+      },
+      {
+        "text": "opening",
+        "startSec": 36.676,
+        "endSec": 36.996
+      },
+      {
+        "text": "it.",
+        "startSec": 37.076,
+        "endSec": 37.716
+      },
+      {
+        "text": "Because",
+        "startSec": 37.796,
+        "endSec": 38.036
+      },
+      {
+        "text": "we",
+        "startSec": 38.116,
+        "endSec": 38.196
+      },
+      {
+        "text": "hear",
+        "startSec": 38.276,
+        "endSec": 38.436
+      },
+      {
+        "text": "our",
+        "startSec": 38.516,
+        "endSec": 38.596
+      },
+      {
+        "text": "own",
+        "startSec": 38.676,
+        "endSec": 38.916
+      },
+      {
+        "text": "voice",
+        "startSec": 39.076,
+        "endSec": 39.236,
+        "emphasis": true
+      },
+      {
+        "text": "inside...",
+        "startSec": 39.516,
+        "endSec": 40.276,
+        "emphasis": true
+      },
+      {
+        "text": "asking",
+        "startSec": 40.476,
+        "endSec": 40.676
+      },
+      {
+        "text": "for",
+        "startSec": 40.756,
+        "endSec": 40.916
+      },
+      {
+        "text": "help.",
+        "startSec": 41.076,
+        "endSec": 41.436,
+        "emphasis": true
+      },
+      {
+        "text": "I",
+        "startSec": 42.016,
+        "endSec": 42.176
+      },
+      {
+        "text": "knew",
+        "startSec": 42.256,
+        "endSec": 42.416,
+        "emphasis": true
+      },
+      {
+        "text": "that",
+        "startSec": 42.496,
+        "endSec": 42.656
+      },
+      {
+        "text": "voice.",
+        "startSec": 42.736,
+        "endSec": 43.376,
+        "emphasis": true
+      },
+      {
+        "text": "That's",
+        "startSec": 43.616,
+        "endSec": 43.856
+      },
+      {
+        "text": "why",
+        "startSec": 43.936,
+        "endSec": 44.016
+      },
+      {
+        "text": "I",
+        "startSec": 44.176,
+        "endSec": 44.216
+      },
+      {
+        "text": "opened",
+        "startSec": 44.256,
+        "endSec": 44.576,
+        "emphasis": true
+      },
+      {
+        "text": "it.",
+        "startSec": 44.656,
+        "endSec": 45.016
+      },
+      {
+        "text": "It's",
+        "startSec": 46.096,
+        "endSec": 46.256
+      },
+      {
+        "text": "not",
+        "startSec": 46.336,
+        "endSec": 46.496,
+        "emphasis": true
+      },
+      {
+        "text": "us.",
+        "startSec": 46.576,
+        "endSec": 47.296
+      },
+      {
+        "text": "It",
+        "startSec": 47.376,
+        "endSec": 47.456
+      },
+      {
+        "text": "learned",
+        "startSec": 47.536,
+        "endSec": 47.856,
+        "emphasis": true
+      },
+      {
+        "text": "our",
+        "startSec": 47.936,
+        "endSec": 48.016
+      },
+      {
+        "text": "voice.",
+        "startSec": 48.256,
+        "endSec": 48.976,
+        "emphasis": true
+      },
+      {
+        "text": "Don't",
+        "startSec": 49.056,
+        "endSec": 49.216,
+        "emphasis": true
+      },
+      {
+        "text": "answer",
+        "startSec": 49.296,
+        "endSec": 49.616
+      },
+      {
+        "text": "it.",
+        "startSec": 49.696,
+        "endSec": 50.096
+      },
+      {
+        "text": "Then,",
+        "startSec": 51.376,
+        "endSec": 51.776
+      },
+      {
+        "text": "from",
+        "startSec": 51.936,
+        "endSec": 52.096
+      },
+      {
+        "text": "inside",
+        "startSec": 52.176,
+        "endSec": 52.576,
+        "emphasis": true
+      },
+      {
+        "text": "locker",
+        "startSec": 52.656,
+        "endSec": 52.976
+      },
+      {
+        "text": "13...",
+        "startSec": 53.056,
+        "endSec": 53.816,
+        "emphasis": true
+      },
+      {
+        "text": "Mia?",
+        "startSec": 56.096,
+        "endSec": 56.696
+      },
+      {
+        "text": "It's",
+        "startSec": 56.896,
+        "endSec": 57.136
+      },
+      {
+        "text": "me.",
+        "startSec": 57.296,
+        "endSec": 57.616
+      },
+      {
+        "text": "The",
+        "startSec": 57.776,
+        "endSec": 57.936
+      },
+      {
+        "text": "tape",
+        "startSec": 58.056,
+        "endSec": 58.176,
+        "emphasis": true
+      },
+      {
+        "text": "is",
+        "startSec": 58.256,
+        "endSec": 58.416
+      },
+      {
+        "text": "lying.",
+        "startSec": 58.496,
+        "endSec": 59.056,
+        "emphasis": true
+      },
+      {
+        "text": "Let",
+        "startSec": 59.216,
+        "endSec": 59.296
+      },
+      {
+        "text": "me",
+        "startSec": 59.376,
+        "endSec": 59.536
+      },
+      {
+        "text": "out.",
+        "startSec": 59.616,
+        "endSec": 60.176,
+        "emphasis": true
+      }
+    ]
+  },
+  "audio": {
+    "voiceover": [
+      {
+        "src": "voz/voice-mia.mp3",
+        "startSec": 0.3,
+        "trimStartSec": 0.1,
+        "durationSec": 4.68,
+        "volume": 1,
+        "fadeInSec": 0.03,
+        "fadeOutSec": 0.08
+      },
+      {
+        "src": "voz/voice-mia.mp3",
+        "startSec": 5.33,
+        "trimStartSec": 5.14,
+        "durationSec": 2.36,
+        "volume": 1,
+        "fadeInSec": 0.03,
+        "fadeOutSec": 0.08
+      },
+      {
+        "src": "voz/voice-mia.mp3",
+        "startSec": 7.99,
+        "trimStartSec": 7.54,
+        "durationSec": 1.08,
+        "volume": 1,
+        "fadeInSec": 0.03,
+        "fadeOutSec": 0.08
+      },
+      {
+        "src": "voz/voice-mia.mp3",
+        "startSec": 9.42,
+        "trimStartSec": 8.98,
+        "durationSec": 4.92,
+        "volume": 1,
+        "fadeInSec": 0.03,
+        "fadeOutSec": 0.08
+      },
+      {
+        "src": "voz/voice-mia.mp3",
+        "startSec": 14.69,
+        "trimStartSec": 14.02,
+        "durationSec": 6.56,
+        "volume": 1,
+        "fadeInSec": 0.03,
+        "fadeOutSec": 0.08
+      },
+      {
+        "src": "voz/voice-fita.wav",
+        "startSec": 22.15,
+        "trimStartSec": 0.02,
+        "durationSec": 9.2,
+        "volume": 0.95,
+        "fadeInSec": 0.03,
+        "fadeOutSec": 0.08
+      },
+      {
+        "src": "voz/voice-mia.mp3",
+        "startSec": 31.7,
+        "trimStartSec": 20.7,
+        "durationSec": 3.32,
+        "volume": 1,
+        "fadeInSec": 0.03,
+        "fadeOutSec": 0.08
+      },
+      {
+        "src": "voz/voice-fita.wav",
+        "startSec": 35.32,
+        "trimStartSec": 9.204,
+        "durationSec": 6.336,
+        "volume": 0.95,
+        "fadeInSec": 0.03,
+        "fadeOutSec": 0.08
+      },
+      {
+        "src": "voz/voice-mia.mp3",
+        "startSec": 41.956,
+        "trimStartSec": 24.02,
+        "durationSec": 3.28,
+        "volume": 1,
+        "fadeInSec": 0.03,
+        "fadeOutSec": 0.08
+      },
+      {
+        "src": "voz/voice-fita.wav",
+        "startSec": 46.036,
+        "trimStartSec": 15.54,
+        "durationSec": 4.28,
+        "volume": 0.95,
+        "fadeInSec": 0.03,
+        "fadeOutSec": 0.08
+      },
+      {
+        "src": "voz/voice-mia.mp3",
+        "startSec": 51.316,
+        "trimStartSec": 27.3,
+        "durationSec": 2.72,
+        "volume": 1,
+        "fadeInSec": 0.03,
+        "fadeOutSec": 0.08
+      },
+      {
+        "src": "voz/voice-armario.wav",
+        "startSec": 56.036,
+        "trimStartSec": 30.02,
+        "durationSec": 4.36,
+        "volume": 1,
+        "fadeInSec": 0.03,
+        "fadeOutSec": 0.08
+      }
+    ],
+    "music": {
+      "src": "music/voice-trilha.wav",
+      "volume": 0.95,
+      "loop": false,
+      "fadeInSec": 0.1,
+      "fadeOutSec": 0.8,
+      "ducking": {
+        "enabled": true,
+        "duckToVolume": 0.72,
+        "attackSec": 0.15,
+        "releaseSec": 0.4
+      }
+    },
+    "sfx": []
+  }
+}
