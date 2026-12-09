@@ -289,8 +289,85 @@ Feedback do usuário depois dos 4 episódios: "as animações estão muito boas,
 - Dá para reaproveitar o corredor e o armário do `LockerScene3D.tsx`.
 - A voz da fita é a mesma atriz da Mia, com filtro de fita (passa-banda + chiado) aplicado no mix.
 - O "Don't look at the stairs" fica como gancho aberto para a Parte 2.
-- Aguardando OK do usuário para produzir.
+- Produzido em 08/12/2026 (ver 10.9).
 
 **Ideias pendentes (aguardando escolha do usuário; não produzir sem OK):**
 - **A gravação** (gancho menos usado): *"Minha mãe me mandou um vídeo da câmera da sala. Sou eu, dormindo no sofá. O problema: eu tava viajando."* A "outra eu" olha para a câmera e escreve um bilhete na geladeira com a minha letra, avisando algo de amanhã. Final que emenda no começo.
 - **O monstro das perguntas** (ideia do usuário): roteiro de ~150 palavras já escrito. Ela pergunta "Qual é o seu nome?", o monstro não sabe e chora; CTA "comenta um nome, o mais curtido vira a Parte 2".
+
+### 10.9 Quinto episódio: "The Tape in Locker 13" (08/12/2026, inglês, terror em loop, calibragem 10.8 aplicada)
+Arquivos: `projects/tape-locker-13.json`, `out/TapeLocker13.mp4` (55 s, 18 cenas), `scripts/build-tape.mjs`, `scripts/mix-tape.mjs`, `scripts/tape-filter.mjs`. Os shots novos ficam no próprio `LockerScene3D.tsx` (preset `locker-3d`): mesmo corredor e mesma Mia do episódio 10.6, o que dá cara de série.
+- **Retenção aplicada:**
+  - 4 perguntas antes da revelação: de quem é a voz? como foi gravada ontem? por que a data é amanhã? o que acontece quando o sinal tocar?
+  - Revelação em ~37 s de 55 s (~67%): "Check your pocket", e a segunda fita está na letra dela.
+  - Depois disso, o armário abre com dezenas de fitas datadas no futuro, ficam 3 s de silêncio total e entra "PART 2?" com a votação PLAY / BURN IT.
+  - Contador na tela sem gastar fala: "ATTEMPT #3". Card "Today is DEC 8." na palavra "tomorrow".
+- **Mesma atriz em dois registros:** Tilly (`MkTSSXNgnBULS6ek4pon`) gravou dois mp3, um da Mia ao vivo (443 créditos) e um da fita (281 créditos). O `build-tape.mjs` intercala os dois com `SEGS0` (o mesmo esquema do 10.7).
+- **Efeito de fita cassete sem ffmpeg:** o `npx remotion ffmpeg` não tem os filtros `highpass`, `lowpass` nem `tile`. O `scripts/tape-filter.mjs` faz tudo em Node:
+  - biquads (passa-alta 350 Hz + passa-baixa ~3,4 kHz);
+  - wow/flutter (delay modulado);
+  - saturação `tanh` e chiado.
+  - Uso: decodificar o mp3 para wav com `npx remotion ffmpeg -i in.mp3 out.wav` e depois rodar `node scripts/tape-filter.mjs in.wav out.wav`.
+- **Trilha (`mix-tape.mjs`):**
+  - clique do walkman no play, chiado mais alto só nas falas da fita (`fitaSpans` vem do build);
+  - sinal elétrico de escola, passos correndo, batimento acelerando do bolso até o armário, rangido da porta;
+  - gate que zera TUDO 3 s antes do CTA.
+- **Data impossível na tela:** o array de datas gerou "JAN 32" até "JAN 44". Gere datas com o limite de dias de cada mês e leia os rótulos na prévia.
+- **QA pegou (corrigido):**
+  1. Cinco cenas quase pretas (fita no chão, escada, sinal, corredor girando, close): cada plano precisa de uma `pointLight` própria perto do assunto, e o "olhar ao redor" precisa de uma luz presa à câmera.
+  2. Close da Mia todo preto: a câmera ficava dentro da fileira de armários. A Mia fica a ~0,8 m dos armários; abra o FOV (66) e gire a direção para longe da parede.
+  3. Duas cenas com o mesmo plano do walkman: a segunda virou o POV de dentro do armário (`from-inside-tape`, com walkman no lugar do celular). Esse plano é o mais arrepiante do vídeo.
+  4. Porta da escada escura sobre o fundo preto: clareie a folha da porta e coloque uma luz rente a ela. O vão continua preto de propósito.
+
+### 10.10 Feedback do usuário depois do 5º episódio (08/12/2026): sentido e transições
+"As histórias têm que fazer mais sentido" e "as transições são boas, mas você usa demais, repete a mesma ou usa no momento errado". **Valem para toda historinha daqui em diante.**
+
+**A história tem que fazer sentido (lógica interna):**
+- Antes do roteiro, escreva em 1–2 frases **a regra do mundo** (por que aquilo acontece). Exemplo para The Tape: "toda noite que ela não obedece a fita, o dia recomeça e ela grava uma fita nova para si mesma".
+- **Todo elemento estranho tem que ser pago** até o fim do vídeo. Se a cena não explica nem ajuda a entender a regra, corte. Na Tape sobraram mistérios soltos demais: o sinal à meia-noite, a lama no sapato, a escada e as 66 fitas sem explicação.
+- **Só UM mistério fica aberto para a Parte 2.** O resto o espectador precisa conseguir explicar com as próprias palavras.
+- Teste antes de gravar a voz: resuma a história em 3 frases (começo → virada → por que a virada faz sentido). Se não der, o roteiro não está pronto.
+- A reviravolta tem que ser **inevitável olhando para trás**: as pistas estavam lá (ex.: a voz era dela, a data era amanhã), e não inventadas na hora.
+
+**Transições com intenção (substitui "transição de 0,75–1,0 s em todo corte" nas historinhas):**
+- **A maioria dos cortes (~70%) é discreta:** `smooth-fade` curto (0,3–0,4 s), sempre o MESMO tipo, e sem whoosh. Isso vale para cortes dentro do mesmo momento (close → plano geral → detalhe).
+- **Transição marcada só quando a história muda,** no máximo 3–4 por vídeo, cada uma ligada a UM significado e sempre o mesmo:
+  - `whip-left`/`whip-right` = ação brusca ou susto (sinal toca, começa a correr);
+  - `cross-blur` lento (0,8–1,0 s) = passagem de tempo, flashback, troca de lugar;
+  - `morph-zoom` = mergulho num detalhe que importa (etiqueta, bilhete);
+  - `flash` curto = revelação (no máximo 1 por vídeo).
+- **Nunca** coloque duas transições marcadas seguidas, nem uma transição marcada durante uma frase importante. A transição cai na pausa e o significado da cena manda no tipo.
+- Whoosh só nas transições marcadas.
+- Antes de renderizar, liste os cortes com tipo e motivo. Se não houver motivo, o corte é discreto.
+
+### 10.11 Sexto episódio: "The Voice in Locker 13" (08/12/2026, inglês, terror com regra clara; primeiro com as regras 10.10)
+Arquivos: `projects/voice-locker-13.json`, `out/VoiceLocker13.mp4` (~68 s, 20 cenas), `scripts/build-voice.mjs`, `scripts/mix-voice.mjs`, `scripts/muffle-filter.mjs`. Os shots novos (`v-empty`, `v-lights`) ficam no `LockerScene3D.tsx`.
+- **Regra do mundo, escrita antes do roteiro:** quem abre o armário 13 faz o dia recomeçar. Só o que está no bolso volta junto. A coisa lá dentro imita a sua voz. **Mistério aberto: só um** (qual das duas vozes é a verdadeira). O resto se explica dentro do próprio vídeo.
+- **Revelação** em ~46 s de 68 s (67%). O vídeo ficou mais longo que o plano de 45–50 s porque as tomadas de voz saíram lentas. Na próxima, peça um ritmo mais rápido na tag (`[tense, fast]`) ou corte frases.
+- **Transições (10.10 aplicada):** 16 cortes discretos (`smooth-fade` de 0,35 s, sem whoosh) e só 4 marcados:
+  - `flash` = o dia recomeçou;
+  - `morph-zoom` = a etiqueta da fita;
+  - `cross-blur` = entrada e saída do flashback;
+  - `whip` = as batidas no armário.
+- **Três registros com uma atriz só** (Tilly):
+  - Mia ao vivo (mp3);
+  - Mia na fita (`tape-filter.mjs`);
+  - a "coisa" imitando a voz de dentro do armário. É o mp3 da Mia passado no `scripts/muffle-filter.mjs` (passa-baixa ~1 kHz, ressonância metálica e eco curto). O efeito custa zero crédito.
+- **Flags de episódio dentro de `faces`:** `mood: "morning"`, `prop: "none"`, `empty: "1"`, `label`, `sub` e `scratches`. Assim o schema não muda, porque o preset lê o que precisa.
+- **Modo manhã:** o "mesmo dia recomeçando" precisa ser OUTRA luz, não a mesma noite. Use painéis acesos sem piscar, fundo e névoa azul-acinzentados e ambient alto. Na 1ª prévia, manhã e noite pareciam iguais.
+- **Flashback com o mesmo enquadramento:** o plano de dia e o de noite usam a mesma câmera (`stop-front`), só a luz muda. O público entende o loop sem explicação.
+- **QA pegou (corrigido):**
+  1. Uma cena mostrava o armário 30 enquanto a voz dizia "locker thirteen". Confira se o plano bate com a fala, não só se está bonito.
+  2. Os riscos de contagem cobriam a palavra "ME" da etiqueta: passe o texto gerado para um canto livre.
+  3. Uma cena ficou com 6,4 s parada: divida em duas.
+  4. Mixers que recebem tempos por argumento precisam VALIDAR os argumentos. Rodar com valores errados sobrescreveu a trilha de outro episódio.
+- **Legenda do post (EN):** "Two voices. One of them isn't her. 🔒 Which one do you trust? Comment OPEN or DON'T 👇 PART 2?"
+
+**Aprovado pelo usuário (09/12/2026): "ficou muito bom".** Esta é a receita validada para as próximas historinhas:
+1. Escrever a regra do mundo antes do roteiro.
+2. Pagar todo elemento estranho dentro do vídeo e deixar só 1 mistério aberto.
+3. Fazer a maioria dos cortes discretos e só 4 transições marcadas, cada uma com significado fixo.
+4. Repetir o mesmo enquadramento no flashback, trocando só a luz.
+5. Gravar uma voz "imitada" com filtro na mesma atriz.
+
+Ponto a melhorar: o ritmo da voz (68 s ficou longo; mirar 45–55 s).
