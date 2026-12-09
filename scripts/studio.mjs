@@ -1170,6 +1170,18 @@ async function main() {
       cliArgs.push("--crf=18", "--jpeg-quality=92");
     }
 
+    if (flags.concurrency) {
+      cliArgs.push(`--concurrency=${flags.concurrency}`);
+    } else {
+      const rawJson = fs.readFileSync(abs, "utf8");
+      if (/"(elevator-3d|floor50-3d|locker-3d|bus-3d|marmita-3d|letter-3d|space-3d)"/.test(rawJson)) {
+        cliArgs.push("--concurrency=3");
+      }
+    }
+    if (flags.gl) {
+      cliArgs.push(`--gl=${flags.gl}`);
+    }
+
     const res = runRemotionCli(cliArgs);
     if (res.status !== 0) {
       process.exitCode = res.status || 1;

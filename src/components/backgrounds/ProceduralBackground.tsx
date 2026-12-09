@@ -9,6 +9,8 @@ import { BusScene3D, type BusShot } from "../three/BusScene3D";
 import { LockerScene3D, type LockerShot } from "../three/LockerScene3D";
 import { LetterScene3D, type LetterShot } from "../three/LetterScene3D";
 import { CidaScene3D, CidaShot } from "../three/CidaScene3D";
+import { ElevatorScene3D, type ElevatorShot } from "../three/ElevatorScene3D";
+import { Floor50Scene3D, type Floor50Shot } from "../three/Floor50Scene3D";
 
 interface ProceduralBackgroundProps {
   config?: ProceduralBgConfig;
@@ -274,6 +276,12 @@ export const ProceduralBackground: React.FC<ProceduralBackgroundProps> = ({
   }
   if (config?.preset === "locker-3d") {
     return <LockerScene3D shot={(config.shot ?? "hall-wide") as LockerShot} durationInFrames={durationInFrames} faces={config.faces} beats={config.beats} talk={config.talk} />;
+  }
+  if (config?.preset === "elevator-3d") {
+    return <ElevatorScene3D shot={(config.shot ?? "ext-panel") as ElevatorShot} durationInFrames={durationInFrames} faces={config.faces} beats={config.beats} talk={config.talk} />;
+  }
+  if (config?.preset === "floor50-3d") {
+    return <Floor50Scene3D shot={(config.shot ?? "f50-display-24") as Floor50Shot} durationInFrames={durationInFrames} faces={config.faces} beats={config.beats} talk={config.talk} />;
   }
 
   const preset = config?.preset ?? "mesh-gradient";

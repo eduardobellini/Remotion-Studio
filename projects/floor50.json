@@ -1,0 +1,2453 @@
+{
+  "version": "1.0",
+  "title": "Floor 50",
+  "format": "short-9x16",
+  "fps": 60,
+  "brand": {
+    "primaryColor": "#EF4444",
+    "secondaryColor": "#3B82F6",
+    "accentColor": "#FACC15",
+    "backgroundColor": "#030206",
+    "surfaceColor": "#141620",
+    "textColor": "#FAFAFA",
+    "mutedTextColor": "#A1A1AA",
+    "channelName": "Remotion AI Studio",
+    "channelHandle": "@remotionstudio"
+  },
+  "look": {
+    "preset": "cinematic",
+    "brightness": 1.02,
+    "contrast": 1.07,
+    "saturation": 1.08,
+    "vignette": 0.28,
+    "filmGrain": 0.05,
+    "letterbox": false,
+    "showSafeZones": false
+  },
+  "flow": {
+    "enabled": true,
+    "defaultTransition": "smooth-fade",
+    "defaultTransitionDurationSec": 0.35,
+    "overrideCuts": false,
+    "cameraDrift": 0.35
+  },
+  "chrome": {
+    "showProgressBar": true,
+    "progressBarPosition": "top",
+    "showChapterBar": false,
+    "showWatermark": false,
+    "showWaveform": false
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "name": "01 - Hook: 7 floors, going UP for 3 min",
+      "durationSec": 4.88,
+      "proceduralBackground": {
+        "preset": "floor50-3d",
+        "shot": "f50-display-24",
+        "faces": {
+          "elena": "surprised"
+        },
+        "talk": [
+          {
+            "who": "elena",
+            "startSec": 0.256,
+            "endSec": 0.362
+          },
+          {
+            "who": "elena",
+            "startSec": 0.362,
+            "endSec": 0.786
+          },
+          {
+            "who": "elena",
+            "startSec": 0.786,
+            "endSec": 0.998
+          },
+          {
+            "who": "elena",
+            "startSec": 0.998,
+            "endSec": 1.157
+          },
+          {
+            "who": "elena",
+            "startSec": 1.157,
+            "endSec": 1.422
+          },
+          {
+            "who": "elena",
+            "startSec": 1.422,
+            "endSec": 1.91
+          },
+          {
+            "who": "elena",
+            "startSec": 2.06,
+            "endSec": 2.166
+          },
+          {
+            "who": "elena",
+            "startSec": 2.166,
+            "endSec": 2.326
+          },
+          {
+            "who": "elena",
+            "startSec": 2.326,
+            "endSec": 2.486
+          },
+          {
+            "who": "elena",
+            "startSec": 2.486,
+            "endSec": 2.593
+          },
+          {
+            "who": "elena",
+            "startSec": 2.593,
+            "endSec": 3.019
+          },
+          {
+            "who": "elena",
+            "startSec": 3.019,
+            "endSec": 3.232
+          },
+          {
+            "who": "elena",
+            "startSec": 3.232,
+            "endSec": 3.498
+          },
+          {
+            "who": "elena",
+            "startSec": 3.498,
+            "endSec": 3.605
+          },
+          {
+            "who": "elena",
+            "startSec": 3.605,
+            "endSec": 3.764
+          },
+          {
+            "who": "elena",
+            "startSec": 3.764,
+            "endSec": 4.03
+          },
+          {
+            "who": "elena",
+            "startSec": 4.03,
+            "endSec": 4.574
+          },
+          {
+            "who": "elena",
+            "startSec": 4.836,
+            "endSec": 4.88
+          }
+        ],
+        "beats": [
+          3.63
+        ]
+      },
+      "layout": "full",
+      "overlays": [
+        {
+          "type": "hook",
+          "position": "upper-third",
+          "eyebrow": "MY BUILDING ONLY HAS 7 FLOORS",
+          "title": "Why am I at floor 24?",
+          "highlightWord": "24?",
+          "sfx": "boom",
+          "startSec": 0.1,
+          "durationSec": 4.525
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "name": "02 - Panel max floor is 7",
+      "durationSec": 2.375,
+      "proceduralBackground": {
+        "preset": "floor50-3d",
+        "shot": "f50-panel-7",
+        "faces": {
+          "elena": "surprised"
+        },
+        "talk": [
+          {
+            "who": "elena",
+            "startSec": 0,
+            "endSec": 0.044
+          },
+          {
+            "who": "elena",
+            "startSec": 0.306,
+            "endSec": 0.494
+          },
+          {
+            "who": "elena",
+            "startSec": 0.494,
+            "endSec": 0.825
+          },
+          {
+            "who": "elena",
+            "startSec": 0.825,
+            "endSec": 1.014
+          },
+          {
+            "who": "elena",
+            "startSec": 1.014,
+            "endSec": 1.25
+          },
+          {
+            "who": "elena",
+            "startSec": 1.25,
+            "endSec": 1.534
+          },
+          {
+            "who": "elena",
+            "startSec": 1.534,
+            "endSec": 1.874
+          },
+          {
+            "who": "elena",
+            "startSec": 2.079,
+            "endSec": 2.189
+          },
+          {
+            "who": "elena",
+            "startSec": 2.189,
+            "endSec": 2.354
+          },
+          {
+            "who": "elena",
+            "startSec": 2.354,
+            "endSec": 2.375
+          }
+        ],
+        "beats": []
+      },
+      "layout": "full",
+      "overlays": [],
+      "transition": {
+        "type": "smooth-fade",
+        "durationSec": 0.35,
+        "sfx": "none",
+        "sfxVolume": 0
+      }
+    },
+    {
+      "id": "s03",
+      "name": "03 - Fight with mom (universal emotion)",
+      "durationSec": 3.229,
+      "proceduralBackground": {
+        "preset": "floor50-3d",
+        "shot": "f50-elena-sad",
+        "faces": {
+          "elena": "sad"
+        },
+        "talk": [
+          {
+            "who": "elena",
+            "startSec": 0.054,
+            "endSec": 0.164
+          },
+          {
+            "who": "elena",
+            "startSec": 0.164,
+            "endSec": 0.329
+          },
+          {
+            "who": "elena",
+            "startSec": 0.329,
+            "endSec": 0.439
+          },
+          {
+            "who": "elena",
+            "startSec": 0.439,
+            "endSec": 0.715
+          },
+          {
+            "who": "elena",
+            "startSec": 0.715,
+            "endSec": 0.825
+          },
+          {
+            "who": "elena",
+            "startSec": 0.825,
+            "endSec": 1.1
+          },
+          {
+            "who": "elena",
+            "startSec": 1.1,
+            "endSec": 1.321
+          },
+          {
+            "who": "elena",
+            "startSec": 1.321,
+            "endSec": 1.431
+          },
+          {
+            "who": "elena",
+            "startSec": 1.431,
+            "endSec": 1.684
+          },
+          {
+            "who": "elena",
+            "startSec": 1.684,
+            "endSec": 1.905
+          },
+          {
+            "who": "elena",
+            "startSec": 1.905,
+            "endSec": 2.29
+          },
+          {
+            "who": "elena",
+            "startSec": 2.29,
+            "endSec": 2.4
+          },
+          {
+            "who": "elena",
+            "startSec": 2.4,
+            "endSec": 2.51
+          },
+          {
+            "who": "elena",
+            "startSec": 2.51,
+            "endSec": 2.907
+          },
+          {
+            "who": "elena",
+            "startSec": 3.112,
+            "endSec": 3.229
+          }
+        ],
+        "beats": []
+      },
+      "layout": "full",
+      "overlays": [],
+      "transition": {
+        "type": "smooth-fade",
+        "durationSec": 0.35,
+        "sfx": "none",
+        "sfxVolume": 0
+      }
+    },
+    {
+      "id": "s04",
+      "name": "04 - Phone dies, no signal",
+      "durationSec": 2.186,
+      "proceduralBackground": {
+        "preset": "floor50-3d",
+        "shot": "f50-phone-dead",
+        "faces": {
+          "elena": "sad"
+        },
+        "talk": [
+          {
+            "who": "elena",
+            "startSec": 0,
+            "endSec": 0.028
+          },
+          {
+            "who": "elena",
+            "startSec": 0.233,
+            "endSec": 0.355
+          },
+          {
+            "who": "elena",
+            "startSec": 0.355,
+            "endSec": 0.659
+          },
+          {
+            "who": "elena",
+            "startSec": 0.659,
+            "endSec": 1.095
+          },
+          {
+            "who": "elena",
+            "startSec": 1.095,
+            "endSec": 1.216
+          },
+          {
+            "who": "elena",
+            "startSec": 1.216,
+            "endSec": 1.775
+          },
+          {
+            "who": "elena",
+            "startSec": 1.981,
+            "endSec": 2.181
+          },
+          {
+            "who": "elena",
+            "startSec": 2.181,
+            "endSec": 2.186
+          }
+        ],
+        "beats": [
+          0.659
+        ]
+      },
+      "layout": "full",
+      "overlays": [],
+      "transition": {
+        "type": "smooth-fade",
+        "durationSec": 0.35,
+        "sfx": "none",
+        "sfxVolume": 0
+      }
+    },
+    {
+      "id": "s05",
+      "name": "05 - Mirror fogs from inside",
+      "durationSec": 3.104,
+      "proceduralBackground": {
+        "preset": "floor50-3d",
+        "shot": "f50-mirror-fog",
+        "faces": {
+          "elena": "surprised"
+        },
+        "talk": [
+          {
+            "who": "elena",
+            "startSec": 0.145,
+            "endSec": 0.345
+          },
+          {
+            "who": "elena",
+            "startSec": 0.345,
+            "endSec": 0.495
+          },
+          {
+            "who": "elena",
+            "startSec": 0.495,
+            "endSec": 0.795
+          },
+          {
+            "who": "elena",
+            "startSec": 0.795,
+            "endSec": 1.095
+          },
+          {
+            "who": "elena",
+            "startSec": 1.095,
+            "endSec": 1.195
+          },
+          {
+            "who": "elena",
+            "startSec": 1.195,
+            "endSec": 1.546
+          },
+          {
+            "who": "elena",
+            "startSec": 1.546,
+            "endSec": 1.896
+          },
+          {
+            "who": "elena",
+            "startSec": 1.896,
+            "endSec": 1.996
+          },
+          {
+            "who": "elena",
+            "startSec": 1.996,
+            "endSec": 2.196
+          },
+          {
+            "who": "elena",
+            "startSec": 2.196,
+            "endSec": 2.346
+          },
+          {
+            "who": "elena",
+            "startSec": 2.346,
+            "endSec": 2.807
+          },
+          {
+            "who": "elena",
+            "startSec": 3.05,
+            "endSec": 3.104
+          }
+        ],
+        "beats": [
+          1.546
+        ]
+      },
+      "layout": "full",
+      "overlays": [],
+      "transition": {
+        "type": "smooth-fade",
+        "durationSec": 0.35,
+        "sfx": "none",
+        "sfxVolume": 0
+      }
+    },
+    {
+      "id": "s06",
+      "name": "06 - Two pale handprints slam glass",
+      "durationSec": 2.742,
+      "proceduralBackground": {
+        "preset": "floor50-3d",
+        "shot": "f50-mirror-hands",
+        "faces": {
+          "elena": "shock"
+        },
+        "talk": [
+          {
+            "who": "elena",
+            "startSec": 0,
+            "endSec": 0.053
+          },
+          {
+            "who": "elena",
+            "startSec": 0.296,
+            "endSec": 0.448
+          },
+          {
+            "who": "elena",
+            "startSec": 0.448,
+            "endSec": 0.651
+          },
+          {
+            "who": "elena",
+            "startSec": 0.651,
+            "endSec": 1.158
+          },
+          {
+            "who": "elena",
+            "startSec": 1.158,
+            "endSec": 1.512
+          },
+          {
+            "who": "elena",
+            "startSec": 1.512,
+            "endSec": 1.868
+          },
+          {
+            "who": "elena",
+            "startSec": 1.868,
+            "endSec": 2.02
+          },
+          {
+            "who": "elena",
+            "startSec": 2.02,
+            "endSec": 2.436
+          },
+          {
+            "who": "elena",
+            "startSec": 2.697,
+            "endSec": 2.742
+          }
+        ],
+        "beats": [
+          1.158
+        ]
+      },
+      "layout": "full",
+      "overlays": [],
+      "transition": {
+        "type": "whip-up",
+        "durationSec": 0.35,
+        "sfx": "whoosh",
+        "sfxVolume": 0.35
+      }
+    },
+    {
+      "id": "s07",
+      "name": "07 - Red emergency intercom speaks",
+      "durationSec": 6.628,
+      "proceduralBackground": {
+        "preset": "floor50-3d",
+        "shot": "f50-intercom-on",
+        "faces": {
+          "elena": "shock"
+        },
+        "talk": [
+          {
+            "who": "elena",
+            "startSec": 0,
+            "endSec": 0.044
+          },
+          {
+            "who": "elena",
+            "startSec": 0.305,
+            "endSec": 0.591
+          },
+          {
+            "who": "elena",
+            "startSec": 0.591,
+            "endSec": 0.782
+          },
+          {
+            "who": "elena",
+            "startSec": 0.782,
+            "endSec": 0.925
+          },
+          {
+            "who": "elena",
+            "startSec": 0.925,
+            "endSec": 1.068
+          },
+          {
+            "who": "elena",
+            "startSec": 1.068,
+            "endSec": 1.497
+          },
+          {
+            "who": "elena",
+            "startSec": 1.497,
+            "endSec": 1.831
+          },
+          {
+            "who": "elena",
+            "startSec": 1.831,
+            "endSec": 2.212
+          },
+          {
+            "who": "elena",
+            "startSec": 2.212,
+            "endSec": 2.46
+          }
+        ],
+        "beats": []
+      },
+      "layout": "full",
+      "overlays": [
+        {
+          "type": "callout",
+          "position": "top",
+          "eyebrow": "EMERGENCY INTERCOM",
+          "title": "\"Elena! Keep pressing CLOSE!\"",
+          "animation": "pop",
+          "startSec": 2.81,
+          "durationSec": 3.665
+        }
+      ],
+      "transition": {
+        "type": "smooth-fade",
+        "durationSec": 0.35,
+        "sfx": "none",
+        "sfxVolume": 0
+      }
+    },
+    {
+      "id": "s08",
+      "name": "08 - How did it know my name?",
+      "durationSec": 1.728,
+      "proceduralBackground": {
+        "preset": "floor50-3d",
+        "shot": "f50-elena-shock",
+        "faces": {
+          "elena": "shock"
+        },
+        "talk": [
+          {
+            "who": "elena",
+            "startSec": 0.403,
+            "endSec": 0.544
+          },
+          {
+            "who": "elena",
+            "startSec": 0.544,
+            "endSec": 0.684
+          },
+          {
+            "who": "elena",
+            "startSec": 0.684,
+            "endSec": 0.778
+          },
+          {
+            "who": "elena",
+            "startSec": 0.778,
+            "endSec": 0.966
+          },
+          {
+            "who": "elena",
+            "startSec": 0.966,
+            "endSec": 1.059
+          },
+          {
+            "who": "elena",
+            "startSec": 1.059,
+            "endSec": 1.397
+          },
+          {
+            "who": "elena",
+            "startSec": 1.603,
+            "endSec": 1.693
+          },
+          {
+            "who": "elena",
+            "startSec": 1.693,
+            "endSec": 1.728
+          }
+        ],
+        "beats": []
+      },
+      "layout": "full",
+      "overlays": [],
+      "transition": {
+        "type": "smooth-fade",
+        "durationSec": 0.35,
+        "sfx": "none",
+        "sfxVolume": 0
+      }
+    },
+    {
+      "id": "s09",
+      "name": "09 - Mashes red CLOSE button",
+      "durationSec": 2.301,
+      "proceduralBackground": {
+        "preset": "floor50-3d",
+        "shot": "f50-mash-close",
+        "faces": {
+          "elena": "shock"
+        },
+        "talk": [
+          {
+            "who": "elena",
+            "startSec": 0,
+            "endSec": 0.019
+          },
+          {
+            "who": "elena",
+            "startSec": 0.225,
+            "endSec": 0.315
+          },
+          {
+            "who": "elena",
+            "startSec": 0.315,
+            "endSec": 0.585
+          },
+          {
+            "who": "elena",
+            "startSec": 0.585,
+            "endSec": 0.719
+          },
+          {
+            "who": "elena",
+            "startSec": 0.719,
+            "endSec": 0.945
+          },
+          {
+            "who": "elena",
+            "startSec": 0.945,
+            "endSec": 1.214
+          },
+          {
+            "who": "elena",
+            "startSec": 1.214,
+            "endSec": 1.305
+          },
+          {
+            "who": "elena",
+            "startSec": 1.305,
+            "endSec": 1.484
+          },
+          {
+            "who": "elena",
+            "startSec": 1.484,
+            "endSec": 1.574
+          },
+          {
+            "who": "elena",
+            "startSec": 1.574,
+            "endSec": 1.664
+          },
+          {
+            "who": "elena",
+            "startSec": 1.664,
+            "endSec": 2.033
+          },
+          {
+            "who": "elena",
+            "startSec": 2.219,
+            "endSec": 2.301
+          }
+        ],
+        "beats": []
+      },
+      "layout": "full",
+      "overlays": [],
+      "transition": {
+        "type": "smooth-fade",
+        "durationSec": 0.35,
+        "sfx": "none",
+        "sfxVolume": 0
+      }
+    },
+    {
+      "id": "s10",
+      "name": "10 - Display 47 -> 48 -> 49",
+      "durationSec": 2.336,
+      "proceduralBackground": {
+        "preset": "floor50-3d",
+        "shot": "f50-display-49",
+        "faces": {
+          "elena": "shock"
+        },
+        "talk": [
+          {
+            "who": "elena",
+            "startSec": 0,
+            "endSec": 0.082
+          },
+          {
+            "who": "elena",
+            "startSec": 0.268,
+            "endSec": 0.499
+          },
+          {
+            "who": "elena",
+            "startSec": 0.499,
+            "endSec": 0.878
+          },
+          {
+            "who": "elena",
+            "startSec": 0.878,
+            "endSec": 1.108
+          },
+          {
+            "who": "elena",
+            "startSec": 1.108,
+            "endSec": 1.486
+          },
+          {
+            "who": "elena",
+            "startSec": 1.486,
+            "endSec": 1.717
+          },
+          {
+            "who": "elena",
+            "startSec": 1.717,
+            "endSec": 2.049
+          },
+          {
+            "who": "elena",
+            "startSec": 2.273,
+            "endSec": 2.336
+          }
+        ],
+        "beats": [
+          1.108,
+          1.717
+        ]
+      },
+      "layout": "full",
+      "overlays": [],
+      "transition": {
+        "type": "smooth-fade",
+        "durationSec": 0.35,
+        "sfx": "none",
+        "sfxVolume": 0
+      }
+    },
+    {
+      "id": "s11",
+      "name": "11 - Every press jumps faster",
+      "durationSec": 3.108,
+      "proceduralBackground": {
+        "preset": "floor50-3d",
+        "shot": "f50-panel-glow",
+        "faces": {
+          "elena": "shock"
+        },
+        "talk": [
+          {
+            "who": "elena",
+            "startSec": 0,
+            "endSec": 0.063
+          },
+          {
+            "who": "elena",
+            "startSec": 0.287,
+            "endSec": 0.54
+          },
+          {
+            "who": "elena",
+            "startSec": 0.54,
+            "endSec": 0.743
+          },
+          {
+            "who": "elena",
+            "startSec": 0.743,
+            "endSec": 0.844
+          },
+          {
+            "who": "elena",
+            "startSec": 0.844,
+            "endSec": 0.996
+          },
+          {
+            "who": "elena",
+            "startSec": 0.996,
+            "endSec": 1.33
+          },
+          {
+            "who": "elena",
+            "startSec": 1.33,
+            "endSec": 1.482
+          },
+          {
+            "who": "elena",
+            "startSec": 1.482,
+            "endSec": 1.735
+          },
+          {
+            "who": "elena",
+            "startSec": 1.735,
+            "endSec": 2.039
+          },
+          {
+            "who": "elena",
+            "startSec": 2.039,
+            "endSec": 2.341
+          },
+          {
+            "who": "elena",
+            "startSec": 2.341,
+            "endSec": 2.807
+          },
+          {
+            "who": "elena",
+            "startSec": 3.031,
+            "endSec": 3.108
+          }
+        ],
+        "beats": []
+      },
+      "layout": "full",
+      "overlays": [],
+      "transition": {
+        "type": "smooth-fade",
+        "durationSec": 0.35,
+        "sfx": "none",
+        "sfxVolume": 0
+      }
+    },
+    {
+      "id": "s12",
+      "name": "12 - Looks back at mirror",
+      "durationSec": 5.44,
+      "proceduralBackground": {
+        "preset": "floor50-3d",
+        "shot": "f50-elena-up",
+        "faces": {
+          "elena": "surprised"
+        },
+        "talk": [
+          {
+            "who": "elena",
+            "startSec": 0,
+            "endSec": 0.049
+          },
+          {
+            "who": "elena",
+            "startSec": 0.273,
+            "endSec": 0.441
+          },
+          {
+            "who": "elena",
+            "startSec": 0.441,
+            "endSec": 0.525
+          },
+          {
+            "who": "elena",
+            "startSec": 0.525,
+            "endSec": 0.778
+          },
+          {
+            "who": "elena",
+            "startSec": 0.778,
+            "endSec": 0.946
+          },
+          {
+            "who": "elena",
+            "startSec": 0.946,
+            "endSec": 1.03
+          },
+          {
+            "who": "elena",
+            "startSec": 1.03,
+            "endSec": 1.156
+          },
+          {
+            "who": "elena",
+            "startSec": 1.156,
+            "endSec": 1.282
+          },
+          {
+            "who": "elena",
+            "startSec": 1.282,
+            "endSec": 1.367
+          },
+          {
+            "who": "elena",
+            "startSec": 1.367,
+            "endSec": 1.493
+          },
+          {
+            "who": "elena",
+            "startSec": 1.493,
+            "endSec": 1.879
+          },
+          {
+            "who": "elena",
+            "startSec": 2.122,
+            "endSec": 2.364
+          },
+          {
+            "who": "elena",
+            "startSec": 2.364,
+            "endSec": 2.847
+          },
+          {
+            "who": "elena",
+            "startSec": 2.847,
+            "endSec": 3.185
+          },
+          {
+            "who": "elena",
+            "startSec": 3.185,
+            "endSec": 3.475
+          },
+          {
+            "who": "elena",
+            "startSec": 3.475,
+            "endSec": 3.572
+          },
+          {
+            "who": "elena",
+            "startSec": 3.572,
+            "endSec": 3.765
+          },
+          {
+            "who": "elena",
+            "startSec": 3.765,
+            "endSec": 4.016
+          },
+          {
+            "who": "elena",
+            "startSec": 4.016,
+            "endSec": 4.21
+          },
+          {
+            "who": "elena",
+            "startSec": 4.21,
+            "endSec": 4.452
+          },
+          {
+            "who": "elena",
+            "startSec": 4.452,
+            "endSec": 4.596
+          },
+          {
+            "who": "elena",
+            "startSec": 4.596,
+            "endSec": 4.993
+          },
+          {
+            "who": "elena",
+            "startSec": 5.236,
+            "endSec": 5.44
+          }
+        ],
+        "beats": []
+      },
+      "layout": "full",
+      "overlays": [],
+      "transition": {
+        "type": "smooth-fade",
+        "durationSec": 0.35,
+        "sfx": "none",
+        "sfxVolume": 0
+      }
+    },
+    {
+      "id": "s13",
+      "name": "13 - REVEAL 1: Handprints wrote DON'T PRESS",
+      "durationSec": 1.762,
+      "proceduralBackground": {
+        "preset": "floor50-3d",
+        "shot": "f50-mirror-words",
+        "faces": {
+          "elena": "shock"
+        },
+        "talk": [
+          {
+            "who": "elena",
+            "startSec": 0,
+            "endSec": 0.203
+          },
+          {
+            "who": "elena",
+            "startSec": 0.446,
+            "endSec": 0.675
+          },
+          {
+            "who": "elena",
+            "startSec": 0.675,
+            "endSec": 1.049
+          },
+          {
+            "who": "elena",
+            "startSec": 1.386,
+            "endSec": 1.502
+          },
+          {
+            "who": "elena",
+            "startSec": 1.502,
+            "endSec": 1.762
+          }
+        ],
+        "beats": []
+      },
+      "layout": "full",
+      "overlays": [
+        {
+          "type": "callout",
+          "position": "top",
+          "eyebrow": "THE WARNING",
+          "title": "They weren't chasing her.",
+          "animation": "pop",
+          "startSec": 0.405,
+          "durationSec": 0.857
+        }
+      ],
+      "transition": {
+        "type": "morph-zoom",
+        "durationSec": 0.65,
+        "sfx": "none",
+        "sfxVolume": 0
+      }
+    },
+    {
+      "id": "s14",
+      "name": "14 - REVEAL 2: Intercom has NO WIRES",
+      "durationSec": 4.804,
+      "proceduralBackground": {
+        "preset": "floor50-3d",
+        "shot": "f50-intercom-dead",
+        "faces": {
+          "elena": "shock"
+        },
+        "talk": [
+          {
+            "who": "elena",
+            "startSec": 0,
+            "endSec": 0.087
+          },
+          {
+            "who": "elena",
+            "startSec": 0.424,
+            "endSec": 0.54
+          },
+          {
+            "who": "elena",
+            "startSec": 0.54,
+            "endSec": 0.886
+          },
+          {
+            "who": "elena",
+            "startSec": 0.886,
+            "endSec": 1.115
+          },
+          {
+            "who": "elena",
+            "startSec": 1.115,
+            "endSec": 1.288
+          },
+          {
+            "who": "elena",
+            "startSec": 1.288,
+            "endSec": 1.75
+          },
+          {
+            "who": "elena",
+            "startSec": 1.75,
+            "endSec": 2.222
+          },
+          {
+            "who": "elena",
+            "startSec": 2.222,
+            "endSec": 2.695
+          },
+          {
+            "who": "elena",
+            "startSec": 2.695,
+            "endSec": 2.81
+          },
+          {
+            "who": "elena",
+            "startSec": 2.81,
+            "endSec": 3.283
+          },
+          {
+            "who": "elena",
+            "startSec": 3.283,
+            "endSec": 3.514
+          },
+          {
+            "who": "elena",
+            "startSec": 3.514,
+            "endSec": 3.686
+          },
+          {
+            "who": "elena",
+            "startSec": 3.686,
+            "endSec": 4.158
+          },
+          {
+            "who": "elena",
+            "startSec": 4.42,
+            "endSec": 4.572
+          },
+          {
+            "who": "elena",
+            "startSec": 4.572,
+            "endSec": 4.804
+          }
+        ],
+        "beats": []
+      },
+      "layout": "full",
+      "overlays": [
+        {
+          "type": "callout",
+          "position": "top",
+          "eyebrow": "DISCONNECTED",
+          "title": "No wires. Dead for years.",
+          "animation": "pop",
+          "startSec": 2.222,
+          "durationSec": 2.327
+        }
+      ],
+      "transition": {
+        "type": "cross-blur",
+        "durationSec": 0.8,
+        "sfx": "none",
+        "sfxVolume": 0
+      }
+    },
+    {
+      "id": "s15",
+      "name": "15 - Every press pulled me higher to it",
+      "durationSec": 3.266,
+      "proceduralBackground": {
+        "preset": "floor50-3d",
+        "shot": "f50-elena-realize",
+        "faces": {
+          "elena": "shock"
+        },
+        "talk": [
+          {
+            "who": "elena",
+            "startSec": 0,
+            "endSec": 0.118
+          },
+          {
+            "who": "elena",
+            "startSec": 0.118,
+            "endSec": 0.371
+          },
+          {
+            "who": "elena",
+            "startSec": 0.371,
+            "endSec": 0.675
+          },
+          {
+            "who": "elena",
+            "startSec": 0.675,
+            "endSec": 0.977
+          },
+          {
+            "who": "elena",
+            "startSec": 0.977,
+            "endSec": 1.241
+          },
+          {
+            "who": "elena",
+            "startSec": 1.241,
+            "endSec": 1.493
+          },
+          {
+            "who": "elena",
+            "startSec": 1.493,
+            "endSec": 1.747
+          },
+          {
+            "who": "elena",
+            "startSec": 1.747,
+            "endSec": 2.049
+          },
+          {
+            "who": "elena",
+            "startSec": 2.049,
+            "endSec": 2.15
+          },
+          {
+            "who": "elena",
+            "startSec": 2.15,
+            "endSec": 2.454
+          },
+          {
+            "who": "elena",
+            "startSec": 2.454,
+            "endSec": 2.555
+          },
+          {
+            "who": "elena",
+            "startSec": 2.555,
+            "endSec": 2.818
+          },
+          {
+            "who": "elena",
+            "startSec": 3.118,
+            "endSec": 3.266
+          }
+        ],
+        "beats": []
+      },
+      "layout": "full",
+      "overlays": [],
+      "transition": {
+        "type": "smooth-fade",
+        "durationSec": 0.35,
+        "sfx": "none",
+        "sfxVolume": 0
+      }
+    },
+    {
+      "id": "s16",
+      "name": "16 - FLOOR 50 surreal floating doors void",
+      "durationSec": 2.644,
+      "proceduralBackground": {
+        "preset": "floor50-3d",
+        "shot": "f50-doors-void",
+        "faces": {
+          "elena": "shock"
+        },
+        "talk": [
+          {
+            "who": "elena",
+            "startSec": 0.132,
+            "endSec": 0.39
+          },
+          {
+            "who": "elena",
+            "startSec": 0.39,
+            "endSec": 0.816
+          },
+          {
+            "who": "elena",
+            "startSec": 0.816,
+            "endSec": 0.971
+          },
+          {
+            "who": "elena",
+            "startSec": 0.971,
+            "endSec": 1.23
+          },
+          {
+            "who": "elena",
+            "startSec": 1.23,
+            "endSec": 1.489
+          },
+          {
+            "who": "elena",
+            "startSec": 1.489,
+            "endSec": 1.696
+          },
+          {
+            "who": "elena",
+            "startSec": 1.696,
+            "endSec": 2.069
+          }
+        ],
+        "beats": [
+          0.34
+        ]
+      },
+      "layout": "full",
+      "overlays": [],
+      "transition": {
+        "type": "flash",
+        "durationSec": 0.28,
+        "sfx": "boom",
+        "sfxVolume": 0.32
+      }
+    },
+    {
+      "id": "s17",
+      "name": "17 - Entity + 2.2s silence + CTA",
+      "durationSec": 6.525,
+      "proceduralBackground": {
+        "preset": "floor50-3d",
+        "shot": "f50-void-cta",
+        "faces": {
+          "elena": "shock"
+        },
+        "talk": [],
+        "beats": [
+          0.625
+        ]
+      },
+      "layout": "full",
+      "overlays": [
+        {
+          "type": "cta",
+          "position": "center",
+          "eyebrow": "FLOOR 50 · DOORS OPEN",
+          "title": "What do you do?",
+          "highlightWord": "do?",
+          "subtitle": "Comment STEP OUT or PRESS DOWN 👇",
+          "buttonText": "PART 2?",
+          "sfx": "boom",
+          "startSec": 2.825,
+          "durationSec": 3.6
+        }
+      ],
+      "transition": {
+        "type": "smooth-fade",
+        "durationSec": 0.35,
+        "sfx": "none",
+        "sfxVolume": 0
+      }
+    }
+  ],
+  "captions": {
+    "enabled": true,
+    "style": "hormozi",
+    "position": "bottom",
+    "maxWordsPerGroup": 3,
+    "highlightColor": "#FACC15",
+    "words": [
+      {
+        "text": "My",
+        "startSec": 0.256,
+        "endSec": 0.362,
+        "emphasis": false
+      },
+      {
+        "text": "building",
+        "startSec": 0.362,
+        "endSec": 0.786,
+        "emphasis": false
+      },
+      {
+        "text": "only",
+        "startSec": 0.786,
+        "endSec": 0.998,
+        "emphasis": false
+      },
+      {
+        "text": "has",
+        "startSec": 0.998,
+        "endSec": 1.157,
+        "emphasis": false
+      },
+      {
+        "text": "seven",
+        "startSec": 1.157,
+        "endSec": 1.422,
+        "emphasis": true
+      },
+      {
+        "text": "floors.",
+        "startSec": 1.422,
+        "endSec": 1.91,
+        "emphasis": false
+      },
+      {
+        "text": "So",
+        "startSec": 2.06,
+        "endSec": 2.166,
+        "emphasis": false
+      },
+      {
+        "text": "why",
+        "startSec": 2.166,
+        "endSec": 2.326,
+        "emphasis": false
+      },
+      {
+        "text": "has",
+        "startSec": 2.326,
+        "endSec": 2.486,
+        "emphasis": false
+      },
+      {
+        "text": "my",
+        "startSec": 2.486,
+        "endSec": 2.593,
+        "emphasis": false
+      },
+      {
+        "text": "elevator",
+        "startSec": 2.593,
+        "endSec": 3.019,
+        "emphasis": false
+      },
+      {
+        "text": "been",
+        "startSec": 3.019,
+        "endSec": 3.232,
+        "emphasis": false
+      },
+      {
+        "text": "going",
+        "startSec": 3.232,
+        "endSec": 3.498,
+        "emphasis": false
+      },
+      {
+        "text": "up",
+        "startSec": 3.498,
+        "endSec": 3.605,
+        "emphasis": true
+      },
+      {
+        "text": "for",
+        "startSec": 3.605,
+        "endSec": 3.764,
+        "emphasis": false
+      },
+      {
+        "text": "three",
+        "startSec": 3.764,
+        "endSec": 4.03,
+        "emphasis": false
+      },
+      {
+        "text": "minutes?",
+        "startSec": 4.03,
+        "endSec": 4.574,
+        "emphasis": false
+      },
+      {
+        "text": "It's",
+        "startSec": 4.836,
+        "endSec": 5.024,
+        "emphasis": false
+      },
+      {
+        "text": "already",
+        "startSec": 5.024,
+        "endSec": 5.355,
+        "emphasis": false
+      },
+      {
+        "text": "past",
+        "startSec": 5.355,
+        "endSec": 5.544,
+        "emphasis": false
+      },
+      {
+        "text": "floor",
+        "startSec": 5.544,
+        "endSec": 5.78,
+        "emphasis": false
+      },
+      {
+        "text": "24.",
+        "startSec": 5.78,
+        "endSec": 6.404,
+        "emphasis": true
+      },
+      {
+        "text": "I",
+        "startSec": 6.609,
+        "endSec": 6.719,
+        "emphasis": false
+      },
+      {
+        "text": "got",
+        "startSec": 6.719,
+        "endSec": 6.884,
+        "emphasis": false
+      },
+      {
+        "text": "in",
+        "startSec": 6.884,
+        "endSec": 6.994,
+        "emphasis": false
+      },
+      {
+        "text": "after",
+        "startSec": 6.994,
+        "endSec": 7.27,
+        "emphasis": false
+      },
+      {
+        "text": "a",
+        "startSec": 7.27,
+        "endSec": 7.38,
+        "emphasis": false
+      },
+      {
+        "text": "fight",
+        "startSec": 7.38,
+        "endSec": 7.655,
+        "emphasis": false
+      },
+      {
+        "text": "with",
+        "startSec": 7.655,
+        "endSec": 7.876,
+        "emphasis": false
+      },
+      {
+        "text": "my",
+        "startSec": 7.876,
+        "endSec": 7.986,
+        "emphasis": false
+      },
+      {
+        "text": "mom,",
+        "startSec": 7.986,
+        "endSec": 8.239,
+        "emphasis": false
+      },
+      {
+        "text": "just",
+        "startSec": 8.239,
+        "endSec": 8.46,
+        "emphasis": false
+      },
+      {
+        "text": "wanting",
+        "startSec": 8.46,
+        "endSec": 8.845,
+        "emphasis": false
+      },
+      {
+        "text": "to",
+        "startSec": 8.845,
+        "endSec": 8.955,
+        "emphasis": false
+      },
+      {
+        "text": "go",
+        "startSec": 8.955,
+        "endSec": 9.065,
+        "emphasis": false
+      },
+      {
+        "text": "home.",
+        "startSec": 9.065,
+        "endSec": 9.462,
+        "emphasis": false
+      },
+      {
+        "text": "My",
+        "startSec": 9.667,
+        "endSec": 9.789,
+        "emphasis": false
+      },
+      {
+        "text": "phone",
+        "startSec": 9.789,
+        "endSec": 10.093,
+        "emphasis": false
+      },
+      {
+        "text": "died.",
+        "startSec": 10.093,
+        "endSec": 10.529,
+        "emphasis": true
+      },
+      {
+        "text": "No",
+        "startSec": 10.529,
+        "endSec": 10.65,
+        "emphasis": false
+      },
+      {
+        "text": "signal.",
+        "startSec": 10.65,
+        "endSec": 11.209,
+        "emphasis": false
+      },
+      {
+        "text": "Then",
+        "startSec": 11.415,
+        "endSec": 11.615,
+        "emphasis": false
+      },
+      {
+        "text": "the",
+        "startSec": 11.615,
+        "endSec": 11.765,
+        "emphasis": false
+      },
+      {
+        "text": "mirror",
+        "startSec": 11.765,
+        "endSec": 12.065,
+        "emphasis": false
+      },
+      {
+        "text": "behind",
+        "startSec": 12.065,
+        "endSec": 12.365,
+        "emphasis": false
+      },
+      {
+        "text": "me",
+        "startSec": 12.365,
+        "endSec": 12.465,
+        "emphasis": false
+      },
+      {
+        "text": "started",
+        "startSec": 12.465,
+        "endSec": 12.816,
+        "emphasis": false
+      },
+      {
+        "text": "fogging",
+        "startSec": 12.816,
+        "endSec": 13.166,
+        "emphasis": false
+      },
+      {
+        "text": "up",
+        "startSec": 13.166,
+        "endSec": 13.266,
+        "emphasis": true
+      },
+      {
+        "text": "from",
+        "startSec": 13.266,
+        "endSec": 13.466,
+        "emphasis": false
+      },
+      {
+        "text": "the",
+        "startSec": 13.466,
+        "endSec": 13.616,
+        "emphasis": false
+      },
+      {
+        "text": "inside.",
+        "startSec": 13.616,
+        "endSec": 14.077,
+        "emphasis": true
+      },
+      {
+        "text": "Two",
+        "startSec": 14.32,
+        "endSec": 14.472,
+        "emphasis": false
+      },
+      {
+        "text": "pale",
+        "startSec": 14.472,
+        "endSec": 14.675,
+        "emphasis": false
+      },
+      {
+        "text": "handprints",
+        "startSec": 14.675,
+        "endSec": 15.182,
+        "emphasis": true
+      },
+      {
+        "text": "slammed",
+        "startSec": 15.182,
+        "endSec": 15.536,
+        "emphasis": true
+      },
+      {
+        "text": "against",
+        "startSec": 15.536,
+        "endSec": 15.892,
+        "emphasis": false
+      },
+      {
+        "text": "the",
+        "startSec": 15.892,
+        "endSec": 16.044,
+        "emphasis": false
+      },
+      {
+        "text": "glass.",
+        "startSec": 16.044,
+        "endSec": 16.46,
+        "emphasis": false
+      },
+      {
+        "text": "That's",
+        "startSec": 16.721,
+        "endSec": 17.007,
+        "emphasis": false
+      },
+      {
+        "text": "when",
+        "startSec": 17.007,
+        "endSec": 17.198,
+        "emphasis": false
+      },
+      {
+        "text": "the",
+        "startSec": 17.198,
+        "endSec": 17.341,
+        "emphasis": false
+      },
+      {
+        "text": "red",
+        "startSec": 17.341,
+        "endSec": 17.484,
+        "emphasis": false
+      },
+      {
+        "text": "emergency",
+        "startSec": 17.484,
+        "endSec": 17.913,
+        "emphasis": false
+      },
+      {
+        "text": "speaker",
+        "startSec": 17.913,
+        "endSec": 18.247,
+        "emphasis": false
+      },
+      {
+        "text": "crackled",
+        "startSec": 18.247,
+        "endSec": 18.628,
+        "emphasis": false
+      },
+      {
+        "text": "on.",
+        "startSec": 18.628,
+        "endSec": 18.876,
+        "emphasis": false
+      },
+      {
+        "text": "Elena,",
+        "startSec": 19.284,
+        "endSec": 19.629,
+        "emphasis": true
+      },
+      {
+        "text": "listen",
+        "startSec": 19.629,
+        "endSec": 19.942,
+        "emphasis": false
+      },
+      {
+        "text": "to",
+        "startSec": 19.942,
+        "endSec": 20.047,
+        "emphasis": false
+      },
+      {
+        "text": "me!",
+        "startSec": 20.047,
+        "endSec": 20.319,
+        "emphasis": false
+      },
+      {
+        "text": "Don't",
+        "startSec": 20.319,
+        "endSec": 20.581,
+        "emphasis": true
+      },
+      {
+        "text": "let",
+        "startSec": 20.581,
+        "endSec": 20.738,
+        "emphasis": false
+      },
+      {
+        "text": "it",
+        "startSec": 20.738,
+        "endSec": 20.842,
+        "emphasis": false
+      },
+      {
+        "text": "stop",
+        "startSec": 20.842,
+        "endSec": 21.052,
+        "emphasis": false
+      },
+      {
+        "text": "at",
+        "startSec": 21.052,
+        "endSec": 21.156,
+        "emphasis": false
+      },
+      {
+        "text": "fifty!",
+        "startSec": 21.156,
+        "endSec": 21.585,
+        "emphasis": true
+      },
+      {
+        "text": "Keep",
+        "startSec": 21.585,
+        "endSec": 21.794,
+        "emphasis": false
+      },
+      {
+        "text": "pressing",
+        "startSec": 21.794,
+        "endSec": 22.213,
+        "emphasis": false
+      },
+      {
+        "text": "close!",
+        "startSec": 22.213,
+        "endSec": 22.641,
+        "emphasis": true
+      },
+      {
+        "text": "How",
+        "startSec": 23.097,
+        "endSec": 23.238,
+        "emphasis": false
+      },
+      {
+        "text": "did",
+        "startSec": 23.238,
+        "endSec": 23.378,
+        "emphasis": false
+      },
+      {
+        "text": "it",
+        "startSec": 23.378,
+        "endSec": 23.472,
+        "emphasis": false
+      },
+      {
+        "text": "know",
+        "startSec": 23.472,
+        "endSec": 23.66,
+        "emphasis": false
+      },
+      {
+        "text": "my",
+        "startSec": 23.66,
+        "endSec": 23.753,
+        "emphasis": false
+      },
+      {
+        "text": "name?",
+        "startSec": 23.753,
+        "endSec": 24.091,
+        "emphasis": true
+      },
+      {
+        "text": "I",
+        "startSec": 24.297,
+        "endSec": 24.387,
+        "emphasis": false
+      },
+      {
+        "text": "mashed",
+        "startSec": 24.387,
+        "endSec": 24.657,
+        "emphasis": false
+      },
+      {
+        "text": "the",
+        "startSec": 24.657,
+        "endSec": 24.791,
+        "emphasis": false
+      },
+      {
+        "text": "close",
+        "startSec": 24.791,
+        "endSec": 25.017,
+        "emphasis": true
+      },
+      {
+        "text": "button",
+        "startSec": 25.017,
+        "endSec": 25.286,
+        "emphasis": false
+      },
+      {
+        "text": "as",
+        "startSec": 25.286,
+        "endSec": 25.377,
+        "emphasis": false
+      },
+      {
+        "text": "hard",
+        "startSec": 25.377,
+        "endSec": 25.556,
+        "emphasis": false
+      },
+      {
+        "text": "as",
+        "startSec": 25.556,
+        "endSec": 25.646,
+        "emphasis": false
+      },
+      {
+        "text": "I",
+        "startSec": 25.646,
+        "endSec": 25.736,
+        "emphasis": false
+      },
+      {
+        "text": "could.",
+        "startSec": 25.736,
+        "endSec": 26.105,
+        "emphasis": false
+      },
+      {
+        "text": "47.",
+        "startSec": 26.291,
+        "endSec": 26.901,
+        "emphasis": true
+      },
+      {
+        "text": "48.",
+        "startSec": 26.901,
+        "endSec": 27.509,
+        "emphasis": true
+      },
+      {
+        "text": "49.",
+        "startSec": 27.509,
+        "endSec": 28.072,
+        "emphasis": true
+      },
+      {
+        "text": "Every",
+        "startSec": 28.296,
+        "endSec": 28.549,
+        "emphasis": false
+      },
+      {
+        "text": "time",
+        "startSec": 28.549,
+        "endSec": 28.752,
+        "emphasis": false
+      },
+      {
+        "text": "I",
+        "startSec": 28.752,
+        "endSec": 28.853,
+        "emphasis": false
+      },
+      {
+        "text": "hit",
+        "startSec": 28.853,
+        "endSec": 29.005,
+        "emphasis": false
+      },
+      {
+        "text": "close,",
+        "startSec": 29.005,
+        "endSec": 29.339,
+        "emphasis": true
+      },
+      {
+        "text": "the",
+        "startSec": 29.339,
+        "endSec": 29.491,
+        "emphasis": false
+      },
+      {
+        "text": "floor",
+        "startSec": 29.491,
+        "endSec": 29.744,
+        "emphasis": false
+      },
+      {
+        "text": "number",
+        "startSec": 29.744,
+        "endSec": 30.048,
+        "emphasis": false
+      },
+      {
+        "text": "jumped",
+        "startSec": 30.048,
+        "endSec": 30.35,
+        "emphasis": false
+      },
+      {
+        "text": "faster.",
+        "startSec": 30.35,
+        "endSec": 30.816,
+        "emphasis": true
+      },
+      {
+        "text": "Then",
+        "startSec": 31.04,
+        "endSec": 31.208,
+        "emphasis": false
+      },
+      {
+        "text": "I",
+        "startSec": 31.208,
+        "endSec": 31.292,
+        "emphasis": false
+      },
+      {
+        "text": "looked",
+        "startSec": 31.292,
+        "endSec": 31.545,
+        "emphasis": false
+      },
+      {
+        "text": "back",
+        "startSec": 31.545,
+        "endSec": 31.713,
+        "emphasis": false
+      },
+      {
+        "text": "at",
+        "startSec": 31.713,
+        "endSec": 31.797,
+        "emphasis": false
+      },
+      {
+        "text": "the",
+        "startSec": 31.797,
+        "endSec": 31.923,
+        "emphasis": false
+      },
+      {
+        "text": "fog",
+        "startSec": 31.923,
+        "endSec": 32.049,
+        "emphasis": false
+      },
+      {
+        "text": "on",
+        "startSec": 32.049,
+        "endSec": 32.134,
+        "emphasis": false
+      },
+      {
+        "text": "the",
+        "startSec": 32.134,
+        "endSec": 32.26,
+        "emphasis": false
+      },
+      {
+        "text": "mirror.",
+        "startSec": 32.26,
+        "endSec": 32.646,
+        "emphasis": false
+      },
+      {
+        "text": "Those",
+        "startSec": 32.889,
+        "endSec": 33.131,
+        "emphasis": false
+      },
+      {
+        "text": "handprints",
+        "startSec": 33.131,
+        "endSec": 33.614,
+        "emphasis": true
+      },
+      {
+        "text": "weren't",
+        "startSec": 33.614,
+        "endSec": 33.952,
+        "emphasis": false
+      },
+      {
+        "text": "trying",
+        "startSec": 33.952,
+        "endSec": 34.242,
+        "emphasis": false
+      },
+      {
+        "text": "to",
+        "startSec": 34.242,
+        "endSec": 34.339,
+        "emphasis": false
+      },
+      {
+        "text": "grab",
+        "startSec": 34.339,
+        "endSec": 34.532,
+        "emphasis": false
+      },
+      {
+        "text": "me.",
+        "startSec": 34.532,
+        "endSec": 34.783,
+        "emphasis": false
+      },
+      {
+        "text": "They",
+        "startSec": 34.783,
+        "endSec": 34.977,
+        "emphasis": false
+      },
+      {
+        "text": "wrote",
+        "startSec": 34.977,
+        "endSec": 35.219,
+        "emphasis": false
+      },
+      {
+        "text": "two",
+        "startSec": 35.219,
+        "endSec": 35.363,
+        "emphasis": false
+      },
+      {
+        "text": "words.",
+        "startSec": 35.363,
+        "endSec": 35.76,
+        "emphasis": false
+      },
+      {
+        "text": "Don't",
+        "startSec": 36.003,
+        "endSec": 36.232,
+        "emphasis": true
+      },
+      {
+        "text": "press.",
+        "startSec": 36.232,
+        "endSec": 36.606,
+        "emphasis": true
+      },
+      {
+        "text": "I",
+        "startSec": 36.943,
+        "endSec": 37.059,
+        "emphasis": false
+      },
+      {
+        "text": "ripped",
+        "startSec": 37.059,
+        "endSec": 37.405,
+        "emphasis": false
+      },
+      {
+        "text": "open",
+        "startSec": 37.405,
+        "endSec": 37.634,
+        "emphasis": true
+      },
+      {
+        "text": "the",
+        "startSec": 37.634,
+        "endSec": 37.807,
+        "emphasis": false
+      },
+      {
+        "text": "intercom",
+        "startSec": 37.807,
+        "endSec": 38.269,
+        "emphasis": false
+      },
+      {
+        "text": "panel.",
+        "startSec": 38.269,
+        "endSec": 38.741,
+        "emphasis": false
+      },
+      {
+        "text": "Empty.",
+        "startSec": 38.741,
+        "endSec": 39.214,
+        "emphasis": true
+      },
+      {
+        "text": "No",
+        "startSec": 39.214,
+        "endSec": 39.329,
+        "emphasis": false
+      },
+      {
+        "text": "wires.",
+        "startSec": 39.329,
+        "endSec": 39.802,
+        "emphasis": true
+      },
+      {
+        "text": "Dead",
+        "startSec": 39.802,
+        "endSec": 40.033,
+        "emphasis": true
+      },
+      {
+        "text": "for",
+        "startSec": 40.033,
+        "endSec": 40.205,
+        "emphasis": false
+      },
+      {
+        "text": "years.",
+        "startSec": 40.205,
+        "endSec": 40.677,
+        "emphasis": false
+      },
+      {
+        "text": "The",
+        "startSec": 40.939,
+        "endSec": 41.091,
+        "emphasis": false
+      },
+      {
+        "text": "voice",
+        "startSec": 41.091,
+        "endSec": 41.344,
+        "emphasis": false
+      },
+      {
+        "text": "wasn't",
+        "startSec": 41.344,
+        "endSec": 41.648,
+        "emphasis": false
+      },
+      {
+        "text": "saving",
+        "startSec": 41.648,
+        "endSec": 41.95,
+        "emphasis": true
+      },
+      {
+        "text": "me.",
+        "startSec": 41.95,
+        "endSec": 42.214,
+        "emphasis": false
+      },
+      {
+        "text": "Every",
+        "startSec": 42.214,
+        "endSec": 42.466,
+        "emphasis": false
+      },
+      {
+        "text": "press",
+        "startSec": 42.466,
+        "endSec": 42.72,
+        "emphasis": true
+      },
+      {
+        "text": "pulled",
+        "startSec": 42.72,
+        "endSec": 43.022,
+        "emphasis": false
+      },
+      {
+        "text": "me",
+        "startSec": 43.022,
+        "endSec": 43.123,
+        "emphasis": false
+      },
+      {
+        "text": "higher",
+        "startSec": 43.123,
+        "endSec": 43.427,
+        "emphasis": true
+      },
+      {
+        "text": "to",
+        "startSec": 43.427,
+        "endSec": 43.528,
+        "emphasis": false
+      },
+      {
+        "text": "it.",
+        "startSec": 43.528,
+        "endSec": 43.791,
+        "emphasis": false
+      },
+      {
+        "text": "Floor",
+        "startSec": 44.091,
+        "endSec": 44.349,
+        "emphasis": false
+      },
+      {
+        "text": "fifty.",
+        "startSec": 44.349,
+        "endSec": 44.775,
+        "emphasis": true
+      },
+      {
+        "text": "The",
+        "startSec": 44.775,
+        "endSec": 44.93,
+        "emphasis": false
+      },
+      {
+        "text": "steel",
+        "startSec": 44.93,
+        "endSec": 45.189,
+        "emphasis": false
+      },
+      {
+        "text": "doors",
+        "startSec": 45.189,
+        "endSec": 45.448,
+        "emphasis": false
+      },
+      {
+        "text": "slid",
+        "startSec": 45.448,
+        "endSec": 45.655,
+        "emphasis": false
+      },
+      {
+        "text": "open.",
+        "startSec": 45.655,
+        "endSec": 46.028,
+        "emphasis": true
+      }
+    ]
+  },
+  "audio": {
+    "voiceover": [
+      {
+        "src": "voz/f50-elena-a.wav",
+        "startSec": 0.2,
+        "durationSec": 18.776,
+        "trimStartSec": 0,
+        "volume": 1.05,
+        "playbackRate": 1.07,
+        "fadeInSec": 0.03,
+        "fadeOutSec": 0.06
+      },
+      {
+        "src": "voz/f50-intercom-fx.wav",
+        "startSec": 19.226,
+        "durationSec": 3.515,
+        "trimStartSec": 0,
+        "volume": 1.18,
+        "playbackRate": 1.04,
+        "fadeInSec": 0.02,
+        "fadeOutSec": 0.06
+      },
+      {
+        "src": "voz/f50-elena-b.wav",
+        "startSec": 23.041,
+        "durationSec": 23.087,
+        "trimStartSec": 0,
+        "volume": 1.06,
+        "playbackRate": 1.07,
+        "fadeInSec": 0.03,
+        "fadeOutSec": 0.08
+      }
+    ],
+    "music": {
+      "src": "music/floor50-trilha.wav",
+      "startSec": 0,
+      "trimStartSec": 0,
+      "volume": 0.94,
+      "loop": false,
+      "fadeInSec": 0.3,
+      "fadeOutSec": 0.8,
+      "ducking": {
+        "enabled": true,
+        "duckToVolume": 0.58,
+        "attackSec": 0.18,
+        "releaseSec": 0.35
+      }
+    },
+    "sfx": []
+  }
+}

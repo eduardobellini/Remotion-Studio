@@ -1,0 +1,2964 @@
+{
+  "version": "1.0",
+  "title": "The Button B2",
+  "format": "short-9x16",
+  "fps": 60,
+  "brand": {
+    "primaryColor": "#3B82F6",
+    "secondaryColor": "#EF4444",
+    "accentColor": "#FACC15",
+    "backgroundColor": "#05070C",
+    "surfaceColor": "#141824",
+    "textColor": "#FAFAFA",
+    "mutedTextColor": "#A1A1AA",
+    "channelName": "Remotion AI Studio",
+    "channelHandle": "@remotionstudio"
+  },
+  "look": {
+    "preset": "cinematic",
+    "brightness": 1.02,
+    "contrast": 1.05,
+    "saturation": 1.08,
+    "vignette": 0.24,
+    "filmGrain": 0.04,
+    "letterbox": false,
+    "showSafeZones": false
+  },
+  "flow": {
+    "enabled": true,
+    "defaultTransition": "smooth-fade",
+    "defaultTransitionDurationSec": 0.35,
+    "overrideCuts": false,
+    "cameraDrift": 0.35
+  },
+  "chrome": {
+    "showProgressBar": true,
+    "progressBarPosition": "top",
+    "showChapterBar": false,
+    "showWatermark": false,
+    "showWaveform": false
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "name": "01 - Hook: Button B2",
+      "durationSec": 5.202,
+      "proceduralBackground": {
+        "preset": "elevator-3d",
+        "shot": "ext-panel",
+        "faces": {
+          "lucas": "neutral"
+        },
+        "talk": [
+          {
+            "who": "lucas",
+            "startSec": 0.319,
+            "endSec": 0.414
+          },
+          {
+            "who": "lucas",
+            "startSec": 0.414,
+            "endSec": 0.794
+          },
+          {
+            "who": "lucas",
+            "startSec": 0.794,
+            "endSec": 0.984
+          },
+          {
+            "who": "lucas",
+            "startSec": 0.984,
+            "endSec": 1.126
+          },
+          {
+            "who": "lucas",
+            "startSec": 1.126,
+            "endSec": 1.268
+          },
+          {
+            "who": "lucas",
+            "startSec": 1.268,
+            "endSec": 1.815
+          },
+          {
+            "who": "lucas",
+            "startSec": 1.987,
+            "endSec": 2.141
+          },
+          {
+            "who": "lucas",
+            "startSec": 2.141,
+            "endSec": 2.449
+          },
+          {
+            "who": "lucas",
+            "startSec": 2.449,
+            "endSec": 2.603
+          },
+          {
+            "who": "lucas",
+            "startSec": 2.603,
+            "endSec": 3.107
+          },
+          {
+            "who": "lucas",
+            "startSec": 3.107,
+            "endSec": 3.364
+          },
+          {
+            "who": "lucas",
+            "startSec": 3.364,
+            "endSec": 3.467
+          },
+          {
+            "who": "lucas",
+            "startSec": 3.467,
+            "endSec": 3.57
+          },
+          {
+            "who": "lucas",
+            "startSec": 3.57,
+            "endSec": 3.775
+          },
+          {
+            "who": "lucas",
+            "startSec": 3.775,
+            "endSec": 4.084
+          },
+          {
+            "who": "lucas",
+            "startSec": 4.084,
+            "endSec": 4.443
+          },
+          {
+            "who": "lucas",
+            "startSec": 4.443,
+            "endSec": 4.547
+          },
+          {
+            "who": "lucas",
+            "startSec": 4.547,
+            "endSec": 4.88
+          },
+          {
+            "who": "lucas",
+            "startSec": 5.173,
+            "endSec": 5.202
+          }
+        ],
+        "beats": []
+      },
+      "layout": "full",
+      "overlays": [
+        {
+          "type": "hook",
+          "position": "upper-third",
+          "eyebrow": "MY BUILDING ONLY HAS 1 BASEMENT",
+          "title": "Never press button B2.",
+          "highlightWord": "B2",
+          "sfx": "boom",
+          "startSec": 0.12,
+          "durationSec": 4.807
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "name": "02 - The building rule",
+      "durationSec": 4.865,
+      "proceduralBackground": {
+        "preset": "elevator-3d",
+        "shot": "hall-rule",
+        "faces": {
+          "lucas": "neutral"
+        },
+        "talk": [
+          {
+            "who": "lucas",
+            "startSec": 0,
+            "endSec": 0.028
+          },
+          {
+            "who": "lucas",
+            "startSec": 0.321,
+            "endSec": 0.581
+          },
+          {
+            "who": "lucas",
+            "startSec": 0.581,
+            "endSec": 0.754
+          },
+          {
+            "who": "lucas",
+            "startSec": 0.754,
+            "endSec": 1.057
+          },
+          {
+            "who": "lucas",
+            "startSec": 1.057,
+            "endSec": 1.294
+          },
+          {
+            "who": "lucas",
+            "startSec": 1.466,
+            "endSec": 1.67
+          },
+          {
+            "who": "lucas",
+            "startSec": 1.67,
+            "endSec": 1.823
+          },
+          {
+            "who": "lucas",
+            "startSec": 1.823,
+            "endSec": 1.925
+          },
+          {
+            "who": "lucas",
+            "startSec": 1.925,
+            "endSec": 2.077
+          },
+          {
+            "who": "lucas",
+            "startSec": 2.077,
+            "endSec": 2.281
+          },
+          {
+            "who": "lucas",
+            "startSec": 2.281,
+            "endSec": 2.535
+          },
+          {
+            "who": "lucas",
+            "startSec": 2.535,
+            "endSec": 2.637
+          },
+          {
+            "who": "lucas",
+            "startSec": 2.637,
+            "endSec": 2.982
+          },
+          {
+            "who": "lucas",
+            "startSec": 2.982,
+            "endSec": 3.085
+          },
+          {
+            "who": "lucas",
+            "startSec": 3.085,
+            "endSec": 3.339
+          },
+          {
+            "who": "lucas",
+            "startSec": 3.339,
+            "endSec": 3.492
+          },
+          {
+            "who": "lucas",
+            "startSec": 3.492,
+            "endSec": 3.695
+          },
+          {
+            "who": "lucas",
+            "startSec": 3.695,
+            "endSec": 3.95
+          },
+          {
+            "who": "lucas",
+            "startSec": 3.95,
+            "endSec": 4.051
+          },
+          {
+            "who": "lucas",
+            "startSec": 4.051,
+            "endSec": 4.535
+          },
+          {
+            "who": "lucas",
+            "startSec": 4.845,
+            "endSec": 4.865
+          }
+        ],
+        "beats": []
+      },
+      "layout": "full",
+      "overlays": [],
+      "transition": {
+        "type": "smooth-fade",
+        "durationSec": 0.35,
+        "sfx": "none",
+        "sfxVolume": 0
+      }
+    },
+    {
+      "id": "s03",
+      "name": "03 - Lucas rides late",
+      "durationSec": 1.68,
+      "proceduralBackground": {
+        "preset": "elevator-3d",
+        "shot": "lucas-enter",
+        "faces": {
+          "lucas": "tired"
+        },
+        "talk": [
+          {
+            "who": "lucas",
+            "startSec": 0,
+            "endSec": 0.02
+          },
+          {
+            "who": "lucas",
+            "startSec": 0.33,
+            "endSec": 0.502
+          },
+          {
+            "who": "lucas",
+            "startSec": 0.502,
+            "endSec": 0.717
+          },
+          {
+            "who": "lucas",
+            "startSec": 0.717,
+            "endSec": 0.804
+          },
+          {
+            "who": "lucas",
+            "startSec": 0.804,
+            "endSec": 0.932
+          },
+          {
+            "who": "lucas",
+            "startSec": 0.932,
+            "endSec": 1.105
+          },
+          {
+            "who": "lucas",
+            "startSec": 1.105,
+            "endSec": 1.427
+          },
+          {
+            "who": "lucas",
+            "startSec": 1.582,
+            "endSec": 1.68
+          }
+        ],
+        "beats": [
+          1.205
+        ]
+      },
+      "layout": "full",
+      "overlays": [],
+      "transition": {
+        "type": "smooth-fade",
+        "durationSec": 0.35,
+        "sfx": "none",
+        "sfxVolume": 0
+      }
+    },
+    {
+      "id": "s04",
+      "name": "04 - White bandage on left hand",
+      "durationSec": 4.838,
+      "proceduralBackground": {
+        "preset": "elevator-3d",
+        "shot": "bandage-hand",
+        "faces": {
+          "lucas": "neutral"
+        },
+        "talk": [
+          {
+            "who": "lucas",
+            "startSec": 0,
+            "endSec": 0.097
+          },
+          {
+            "who": "lucas",
+            "startSec": 0.252,
+            "endSec": 0.356
+          },
+          {
+            "who": "lucas",
+            "startSec": 0.356,
+            "endSec": 0.513
+          },
+          {
+            "who": "lucas",
+            "startSec": 0.513,
+            "endSec": 0.669
+          },
+          {
+            "who": "lucas",
+            "startSec": 0.669,
+            "endSec": 0.774
+          },
+          {
+            "who": "lucas",
+            "startSec": 0.774,
+            "endSec": 0.982
+          },
+          {
+            "who": "lucas",
+            "startSec": 0.982,
+            "endSec": 1.192
+          },
+          {
+            "who": "lucas",
+            "startSec": 1.192,
+            "endSec": 1.65
+          },
+          {
+            "who": "lucas",
+            "startSec": 1.65,
+            "endSec": 1.755
+          },
+          {
+            "who": "lucas",
+            "startSec": 1.755,
+            "endSec": 1.859
+          },
+          {
+            "who": "lucas",
+            "startSec": 1.859,
+            "endSec": 2.225
+          },
+          {
+            "who": "lucas",
+            "startSec": 2.225,
+            "endSec": 2.329
+          },
+          {
+            "who": "lucas",
+            "startSec": 2.329,
+            "endSec": 2.433
+          },
+          {
+            "who": "lucas",
+            "startSec": 2.433,
+            "endSec": 2.537
+          },
+          {
+            "who": "lucas",
+            "startSec": 2.537,
+            "endSec": 2.799
+          },
+          {
+            "who": "lucas",
+            "startSec": 2.799,
+            "endSec": 3.346
+          },
+          {
+            "who": "lucas",
+            "startSec": 3.605,
+            "endSec": 3.691
+          },
+          {
+            "who": "lucas",
+            "startSec": 3.691,
+            "endSec": 3.99
+          },
+          {
+            "who": "lucas",
+            "startSec": 3.99,
+            "endSec": 4.204
+          },
+          {
+            "who": "lucas",
+            "startSec": 4.204,
+            "endSec": 4.568
+          },
+          {
+            "who": "lucas",
+            "startSec": 4.757,
+            "endSec": 4.838
+          }
+        ],
+        "beats": [
+          4.204
+        ]
+      },
+      "layout": "full",
+      "overlays": [
+        {
+          "type": "callout",
+          "position": "top",
+          "eyebrow": "DETAIL",
+          "title": "White bandage · Left hand",
+          "animation": "pop",
+          "startSec": 2.799,
+          "durationSec": 1.784
+        }
+      ],
+      "transition": {
+        "type": "smooth-fade",
+        "durationSec": 0.35,
+        "sfx": "none",
+        "sfxVolume": 0
+      }
+    },
+    {
+      "id": "s05",
+      "name": "05 - Ceiling flickers blue",
+      "durationSec": 1.859,
+      "proceduralBackground": {
+        "preset": "elevator-3d",
+        "shot": "lights-blue",
+        "faces": {
+          "lucas": "surprised"
+        },
+        "talk": [
+          {
+            "who": "lucas",
+            "startSec": 0,
+            "endSec": 0.08
+          },
+          {
+            "who": "lucas",
+            "startSec": 0.269,
+            "endSec": 0.418
+          },
+          {
+            "who": "lucas",
+            "startSec": 0.418,
+            "endSec": 0.53
+          },
+          {
+            "who": "lucas",
+            "startSec": 0.53,
+            "endSec": 0.79
+          },
+          {
+            "who": "lucas",
+            "startSec": 0.79,
+            "endSec": 0.976
+          },
+          {
+            "who": "lucas",
+            "startSec": 0.976,
+            "endSec": 1.311
+          },
+          {
+            "who": "lucas",
+            "startSec": 1.311,
+            "endSec": 1.589
+          },
+          {
+            "who": "lucas",
+            "startSec": 1.779,
+            "endSec": 1.859
+          }
+        ],
+        "beats": [
+          1.311
+        ]
+      },
+      "layout": "full",
+      "overlays": [],
+      "transition": {
+        "type": "smooth-fade",
+        "durationSec": 0.35,
+        "sfx": "none",
+        "sfxVolume": 0
+      }
+    },
+    {
+      "id": "s06",
+      "name": "06 - B2 lights up alone",
+      "durationSec": 2.756,
+      "proceduralBackground": {
+        "preset": "elevator-3d",
+        "shot": "panel-switch",
+        "faces": {
+          "lucas": "surprised"
+        },
+        "talk": [
+          {
+            "who": "lucas",
+            "startSec": 0,
+            "endSec": 0.08
+          },
+          {
+            "who": "lucas",
+            "startSec": 0.27,
+            "endSec": 0.532
+          },
+          {
+            "who": "lucas",
+            "startSec": 0.532,
+            "endSec": 0.742
+          },
+          {
+            "who": "lucas",
+            "startSec": 0.742,
+            "endSec": 1.046
+          },
+          {
+            "who": "lucas",
+            "startSec": 1.046,
+            "endSec": 1.203
+          },
+          {
+            "who": "lucas",
+            "startSec": 1.203,
+            "endSec": 1.308
+          },
+          {
+            "who": "lucas",
+            "startSec": 1.308,
+            "endSec": 1.465
+          },
+          {
+            "who": "lucas",
+            "startSec": 1.465,
+            "endSec": 1.622
+          },
+          {
+            "who": "lucas",
+            "startSec": 1.622,
+            "endSec": 1.728
+          },
+          {
+            "who": "lucas",
+            "startSec": 1.728,
+            "endSec": 1.832
+          },
+          {
+            "who": "lucas",
+            "startSec": 1.832,
+            "endSec": 1.989
+          },
+          {
+            "who": "lucas",
+            "startSec": 1.989,
+            "endSec": 2.33
+          },
+          {
+            "who": "lucas",
+            "startSec": 2.658,
+            "endSec": 2.756
+          }
+        ],
+        "beats": [
+          1.465
+        ]
+      },
+      "layout": "full",
+      "overlays": [],
+      "transition": {
+        "type": "smooth-fade",
+        "durationSec": 0.35,
+        "sfx": "none",
+        "sfxVolume": 0
+      }
+    },
+    {
+      "id": "s07",
+      "name": "07 - Elevator drops",
+      "durationSec": 1.448,
+      "proceduralBackground": {
+        "preset": "elevator-3d",
+        "shot": "elevator-drop",
+        "faces": {
+          "lucas": "shock"
+        },
+        "talk": [
+          {
+            "who": "lucas",
+            "startSec": 0.302,
+            "endSec": 0.424
+          },
+          {
+            "who": "lucas",
+            "startSec": 0.424,
+            "endSec": 0.75
+          },
+          {
+            "who": "lucas",
+            "startSec": 0.75,
+            "endSec": 1.178
+          },
+          {
+            "who": "lucas",
+            "startSec": 1.368,
+            "endSec": 1.448
+          }
+        ],
+        "beats": []
+      },
+      "layout": "full",
+      "overlays": [],
+      "transition": {
+        "type": "whip-up",
+        "durationSec": 0.4,
+        "sfx": "whoosh",
+        "sfxVolume": 0.35
+      }
+    },
+    {
+      "id": "s08",
+      "name": "08 - Display 7 -> 4 -> 1 -> B1 -> B2",
+      "durationSec": 2.614,
+      "proceduralBackground": {
+        "preset": "elevator-3d",
+        "shot": "display-count",
+        "faces": {
+          "lucas": "shock"
+        },
+        "talk": [
+          {
+            "who": "lucas",
+            "startSec": 0,
+            "endSec": 0.08
+          },
+          {
+            "who": "lucas",
+            "startSec": 0.27,
+            "endSec": 0.64
+          },
+          {
+            "who": "lucas",
+            "startSec": 0.64,
+            "endSec": 0.966
+          },
+          {
+            "who": "lucas",
+            "startSec": 0.966,
+            "endSec": 1.249
+          },
+          {
+            "who": "lucas",
+            "startSec": 1.249,
+            "endSec": 1.597
+          },
+          {
+            "who": "lucas",
+            "startSec": 1.597,
+            "endSec": 1.88
+          },
+          {
+            "who": "lucas",
+            "startSec": 1.88,
+            "endSec": 1.967
+          },
+          {
+            "who": "lucas",
+            "startSec": 1.967,
+            "endSec": 2.249
+          }
+        ],
+        "beats": [
+          0.64,
+          0.966,
+          1.249,
+          1.88
+        ]
+      },
+      "layout": "full",
+      "overlays": [
+        {
+          "type": "callout",
+          "position": "top",
+          "title": "FLOOR B2",
+          "animation": "pop",
+          "startSec": 1.88,
+          "durationSec": 0.509
+        }
+      ],
+      "transition": {
+        "type": "smooth-fade",
+        "durationSec": 0.35,
+        "sfx": "none",
+        "sfxVolume": 0
+      }
+    },
+    {
+      "id": "s09",
+      "name": "09 - Doors open on B2",
+      "durationSec": 2.11,
+      "proceduralBackground": {
+        "preset": "elevator-3d",
+        "shot": "doors-open-b2",
+        "faces": {
+          "lucas": "shock",
+          "copy": "happy"
+        },
+        "talk": [
+          {
+            "who": "lucas",
+            "startSec": 0.365,
+            "endSec": 0.539
+          },
+          {
+            "who": "lucas",
+            "startSec": 0.539,
+            "endSec": 0.67
+          },
+          {
+            "who": "lucas",
+            "startSec": 0.67,
+            "endSec": 0.887
+          },
+          {
+            "who": "lucas",
+            "startSec": 0.887,
+            "endSec": 1.061
+          },
+          {
+            "who": "lucas",
+            "startSec": 1.061,
+            "endSec": 1.314
+          },
+          {
+            "who": "lucas",
+            "startSec": 1.314,
+            "endSec": 1.401
+          },
+          {
+            "who": "lucas",
+            "startSec": 1.401,
+            "endSec": 1.771
+          },
+          {
+            "who": "lucas",
+            "startSec": 1.978,
+            "endSec": 2.075
+          },
+          {
+            "who": "lucas",
+            "startSec": 2.075,
+            "endSec": 2.11
+          }
+        ],
+        "beats": [
+          0.275
+        ]
+      },
+      "layout": "full",
+      "overlays": [],
+      "transition": {
+        "type": "smooth-fade",
+        "durationSec": 0.35,
+        "sfx": "none",
+        "sfxVolume": 0
+      }
+    },
+    {
+      "id": "s10",
+      "name": "10 - Identical 7th floor (blue light)",
+      "durationSec": 4.541,
+      "proceduralBackground": {
+        "preset": "elevator-3d",
+        "shot": "same-hall-b2",
+        "faces": {
+          "lucas": "surprised"
+        },
+        "talk": [
+          {
+            "who": "lucas",
+            "startSec": 0,
+            "endSec": 0.011
+          },
+          {
+            "who": "lucas",
+            "startSec": 0.218,
+            "endSec": 0.315
+          },
+          {
+            "who": "lucas",
+            "startSec": 0.315,
+            "endSec": 0.606
+          },
+          {
+            "who": "lucas",
+            "startSec": 0.606,
+            "endSec": 0.703
+          },
+          {
+            "who": "lucas",
+            "startSec": 0.703,
+            "endSec": 1.042
+          },
+          {
+            "who": "lucas",
+            "startSec": 1.042,
+            "endSec": 1.502
+          },
+          {
+            "who": "lucas",
+            "startSec": 1.502,
+            "endSec": 1.6
+          },
+          {
+            "who": "lucas",
+            "startSec": 1.6,
+            "endSec": 1.745
+          },
+          {
+            "who": "lucas",
+            "startSec": 1.745,
+            "endSec": 1.842
+          },
+          {
+            "who": "lucas",
+            "startSec": 1.842,
+            "endSec": 2.181
+          },
+          {
+            "who": "lucas",
+            "startSec": 2.181,
+            "endSec": 2.593
+          },
+          {
+            "who": "lucas",
+            "startSec": 2.8,
+            "endSec": 2.998
+          },
+          {
+            "who": "lucas",
+            "startSec": 2.998,
+            "endSec": 3.419
+          },
+          {
+            "who": "lucas",
+            "startSec": 3.419,
+            "endSec": 3.618
+          },
+          {
+            "who": "lucas",
+            "startSec": 3.618,
+            "endSec": 3.766
+          },
+          {
+            "who": "lucas",
+            "startSec": 3.766,
+            "endSec": 4.237
+          },
+          {
+            "who": "lucas",
+            "startSec": 4.495,
+            "endSec": 4.541
+          }
+        ],
+        "beats": []
+      },
+      "layout": "full",
+      "overlays": [],
+      "transition": {
+        "type": "smooth-fade",
+        "durationSec": 0.35,
+        "sfx": "none",
+        "sfxVolume": 0
+      }
+    },
+    {
+      "id": "s11",
+      "name": "11 - Standing outside was me",
+      "durationSec": 3.071,
+      "proceduralBackground": {
+        "preset": "elevator-3d",
+        "shot": "copy-standing",
+        "faces": {
+          "lucas": "shock",
+          "copy": "happy"
+        },
+        "talk": [
+          {
+            "who": "lucas",
+            "startSec": 0,
+            "endSec": 0.046
+          },
+          {
+            "who": "lucas",
+            "startSec": 0.304,
+            "endSec": 0.575
+          },
+          {
+            "who": "lucas",
+            "startSec": 0.575,
+            "endSec": 0.935
+          },
+          {
+            "who": "lucas",
+            "startSec": 0.935,
+            "endSec": 1.331
+          },
+          {
+            "who": "lucas",
+            "startSec": 1.331,
+            "endSec": 1.646
+          },
+          {
+            "who": "lucas",
+            "startSec": 1.646,
+            "endSec": 1.781
+          },
+          {
+            "who": "lucas",
+            "startSec": 1.781,
+            "endSec": 1.916
+          },
+          {
+            "who": "lucas",
+            "startSec": 1.916,
+            "endSec": 2.358
+          },
+          {
+            "who": "lucas",
+            "startSec": 2.358,
+            "endSec": 2.492
+          },
+          {
+            "who": "lucas",
+            "startSec": 2.492,
+            "endSec": 2.74
+          },
+          {
+            "who": "lucas",
+            "startSec": 3.051,
+            "endSec": 3.071
+          }
+        ],
+        "beats": []
+      },
+      "layout": "full",
+      "overlays": [],
+      "transition": {
+        "type": "smooth-fade",
+        "durationSec": 0.35,
+        "sfx": "none",
+        "sfxVolume": 0
+      }
+    },
+    {
+      "id": "s12",
+      "name": "12 - Holding key 704",
+      "durationSec": 3.212,
+      "proceduralBackground": {
+        "preset": "elevator-3d",
+        "shot": "copy-key",
+        "faces": {
+          "lucas": "shock",
+          "copy": "happy"
+        },
+        "talk": [
+          {
+            "who": "lucas",
+            "startSec": 0,
+            "endSec": 0.019
+          },
+          {
+            "who": "lucas",
+            "startSec": 0.33,
+            "endSec": 0.831
+          },
+          {
+            "who": "lucas",
+            "startSec": 0.831,
+            "endSec": 1.165
+          },
+          {
+            "who": "lucas",
+            "startSec": 1.165,
+            "endSec": 1.308
+          },
+          {
+            "who": "lucas",
+            "startSec": 1.308,
+            "endSec": 1.547
+          },
+          {
+            "who": "lucas",
+            "startSec": 1.547,
+            "endSec": 1.69
+          },
+          {
+            "who": "lucas",
+            "startSec": 1.69,
+            "endSec": 1.785
+          },
+          {
+            "who": "lucas",
+            "startSec": 1.785,
+            "endSec": 2.215
+          },
+          {
+            "who": "lucas",
+            "startSec": 2.215,
+            "endSec": 2.454
+          },
+          {
+            "who": "lucas",
+            "startSec": 2.454,
+            "endSec": 2.549
+          },
+          {
+            "who": "lucas",
+            "startSec": 2.549,
+            "endSec": 2.907
+          },
+          {
+            "who": "lucas",
+            "startSec": 3.166,
+            "endSec": 3.212
+          }
+        ],
+        "beats": []
+      },
+      "layout": "full",
+      "overlays": [],
+      "transition": {
+        "type": "smooth-fade",
+        "durationSec": 0.35,
+        "sfx": "none",
+        "sfxVolume": 0
+      }
+    },
+    {
+      "id": "s13",
+      "name": "13 - He raises his left hand",
+      "durationSec": 2.062,
+      "proceduralBackground": {
+        "preset": "elevator-3d",
+        "shot": "copy-wave",
+        "faces": {
+          "lucas": "shock",
+          "copy": "happy"
+        },
+        "talk": [
+          {
+            "who": "lucas",
+            "startSec": 0,
+            "endSec": 0.045
+          },
+          {
+            "who": "lucas",
+            "startSec": 0.304,
+            "endSec": 0.393
+          },
+          {
+            "who": "lucas",
+            "startSec": 0.393,
+            "endSec": 0.66
+          },
+          {
+            "who": "lucas",
+            "startSec": 0.66,
+            "endSec": 0.794
+          },
+          {
+            "who": "lucas",
+            "startSec": 0.794,
+            "endSec": 0.971
+          },
+          {
+            "who": "lucas",
+            "startSec": 0.971,
+            "endSec": 1.15
+          },
+          {
+            "who": "lucas",
+            "startSec": 1.15,
+            "endSec": 1.238
+          },
+          {
+            "who": "lucas",
+            "startSec": 1.238,
+            "endSec": 1.573
+          },
+          {
+            "who": "lucas",
+            "startSec": 1.901,
+            "endSec": 2.062
+          }
+        ],
+        "beats": [
+          0.393
+        ]
+      },
+      "layout": "full",
+      "overlays": [],
+      "transition": {
+        "type": "smooth-fade",
+        "durationSec": 0.35,
+        "sfx": "none",
+        "sfxVolume": 0
+      }
+    },
+    {
+      "id": "s14",
+      "name": "14 - Reveal: bare hand, no bandage",
+      "durationSec": 2.549,
+      "proceduralBackground": {
+        "preset": "elevator-3d",
+        "shot": "hand-reveal",
+        "faces": {
+          "lucas": "shock",
+          "copy": "happy"
+        },
+        "talk": [
+          {
+            "who": "lucas",
+            "startSec": 0,
+            "endSec": 0.161
+          },
+          {
+            "who": "lucas",
+            "startSec": 0.489,
+            "endSec": 0.943
+          },
+          {
+            "who": "lucas",
+            "startSec": 0.943,
+            "endSec": 1.284
+          },
+          {
+            "who": "lucas",
+            "startSec": 1.284,
+            "endSec": 1.376
+          },
+          {
+            "who": "lucas",
+            "startSec": 1.376,
+            "endSec": 1.853
+          },
+          {
+            "who": "lucas",
+            "startSec": 2.301,
+            "endSec": 2.437
+          },
+          {
+            "who": "lucas",
+            "startSec": 2.437,
+            "endSec": 2.549
+          }
+        ],
+        "beats": []
+      },
+      "layout": "full",
+      "overlays": [
+        {
+          "type": "callout",
+          "position": "top",
+          "eyebrow": "THE PROOF",
+          "title": "Left hand · NO bandage",
+          "animation": "pop",
+          "startSec": 0.445,
+          "durationSec": 1.829
+        }
+      ],
+      "transition": {
+        "type": "morph-zoom",
+        "durationSec": 0.65,
+        "sfx": "none",
+        "sfxVolume": 0
+      }
+    },
+    {
+      "id": "s15",
+      "name": "15 - Realization: it came to switch places",
+      "durationSec": 3.99,
+      "proceduralBackground": {
+        "preset": "elevator-3d",
+        "shot": "lights-blue",
+        "faces": {
+          "lucas": "shock",
+          "copy": "happy"
+        },
+        "talk": [
+          {
+            "who": "lucas",
+            "startSec": 0.102,
+            "endSec": 0.238
+          },
+          {
+            "who": "lucas",
+            "startSec": 0.238,
+            "endSec": 0.599
+          },
+          {
+            "who": "lucas",
+            "startSec": 0.599,
+            "endSec": 0.825
+          },
+          {
+            "who": "lucas",
+            "startSec": 0.825,
+            "endSec": 1.005
+          },
+          {
+            "who": "lucas",
+            "startSec": 1.005,
+            "endSec": 1.096
+          },
+          {
+            "who": "lucas",
+            "startSec": 1.096,
+            "endSec": 1.321
+          },
+          {
+            "who": "lucas",
+            "startSec": 1.321,
+            "endSec": 1.705
+          },
+          {
+            "who": "lucas",
+            "startSec": 1.895,
+            "endSec": 1.991
+          },
+          {
+            "who": "lucas",
+            "startSec": 1.991,
+            "endSec": 2.184
+          },
+          {
+            "who": "lucas",
+            "startSec": 2.184,
+            "endSec": 2.377
+          },
+          {
+            "who": "lucas",
+            "startSec": 2.377,
+            "endSec": 2.474
+          },
+          {
+            "who": "lucas",
+            "startSec": 2.474,
+            "endSec": 2.765
+          },
+          {
+            "who": "lucas",
+            "startSec": 2.765,
+            "endSec": 3.054
+          },
+          {
+            "who": "lucas",
+            "startSec": 3.054,
+            "endSec": 3.247
+          },
+          {
+            "who": "lucas",
+            "startSec": 3.247,
+            "endSec": 3.513
+          },
+          {
+            "who": "lucas",
+            "startSec": 3.84,
+            "endSec": 3.935
+          },
+          {
+            "who": "lucas",
+            "startSec": 3.935,
+            "endSec": 3.99
+          }
+        ],
+        "beats": [
+          -9.825
+        ]
+      },
+      "layout": "full",
+      "overlays": [],
+      "transition": {
+        "type": "smooth-fade",
+        "durationSec": 0.35,
+        "sfx": "none",
+        "sfxVolume": 0
+      }
+    },
+    {
+      "id": "s16",
+      "name": "16 - Slams close button",
+      "durationSec": 2.981,
+      "proceduralBackground": {
+        "preset": "elevator-3d",
+        "shot": "mash-close",
+        "faces": {
+          "lucas": "shock",
+          "copy": "happy"
+        },
+        "talk": [
+          {
+            "who": "lucas",
+            "startSec": 0.2,
+            "endSec": 0.295
+          },
+          {
+            "who": "lucas",
+            "startSec": 0.295,
+            "endSec": 0.625
+          },
+          {
+            "who": "lucas",
+            "startSec": 0.625,
+            "endSec": 0.766
+          },
+          {
+            "who": "lucas",
+            "startSec": 0.766,
+            "endSec": 1.002
+          },
+          {
+            "who": "lucas",
+            "startSec": 1.002,
+            "endSec": 1.285
+          },
+          {
+            "who": "lucas",
+            "startSec": 1.285,
+            "endSec": 1.426
+          },
+          {
+            "who": "lucas",
+            "startSec": 1.426,
+            "endSec": 1.615
+          },
+          {
+            "who": "lucas",
+            "startSec": 1.615,
+            "endSec": 1.804
+          },
+          {
+            "who": "lucas",
+            "startSec": 1.804,
+            "endSec": 1.898
+          },
+          {
+            "who": "lucas",
+            "startSec": 1.898,
+            "endSec": 1.992
+          },
+          {
+            "who": "lucas",
+            "startSec": 1.992,
+            "endSec": 2.393
+          },
+          {
+            "who": "lucas",
+            "startSec": 2.582,
+            "endSec": 2.696
+          },
+          {
+            "who": "lucas",
+            "startSec": 2.696,
+            "endSec": 2.961
+          },
+          {
+            "who": "lucas",
+            "startSec": 2.961,
+            "endSec": 2.981
+          }
+        ],
+        "beats": [
+          0.725
+        ]
+      },
+      "layout": "full",
+      "overlays": [],
+      "transition": {
+        "type": "smooth-fade",
+        "durationSec": 0.35,
+        "sfx": "none",
+        "sfxVolume": 0
+      }
+    },
+    {
+      "id": "s17",
+      "name": "17 - Back on Floor 7 (warm light)",
+      "durationSec": 2.09,
+      "proceduralBackground": {
+        "preset": "elevator-3d",
+        "shot": "same-hall-warm",
+        "faces": {
+          "lucas": "surprised"
+        },
+        "talk": [
+          {
+            "who": "lucas",
+            "startSec": 0,
+            "endSec": 0.262
+          },
+          {
+            "who": "lucas",
+            "startSec": 0.451,
+            "endSec": 0.565
+          },
+          {
+            "who": "lucas",
+            "startSec": 0.565,
+            "endSec": 0.83
+          },
+          {
+            "who": "lucas",
+            "startSec": 0.83,
+            "endSec": 1.019
+          },
+          {
+            "who": "lucas",
+            "startSec": 1.019,
+            "endSec": 1.247
+          },
+          {
+            "who": "lucas",
+            "startSec": 1.247,
+            "endSec": 1.398
+          },
+          {
+            "who": "lucas",
+            "startSec": 1.398,
+            "endSec": 1.719
+          },
+          {
+            "who": "lucas",
+            "startSec": 1.944,
+            "endSec": 2.035
+          },
+          {
+            "who": "lucas",
+            "startSec": 2.035,
+            "endSec": 2.09
+          }
+        ],
+        "beats": []
+      },
+      "layout": "full",
+      "overlays": [],
+      "transition": {
+        "type": "cross-blur",
+        "durationSec": 0.85,
+        "sfx": "none",
+        "sfxVolume": 0
+      }
+    },
+    {
+      "id": "s18",
+      "name": "18 - Sprinting to 704",
+      "durationSec": 1.83,
+      "proceduralBackground": {
+        "preset": "elevator-3d",
+        "shot": "run-704",
+        "faces": {
+          "lucas": "surprised"
+        },
+        "talk": [
+          {
+            "who": "lucas",
+            "startSec": 0.204,
+            "endSec": 0.295
+          },
+          {
+            "who": "lucas",
+            "startSec": 0.295,
+            "endSec": 0.66
+          },
+          {
+            "who": "lucas",
+            "startSec": 0.66,
+            "endSec": 0.751
+          },
+          {
+            "who": "lucas",
+            "startSec": 0.751,
+            "endSec": 0.842
+          },
+          {
+            "who": "lucas",
+            "startSec": 0.842,
+            "endSec": 1.253
+          },
+          {
+            "who": "lucas",
+            "startSec": 1.253,
+            "endSec": 1.595
+          },
+          {
+            "who": "lucas",
+            "startSec": 1.785,
+            "endSec": 1.83
+          }
+        ],
+        "beats": []
+      },
+      "layout": "full",
+      "overlays": [],
+      "transition": {
+        "type": "smooth-fade",
+        "durationSec": 0.35,
+        "sfx": "none",
+        "sfxVolume": 0
+      }
+    },
+    {
+      "id": "s19",
+      "name": "19 - Hand freezes at door 704 + voice inside",
+      "durationSec": 7.411,
+      "proceduralBackground": {
+        "preset": "elevator-3d",
+        "shot": "door-704-end",
+        "faces": {
+          "lucas": "shock"
+        },
+        "talk": [
+          {
+            "who": "lucas",
+            "startSec": 0,
+            "endSec": 0.045
+          },
+          {
+            "who": "lucas",
+            "startSec": 0.235,
+            "endSec": 0.56
+          },
+          {
+            "who": "lucas",
+            "startSec": 0.56,
+            "endSec": 0.668
+          },
+          {
+            "who": "lucas",
+            "startSec": 0.668,
+            "endSec": 0.885
+          },
+          {
+            "who": "lucas",
+            "startSec": 0.885,
+            "endSec": 1.102
+          },
+          {
+            "who": "lucas",
+            "startSec": 1.102,
+            "endSec": 1.481
+          },
+          {
+            "who": "lucas",
+            "startSec": 1.481,
+            "endSec": 1.643
+          },
+          {
+            "who": "lucas",
+            "startSec": 1.643,
+            "endSec": 1.958
+          },
+          {
+            "who": "lucas",
+            "startSec": 1.958,
+            "endSec": 2.066
+          },
+          {
+            "who": "lucas",
+            "startSec": 2.066,
+            "endSec": 2.229
+          },
+          {
+            "who": "lucas",
+            "startSec": 2.229,
+            "endSec": 2.5
+          },
+          {
+            "who": "lucas",
+            "startSec": 2.5,
+            "endSec": 2.934
+          },
+          {
+            "who": "lucas",
+            "startSec": 2.934,
+            "endSec": 3.15
+          },
+          {
+            "who": "lucas",
+            "startSec": 3.15,
+            "endSec": 3.665
+          }
+        ],
+        "beats": [
+          4.205,
+          952.382
+        ]
+      },
+      "layout": "full",
+      "overlays": [
+        {
+          "type": "callout",
+          "position": "upper-third",
+          "eyebrow": "FROM INSIDE 704",
+          "title": "\"Mom, lock the door! That's not me!\"",
+          "animation": "pop",
+          "startSec": 4.205,
+          "durationSec": 2.831
+        }
+      ],
+      "transition": {
+        "type": "flash",
+        "durationSec": 0.28,
+        "sfx": "boom",
+        "sfxVolume": 0.3
+      }
+    },
+    {
+      "id": "s20",
+      "name": "20 - Lights out silence + CTA",
+      "durationSec": 6.325,
+      "proceduralBackground": {
+        "preset": "elevator-3d",
+        "shot": "door-704-end",
+        "faces": {
+          "lucas": "shock"
+        },
+        "talk": [],
+        "beats": [
+          -53.679,
+          0.225
+        ]
+      },
+      "layout": "full",
+      "overlays": [
+        {
+          "type": "cta",
+          "position": "center",
+          "eyebrow": "TWO VOICES. ONE DOOR.",
+          "title": "Who do you let in?",
+          "highlightWord": "Who",
+          "subtitle": "Comment OPEN or LOCK 👇",
+          "buttonText": "PART 2?",
+          "sfx": "boom",
+          "startSec": 2.525,
+          "durationSec": 3.7
+        }
+      ],
+      "transition": {
+        "type": "smooth-fade",
+        "durationSec": 0.35,
+        "sfx": "none",
+        "sfxVolume": 0
+      }
+    }
+  ],
+  "captions": {
+    "enabled": true,
+    "style": "hormozi",
+    "position": "bottom",
+    "maxWordsPerGroup": 3,
+    "highlightColor": "#FACC15",
+    "words": [
+      {
+        "text": "My",
+        "startSec": 0.319,
+        "endSec": 0.414,
+        "emphasis": false
+      },
+      {
+        "text": "building",
+        "startSec": 0.414,
+        "endSec": 0.794,
+        "emphasis": false
+      },
+      {
+        "text": "only",
+        "startSec": 0.794,
+        "endSec": 0.984,
+        "emphasis": false
+      },
+      {
+        "text": "has",
+        "startSec": 0.984,
+        "endSec": 1.126,
+        "emphasis": false
+      },
+      {
+        "text": "one",
+        "startSec": 1.126,
+        "endSec": 1.268,
+        "emphasis": false
+      },
+      {
+        "text": "basement.",
+        "startSec": 1.268,
+        "endSec": 1.815,
+        "emphasis": true
+      },
+      {
+        "text": "Yet",
+        "startSec": 1.987,
+        "endSec": 2.141,
+        "emphasis": false
+      },
+      {
+        "text": "inside",
+        "startSec": 2.141,
+        "endSec": 2.449,
+        "emphasis": false
+      },
+      {
+        "text": "the",
+        "startSec": 2.449,
+        "endSec": 2.603,
+        "emphasis": false
+      },
+      {
+        "text": "elevator,",
+        "startSec": 2.603,
+        "endSec": 3.107,
+        "emphasis": false
+      },
+      {
+        "text": "there",
+        "startSec": 3.107,
+        "endSec": 3.364,
+        "emphasis": false
+      },
+      {
+        "text": "is",
+        "startSec": 3.364,
+        "endSec": 3.467,
+        "emphasis": false
+      },
+      {
+        "text": "a",
+        "startSec": 3.467,
+        "endSec": 3.57,
+        "emphasis": false
+      },
+      {
+        "text": "worn",
+        "startSec": 3.57,
+        "endSec": 3.775,
+        "emphasis": false
+      },
+      {
+        "text": "button",
+        "startSec": 3.775,
+        "endSec": 4.084,
+        "emphasis": false
+      },
+      {
+        "text": "labeled",
+        "startSec": 4.084,
+        "endSec": 4.443,
+        "emphasis": false
+      },
+      {
+        "text": "B2.",
+        "startSec": 4.443,
+        "endSec": 4.88,
+        "emphasis": true
+      },
+      {
+        "text": "Nobody",
+        "startSec": 5.173,
+        "endSec": 5.433,
+        "emphasis": false
+      },
+      {
+        "text": "ever",
+        "startSec": 5.433,
+        "endSec": 5.606,
+        "emphasis": false
+      },
+      {
+        "text": "presses",
+        "startSec": 5.606,
+        "endSec": 5.909,
+        "emphasis": false
+      },
+      {
+        "text": "it.",
+        "startSec": 5.909,
+        "endSec": 6.146,
+        "emphasis": false
+      },
+      {
+        "text": "They",
+        "startSec": 6.318,
+        "endSec": 6.522,
+        "emphasis": false
+      },
+      {
+        "text": "say",
+        "startSec": 6.522,
+        "endSec": 6.675,
+        "emphasis": false
+      },
+      {
+        "text": "if",
+        "startSec": 6.675,
+        "endSec": 6.777,
+        "emphasis": false
+      },
+      {
+        "text": "you",
+        "startSec": 6.777,
+        "endSec": 6.929,
+        "emphasis": false
+      },
+      {
+        "text": "ride",
+        "startSec": 6.929,
+        "endSec": 7.133,
+        "emphasis": false
+      },
+      {
+        "text": "alone",
+        "startSec": 7.133,
+        "endSec": 7.387,
+        "emphasis": false
+      },
+      {
+        "text": "at",
+        "startSec": 7.387,
+        "endSec": 7.489,
+        "emphasis": false
+      },
+      {
+        "text": "night,",
+        "startSec": 7.489,
+        "endSec": 7.834,
+        "emphasis": false
+      },
+      {
+        "text": "it",
+        "startSec": 7.834,
+        "endSec": 7.937,
+        "emphasis": false
+      },
+      {
+        "text": "takes",
+        "startSec": 7.937,
+        "endSec": 8.191,
+        "emphasis": false
+      },
+      {
+        "text": "you",
+        "startSec": 8.191,
+        "endSec": 8.344,
+        "emphasis": false
+      },
+      {
+        "text": "down",
+        "startSec": 8.344,
+        "endSec": 8.547,
+        "emphasis": false
+      },
+      {
+        "text": "there",
+        "startSec": 8.547,
+        "endSec": 8.802,
+        "emphasis": false
+      },
+      {
+        "text": "by",
+        "startSec": 8.802,
+        "endSec": 8.903,
+        "emphasis": false
+      },
+      {
+        "text": "itself.",
+        "startSec": 8.903,
+        "endSec": 9.387,
+        "emphasis": false
+      },
+      {
+        "text": "Last",
+        "startSec": 9.697,
+        "endSec": 9.869,
+        "emphasis": false
+      },
+      {
+        "text": "night",
+        "startSec": 9.869,
+        "endSec": 10.084,
+        "emphasis": false
+      },
+      {
+        "text": "I",
+        "startSec": 10.084,
+        "endSec": 10.171,
+        "emphasis": false
+      },
+      {
+        "text": "got",
+        "startSec": 10.171,
+        "endSec": 10.299,
+        "emphasis": false
+      },
+      {
+        "text": "home",
+        "startSec": 10.299,
+        "endSec": 10.472,
+        "emphasis": false
+      },
+      {
+        "text": "late.",
+        "startSec": 10.472,
+        "endSec": 10.794,
+        "emphasis": false
+      },
+      {
+        "text": "I",
+        "startSec": 10.949,
+        "endSec": 11.053,
+        "emphasis": false
+      },
+      {
+        "text": "had",
+        "startSec": 11.053,
+        "endSec": 11.21,
+        "emphasis": false
+      },
+      {
+        "text": "cut",
+        "startSec": 11.21,
+        "endSec": 11.366,
+        "emphasis": false
+      },
+      {
+        "text": "my",
+        "startSec": 11.366,
+        "endSec": 11.471,
+        "emphasis": false
+      },
+      {
+        "text": "left",
+        "startSec": 11.471,
+        "endSec": 11.679,
+        "emphasis": false
+      },
+      {
+        "text": "hand",
+        "startSec": 11.679,
+        "endSec": 11.889,
+        "emphasis": false
+      },
+      {
+        "text": "earlier,",
+        "startSec": 11.889,
+        "endSec": 12.347,
+        "emphasis": false
+      },
+      {
+        "text": "so",
+        "startSec": 12.347,
+        "endSec": 12.452,
+        "emphasis": false
+      },
+      {
+        "text": "I",
+        "startSec": 12.452,
+        "endSec": 12.556,
+        "emphasis": false
+      },
+      {
+        "text": "wrapped",
+        "startSec": 12.556,
+        "endSec": 12.922,
+        "emphasis": false
+      },
+      {
+        "text": "it",
+        "startSec": 12.922,
+        "endSec": 13.026,
+        "emphasis": false
+      },
+      {
+        "text": "in",
+        "startSec": 13.026,
+        "endSec": 13.13,
+        "emphasis": false
+      },
+      {
+        "text": "a",
+        "startSec": 13.13,
+        "endSec": 13.234,
+        "emphasis": false
+      },
+      {
+        "text": "white",
+        "startSec": 13.234,
+        "endSec": 13.496,
+        "emphasis": false
+      },
+      {
+        "text": "bandage.",
+        "startSec": 13.496,
+        "endSec": 14.043,
+        "emphasis": true
+      },
+      {
+        "text": "I",
+        "startSec": 14.302,
+        "endSec": 14.388,
+        "emphasis": false
+      },
+      {
+        "text": "pressed",
+        "startSec": 14.388,
+        "endSec": 14.687,
+        "emphasis": false
+      },
+      {
+        "text": "floor",
+        "startSec": 14.687,
+        "endSec": 14.901,
+        "emphasis": false
+      },
+      {
+        "text": "seven.",
+        "startSec": 14.901,
+        "endSec": 15.265,
+        "emphasis": false
+      },
+      {
+        "text": "Then",
+        "startSec": 15.454,
+        "endSec": 15.603,
+        "emphasis": false
+      },
+      {
+        "text": "the",
+        "startSec": 15.603,
+        "endSec": 15.715,
+        "emphasis": false
+      },
+      {
+        "text": "ceiling",
+        "startSec": 15.715,
+        "endSec": 15.975,
+        "emphasis": false
+      },
+      {
+        "text": "light",
+        "startSec": 15.975,
+        "endSec": 16.161,
+        "emphasis": false
+      },
+      {
+        "text": "flickered",
+        "startSec": 16.161,
+        "endSec": 16.496,
+        "emphasis": false
+      },
+      {
+        "text": "blue.",
+        "startSec": 16.496,
+        "endSec": 16.774,
+        "emphasis": true
+      },
+      {
+        "text": "Seven",
+        "startSec": 16.964,
+        "endSec": 17.226,
+        "emphasis": false
+      },
+      {
+        "text": "went",
+        "startSec": 17.226,
+        "endSec": 17.436,
+        "emphasis": false
+      },
+      {
+        "text": "dark,",
+        "startSec": 17.436,
+        "endSec": 17.74,
+        "emphasis": false
+      },
+      {
+        "text": "and",
+        "startSec": 17.74,
+        "endSec": 17.897,
+        "emphasis": false
+      },
+      {
+        "text": "B2",
+        "startSec": 17.897,
+        "endSec": 18.159,
+        "emphasis": true
+      },
+      {
+        "text": "lit",
+        "startSec": 18.159,
+        "endSec": 18.316,
+        "emphasis": false
+      },
+      {
+        "text": "up",
+        "startSec": 18.316,
+        "endSec": 18.422,
+        "emphasis": false
+      },
+      {
+        "text": "on",
+        "startSec": 18.422,
+        "endSec": 18.526,
+        "emphasis": false
+      },
+      {
+        "text": "its",
+        "startSec": 18.526,
+        "endSec": 18.683,
+        "emphasis": false
+      },
+      {
+        "text": "own.",
+        "startSec": 18.683,
+        "endSec": 19.024,
+        "emphasis": false
+      },
+      {
+        "text": "The",
+        "startSec": 19.352,
+        "endSec": 19.474,
+        "emphasis": false
+      },
+      {
+        "text": "elevator",
+        "startSec": 19.474,
+        "endSec": 19.8,
+        "emphasis": false
+      },
+      {
+        "text": "dropped.",
+        "startSec": 19.8,
+        "endSec": 20.228,
+        "emphasis": true
+      },
+      {
+        "text": "Seven.",
+        "startSec": 20.418,
+        "endSec": 20.788,
+        "emphasis": false
+      },
+      {
+        "text": "Four.",
+        "startSec": 20.788,
+        "endSec": 21.114,
+        "emphasis": false
+      },
+      {
+        "text": "One.",
+        "startSec": 21.114,
+        "endSec": 21.397,
+        "emphasis": false
+      },
+      {
+        "text": "Basement",
+        "startSec": 21.397,
+        "endSec": 21.745,
+        "emphasis": true
+      },
+      {
+        "text": "one...",
+        "startSec": 21.745,
+        "endSec": 22.028,
+        "emphasis": false
+      },
+      {
+        "text": "B2.",
+        "startSec": 22.028,
+        "endSec": 22.397,
+        "emphasis": true
+      },
+      {
+        "text": "When",
+        "startSec": 22.777,
+        "endSec": 22.951,
+        "emphasis": false
+      },
+      {
+        "text": "the",
+        "startSec": 22.951,
+        "endSec": 23.082,
+        "emphasis": false
+      },
+      {
+        "text": "doors",
+        "startSec": 23.082,
+        "endSec": 23.299,
+        "emphasis": false
+      },
+      {
+        "text": "slid",
+        "startSec": 23.299,
+        "endSec": 23.473,
+        "emphasis": false
+      },
+      {
+        "text": "open,",
+        "startSec": 23.473,
+        "endSec": 23.726,
+        "emphasis": false
+      },
+      {
+        "text": "I",
+        "startSec": 23.726,
+        "endSec": 23.813,
+        "emphasis": false
+      },
+      {
+        "text": "froze.",
+        "startSec": 23.813,
+        "endSec": 24.183,
+        "emphasis": true
+      },
+      {
+        "text": "It",
+        "startSec": 24.39,
+        "endSec": 24.487,
+        "emphasis": false
+      },
+      {
+        "text": "wasn't",
+        "startSec": 24.487,
+        "endSec": 24.778,
+        "emphasis": false
+      },
+      {
+        "text": "a",
+        "startSec": 24.778,
+        "endSec": 24.875,
+        "emphasis": false
+      },
+      {
+        "text": "parking",
+        "startSec": 24.875,
+        "endSec": 25.214,
+        "emphasis": false
+      },
+      {
+        "text": "garage.",
+        "startSec": 25.214,
+        "endSec": 25.674,
+        "emphasis": false
+      },
+      {
+        "text": "It",
+        "startSec": 25.674,
+        "endSec": 25.772,
+        "emphasis": false
+      },
+      {
+        "text": "was",
+        "startSec": 25.772,
+        "endSec": 25.917,
+        "emphasis": false
+      },
+      {
+        "text": "my",
+        "startSec": 25.917,
+        "endSec": 26.014,
+        "emphasis": false
+      },
+      {
+        "text": "seventh",
+        "startSec": 26.014,
+        "endSec": 26.353,
+        "emphasis": false
+      },
+      {
+        "text": "floor.",
+        "startSec": 26.353,
+        "endSec": 26.765,
+        "emphasis": false
+      },
+      {
+        "text": "Same",
+        "startSec": 26.972,
+        "endSec": 27.17,
+        "emphasis": false
+      },
+      {
+        "text": "walls.",
+        "startSec": 27.17,
+        "endSec": 27.591,
+        "emphasis": false
+      },
+      {
+        "text": "Same",
+        "startSec": 27.591,
+        "endSec": 27.79,
+        "emphasis": false
+      },
+      {
+        "text": "red",
+        "startSec": 27.79,
+        "endSec": 27.938,
+        "emphasis": false
+      },
+      {
+        "text": "carpet.",
+        "startSec": 27.938,
+        "endSec": 28.409,
+        "emphasis": false
+      },
+      {
+        "text": "Except",
+        "startSec": 28.667,
+        "endSec": 28.938,
+        "emphasis": false
+      },
+      {
+        "text": "standing",
+        "startSec": 28.938,
+        "endSec": 29.298,
+        "emphasis": false
+      },
+      {
+        "text": "outside,",
+        "startSec": 29.298,
+        "endSec": 29.694,
+        "emphasis": false
+      },
+      {
+        "text": "waiting",
+        "startSec": 29.694,
+        "endSec": 30.009,
+        "emphasis": false
+      },
+      {
+        "text": "for",
+        "startSec": 30.009,
+        "endSec": 30.144,
+        "emphasis": false
+      },
+      {
+        "text": "the",
+        "startSec": 30.144,
+        "endSec": 30.279,
+        "emphasis": false
+      },
+      {
+        "text": "elevator,",
+        "startSec": 30.279,
+        "endSec": 30.721,
+        "emphasis": false
+      },
+      {
+        "text": "was",
+        "startSec": 30.721,
+        "endSec": 30.855,
+        "emphasis": false
+      },
+      {
+        "text": "me.",
+        "startSec": 30.855,
+        "endSec": 31.103,
+        "emphasis": true
+      },
+      {
+        "text": "Smiling.",
+        "startSec": 31.414,
+        "endSec": 31.915,
+        "emphasis": true
+      },
+      {
+        "text": "Holding",
+        "startSec": 31.915,
+        "endSec": 32.249,
+        "emphasis": false
+      },
+      {
+        "text": "the",
+        "startSec": 32.249,
+        "endSec": 32.392,
+        "emphasis": false
+      },
+      {
+        "text": "brass",
+        "startSec": 32.392,
+        "endSec": 32.631,
+        "emphasis": false
+      },
+      {
+        "text": "key",
+        "startSec": 32.631,
+        "endSec": 32.774,
+        "emphasis": false
+      },
+      {
+        "text": "to",
+        "startSec": 32.774,
+        "endSec": 32.869,
+        "emphasis": false
+      },
+      {
+        "text": "apartment",
+        "startSec": 32.869,
+        "endSec": 33.299,
+        "emphasis": false
+      },
+      {
+        "text": "704.",
+        "startSec": 33.299,
+        "endSec": 33.991,
+        "emphasis": true
+      },
+      {
+        "text": "He",
+        "startSec": 34.25,
+        "endSec": 34.339,
+        "emphasis": false
+      },
+      {
+        "text": "raised",
+        "startSec": 34.339,
+        "endSec": 34.606,
+        "emphasis": false
+      },
+      {
+        "text": "his",
+        "startSec": 34.606,
+        "endSec": 34.74,
+        "emphasis": false
+      },
+      {
+        "text": "left",
+        "startSec": 34.74,
+        "endSec": 34.917,
+        "emphasis": false
+      },
+      {
+        "text": "hand",
+        "startSec": 34.917,
+        "endSec": 35.096,
+        "emphasis": false
+      },
+      {
+        "text": "to",
+        "startSec": 35.096,
+        "endSec": 35.184,
+        "emphasis": false
+      },
+      {
+        "text": "wave.",
+        "startSec": 35.184,
+        "endSec": 35.519,
+        "emphasis": false
+      },
+      {
+        "text": "Completely",
+        "startSec": 35.847,
+        "endSec": 36.301,
+        "emphasis": false
+      },
+      {
+        "text": "bare.",
+        "startSec": 36.301,
+        "endSec": 36.642,
+        "emphasis": true
+      },
+      {
+        "text": "No",
+        "startSec": 36.642,
+        "endSec": 36.734,
+        "emphasis": false
+      },
+      {
+        "text": "bandage.",
+        "startSec": 36.734,
+        "endSec": 37.211,
+        "emphasis": true
+      },
+      {
+        "text": "The",
+        "startSec": 37.659,
+        "endSec": 37.795,
+        "emphasis": false
+      },
+      {
+        "text": "elevator",
+        "startSec": 37.795,
+        "endSec": 38.156,
+        "emphasis": false
+      },
+      {
+        "text": "can't",
+        "startSec": 38.156,
+        "endSec": 38.382,
+        "emphasis": false
+      },
+      {
+        "text": "copy",
+        "startSec": 38.382,
+        "endSec": 38.562,
+        "emphasis": false
+      },
+      {
+        "text": "a",
+        "startSec": 38.562,
+        "endSec": 38.653,
+        "emphasis": false
+      },
+      {
+        "text": "fresh",
+        "startSec": 38.653,
+        "endSec": 38.878,
+        "emphasis": false
+      },
+      {
+        "text": "wound.",
+        "startSec": 38.878,
+        "endSec": 39.262,
+        "emphasis": false
+      },
+      {
+        "text": "It",
+        "startSec": 39.452,
+        "endSec": 39.548,
+        "emphasis": false
+      },
+      {
+        "text": "came",
+        "startSec": 39.548,
+        "endSec": 39.741,
+        "emphasis": false
+      },
+      {
+        "text": "down",
+        "startSec": 39.741,
+        "endSec": 39.934,
+        "emphasis": false
+      },
+      {
+        "text": "to",
+        "startSec": 39.934,
+        "endSec": 40.031,
+        "emphasis": false
+      },
+      {
+        "text": "switch",
+        "startSec": 40.031,
+        "endSec": 40.322,
+        "emphasis": true
+      },
+      {
+        "text": "places",
+        "startSec": 40.322,
+        "endSec": 40.611,
+        "emphasis": false
+      },
+      {
+        "text": "with",
+        "startSec": 40.611,
+        "endSec": 40.804,
+        "emphasis": false
+      },
+      {
+        "text": "me.",
+        "startSec": 40.804,
+        "endSec": 41.07,
+        "emphasis": true
+      },
+      {
+        "text": "I",
+        "startSec": 41.397,
+        "endSec": 41.492,
+        "emphasis": false
+      },
+      {
+        "text": "slammed",
+        "startSec": 41.492,
+        "endSec": 41.822,
+        "emphasis": false
+      },
+      {
+        "text": "the",
+        "startSec": 41.822,
+        "endSec": 41.963,
+        "emphasis": false
+      },
+      {
+        "text": "close",
+        "startSec": 41.963,
+        "endSec": 42.199,
+        "emphasis": false
+      },
+      {
+        "text": "button",
+        "startSec": 42.199,
+        "endSec": 42.482,
+        "emphasis": false
+      },
+      {
+        "text": "and",
+        "startSec": 42.482,
+        "endSec": 42.623,
+        "emphasis": false
+      },
+      {
+        "text": "shot",
+        "startSec": 42.623,
+        "endSec": 42.812,
+        "emphasis": false
+      },
+      {
+        "text": "back",
+        "startSec": 42.812,
+        "endSec": 43.001,
+        "emphasis": false
+      },
+      {
+        "text": "up",
+        "startSec": 43.001,
+        "endSec": 43.095,
+        "emphasis": false
+      },
+      {
+        "text": "to",
+        "startSec": 43.095,
+        "endSec": 43.189,
+        "emphasis": false
+      },
+      {
+        "text": "seven.",
+        "startSec": 43.189,
+        "endSec": 43.59,
+        "emphasis": false
+      },
+      {
+        "text": "The",
+        "startSec": 43.779,
+        "endSec": 43.893,
+        "emphasis": false
+      },
+      {
+        "text": "hallway",
+        "startSec": 43.893,
+        "endSec": 44.158,
+        "emphasis": false
+      },
+      {
+        "text": "light",
+        "startSec": 44.158,
+        "endSec": 44.347,
+        "emphasis": false
+      },
+      {
+        "text": "turned",
+        "startSec": 44.347,
+        "endSec": 44.575,
+        "emphasis": false
+      },
+      {
+        "text": "warm",
+        "startSec": 44.575,
+        "endSec": 44.726,
+        "emphasis": false
+      },
+      {
+        "text": "again.",
+        "startSec": 44.726,
+        "endSec": 45.047,
+        "emphasis": false
+      },
+      {
+        "text": "I",
+        "startSec": 45.272,
+        "endSec": 45.363,
+        "emphasis": false
+      },
+      {
+        "text": "sprinted",
+        "startSec": 45.363,
+        "endSec": 45.728,
+        "emphasis": false
+      },
+      {
+        "text": "to",
+        "startSec": 45.728,
+        "endSec": 45.819,
+        "emphasis": false
+      },
+      {
+        "text": "my",
+        "startSec": 45.819,
+        "endSec": 45.91,
+        "emphasis": false
+      },
+      {
+        "text": "apartment",
+        "startSec": 45.91,
+        "endSec": 46.321,
+        "emphasis": false
+      },
+      {
+        "text": "door.",
+        "startSec": 46.321,
+        "endSec": 46.663,
+        "emphasis": false
+      },
+      {
+        "text": "Before",
+        "startSec": 46.853,
+        "endSec": 47.178,
+        "emphasis": false
+      },
+      {
+        "text": "my",
+        "startSec": 47.178,
+        "endSec": 47.286,
+        "emphasis": false
+      },
+      {
+        "text": "hand",
+        "startSec": 47.286,
+        "endSec": 47.503,
+        "emphasis": false
+      },
+      {
+        "text": "even",
+        "startSec": 47.503,
+        "endSec": 47.72,
+        "emphasis": false
+      },
+      {
+        "text": "touched",
+        "startSec": 47.72,
+        "endSec": 48.099,
+        "emphasis": false
+      },
+      {
+        "text": "the",
+        "startSec": 48.099,
+        "endSec": 48.261,
+        "emphasis": false
+      },
+      {
+        "text": "knob,",
+        "startSec": 48.261,
+        "endSec": 48.576,
+        "emphasis": false
+      },
+      {
+        "text": "my",
+        "startSec": 48.576,
+        "endSec": 48.684,
+        "emphasis": false
+      },
+      {
+        "text": "own",
+        "startSec": 48.684,
+        "endSec": 48.847,
+        "emphasis": false
+      },
+      {
+        "text": "voice",
+        "startSec": 48.847,
+        "endSec": 49.118,
+        "emphasis": false
+      },
+      {
+        "text": "screamed",
+        "startSec": 49.118,
+        "endSec": 49.552,
+        "emphasis": true
+      },
+      {
+        "text": "from",
+        "startSec": 49.552,
+        "endSec": 49.768,
+        "emphasis": false
+      },
+      {
+        "text": "inside.",
+        "startSec": 49.768,
+        "endSec": 50.283,
+        "emphasis": false
+      },
+      {
+        "text": "Mom,",
+        "startSec": 50.903,
+        "endSec": 51.133,
+        "emphasis": false
+      },
+      {
+        "text": "lock",
+        "startSec": 51.133,
+        "endSec": 51.326,
+        "emphasis": true
+      },
+      {
+        "text": "the",
+        "startSec": 51.326,
+        "endSec": 51.47,
+        "emphasis": false
+      },
+      {
+        "text": "door!",
+        "startSec": 51.47,
+        "endSec": 51.83,
+        "emphasis": false
+      },
+      {
+        "text": "The",
+        "startSec": 52.01,
+        "endSec": 52.172,
+        "emphasis": false
+      },
+      {
+        "text": "guy",
+        "startSec": 52.172,
+        "endSec": 52.335,
+        "emphasis": false
+      },
+      {
+        "text": "outside",
+        "startSec": 52.335,
+        "endSec": 52.715,
+        "emphasis": false
+      },
+      {
+        "text": "is",
+        "startSec": 52.715,
+        "endSec": 52.823,
+        "emphasis": false
+      },
+      {
+        "text": "not",
+        "startSec": 52.823,
+        "endSec": 52.986,
+        "emphasis": true
+      },
+      {
+        "text": "me!",
+        "startSec": 52.986,
+        "endSec": 53.284,
+        "emphasis": true
+      }
+    ]
+  },
+  "audio": {
+    "voiceover": [
+      {
+        "src": "voz/b2-lucas.wav",
+        "startSec": 0.25,
+        "durationSec": 50.153,
+        "trimStartSec": 0,
+        "volume": 1.05,
+        "playbackRate": 1.16,
+        "fadeInSec": 0.04,
+        "fadeOutSec": 0.08
+      },
+      {
+        "src": "voz/b2-copia-abafada.wav",
+        "startSec": 50.823,
+        "durationSec": 2.581,
+        "trimStartSec": 0,
+        "volume": 1.18,
+        "playbackRate": 1,
+        "fadeInSec": 0.03,
+        "fadeOutSec": 0.08
+      }
+    ],
+    "music": {
+      "src": "music/elevador-b2-trilha.wav",
+      "startSec": 0,
+      "trimStartSec": 0,
+      "volume": 0.92,
+      "loop": false,
+      "fadeInSec": 0.3,
+      "fadeOutSec": 0.8,
+      "ducking": {
+        "enabled": true,
+        "duckToVolume": 0.55,
+        "attackSec": 0.2,
+        "releaseSec": 0.4
+      }
+    },
+    "sfx": []
+  }
+}
