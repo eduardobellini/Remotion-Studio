@@ -154,3 +154,137 @@ O usuário reclamou de "uma animação só, muitas cenas repetidas da estrela gi
 
 ### 9.6 QA que pegou problemas reais
 Ver uma prévia de CADA cena (`preview --frames=...`), não só 4. Problemas encontrados e corrigidos: galáxia rala demais (câmera perto demais), flash branco deixando a tela cinza (flash curto, ≤ 0,3 s), polo branco da Terra virado para a câmera, objeto preto sumindo no fundo preto (usar luz de contorno / brilho atrás).
+
+---
+
+## 10. Historinhas Fictícias Animadas (formato "monstro na minha cidade")
+
+Pesquisa completa (reels analisados, links, 4 histórias originais prontas): **`docs/guia-reels-animacao-viral.md`** (reunida em 08/12/2026 pelo agente Muse a pedido do usuário). Este é o formato que o usuário mais quer produzir — diferente da curiosidade (seção 9): a força está na **história**, não no fato real.
+
+### 10.1 A fórmula (juntando a seção 1 com o guia)
+1. **Gancho (0–3 s) em texto gigante na tela + narração:** regra absurda ou situação que gera uma pergunta. Ex.: *"Na minha cidade mora um monstro. Todo mundo tem que fazer uma pergunta pra ele. Se ele acertar a resposta, você morre."* / *"My school has one rule: never open locker 13."*
+2. **Pessoal em < 10 s:** a regra vira problema do narrador ("hoje é a minha vez").
+3. **Uma pergunta nova a cada ~10 s:** cada cena responde uma dúvida e abre outra (suspeitas erradas, tentativas que falham).
+4. **Reviravolta nos últimos 5–10 s que reinterpreta tudo:** o vilão protegia, a árvore que bloqueou salvou, a foto foi tirada de dentro do armário.
+5. **Final:** cliffhanger "PARTE 2?", votação nos comentários ("ABRE" ou "CORRE"), ou frase emocional + "manda pra alguém que…".
+6. **Legenda do post** reforça a emoção e pede compartilhamento.
+
+### 10.2 Formato e produção
+- 30–60 s, 9:16, 1ª pessoa ou diálogo direto, flashbacks curtos.
+- **1 cenário por episódio e 1–3 personagens fixos** (descrição sempre igual: idade, roupa, cabelo, traço) → vira **série** com episódios numerados.
+- Mesmo com cenário único, **a câmera/enquadramento muda a cada 1–3 s** (close no rosto, plano geral, POV, detalhe de objeto) — a regra de variedade da seção 9.5 continua valendo.
+- Visual simples e legível: 3D low-poly/Roblox, 3D massinha ou 2D cartoon/palito; contraste forte de luz e sombra. Rostos com expressões trocáveis (medo, choque, alívio, choro, sorriso) — ver seção 6.
+- **Entende-se no mudo:** legenda o tempo todo + texto grande no gancho + balões de fala quando houver diálogo.
+- Som como ferramenta: ambiente (chuva, passos, respiração, motor), piano suave nos emocionais, **silêncio total nos 2–3 s antes/na revelação**.
+- Temas que mais funcionam: terror/POV com regra, fé e consolo, drama familiar, acusação injusta/fofoca, luto e saudade, humor com reviravolta, "lore" de cidade fictícia.
+
+### 10.3 Ideias do usuário e prontas
+- **Do usuário:** o monstro da cidade a quem todos precisam fazer uma pergunta; se ele acertar, a pessoa morre.
+- **Prontas no guia:** "O último ônibus", "The Locker That Was Never Opened", "A marmita da Dona Cida", "The Letter She Never Sent".
+- Sempre criar história **original** (copiar só a mecânica, nunca personagens/enredo de outro criador).
+
+### 10.4 Primeiro episódio produzido: "O último ônibus" (08/12/2026)
+Arquivos: `projects/ultimo-onibus.json`, `out/UltimoOnibus.mp4` (51 s, 17 cenas), `scripts/build-ultimo-onibus.mjs`, `scripts/mix-ultimo-onibus.mjs`, `src/components/three/BusScene3D.tsx`.
+- **Cenário 3D de história = preset próprio** (`proceduralBackground: { preset: "bus-3d", shot, faces, talk, beats }`):
+  - `faces`: expressão de cada personagem na cena (`neutral`, `tired`, `sad`, `surprised`, `gentle`, `shock`, `cry`, `smile-cry`, `shy`, `hopeful`, `happy`).
+  - `talk`: janelas `{who, startSec, endSec}` que mexem a boca só de quem fala.
+  - `beats`: segundos (relativos à cena) de ações sincronizadas à fala (porta abre, desenho aparece, "VÔ" surge).
+  - Tema novo = copiar `BusScene3D.tsx`, trocar cenário e shots e reaproveitar `Head` / `Arm` / personagens.
+- **Visual massinha:** `MeshStandardMaterial` com `roughness` de ~0,8 + `bumpMap` de ruído + `RoundedBoxGeometry`, com luz quente amarela por dentro e azul-escuro com chuva por fora.
+- **Duas vozes (diálogo):** um mp3 por personagem. No projeto, cada fala é um clipe de `voiceover` com `trimStartSec` + `durationSec` + `startSec`, intercalando as vozes. Vozes usadas: Manoel Lopes (motorista de 62 anos) e Yasmin Alves (menina de 8).
+- **Ambiente sonoro (chuva, motor, porta, freio) vai "assado" na trilha** (`scripts/mix-ultimo-onibus.mjs`), porque o SFX do editor é limitado a 3 s. O mesmo script zera a música na revelação ("Mariana" → "minha filha") e a traz de volta mais alta no abraço: silêncio na revelação.
+- **Enquadramento 9:16:**
+  - O FOV horizontal é estreito (~29° com 50° vertical). Por isso a câmera é posicionada pela **largura em metros** que deve caber na tela (`frameBy`), e não por distância chutada.
+  - Rosto inteiro precisa de ~0,8–0,9 m de largura, e plano conjunto de ~2 m.
+- **QA pegou (corrigido):**
+  1. Câmera fora do ônibus: o para-brisa, o limpador ou o painel ficavam na frente do rosto. Para cada câmera, confira se ela fica DENTRO do cenário. Para planos de frente, estacione o limpador.
+  2. Volante tapando o crachá: fazer o close de cima.
+  3. Plano conjunto impossível de frente num corredor estreito: usar câmera por cima do ombro da menina, vendo o motorista ao fundo.
+  4. Close tão apertado que cortava o rosto.
+  5. Placa espelhada (girar o plano) e poste atravessando o texto da placa.
+- **Legenda do post (modelo):** frase emocional + "marca alguém que…" + pergunta para comentar ("PARTE 2?").
+
+### 10.5 Segundo episódio: "A marmita da Dona Cida" (08/12/2026)
+Arquivos: `projects/marmita-cida.json`, `out/MarmitaCida.mp4` (56 s, 18 cenas), `scripts/build-marmita.mjs`, `scripts/mix-marmita.mjs`, `src/components/three/CidaScene3D.tsx` (preset `marmita-3d`).
+- **Voz única em 1ª pessoa (idosa):** Ester (`tafm7ExcoJRarAhYvRDv`), `eleven_v4`, ~770 créditos.
+- **Silêncio na revelação:** a fala foi dividida em 2 clipes de `voiceover` e ganhou 1,5 s de silêncio antes de "Eu conheço…". A trilha (`mix-marmita.mjs`) zera a música nesse trecho e só volta em "Meu filho".
+- **Vários cenários num preset só:** cada cenário fica numa origem distante (corredor em 0,0,0; escada em z 40; cozinha em x 40 etc.). O shot escolhe qual grupo renderizar. Assim dá para ter 5 locais sem que um vaze para dentro do outro.
+- **Personagens reaproveitáveis:**
+  - `Head` (exportado do `BusScene3D.tsx`) agora tem os tipos `old`, `kid`, `grandma`, `man` e `woman`, com `skinColor`/`hairColor`.
+  - `Person` (do `CidaScene3D.tsx`) monta o corpo inteiro a partir de um `PersonCfg`: roupa, avental, touca, boné, chef. Para um tema novo, copie o `CidaScene3D.tsx` e troque os cenários.
+- **Suspeitos errados com X:** o carimbo X aparece na palavra "não era" (`beats`) e o plano dele SEMPRE gira de frente para a câmera (`atan2(cam - x)`). Visto de lado, o X vira um risco fino.
+- **QA pegou (corrigido):**
+  1. Metal sem env map fica marrom-escuro: usar cinza claro com `metalness` baixo (~0,15).
+  2. Câmera fora do corredor estreito (2,5 m) mostrava só a parede: usar FOV 70 em corredores, ou largura menor.
+  3. Personagem de costas com cabelo e touca escuros vira uma bola preta contra a luz: touca colorida e cabelo menos escuro. Melhor ainda, filmar de lado ou de 3/4 com uma luz quente no rosto.
+  4. Fundo vazio atrás do personagem no patamar: fechar o cenário com parede atrás de toda câmera reversa.
+  5. A partícula (farinha) saía longe do objeto: calcular a posição do mundo a partir do grupo rotacionado.
+  6. Pegadas brancas sobre piso claro sumiam: sombra escura por baixo e opacidade mínima de 0,45.
+  7. Texto de tela de celular estourando a largura: frases curtas ("visto há 2 anos").
+- **Legenda do post:** emoção + "manda pra alguém que você tá com saudade" + "PARTE 2?".
+
+### 10.6 Terceiro episódio: "The Locker That Was Never Opened" (08/12/2026, inglês, terror)
+Arquivos: `projects/locker-13.json`, `out/Locker13.mp4` (51 s, 17 cenas), `scripts/build-locker.mjs`, `scripts/mix-locker.mjs`, `src/components/three/LockerScene3D.tsx` (preset `locker-3d`).
+- **Voz:** Tilly (`MkTSSXNgnBULS6ek4pon`), `eleven_v4`, com sussurro e ~665 créditos. As mensagens do celular **não vão na voz**: o texto falado pula as notificações, que aparecem só na tela do celular 3D (textura de canvas trocada por `beats`). Assim o vídeo funciona no mudo e a voz não fica lendo SMS.
+- **Silêncio total antes do CTA:** a trilha tem um "gate". Tudo morre no fim da batida da porta, ficam 3 s de silêncio absoluto e o "PART 2?" entra com um impacto grave. No projeto, o CTA começa em `END + 3`.
+- **Plano de POV "de dentro do armário":** câmera atrás das frestas reais da porta, que são lâminas escuras de verdade e não textura, olhando a personagem. A foto que aparece no celular usa o mesmo enquadramento desenhado em canvas, e é essa coerência que dá o arrepio.
+- **QA pegou (corrigido):**
+  1. Terror escuro demais virou tela preta. Mesmo no "escuro", mantenha ambient ~0,45 + hemisfério ~0,55 + luzes pontuais por cena, e a névoa começando a 8 m.
+  2. `spotLight` sem `target` aponta para o nada e deixou um plano inteiro preto. Use `pointLight` perto do personagem.
+  3. A tela do celular ficava preta antes da notificação. Tenha uma tela de bloqueio ("lock") como estado inicial.
+  4. A câmera "de dentro" ficava perto demais das frestas: recuar e fechar o FOV (58).
+  5. O rosto `shock` parecia sorriso nesse personagem. Teste cada expressão no close antes de usar; aqui `sad` funcionou melhor.
+- **Legenda do post (EN):** "Would you open it? Comment OPEN or RUN 👇 PART 2?"
+
+### 10.7 Quarto episódio: "The Letter She Never Sent" (08/12/2026, inglês, emotivo, 2 vozes)
+Arquivos: `projects/the-letter.json`, `out/TheLetter.mp4` (52 s, 19 cenas), `scripts/build-letter.mjs`, `scripts/mix-letter.mjs`, `src/components/three/LetterScene3D.tsx` (preset `letter-3d`).
+- **Vozes:**
+  - June (narradora de 14 anos): Clara (`pabHCu8H1xbiAPTlGaft`), 457 créditos.
+  - Avó lendo a carta: Grandma Maria (`A0g6t0RQc9zkMPsGNEIG`), 270 créditos.
+  - O `build-letter.mjs` intercala os trechos (`SEGS0`: voz, início, fim, pausa) e calcula `trimStartSec`/`durationSec` sem vazar a palavra seguinte do mp3 de origem.
+- **Carta revelada linha por linha na voz da avó:** `beats[0]` = ação da cena; `beats[1..]` = horário em que cada linha aparece. Os tempos são relativos à cena, e os negativos são linhas já escritas. Toda cena que mostra a carta recebe a lista inteira, então a carta é sempre coerente com a fala.
+- **Silêncio antes da última linha:** 1,3 s sem voz e sem música antes de "I loved you before I met you". O piano volta mais cheio depois.
+- **Flashback sem trocar de arquivo:** o mesmo cenário, com luz e névoa mais alaranjadas (sépia) e a avó jovem sentada na MESMA cadeira. No plano final as duas épocas aparecem juntas (vista de cima: a avó de costas, a June de frente).
+- **Biblioteca com milhares de livros:** `InstancedMesh` com cor por instância (1 draw call por estante). As cartas aparecem como abas creme saindo do topo dos livros. Elas precisam ficar **de frente para a câmera**: uma placa fina de lado some.
+- **`Person` ganhou `longHair`** (mechas laterais + traseira). Sem ela, a personagem feminina parecia menino de cabelo curto.
+- **QA pegou (corrigido):**
+  1. Luz quente demais estourou a pele e o suéter: ambient 0,38 + hemisfério 0,45 + key de rosto 0,6.
+  2. A faixa de sol (caixa aditiva) passava na frente da câmera nos closes: só ligar nos planos abertos.
+  3. A câmera "de cima da carta" ficava dentro da cabeça da June. Nos inserts da carta, esconda a personagem e use uma câmera quase vertical do lado de quem lê, senão o texto aparece de cabeça para baixo.
+  4. O relógio ficou com fundo preto: textura circular precisa de `transparent: true`. Ponteiro das horas = `3 + min/60`, para chegar às 4:00 exatas na palavra "four".
+  5. O livro azul ficou escondido atrás da coluna da estante: posicione a vaga no meio de um vão (as colunas ficam a cada `w/cols`).
+  6. O CTA sem `buttonText` mostra "Subscribe & Follow". Sempre defina o botão ("Send it ♥", "PART 2?").
+- **Legenda do post (EN):** "Some people love you before they even meet you. 💌 Send this to someone you miss."
+
+### 10.8 Retenção: calibragem do roteiro (pesquisa do Muse, 08/12/2026)
+Feedback do usuário depois dos 4 episódios: "as animações estão muito boas, só preciso de uma história mais interessante, que segure a pessoa no vídeo por mais tempo". **A animação já está resolvida; agora o gargalo é o roteiro.**
+
+**Diagnóstico dos nossos episódios:** a Marmita e a Carta deixavam o final previsível cedo (na Carta, quando a avó acerta o suéter, o público já sabe o resto). O Locker segurou melhor porque cada cena abria uma dúvida nova.
+
+**5 reels de referência analisados (segundos estimados):**
+
+| Reel | Curtidas | Duração | Revelação | Perguntas antes dela |
+|---|---|---|---|---|
+| A Luz e o Davi (@aluzeodavi) | 72,9 mil | ~38 s | ~30 s (79%), "Você continua sendo meu" | 4 |
+| Shelter For Souls | 70,8 mil | ~30 s | ~24 s (80%), a árvore que bloqueou o caminho o salvou | 3 |
+| O passado do avô (@ferrera_visuals) | 5,7 mil | ~30 s | ~19 s (63%), a dor do avô diminui a dela | 3 |
+| THE DROP Part 1 (@inspired_bolt) | 14,9 mil | ~50 s | sem revelação: cliffhanger aos ~35 s (a voz diz "STAY"), resposta só na Parte 2 | 4 |
+| A cidade que não dorme | 130 mil | ~40 s | cedo, ~12 s (30%): um cachorro gigante dorme sobre os prédios; o resto explica o "como" do mundo | 2 |
+
+**Regras de calibragem:**
+- **Vídeo com reviravolta:** revelação entre 60% e 80% (média ~75%), com **3 a 4 perguntas novas antes dela**, cerca de 1 a cada 8–10 s. Num roteiro de 45 s, a revelação cai em **33–35 s** e há 4 perguntas no caminho.
+- **Vídeo de lore/mundo:** pode revelar cedo (~30%) e segurar com o "como esse mundo funciona".
+- **Cliffhanger:** adia a revelação e troca a resposta por votação/comentário (Parte 2).
+- Uma pergunta que só se responde no fim, posta nos primeiros 3 s. Nunca deixar um momento de "já entendi tudo".
+- A reviravolta precisa mudar o sentido do que veio antes, não só confirmar o que o público já desconfiava.
+- Final que pede ação: o comentário vira parte da história (ex.: "comenta um nome, o mais curtido vira a Parte 2").
+- Contador/número na tela cria tensão sem gastar fala.
+
+**Saturação de ganchos no nicho:**
+- **"3h07 / ligação das 3h33 / campainha de madrugada":** muito batido (dezenas de séries BR, quase meme, pouco engajamento). **Evitar.**
+- **Monstro/criatura:** meio-termo, usável mas reconhecível ("I'm Not A Monster Part 1", 53 mil curtidas).
+- **Gravação misteriosa** (fita, áudio antigo, câmera de segurança): **o menos usado**; nenhum reel viral de historinha animada com ela como gancho central. Cuidado: a gravação tem que ser o CENTRO da história, não só um celular tocando (isso já existe, ex.: a voz no celular do THE DROP).
+
+**Ideias pendentes (aguardando escolha do usuário; não produzir sem OK):**
+- **A gravação** (gancho menos usado): *"Minha mãe me mandou um vídeo da câmera da sala. Sou eu, dormindo no sofá. O problema: eu tava viajando."* A "outra eu" olha para a câmera e escreve um bilhete na geladeira com a minha letra, avisando algo de amanhã. Final que emenda no começo.
+- **O monstro das perguntas** (ideia do usuário): roteiro de ~150 palavras já escrito. Ela pergunta "Qual é o seu nome?", o monstro não sabe e chora; CTA "comenta um nome, o mais curtido vira a Parte 2".

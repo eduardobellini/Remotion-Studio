@@ -1,0 +1,1200 @@
+{
+  "version": "1.0",
+  "title": "A marmita da Dona Cida",
+  "format": "short-9x16",
+  "fps": 60,
+  "brand": {
+    "primaryColor": "#F2A23A",
+    "secondaryColor": "#E2455F",
+    "accentColor": "#FACC15",
+    "backgroundColor": "#1A1410",
+    "surfaceColor": "#22180F",
+    "textColor": "#FAFAFA",
+    "mutedTextColor": "#E7D8C4"
+  },
+  "look": {
+    "preset": "warm-film",
+    "brightness": 1.05,
+    "contrast": 1.04,
+    "saturation": 1.08,
+    "vignette": 0.28,
+    "filmGrain": 0.04,
+    "letterbox": false,
+    "showSafeZones": false
+  },
+  "flow": {
+    "enabled": true,
+    "defaultTransition": "cross-blur",
+    "defaultTransitionDurationSec": 0.8,
+    "overrideCuts": false,
+    "cameraDrift": 0.45
+  },
+  "chrome": {
+    "showProgressBar": true,
+    "progressBarPosition": "top",
+    "showChapterBar": false,
+    "showWatermark": false,
+    "showWaveform": false
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "name": "Gancho: a marmita na porta",
+      "durationSec": 4.32,
+      "proceduralBackground": {
+        "preset": "marmita-3d",
+        "shot": "hall-mat",
+        "speed": 1,
+        "faces": {},
+        "beats": []
+      },
+      "overlays": [
+        {
+          "id": "o1-1",
+          "startSec": 0.15,
+          "durationSec": 5.94,
+          "animation": "pop",
+          "type": "hook",
+          "position": "upper-third",
+          "eyebrow": "TODA MANHÃ · 6h",
+          "title": "Toda manhã, uma marmita aparece na porta dela. Ela nunca descobriu quem deixa.",
+          "highlightWord": "marmita",
+          "sfx": "pop"
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "name": "Dona Cida abre a porta",
+      "durationSec": 3.22,
+      "proceduralBackground": {
+        "preset": "marmita-3d",
+        "shot": "cida-door",
+        "speed": 1,
+        "faces": {
+          "cida": "surprised"
+        },
+        "beats": [
+          0.78
+        ]
+      },
+      "overlays": [],
+      "transition": {
+        "type": "cross-blur",
+        "durationSec": 0.8,
+        "sfx": "whoosh-soft",
+        "sfxVolume": 0.1
+      }
+    },
+    {
+      "id": "s03",
+      "name": "Arroz, feijao e um bilhete",
+      "durationSec": 5.04,
+      "proceduralBackground": {
+        "preset": "marmita-3d",
+        "shot": "lunch-open",
+        "speed": 1,
+        "faces": {
+          "cida": "hopeful"
+        },
+        "beats": [
+          0.76,
+          3.8
+        ]
+      },
+      "overlays": [],
+      "transition": {
+        "type": "morph-zoom",
+        "durationSec": 0.8,
+        "sfx": "whoosh-soft",
+        "sfxVolume": 0.1
+      }
+    },
+    {
+      "id": "s04",
+      "name": "Come bem, mae",
+      "durationSec": 2.308,
+      "proceduralBackground": {
+        "preset": "marmita-3d",
+        "shot": "note-close",
+        "speed": 1,
+        "faces": {
+          "cida": "smile-cry"
+        },
+        "beats": [
+          0.52
+        ]
+      },
+      "overlays": [],
+      "transition": {
+        "type": "smooth-fade",
+        "durationSec": 0.8,
+        "sfx": "whoosh-soft",
+        "sfxVolume": 0.1
+      }
+    },
+    {
+      "id": "s05",
+      "name": "Suspeito 1: seu Jorge",
+      "durationSec": 5.152,
+      "proceduralBackground": {
+        "preset": "marmita-3d",
+        "shot": "suspect-jorge",
+        "speed": 1,
+        "faces": {
+          "cida": "neutral",
+          "other": "surprised"
+        },
+        "beats": [
+          3.892
+        ]
+      },
+      "overlays": [],
+      "transition": {
+        "type": "whip-left",
+        "durationSec": 0.8,
+        "sfx": "whoosh",
+        "sfxVolume": 0.2
+      }
+    },
+    {
+      "id": "s06",
+      "name": "Suspeita 2: moca do 3o",
+      "durationSec": 3.86,
+      "proceduralBackground": {
+        "preset": "marmita-3d",
+        "shot": "suspect-moca",
+        "speed": 1,
+        "faces": {
+          "other": "happy"
+        },
+        "beats": [
+          2.66
+        ]
+      },
+      "overlays": [],
+      "transition": {
+        "type": "whip-right",
+        "durationSec": 0.8,
+        "sfx": "whoosh",
+        "sfxVolume": 0.2
+      }
+    },
+    {
+      "id": "s07",
+      "name": "Suspeito 3: entregador",
+      "durationSec": 3.48,
+      "proceduralBackground": {
+        "preset": "marmita-3d",
+        "shot": "suspect-delivery",
+        "speed": 1,
+        "faces": {
+          "other": "surprised"
+        },
+        "beats": [
+          1.52,
+          2.48
+        ]
+      },
+      "overlays": [],
+      "transition": {
+        "type": "whip-left",
+        "durationSec": 0.8,
+        "sfx": "whoosh",
+        "sfxVolume": 0.2
+      }
+    },
+    {
+      "id": "s08",
+      "name": "A armadilha de farinha",
+      "durationSec": 3.173,
+      "proceduralBackground": {
+        "preset": "marmita-3d",
+        "shot": "flour",
+        "speed": 1,
+        "faces": {
+          "cida": "happy"
+        },
+        "beats": [
+          1.4
+        ]
+      },
+      "overlays": [],
+      "transition": {
+        "type": "cross-blur",
+        "durationSec": 0.8,
+        "sfx": "whoosh-soft",
+        "sfxVolume": 0.1
+      }
+    },
+    {
+      "id": "s09",
+      "name": "Pegadas ate a escada",
+      "durationSec": 5.267,
+      "proceduralBackground": {
+        "preset": "marmita-3d",
+        "shot": "footprints",
+        "speed": 1,
+        "faces": {},
+        "beats": [
+          1.427,
+          4.147
+        ]
+      },
+      "overlays": [],
+      "transition": {
+        "type": "morph-zoom",
+        "durationSec": 0.8,
+        "sfx": "whoosh-soft",
+        "sfxVolume": 0.1
+      }
+    },
+    {
+      "id": "s10",
+      "name": "Ela desce a escada",
+      "durationSec": 1.88,
+      "proceduralBackground": {
+        "preset": "marmita-3d",
+        "shot": "stairs-chase",
+        "speed": 1,
+        "faces": {
+          "cida": "surprised"
+        },
+        "beats": []
+      },
+      "overlays": [],
+      "transition": {
+        "type": "whip-up",
+        "durationSec": 0.8,
+        "sfx": "whoosh-soft",
+        "sfxVolume": 0.1
+      }
+    },
+    {
+      "id": "s11",
+      "name": "O homem de costas",
+      "durationSec": 5.17,
+      "proceduralBackground": {
+        "preset": "marmita-3d",
+        "shot": "stairs-back",
+        "speed": 1,
+        "faces": {
+          "cida": "surprised",
+          "rafael": "neutral"
+        },
+        "beats": []
+      },
+      "overlays": [],
+      "transition": {
+        "type": "cross-blur",
+        "durationSec": 0.8,
+        "sfx": "whoosh-soft",
+        "sfxVolume": 0.1
+      }
+    },
+    {
+      "id": "s12",
+      "name": "Silencio: ela reconhece",
+      "durationSec": 4.19,
+      "proceduralBackground": {
+        "preset": "marmita-3d",
+        "shot": "cida-recognize",
+        "speed": 1,
+        "faces": {
+          "cida": "sad"
+        },
+        "beats": []
+      },
+      "overlays": [],
+      "transition": {
+        "type": "smooth-fade",
+        "durationSec": 0.8
+      }
+    },
+    {
+      "id": "s13",
+      "name": "Era o Rafael",
+      "durationSec": 2.78,
+      "proceduralBackground": {
+        "preset": "marmita-3d",
+        "shot": "photo",
+        "speed": 1,
+        "faces": {},
+        "beats": []
+      },
+      "overlays": [],
+      "transition": {
+        "type": "smooth-fade",
+        "durationSec": 0.8
+      }
+    },
+    {
+      "id": "s14",
+      "name": "Dois anos sem falar",
+      "durationSec": 2.92,
+      "proceduralBackground": {
+        "preset": "marmita-3d",
+        "shot": "cida-phone",
+        "speed": 1,
+        "faces": {},
+        "beats": []
+      },
+      "overlays": [],
+      "transition": {
+        "type": "cross-blur",
+        "durationSec": 0.8,
+        "sfx": "whoosh-soft",
+        "sfxVolume": 0.1
+      }
+    },
+    {
+      "id": "s15",
+      "name": "Ele cozinha",
+      "durationSec": 4.28,
+      "proceduralBackground": {
+        "preset": "marmita-3d",
+        "shot": "rafael-cook",
+        "speed": 1,
+        "faces": {
+          "rafael": "sad"
+        },
+        "beats": []
+      },
+      "overlays": [],
+      "transition": {
+        "type": "smooth-fade",
+        "durationSec": 0.8,
+        "sfx": "whoosh-soft",
+        "sfxVolume": 0.1
+      }
+    },
+    {
+      "id": "s16",
+      "name": "Bilhete na porta dele",
+      "durationSec": 3.56,
+      "proceduralBackground": {
+        "preset": "marmita-3d",
+        "shot": "cida-note-door",
+        "speed": 1,
+        "faces": {
+          "cida": "gentle"
+        },
+        "beats": [
+          1.72
+        ]
+      },
+      "overlays": [],
+      "transition": {
+        "type": "cross-blur",
+        "durationSec": 0.8,
+        "sfx": "whoosh-soft",
+        "sfxVolume": 0.1
+      }
+    },
+    {
+      "id": "s17",
+      "name": "Rafael le o bilhete",
+      "durationSec": 3.71,
+      "proceduralBackground": {
+        "preset": "marmita-3d",
+        "shot": "rafael-reads",
+        "speed": 1,
+        "faces": {
+          "rafael": "smile-cry"
+        },
+        "beats": [
+          0.427
+        ]
+      },
+      "overlays": [],
+      "transition": {
+        "type": "morph-zoom",
+        "durationSec": 0.8,
+        "sfx": "whoosh-soft",
+        "sfxVolume": 0.1
+      }
+    },
+    {
+      "id": "s18",
+      "name": "Cafe juntos + CTA",
+      "durationSec": 5.25,
+      "proceduralBackground": {
+        "preset": "marmita-3d",
+        "shot": "breakfast-end",
+        "speed": 1,
+        "faces": {
+          "cida": "happy",
+          "rafael": "happy"
+        },
+        "beats": []
+      },
+      "overlays": [
+        {
+          "id": "o18-1",
+          "startSec": 0.55,
+          "durationSec": 4.6,
+          "animation": "pop",
+          "type": "cta",
+          "position": "top",
+          "title": "Tem gente que pede desculpa com comida.",
+          "highlightWord": "comida",
+          "subtitle": "Manda pra alguém que você tá com saudade.",
+          "buttonText": "PARTE 2?",
+          "sfx": "chime"
+        }
+      ],
+      "transition": {
+        "type": "smooth-fade",
+        "durationSec": 0.8,
+        "sfx": "whoosh-soft",
+        "sfxVolume": 0.1
+      }
+    }
+  ],
+  "captions": {
+    "enabled": true,
+    "style": "hormozi",
+    "position": "bottom",
+    "maxWordsPerGroup": 3,
+    "highlightColor": "#FACC15",
+    "words": [
+      {
+        "text": "Toda",
+        "startSec": 0.367,
+        "endSec": 0.54
+      },
+      {
+        "text": "manhã,",
+        "startSec": 0.62,
+        "endSec": 1.34
+      },
+      {
+        "text": "uma",
+        "startSec": 1.42,
+        "endSec": 1.58
+      },
+      {
+        "text": "marmita",
+        "startSec": 1.7,
+        "endSec": 2.1,
+        "emphasis": true
+      },
+      {
+        "text": "aparece",
+        "startSec": 2.14,
+        "endSec": 2.54
+      },
+      {
+        "text": "na",
+        "startSec": 2.58,
+        "endSec": 2.62
+      },
+      {
+        "text": "minha",
+        "startSec": 2.7,
+        "endSec": 2.94
+      },
+      {
+        "text": "porta.",
+        "startSec": 3.14,
+        "endSec": 3.9
+      },
+      {
+        "text": "E",
+        "startSec": 3.94,
+        "endSec": 3.98
+      },
+      {
+        "text": "eu",
+        "startSec": 4.1,
+        "endSec": 4.22
+      },
+      {
+        "text": "nunca",
+        "startSec": 4.3,
+        "endSec": 4.62,
+        "emphasis": true
+      },
+      {
+        "text": "descobri",
+        "startSec": 4.7,
+        "endSec": 5.18
+      },
+      {
+        "text": "quem",
+        "startSec": 5.22,
+        "endSec": 5.42
+      },
+      {
+        "text": "deixa.",
+        "startSec": 5.5,
+        "endSec": 6.3
+      },
+      {
+        "text": "Hoje",
+        "startSec": 6.38,
+        "endSec": 6.54
+      },
+      {
+        "text": "eu",
+        "startSec": 6.58,
+        "endSec": 6.62
+      },
+      {
+        "text": "abri:",
+        "startSec": 6.7,
+        "endSec": 7.42
+      },
+      {
+        "text": "arroz,",
+        "startSec": 7.54,
+        "endSec": 8.38
+      },
+      {
+        "text": "feijão...",
+        "startSec": 8.46,
+        "endSec": 9.5
+      },
+      {
+        "text": "e",
+        "startSec": 9.54,
+        "endSec": 9.58
+      },
+      {
+        "text": "um",
+        "startSec": 9.62,
+        "endSec": 9.66
+      },
+      {
+        "text": "bilhete.",
+        "startSec": 9.74,
+        "endSec": 10.46,
+        "emphasis": true
+      },
+      {
+        "text": "\"Come",
+        "startSec": 10.7,
+        "endSec": 11.02,
+        "emphasis": true
+      },
+      {
+        "text": "bem,",
+        "startSec": 11.1,
+        "endSec": 11.34
+      },
+      {
+        "text": "mãe.\"",
+        "startSec": 11.38,
+        "endSec": 11.86,
+        "emphasis": true
+      },
+      {
+        "text": "Primeiro",
+        "startSec": 12.316,
+        "endSec": 12.46
+      },
+      {
+        "text": "eu",
+        "startSec": 12.5,
+        "endSec": 12.54
+      },
+      {
+        "text": "achei",
+        "startSec": 12.62,
+        "endSec": 12.9
+      },
+      {
+        "text": "que",
+        "startSec": 12.94,
+        "endSec": 13.02
+      },
+      {
+        "text": "era",
+        "startSec": 13.06,
+        "endSec": 13.1
+      },
+      {
+        "text": "o",
+        "startSec": 13.14,
+        "endSec": 13.18
+      },
+      {
+        "text": "seu",
+        "startSec": 13.26,
+        "endSec": 13.42
+      },
+      {
+        "text": "Jorge,",
+        "startSec": 13.5,
+        "endSec": 14.06,
+        "emphasis": true
+      },
+      {
+        "text": "o",
+        "startSec": 14.1,
+        "endSec": 14.14
+      },
+      {
+        "text": "vizinho",
+        "startSec": 14.26,
+        "endSec": 14.46
+      },
+      {
+        "text": "fofoqueiro.",
+        "startSec": 14.54,
+        "endSec": 15.38
+      },
+      {
+        "text": "Não",
+        "startSec": 15.58,
+        "endSec": 15.74
+      },
+      {
+        "text": "era.",
+        "startSec": 15.82,
+        "endSec": 16.38
+      },
+      {
+        "text": "Depois,",
+        "startSec": 16.5,
+        "endSec": 17.1
+      },
+      {
+        "text": "a",
+        "startSec": 17.14,
+        "endSec": 17.18
+      },
+      {
+        "text": "moça",
+        "startSec": 17.26,
+        "endSec": 17.5
+      },
+      {
+        "text": "do",
+        "startSec": 17.54,
+        "endSec": 17.58
+      },
+      {
+        "text": "terceiro",
+        "startSec": 17.66,
+        "endSec": 17.98,
+        "emphasis": true
+      },
+      {
+        "text": "andar.",
+        "startSec": 18.1,
+        "endSec": 18.54
+      },
+      {
+        "text": "Também",
+        "startSec": 18.7,
+        "endSec": 19.02
+      },
+      {
+        "text": "não.",
+        "startSec": 19.1,
+        "endSec": 19.42
+      },
+      {
+        "text": "O",
+        "startSec": 19.58,
+        "endSec": 19.62
+      },
+      {
+        "text": "entregador?",
+        "startSec": 19.66,
+        "endSec": 20.46,
+        "emphasis": true
+      },
+      {
+        "text": "Ele",
+        "startSec": 20.62,
+        "endSec": 20.78
+      },
+      {
+        "text": "nem",
+        "startSec": 20.86,
+        "endSec": 20.94
+      },
+      {
+        "text": "sabe",
+        "startSec": 21.1,
+        "endSec": 21.34
+      },
+      {
+        "text": "o",
+        "startSec": 21.38,
+        "endSec": 21.42
+      },
+      {
+        "text": "meu",
+        "startSec": 21.46,
+        "endSec": 21.54
+      },
+      {
+        "text": "nome.",
+        "startSec": 21.58,
+        "endSec": 22.06
+      },
+      {
+        "text": "Então",
+        "startSec": 22.3,
+        "endSec": 22.58
+      },
+      {
+        "text": "eu",
+        "startSec": 22.62,
+        "endSec": 22.7
+      },
+      {
+        "text": "espalhei",
+        "startSec": 22.78,
+        "endSec": 23.1
+      },
+      {
+        "text": "farinha",
+        "startSec": 23.18,
+        "endSec": 23.58,
+        "emphasis": true
+      },
+      {
+        "text": "na",
+        "startSec": 23.66,
+        "endSec": 23.74
+      },
+      {
+        "text": "porta.",
+        "startSec": 23.82,
+        "endSec": 24.487
+      },
+      {
+        "text": "De",
+        "startSec": 24.62,
+        "endSec": 24.7
+      },
+      {
+        "text": "manhã,",
+        "startSec": 24.78,
+        "endSec": 25.233
+      },
+      {
+        "text": "tinha",
+        "startSec": 25.34,
+        "endSec": 25.5
+      },
+      {
+        "text": "pegadas",
+        "startSec": 25.58,
+        "endSec": 26.06,
+        "emphasis": true
+      },
+      {
+        "text": "grandes...",
+        "startSec": 26.14,
+        "endSec": 27.02
+      },
+      {
+        "text": "indo",
+        "startSec": 27.1,
+        "endSec": 27.18
+      },
+      {
+        "text": "até",
+        "startSec": 27.34,
+        "endSec": 27.52
+      },
+      {
+        "text": "a",
+        "startSec": 27.54,
+        "endSec": 27.56
+      },
+      {
+        "text": "escada",
+        "startSec": 27.58,
+        "endSec": 27.98,
+        "emphasis": true
+      },
+      {
+        "text": "de",
+        "startSec": 28.06,
+        "endSec": 28.14
+      },
+      {
+        "text": "serviço.",
+        "startSec": 28.3,
+        "endSec": 28.993
+      },
+      {
+        "text": "Eu",
+        "startSec": 29.047,
+        "endSec": 29.1
+      },
+      {
+        "text": "desci",
+        "startSec": 29.26,
+        "endSec": 29.74
+      },
+      {
+        "text": "e",
+        "startSec": 29.78,
+        "endSec": 29.82
+      },
+      {
+        "text": "vi",
+        "startSec": 29.9,
+        "endSec": 29.98
+      },
+      {
+        "text": "um",
+        "startSec": 30.02,
+        "endSec": 30.06
+      },
+      {
+        "text": "homem",
+        "startSec": 30.14,
+        "endSec": 30.38
+      },
+      {
+        "text": "de",
+        "startSec": 30.42,
+        "endSec": 30.46
+      },
+      {
+        "text": "uniforme,",
+        "startSec": 30.78,
+        "endSec": 31.34
+      },
+      {
+        "text": "de",
+        "startSec": 31.42,
+        "endSec": 31.5
+      },
+      {
+        "text": "costas,",
+        "startSec": 31.58,
+        "endSec": 32.36,
+        "emphasis": true
+      },
+      {
+        "text": "saindo",
+        "startSec": 32.42,
+        "endSec": 32.7
+      },
+      {
+        "text": "antes",
+        "startSec": 32.78,
+        "endSec": 33.02
+      },
+      {
+        "text": "do",
+        "startSec": 33.1,
+        "endSec": 33.18
+      },
+      {
+        "text": "sol",
+        "startSec": 33.26,
+        "endSec": 33.34
+      },
+      {
+        "text": "nascer.",
+        "startSec": 33.42,
+        "endSec": 34.22
+      },
+      {
+        "text": "Eu",
+        "startSec": 35.8,
+        "endSec": 35.88
+      },
+      {
+        "text": "conheço",
+        "startSec": 35.96,
+        "endSec": 36.36
+      },
+      {
+        "text": "aquele",
+        "startSec": 36.44,
+        "endSec": 36.68
+      },
+      {
+        "text": "jeito",
+        "startSec": 36.72,
+        "endSec": 37
+      },
+      {
+        "text": "de",
+        "startSec": 37.04,
+        "endSec": 37.08
+      },
+      {
+        "text": "andar.",
+        "startSec": 37.2,
+        "endSec": 37.84
+      },
+      {
+        "text": "Era",
+        "startSec": 37.88,
+        "endSec": 37.96
+      },
+      {
+        "text": "o",
+        "startSec": 38,
+        "endSec": 38.04
+      },
+      {
+        "text": "Rafael.",
+        "startSec": 38.08,
+        "endSec": 38.92,
+        "emphasis": true
+      },
+      {
+        "text": "Meu",
+        "startSec": 38.96,
+        "endSec": 39.16
+      },
+      {
+        "text": "filho.",
+        "startSec": 39.24,
+        "endSec": 39.827,
+        "emphasis": true
+      },
+      {
+        "text": "A",
+        "startSec": 39.853,
+        "endSec": 39.88
+      },
+      {
+        "text": "gente",
+        "startSec": 39.96,
+        "endSec": 40.12
+      },
+      {
+        "text": "não",
+        "startSec": 40.2,
+        "endSec": 40.28
+      },
+      {
+        "text": "se",
+        "startSec": 40.36,
+        "endSec": 40.44
+      },
+      {
+        "text": "fala",
+        "startSec": 40.52,
+        "endSec": 40.68
+      },
+      {
+        "text": "há",
+        "startSec": 40.733,
+        "endSec": 40.84
+      },
+      {
+        "text": "dois",
+        "startSec": 40.92,
+        "endSec": 41.16,
+        "emphasis": true
+      },
+      {
+        "text": "anos.",
+        "startSec": 41.24,
+        "endSec": 41.933
+      },
+      {
+        "text": "Ele",
+        "startSec": 41.987,
+        "endSec": 42.04
+      },
+      {
+        "text": "não",
+        "startSec": 42.12,
+        "endSec": 42.28
+      },
+      {
+        "text": "sabe",
+        "startSec": 42.36,
+        "endSec": 42.52
+      },
+      {
+        "text": "pedir",
+        "startSec": 42.6,
+        "endSec": 42.84
+      },
+      {
+        "text": "desculpa...",
+        "startSec": 43,
+        "endSec": 43.8,
+        "emphasis": true
+      },
+      {
+        "text": "então",
+        "startSec": 43.96,
+        "endSec": 44.44
+      },
+      {
+        "text": "ele",
+        "startSec": 44.52,
+        "endSec": 44.68
+      },
+      {
+        "text": "cozinha.",
+        "startSec": 44.76,
+        "endSec": 45.4,
+        "emphasis": true
+      },
+      {
+        "text": "Hoje",
+        "startSec": 45.48,
+        "endSec": 45.72
+      },
+      {
+        "text": "fui",
+        "startSec": 45.8,
+        "endSec": 45.96
+      },
+      {
+        "text": "eu",
+        "startSec": 46.04,
+        "endSec": 46.12
+      },
+      {
+        "text": "que",
+        "startSec": 46.2,
+        "endSec": 46.28
+      },
+      {
+        "text": "deixei",
+        "startSec": 46.32,
+        "endSec": 46.6
+      },
+      {
+        "text": "um",
+        "startSec": 46.64,
+        "endSec": 46.68
+      },
+      {
+        "text": "bilhete",
+        "startSec": 46.76,
+        "endSec": 47.08,
+        "emphasis": true
+      },
+      {
+        "text": "na",
+        "startSec": 47.16,
+        "endSec": 47.24
+      },
+      {
+        "text": "porta",
+        "startSec": 47.36,
+        "endSec": 47.56
+      },
+      {
+        "text": "dele:",
+        "startSec": 47.64,
+        "endSec": 48.173
+      },
+      {
+        "text": "\"Amanhã",
+        "startSec": 48.227,
+        "endSec": 48.56
+      },
+      {
+        "text": "o",
+        "startSec": 48.6,
+        "endSec": 48.68
+      },
+      {
+        "text": "café",
+        "startSec": 48.8,
+        "endSec": 49,
+        "emphasis": true
+      },
+      {
+        "text": "é",
+        "startSec": 49.08,
+        "endSec": 49.12
+      },
+      {
+        "text": "aqui",
+        "startSec": 49.16,
+        "endSec": 49.32
+      },
+      {
+        "text": "em",
+        "startSec": 49.4,
+        "endSec": 49.48
+      },
+      {
+        "text": "casa.",
+        "startSec": 49.56,
+        "endSec": 50.2
+      },
+      {
+        "text": "Mãe.\"",
+        "startSec": 50.24,
+        "endSec": 50.76,
+        "emphasis": true
+      }
+    ]
+  },
+  "audio": {
+    "voiceover": [
+      {
+        "src": "voz/marmita-cida.mp3",
+        "startSec": 0.3,
+        "trimStartSec": 0,
+        "durationSec": 33.95,
+        "volume": 1,
+        "fadeInSec": 0.03,
+        "fadeOutSec": 0.1
+      },
+      {
+        "src": "voz/marmita-cida.mp3",
+        "startSec": 35.76,
+        "trimStartSec": 33.96,
+        "durationSec": 15.24,
+        "volume": 1,
+        "fadeInSec": 0.03,
+        "fadeOutSec": 0.1
+      }
+    ],
+    "music": {
+      "src": "music/marmita-trilha.wav",
+      "volume": 0.9,
+      "loop": false,
+      "fadeInSec": 0.2,
+      "fadeOutSec": 1.2,
+      "ducking": {
+        "enabled": true,
+        "duckToVolume": 0.65,
+        "attackSec": 0.2,
+        "releaseSec": 0.5
+      }
+    },
+    "sfx": [
+      {
+        "src": "pop",
+        "startSec": 15.63,
+        "volume": 0.45
+      },
+      {
+        "src": "pop",
+        "startSec": 18.75,
+        "volume": 0.45
+      },
+      {
+        "src": "pop",
+        "startSec": 21.63,
+        "volume": 0.45
+      },
+      {
+        "src": "ding",
+        "startSec": 9.74,
+        "volume": 0.3
+      },
+      {
+        "src": "chime",
+        "startSec": 48.227,
+        "volume": 0.3
+      }
+    ]
+  }
+}

@@ -4,7 +4,11 @@ import type {
   BrandTheme,
   ProceduralBackground as ProceduralBgConfig,
 } from "../../schema/project";
-import { SpaceScene3D } from "../three/SpaceScene3D";
+import { SpaceScene3D, type SpaceShot } from "../three/SpaceScene3D";
+import { BusScene3D, type BusShot } from "../three/BusScene3D";
+import { LockerScene3D, type LockerShot } from "../three/LockerScene3D";
+import { LetterScene3D, type LetterShot } from "../three/LetterScene3D";
+import { CidaScene3D, CidaShot } from "../three/CidaScene3D";
 
 interface ProceduralBackgroundProps {
   config?: ProceduralBgConfig;
@@ -247,7 +251,29 @@ export const ProceduralBackground: React.FC<ProceduralBackgroundProps> = ({
   const { fps, width, height } = useVideoConfig();
 
   if (config?.preset === "space-3d") {
-    return <SpaceScene3D shot={config.shot ?? "devour"} durationInFrames={durationInFrames} />;
+    return <SpaceScene3D shot={(config.shot ?? "devour") as SpaceShot} durationInFrames={durationInFrames} />;
+  }
+  if (config?.preset === "bus-3d") {
+    return (
+      <BusScene3D
+        shot={(config.shot ?? "bus-ext-rain") as BusShot}
+        durationInFrames={durationInFrames}
+        faces={config.faces}
+        talk={config.talk}
+        beats={config.beats}
+      />
+    );
+  }
+
+  if (config?.preset === "marmita-3d") {
+    return <CidaScene3D shot={(config.shot ?? "hall-mat") as CidaShot} durationInFrames={durationInFrames} faces={config.faces} beats={config.beats} />;
+  }
+
+  if (config?.preset === "letter-3d") {
+    return <LetterScene3D shot={(config.shot ?? "lib-wide") as LetterShot} durationInFrames={durationInFrames} faces={config.faces} beats={config.beats} talk={config.talk} />;
+  }
+  if (config?.preset === "locker-3d") {
+    return <LockerScene3D shot={(config.shot ?? "hall-wide") as LockerShot} durationInFrames={durationInFrames} faces={config.faces} beats={config.beats} talk={config.talk} />;
   }
 
   const preset = config?.preset ?? "mesh-gradient";

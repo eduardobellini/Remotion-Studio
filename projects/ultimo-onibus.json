@@ -1,0 +1,1872 @@
+{
+  "version": "1.0",
+  "title": "O ultimo onibus",
+  "format": "short-9x16",
+  "fps": 60,
+  "brand": {
+    "primaryColor": "#F2C230",
+    "secondaryColor": "#2F62B0",
+    "accentColor": "#FACC15",
+    "backgroundColor": "#070D1F",
+    "surfaceColor": "#0B1220",
+    "textColor": "#FAFAFA",
+    "mutedTextColor": "#CBD5E1"
+  },
+  "look": {
+    "preset": "warm-film",
+    "brightness": 1.04,
+    "contrast": 1.05,
+    "saturation": 1.08,
+    "vignette": 0.32,
+    "filmGrain": 0.05,
+    "letterbox": false,
+    "showSafeZones": false
+  },
+  "flow": {
+    "enabled": true,
+    "defaultTransition": "cross-blur",
+    "defaultTransitionDurationSec": 0.8,
+    "overrideCuts": false,
+    "cameraDrift": 0.45
+  },
+  "chrome": {
+    "showProgressBar": true,
+    "progressBarPosition": "top",
+    "showChapterBar": false,
+    "showWatermark": false,
+    "showWaveform": false
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "name": "Gancho: o ultimo onibus",
+      "durationSec": 4.39,
+      "proceduralBackground": {
+        "preset": "bus-3d",
+        "shot": "bus-ext-rain",
+        "speed": 1,
+        "faces": {},
+        "talk": [
+          {
+            "who": "antonio",
+            "startSec": 0.322,
+            "endSec": 0.37
+          },
+          {
+            "who": "antonio",
+            "startSec": 0.45,
+            "endSec": 0.85
+          },
+          {
+            "who": "antonio",
+            "startSec": 1.01,
+            "endSec": 1.33
+          },
+          {
+            "who": "antonio",
+            "startSec": 1.41,
+            "endSec": 1.45
+          },
+          {
+            "who": "antonio",
+            "startSec": 1.49,
+            "endSec": 1.57
+          },
+          {
+            "who": "antonio",
+            "startSec": 1.65,
+            "endSec": 1.97
+          },
+          {
+            "who": "antonio",
+            "startSec": 2.01,
+            "endSec": 2.05
+          },
+          {
+            "who": "antonio",
+            "startSec": 2.13,
+            "endSec": 2.53
+          },
+          {
+            "who": "antonio",
+            "startSec": 2.61,
+            "endSec": 2.93
+          },
+          {
+            "who": "antonio",
+            "startSec": 3.01,
+            "endSec": 3.09
+          },
+          {
+            "who": "antonio",
+            "startSec": 3.17,
+            "endSec": 3.85
+          },
+          {
+            "who": "antonio",
+            "startSec": 4.13,
+            "endSec": 4.21
+          },
+          {
+            "who": "antonio",
+            "startSec": 4.29,
+            "endSec": 4.93
+          }
+        ],
+        "beats": []
+      },
+      "overlays": [
+        {
+          "id": "o1-1",
+          "startSec": 0.15,
+          "durationSec": 4.14,
+          "animation": "pop",
+          "type": "hook",
+          "position": "upper-third",
+          "eyebrow": "23h47 · ÚLTIMA VIAGEM",
+          "title": "Ele dirigia o último ônibus da noite há 30 anos. Hoje era a ÚLTIMA viagem.",
+          "highlightWord": "ÚLTIMA",
+          "sfx": "boom"
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "name": "Seu Antonio cansado",
+      "durationSec": 4.14,
+      "proceduralBackground": {
+        "preset": "bus-3d",
+        "shot": "driver-close",
+        "speed": 1,
+        "faces": {
+          "antonio": "tired"
+        },
+        "talk": [
+          {
+            "who": "antonio",
+            "startSec": -0.42,
+            "endSec": 0.26
+          },
+          {
+            "who": "antonio",
+            "startSec": 0.54,
+            "endSec": 0.62
+          },
+          {
+            "who": "antonio",
+            "startSec": 0.7,
+            "endSec": 1.34
+          },
+          {
+            "who": "antonio",
+            "startSec": 1.58,
+            "endSec": 1.62
+          },
+          {
+            "who": "antonio",
+            "startSec": 1.66,
+            "endSec": 1.7
+          },
+          {
+            "who": "antonio",
+            "startSec": 1.74,
+            "endSec": 1.98
+          },
+          {
+            "who": "antonio",
+            "startSec": 2.06,
+            "endSec": 2.38
+          },
+          {
+            "who": "antonio",
+            "startSec": 2.46,
+            "endSec": 3.1
+          }
+        ],
+        "beats": []
+      },
+      "overlays": [],
+      "transition": {
+        "type": "morph-zoom",
+        "durationSec": 0.8,
+        "sfx": "whoosh-soft",
+        "sfxVolume": 0.12
+      }
+    },
+    {
+      "id": "s03",
+      "name": "Relogio 23:47",
+      "durationSec": 3.24,
+      "proceduralBackground": {
+        "preset": "bus-3d",
+        "shot": "dash-clock",
+        "speed": 1,
+        "faces": {
+          "antonio": "tired"
+        },
+        "talk": [
+          {
+            "who": "antonio",
+            "startSec": 1.04,
+            "endSec": 1.36
+          },
+          {
+            "who": "antonio",
+            "startSec": 1.44,
+            "endSec": 1.467
+          },
+          {
+            "who": "antonio",
+            "startSec": 1.493,
+            "endSec": 1.8
+          },
+          {
+            "who": "antonio",
+            "startSec": 1.84,
+            "endSec": 1.92
+          },
+          {
+            "who": "antonio",
+            "startSec": 2,
+            "endSec": 2.72
+          },
+          {
+            "who": "antonio",
+            "startSec": 2.96,
+            "endSec": 3.36
+          }
+        ],
+        "beats": []
+      },
+      "overlays": [],
+      "transition": {
+        "type": "cross-blur",
+        "durationSec": 0.8,
+        "sfx": "whoosh-soft",
+        "sfxVolume": 0.12
+      }
+    },
+    {
+      "id": "s04",
+      "name": "Banco da frente vazio",
+      "durationSec": 5.503,
+      "proceduralBackground": {
+        "preset": "bus-3d",
+        "shot": "empty-seat",
+        "speed": 1,
+        "faces": {
+          "antonio": "sad"
+        },
+        "talk": [
+          {
+            "who": "antonio",
+            "startSec": -0.44,
+            "endSec": 0.28
+          },
+          {
+            "who": "antonio",
+            "startSec": 0.52,
+            "endSec": 0.92
+          },
+          {
+            "who": "antonio",
+            "startSec": 1.08,
+            "endSec": 1.8
+          },
+          {
+            "who": "antonio",
+            "startSec": 2.04,
+            "endSec": 2.08
+          },
+          {
+            "who": "antonio",
+            "startSec": 2.12,
+            "endSec": 2.52
+          },
+          {
+            "who": "antonio",
+            "startSec": 2.6,
+            "endSec": 2.92
+          },
+          {
+            "who": "antonio",
+            "startSec": 3,
+            "endSec": 3.4
+          },
+          {
+            "who": "antonio",
+            "startSec": 3.48,
+            "endSec": 3.56
+          },
+          {
+            "who": "antonio",
+            "startSec": 3.64,
+            "endSec": 3.88
+          },
+          {
+            "who": "antonio",
+            "startSec": 3.96,
+            "endSec": 4.04
+          },
+          {
+            "who": "antonio",
+            "startSec": 4.12,
+            "endSec": 4.72
+          },
+          {
+            "who": "antonio",
+            "startSec": 5.486,
+            "endSec": 5.55
+          }
+        ],
+        "beats": []
+      },
+      "overlays": [],
+      "transition": {
+        "type": "smooth-fade",
+        "durationSec": 0.8,
+        "sfx": "whoosh-soft",
+        "sfxVolume": 0.12
+      }
+    },
+    {
+      "id": "s05",
+      "name": "A porta abre",
+      "durationSec": 3.547,
+      "proceduralBackground": {
+        "preset": "bus-3d",
+        "shot": "door-open",
+        "speed": 1,
+        "faces": {
+          "antonio": "surprised",
+          "lara": "shy"
+        },
+        "talk": [
+          {
+            "who": "antonio",
+            "startSec": -0.583,
+            "endSec": 0.017
+          },
+          {
+            "who": "antonio",
+            "startSec": 0.783,
+            "endSec": 0.847
+          },
+          {
+            "who": "antonio",
+            "startSec": 0.887,
+            "endSec": 0.927
+          },
+          {
+            "who": "antonio",
+            "startSec": 0.967,
+            "endSec": 1.047
+          },
+          {
+            "who": "antonio",
+            "startSec": 1.167,
+            "endSec": 1.327
+          },
+          {
+            "who": "antonio",
+            "startSec": 1.367,
+            "endSec": 2.127
+          }
+        ],
+        "beats": [
+          1.167
+        ]
+      },
+      "overlays": [],
+      "transition": {
+        "type": "whip-right",
+        "durationSec": 0.8,
+        "sfx": "whoosh",
+        "sfxVolume": 0.25
+      }
+    },
+    {
+      "id": "s06",
+      "name": "Lara pergunta",
+      "durationSec": 5,
+      "proceduralBackground": {
+        "preset": "bus-3d",
+        "shot": "lara-seat",
+        "speed": 1,
+        "faces": {
+          "antonio": "gentle",
+          "lara": "shy"
+        },
+        "talk": [
+          {
+            "who": "lara",
+            "startSec": 1.42,
+            "endSec": 2.1
+          },
+          {
+            "who": "lara",
+            "startSec": 2.3,
+            "endSec": 2.54
+          },
+          {
+            "who": "lara",
+            "startSec": 2.62,
+            "endSec": 2.94
+          },
+          {
+            "who": "lara",
+            "startSec": 3.02,
+            "endSec": 3.1
+          },
+          {
+            "who": "lara",
+            "startSec": 3.18,
+            "endSec": 3.367
+          },
+          {
+            "who": "lara",
+            "startSec": 3.393,
+            "endSec": 3.42
+          },
+          {
+            "who": "lara",
+            "startSec": 3.5,
+            "endSec": 3.58
+          },
+          {
+            "who": "lara",
+            "startSec": 3.66,
+            "endSec": 3.74
+          },
+          {
+            "who": "lara",
+            "startSec": 3.82,
+            "endSec": 4.34
+          },
+          {
+            "who": "antonio",
+            "startSec": 4.861,
+            "endSec": 5.03
+          }
+        ],
+        "beats": []
+      },
+      "overlays": [],
+      "transition": {
+        "type": "cross-blur",
+        "durationSec": 0.8,
+        "sfx": "whoosh-soft",
+        "sfxVolume": 0.12
+      }
+    },
+    {
+      "id": "s07",
+      "name": "Vai sim, minha filha",
+      "durationSec": 2.459,
+      "proceduralBackground": {
+        "preset": "bus-3d",
+        "shot": "driver-gentle",
+        "speed": 1,
+        "faces": {
+          "antonio": "gentle",
+          "lara": "hopeful"
+        },
+        "talk": [
+          {
+            "who": "lara",
+            "startSec": -0.381,
+            "endSec": 0.139
+          },
+          {
+            "who": "antonio",
+            "startSec": 0.66,
+            "endSec": 0.829
+          },
+          {
+            "who": "antonio",
+            "startSec": 0.909,
+            "endSec": 1.096
+          },
+          {
+            "who": "antonio",
+            "startSec": 1.122,
+            "endSec": 1.31
+          },
+          {
+            "who": "antonio",
+            "startSec": 1.389,
+            "endSec": 1.878
+          },
+          {
+            "who": "lara",
+            "startSec": 2.239,
+            "endSec": 2.319
+          },
+          {
+            "who": "lara",
+            "startSec": 2.372,
+            "endSec": 2.479
+          }
+        ],
+        "beats": []
+      },
+      "overlays": [],
+      "transition": {
+        "type": "smooth-fade",
+        "durationSec": 0.8,
+        "sfx": "whoosh-soft",
+        "sfxVolume": 0.12
+      }
+    },
+    {
+      "id": "s08",
+      "name": "Vou ver meu avo",
+      "durationSec": 4.275,
+      "proceduralBackground": {
+        "preset": "bus-3d",
+        "shot": "lara-close",
+        "speed": 1,
+        "faces": {
+          "lara": "hopeful",
+          "antonio": "gentle"
+        },
+        "talk": [
+          {
+            "who": "antonio",
+            "startSec": -0.27,
+            "endSec": 0.22
+          },
+          {
+            "who": "lara",
+            "startSec": 0.58,
+            "endSec": 0.66
+          },
+          {
+            "who": "lara",
+            "startSec": 0.713,
+            "endSec": 0.82
+          },
+          {
+            "who": "lara",
+            "startSec": 0.9,
+            "endSec": 0.98
+          },
+          {
+            "who": "lara",
+            "startSec": 1.02,
+            "endSec": 1.06
+          },
+          {
+            "who": "lara",
+            "startSec": 1.101,
+            "endSec": 1.22
+          },
+          {
+            "who": "lara",
+            "startSec": 1.3,
+            "endSec": 1.82
+          },
+          {
+            "who": "lara",
+            "startSec": 2.02,
+            "endSec": 2.18
+          },
+          {
+            "who": "lara",
+            "startSec": 2.26,
+            "endSec": 2.5
+          },
+          {
+            "who": "lara",
+            "startSec": 2.58,
+            "endSec": 3.06
+          },
+          {
+            "who": "lara",
+            "startSec": 3.14,
+            "endSec": 3.58
+          },
+          {
+            "who": "antonio",
+            "startSec": 4.171,
+            "endSec": 4.41
+          }
+        ],
+        "beats": []
+      },
+      "overlays": [],
+      "transition": {
+        "type": "cross-blur",
+        "durationSec": 0.8,
+        "sfx": "whoosh-soft",
+        "sfxVolume": 0.12
+      }
+    },
+    {
+      "id": "s09",
+      "name": "Nome da mae",
+      "durationSec": 3.033,
+      "proceduralBackground": {
+        "preset": "bus-3d",
+        "shot": "two-shot",
+        "speed": 1,
+        "faces": {
+          "antonio": "gentle",
+          "lara": "happy"
+        },
+        "talk": [
+          {
+            "who": "lara",
+            "startSec": -0.335,
+            "endSec": 0.105
+          },
+          {
+            "who": "antonio",
+            "startSec": 0.695,
+            "endSec": 0.935
+          },
+          {
+            "who": "antonio",
+            "startSec": 1.015,
+            "endSec": 1.095
+          },
+          {
+            "who": "antonio",
+            "startSec": 1.175,
+            "endSec": 1.202
+          },
+          {
+            "who": "antonio",
+            "startSec": 1.228,
+            "endSec": 1.255
+          },
+          {
+            "who": "antonio",
+            "startSec": 1.335,
+            "endSec": 1.495
+          },
+          {
+            "who": "antonio",
+            "startSec": 1.575,
+            "endSec": 1.655
+          },
+          {
+            "who": "antonio",
+            "startSec": 1.695,
+            "endSec": 1.815
+          },
+          {
+            "who": "antonio",
+            "startSec": 1.895,
+            "endSec": 2.382
+          },
+          {
+            "who": "lara",
+            "startSec": 2.885,
+            "endSec": 3.925
+          }
+        ],
+        "beats": []
+      },
+      "overlays": [],
+      "transition": {
+        "type": "morph-zoom",
+        "durationSec": 0.8,
+        "sfx": "whoosh-soft",
+        "sfxVolume": 0.12
+      }
+    },
+    {
+      "id": "s10",
+      "name": "Mariana",
+      "durationSec": 2.241,
+      "proceduralBackground": {
+        "preset": "bus-3d",
+        "shot": "lara-name",
+        "speed": 1,
+        "faces": {
+          "lara": "happy"
+        },
+        "talk": [
+          {
+            "who": "antonio",
+            "startSec": -0.338,
+            "endSec": 0.148
+          },
+          {
+            "who": "lara",
+            "startSec": 0.651,
+            "endSec": 1.691
+          }
+        ],
+        "beats": []
+      },
+      "overlays": [],
+      "transition": {
+        "type": "smooth-fade",
+        "durationSec": 0.8,
+        "sfx": "whoosh-soft",
+        "sfxVolume": 0.12
+      }
+    },
+    {
+      "id": "s11",
+      "name": "Choque (silencio)",
+      "durationSec": 3.13,
+      "proceduralBackground": {
+        "preset": "bus-3d",
+        "shot": "driver-shock",
+        "speed": 1,
+        "faces": {
+          "antonio": "shock",
+          "lara": "happy"
+        },
+        "talk": [
+          {
+            "who": "lara",
+            "startSec": -0.79,
+            "endSec": 0.25
+          },
+          {
+            "who": "antonio",
+            "startSec": 1.63,
+            "endSec": 2.676
+          },
+          {
+            "who": "antonio",
+            "startSec": 2.701,
+            "endSec": 2.715
+          },
+          {
+            "who": "antonio",
+            "startSec": 2.746,
+            "endSec": 3.099
+          },
+          {
+            "who": "antonio",
+            "startSec": 3.125,
+            "endSec": 3.152
+          }
+        ],
+        "beats": []
+      },
+      "overlays": [],
+      "transition": {
+        "type": "morph-zoom",
+        "durationSec": 0.8,
+        "sfx": "boom",
+        "sfxVolume": 0.28
+      }
+    },
+    {
+      "id": "s12",
+      "name": "Cracha ANTONIO",
+      "durationSec": 2.462,
+      "proceduralBackground": {
+        "preset": "bus-3d",
+        "shot": "badge",
+        "speed": 1,
+        "faces": {
+          "antonio": "shock",
+          "lara": "happy"
+        },
+        "talk": [
+          {
+            "who": "antonio",
+            "startSec": -0.701,
+            "endSec": 0.346
+          },
+          {
+            "who": "antonio",
+            "startSec": 0.37,
+            "endSec": 0.385
+          },
+          {
+            "who": "antonio",
+            "startSec": 0.415,
+            "endSec": 0.769
+          },
+          {
+            "who": "antonio",
+            "startSec": 0.794,
+            "endSec": 0.822
+          },
+          {
+            "who": "antonio",
+            "startSec": 0.849,
+            "endSec": 0.874
+          },
+          {
+            "who": "antonio",
+            "startSec": 0.901,
+            "endSec": 1.221
+          },
+          {
+            "who": "antonio",
+            "startSec": 1.302,
+            "endSec": 2.049
+          },
+          {
+            "who": "antonio",
+            "startSec": 2.075,
+            "endSec": 2.102
+          },
+          {
+            "who": "antonio",
+            "startSec": 2.182,
+            "endSec": 2.261
+          },
+          {
+            "who": "antonio",
+            "startSec": 2.341,
+            "endSec": 2.502
+          }
+        ],
+        "beats": []
+      },
+      "overlays": [],
+      "transition": {
+        "type": "cross-blur",
+        "durationSec": 0.8,
+        "sfx": "whoosh-soft",
+        "sfxVolume": 0.12
+      }
+    },
+    {
+      "id": "s13",
+      "name": "Ponto final",
+      "durationSec": 3.229,
+      "proceduralBackground": {
+        "preset": "bus-3d",
+        "shot": "bus-stop",
+        "speed": 1,
+        "faces": {},
+        "talk": [
+          {
+            "who": "antonio",
+            "startSec": -0.36,
+            "endSec": 0.387
+          },
+          {
+            "who": "antonio",
+            "startSec": 0.413,
+            "endSec": 0.44
+          },
+          {
+            "who": "antonio",
+            "startSec": 0.52,
+            "endSec": 0.6
+          },
+          {
+            "who": "antonio",
+            "startSec": 0.68,
+            "endSec": 0.84
+          },
+          {
+            "who": "antonio",
+            "startSec": 0.92,
+            "endSec": 1.08
+          },
+          {
+            "who": "antonio",
+            "startSec": 1.12,
+            "endSec": 1.4
+          },
+          {
+            "who": "antonio",
+            "startSec": 1.52,
+            "endSec": 1.8
+          },
+          {
+            "who": "antonio",
+            "startSec": 1.88,
+            "endSec": 2.529
+          },
+          {
+            "who": "antonio",
+            "startSec": 3.13,
+            "endSec": 3.21
+          }
+        ],
+        "beats": []
+      },
+      "overlays": [],
+      "transition": {
+        "type": "whip-left",
+        "durationSec": 0.8,
+        "sfx": "whoosh",
+        "sfxVolume": 0.22
+      }
+    },
+    {
+      "id": "s14",
+      "name": "Mochila e desenho",
+      "durationSec": 3.48,
+      "proceduralBackground": {
+        "preset": "bus-3d",
+        "shot": "backpack",
+        "speed": 1,
+        "faces": {
+          "antonio": "cry",
+          "lara": "hopeful"
+        },
+        "talk": [
+          {
+            "who": "antonio",
+            "startSec": -0.55,
+            "endSec": 0.099
+          },
+          {
+            "who": "antonio",
+            "startSec": 0.7,
+            "endSec": 0.78
+          },
+          {
+            "who": "antonio",
+            "startSec": 0.86,
+            "endSec": 1.047
+          },
+          {
+            "who": "antonio",
+            "startSec": 1.074,
+            "endSec": 1.101
+          },
+          {
+            "who": "antonio",
+            "startSec": 1.181,
+            "endSec": 1.66
+          },
+          {
+            "who": "antonio",
+            "startSec": 1.7,
+            "endSec": 1.741
+          },
+          {
+            "who": "antonio",
+            "startSec": 1.821,
+            "endSec": 1.901
+          },
+          {
+            "who": "antonio",
+            "startSec": 1.941,
+            "endSec": 2.02
+          },
+          {
+            "who": "antonio",
+            "startSec": 2.06,
+            "endSec": 2.14
+          },
+          {
+            "who": "antonio",
+            "startSec": 2.3,
+            "endSec": 3.06
+          },
+          {
+            "who": "antonio",
+            "startSec": 3.101,
+            "endSec": 3.688
+          }
+        ],
+        "beats": [
+          1.181,
+          2.3
+        ]
+      },
+      "overlays": [],
+      "transition": {
+        "type": "smooth-fade",
+        "durationSec": 0.8,
+        "sfx": "whoosh-soft",
+        "sfxVolume": 0.12
+      }
+    },
+    {
+      "id": "s15",
+      "name": "O desenho: VO",
+      "durationSec": 4.424,
+      "proceduralBackground": {
+        "preset": "bus-3d",
+        "shot": "drawing",
+        "speed": 1,
+        "faces": {},
+        "talk": [
+          {
+            "who": "antonio",
+            "startSec": -0.38,
+            "endSec": 0.38
+          },
+          {
+            "who": "antonio",
+            "startSec": 0.42,
+            "endSec": 1.007
+          },
+          {
+            "who": "antonio",
+            "startSec": 1.033,
+            "endSec": 1.06
+          },
+          {
+            "who": "antonio",
+            "startSec": 1.22,
+            "endSec": 1.98
+          },
+          {
+            "who": "antonio",
+            "startSec": 2.02,
+            "endSec": 2.06
+          },
+          {
+            "who": "antonio",
+            "startSec": 2.1,
+            "endSec": 2.26
+          },
+          {
+            "who": "antonio",
+            "startSec": 2.38,
+            "endSec": 3.1
+          },
+          {
+            "who": "antonio",
+            "startSec": 3.14,
+            "endSec": 3.628
+          },
+          {
+            "who": "antonio",
+            "startSec": 4.42,
+            "endSec": 4.62
+          }
+        ],
+        "beats": [
+          0.42,
+          1.22,
+          3.14
+        ]
+      },
+      "overlays": [],
+      "transition": {
+        "type": "morph-zoom",
+        "durationSec": 0.8,
+        "sfx": "whoosh-soft",
+        "sfxVolume": 0.12
+      }
+    },
+    {
+      "id": "s16",
+      "name": "Abraco",
+      "durationSec": 4.946,
+      "proceduralBackground": {
+        "preset": "bus-3d",
+        "shot": "hug",
+        "speed": 1,
+        "faces": {
+          "antonio": "smile-cry",
+          "lara": "happy"
+        },
+        "talk": [
+          {
+            "who": "antonio",
+            "startSec": -0.484,
+            "endSec": 0.004
+          },
+          {
+            "who": "antonio",
+            "startSec": 0.796,
+            "endSec": 0.996
+          },
+          {
+            "who": "antonio",
+            "startSec": 1.036,
+            "endSec": 1.716
+          },
+          {
+            "who": "antonio",
+            "startSec": 1.756,
+            "endSec": 1.796
+          },
+          {
+            "who": "antonio",
+            "startSec": 1.836,
+            "endSec": 2.316
+          },
+          {
+            "who": "antonio",
+            "startSec": 2.396,
+            "endSec": 2.516
+          },
+          {
+            "who": "antonio",
+            "startSec": 2.556,
+            "endSec": 2.716
+          },
+          {
+            "who": "antonio",
+            "startSec": 2.876,
+            "endSec": 3.196
+          },
+          {
+            "who": "antonio",
+            "startSec": 3.276,
+            "endSec": 3.596
+          },
+          {
+            "who": "antonio",
+            "startSec": 3.636,
+            "endSec": 3.676
+          },
+          {
+            "who": "antonio",
+            "startSec": 3.756,
+            "endSec": 4.396
+          }
+        ],
+        "beats": []
+      },
+      "overlays": [],
+      "transition": {
+        "type": "cross-blur",
+        "durationSec": 0.8,
+        "sfx": "whoosh-soft",
+        "sfxVolume": 0.12
+      }
+    },
+    {
+      "id": "s17",
+      "name": "CTA",
+      "durationSec": 4.298,
+      "proceduralBackground": {
+        "preset": "bus-3d",
+        "shot": "bus-end",
+        "speed": 1,
+        "faces": {},
+        "talk": [
+          {
+            "who": "antonio",
+            "startSec": -0.39,
+            "endSec": 0.25
+          }
+        ],
+        "beats": []
+      },
+      "overlays": [
+        {
+          "id": "o17-1",
+          "startSec": 0.55,
+          "durationSec": 3.648,
+          "animation": "pop",
+          "type": "cta",
+          "position": "top",
+          "title": "Marca alguém que precisa reencontrar alguém",
+          "highlightWord": "reencontrar",
+          "subtitle": "Às vezes o destino pega o mesmo ônibus que você.",
+          "buttonText": "PARTE 2?",
+          "sfx": "chime"
+        }
+      ],
+      "transition": {
+        "type": "smooth-fade",
+        "durationSec": 0.8,
+        "sfx": "whoosh-soft",
+        "sfxVolume": 0.12
+      }
+    }
+  ],
+  "captions": {
+    "enabled": true,
+    "style": "hormozi",
+    "position": "bottom",
+    "maxWordsPerGroup": 3,
+    "highlightColor": "#FACC15",
+    "words": [
+      {
+        "text": "Faz",
+        "startSec": 0.322,
+        "endSec": 0.37
+      },
+      {
+        "text": "trinta",
+        "startSec": 0.45,
+        "endSec": 0.85,
+        "emphasis": true
+      },
+      {
+        "text": "anos",
+        "startSec": 1.01,
+        "endSec": 1.33
+      },
+      {
+        "text": "que",
+        "startSec": 1.41,
+        "endSec": 1.45
+      },
+      {
+        "text": "eu",
+        "startSec": 1.49,
+        "endSec": 1.57
+      },
+      {
+        "text": "dirijo",
+        "startSec": 1.65,
+        "endSec": 1.97
+      },
+      {
+        "text": "o",
+        "startSec": 2.01,
+        "endSec": 2.05
+      },
+      {
+        "text": "último",
+        "startSec": 2.13,
+        "endSec": 2.53
+      },
+      {
+        "text": "ônibus",
+        "startSec": 2.61,
+        "endSec": 2.93
+      },
+      {
+        "text": "da",
+        "startSec": 3.01,
+        "endSec": 3.09
+      },
+      {
+        "text": "noite.",
+        "startSec": 3.17,
+        "endSec": 3.85
+      },
+      {
+        "text": "E",
+        "startSec": 4.13,
+        "endSec": 4.21
+      },
+      {
+        "text": "hoje...",
+        "startSec": 4.29,
+        "endSec": 4.93
+      },
+      {
+        "text": "é",
+        "startSec": 5.17,
+        "endSec": 5.21
+      },
+      {
+        "text": "a",
+        "startSec": 5.25,
+        "endSec": 5.29
+      },
+      {
+        "text": "minha",
+        "startSec": 5.33,
+        "endSec": 5.57
+      },
+      {
+        "text": "última",
+        "startSec": 5.65,
+        "endSec": 5.97,
+        "emphasis": true
+      },
+      {
+        "text": "viagem.",
+        "startSec": 6.05,
+        "endSec": 6.69
+      },
+      {
+        "text": "Onze",
+        "startSec": 7.97,
+        "endSec": 8.29
+      },
+      {
+        "text": "e",
+        "startSec": 8.37,
+        "endSec": 8.397
+      },
+      {
+        "text": "quarenta",
+        "startSec": 8.423,
+        "endSec": 8.73
+      },
+      {
+        "text": "e",
+        "startSec": 8.77,
+        "endSec": 8.85
+      },
+      {
+        "text": "sete.",
+        "startSec": 8.93,
+        "endSec": 9.65
+      },
+      {
+        "text": "Trinta",
+        "startSec": 9.89,
+        "endSec": 10.29
+      },
+      {
+        "text": "anos...",
+        "startSec": 10.45,
+        "endSec": 11.17
+      },
+      {
+        "text": "e",
+        "startSec": 11.41,
+        "endSec": 11.45
+      },
+      {
+        "text": "ninguém",
+        "startSec": 11.49,
+        "endSec": 11.89,
+        "emphasis": true
+      },
+      {
+        "text": "nunca",
+        "startSec": 11.97,
+        "endSec": 12.29,
+        "emphasis": true
+      },
+      {
+        "text": "sentou",
+        "startSec": 12.37,
+        "endSec": 12.77
+      },
+      {
+        "text": "no",
+        "startSec": 12.85,
+        "endSec": 12.93
+      },
+      {
+        "text": "banco",
+        "startSec": 13.01,
+        "endSec": 13.25
+      },
+      {
+        "text": "da",
+        "startSec": 13.33,
+        "endSec": 13.41
+      },
+      {
+        "text": "frente.",
+        "startSec": 13.49,
+        "endSec": 14.09,
+        "emphasis": true
+      },
+      {
+        "text": "Até",
+        "startSec": 14.856,
+        "endSec": 14.92
+      },
+      {
+        "text": "que",
+        "startSec": 14.96,
+        "endSec": 15
+      },
+      {
+        "text": "a",
+        "startSec": 15.04,
+        "endSec": 15.12
+      },
+      {
+        "text": "porta",
+        "startSec": 15.24,
+        "endSec": 15.4,
+        "emphasis": true
+      },
+      {
+        "text": "abriu.",
+        "startSec": 15.44,
+        "endSec": 16.2
+      },
+      {
+        "text": "Moço,",
+        "startSec": 18.24,
+        "endSec": 18.92
+      },
+      {
+        "text": "esse",
+        "startSec": 19.12,
+        "endSec": 19.36
+      },
+      {
+        "text": "ônibus",
+        "startSec": 19.44,
+        "endSec": 19.76
+      },
+      {
+        "text": "vai",
+        "startSec": 19.84,
+        "endSec": 19.92
+      },
+      {
+        "text": "até",
+        "startSec": 20,
+        "endSec": 20.187
+      },
+      {
+        "text": "o",
+        "startSec": 20.213,
+        "endSec": 20.24
+      },
+      {
+        "text": "fim",
+        "startSec": 20.32,
+        "endSec": 20.4
+      },
+      {
+        "text": "da",
+        "startSec": 20.48,
+        "endSec": 20.56
+      },
+      {
+        "text": "linha?",
+        "startSec": 20.64,
+        "endSec": 21.16
+      },
+      {
+        "text": "Vai",
+        "startSec": 21.681,
+        "endSec": 21.85
+      },
+      {
+        "text": "sim,",
+        "startSec": 21.93,
+        "endSec": 22.117
+      },
+      {
+        "text": "minha",
+        "startSec": 22.143,
+        "endSec": 22.33
+      },
+      {
+        "text": "filha.",
+        "startSec": 22.41,
+        "endSec": 22.899,
+        "emphasis": true
+      },
+      {
+        "text": "Eu",
+        "startSec": 23.26,
+        "endSec": 23.34
+      },
+      {
+        "text": "vou",
+        "startSec": 23.393,
+        "endSec": 23.5
+      },
+      {
+        "text": "ver",
+        "startSec": 23.58,
+        "endSec": 23.66
+      },
+      {
+        "text": "o",
+        "startSec": 23.7,
+        "endSec": 23.74
+      },
+      {
+        "text": "meu",
+        "startSec": 23.78,
+        "endSec": 23.9
+      },
+      {
+        "text": "avô.",
+        "startSec": 23.98,
+        "endSec": 24.5,
+        "emphasis": true
+      },
+      {
+        "text": "Eu",
+        "startSec": 24.7,
+        "endSec": 24.86
+      },
+      {
+        "text": "nunca",
+        "startSec": 24.94,
+        "endSec": 25.18,
+        "emphasis": true
+      },
+      {
+        "text": "conheci",
+        "startSec": 25.26,
+        "endSec": 25.74
+      },
+      {
+        "text": "ele.",
+        "startSec": 25.82,
+        "endSec": 26.26
+      },
+      {
+        "text": "E",
+        "startSec": 26.85,
+        "endSec": 27.09
+      },
+      {
+        "text": "como",
+        "startSec": 27.17,
+        "endSec": 27.25
+      },
+      {
+        "text": "é",
+        "startSec": 27.33,
+        "endSec": 27.357
+      },
+      {
+        "text": "o",
+        "startSec": 27.383,
+        "endSec": 27.41
+      },
+      {
+        "text": "nome",
+        "startSec": 27.49,
+        "endSec": 27.65
+      },
+      {
+        "text": "da",
+        "startSec": 27.73,
+        "endSec": 27.81
+      },
+      {
+        "text": "sua",
+        "startSec": 27.85,
+        "endSec": 27.97
+      },
+      {
+        "text": "mãe?",
+        "startSec": 28.05,
+        "endSec": 28.537
+      },
+      {
+        "text": "Mariana.",
+        "startSec": 29.04,
+        "endSec": 30.08,
+        "emphasis": true
+      },
+      {
+        "text": "Mariana...",
+        "startSec": 31.46,
+        "endSec": 32.506,
+        "emphasis": true
+      },
+      {
+        "text": "breaking,",
+        "startSec": 32.531,
+        "endSec": 32.545
+      },
+      {
+        "text": "Mariana",
+        "startSec": 32.576,
+        "endSec": 32.929,
+        "emphasis": true
+      },
+      {
+        "text": "é",
+        "startSec": 32.955,
+        "endSec": 32.982
+      },
+      {
+        "text": "a",
+        "startSec": 33.009,
+        "endSec": 33.035
+      },
+      {
+        "text": "minha",
+        "startSec": 33.062,
+        "endSec": 33.382
+      },
+      {
+        "text": "filha.",
+        "startSec": 33.462,
+        "endSec": 34.209,
+        "emphasis": true
+      },
+      {
+        "text": "Eu",
+        "startSec": 34.235,
+        "endSec": 34.262
+      },
+      {
+        "text": "não",
+        "startSec": 34.342,
+        "endSec": 34.422
+      },
+      {
+        "text": "vejo",
+        "startSec": 34.502,
+        "endSec": 34.662
+      },
+      {
+        "text": "ela",
+        "startSec": 34.742,
+        "endSec": 34.902
+      },
+      {
+        "text": "faz",
+        "startSec": 34.942,
+        "endSec": 35.222
+      },
+      {
+        "text": "doze",
+        "startSec": 35.342,
+        "endSec": 35.622,
+        "emphasis": true
+      },
+      {
+        "text": "anos.",
+        "startSec": 35.702,
+        "endSec": 36.351
+      },
+      {
+        "text": "Ela",
+        "startSec": 36.952,
+        "endSec": 37.032
+      },
+      {
+        "text": "abriu",
+        "startSec": 37.112,
+        "endSec": 37.299
+      },
+      {
+        "text": "a",
+        "startSec": 37.325,
+        "endSec": 37.352
+      },
+      {
+        "text": "mochila",
+        "startSec": 37.432,
+        "endSec": 37.912
+      },
+      {
+        "text": "e",
+        "startSec": 37.952,
+        "endSec": 37.992
+      },
+      {
+        "text": "me",
+        "startSec": 38.072,
+        "endSec": 38.152
+      },
+      {
+        "text": "deu",
+        "startSec": 38.192,
+        "endSec": 38.272
+      },
+      {
+        "text": "um",
+        "startSec": 38.312,
+        "endSec": 38.392
+      },
+      {
+        "text": "desenho.",
+        "startSec": 38.552,
+        "endSec": 39.312,
+        "emphasis": true
+      },
+      {
+        "text": "Eu,",
+        "startSec": 39.352,
+        "endSec": 39.939
+      },
+      {
+        "text": "o",
+        "startSec": 39.965,
+        "endSec": 39.992
+      },
+      {
+        "text": "ônibus...",
+        "startSec": 40.152,
+        "endSec": 40.912
+      },
+      {
+        "text": "e",
+        "startSec": 40.952,
+        "endSec": 40.992
+      },
+      {
+        "text": "uma",
+        "startSec": 41.032,
+        "endSec": 41.192
+      },
+      {
+        "text": "palavra:",
+        "startSec": 41.312,
+        "endSec": 42.032
+      },
+      {
+        "text": "vô.",
+        "startSec": 42.072,
+        "endSec": 42.56,
+        "emphasis": true
+      },
+      {
+        "text": "Às",
+        "startSec": 43.352,
+        "endSec": 43.552
+      },
+      {
+        "text": "vezes,",
+        "startSec": 43.592,
+        "endSec": 44.272
+      },
+      {
+        "text": "o",
+        "startSec": 44.312,
+        "endSec": 44.352
+      },
+      {
+        "text": "destino",
+        "startSec": 44.392,
+        "endSec": 44.872,
+        "emphasis": true
+      },
+      {
+        "text": "pega",
+        "startSec": 44.952,
+        "endSec": 45.072
+      },
+      {
+        "text": "o",
+        "startSec": 45.112,
+        "endSec": 45.272
+      },
+      {
+        "text": "mesmo",
+        "startSec": 45.432,
+        "endSec": 45.752
+      },
+      {
+        "text": "ônibus",
+        "startSec": 45.832,
+        "endSec": 46.152
+      },
+      {
+        "text": "que",
+        "startSec": 46.192,
+        "endSec": 46.232
+      },
+      {
+        "text": "você.",
+        "startSec": 46.312,
+        "endSec": 46.952
+      }
+    ]
+  },
+  "audio": {
+    "voiceover": [
+      {
+        "src": "voz/ultimo-onibus-antonio.mp3",
+        "startSec": 0.3,
+        "trimStartSec": 0.25,
+        "durationSec": 6.5,
+        "volume": 1,
+        "fadeInSec": 0.03,
+        "fadeOutSec": 0.08
+      },
+      {
+        "src": "voz/ultimo-onibus-antonio.mp3",
+        "startSec": 7.2,
+        "trimStartSec": 6.75,
+        "durationSec": 6.95,
+        "volume": 1,
+        "fadeInSec": 0.03,
+        "fadeOutSec": 0.08
+      },
+      {
+        "src": "voz/ultimo-onibus-antonio.mp3",
+        "startSec": 14.6,
+        "trimStartSec": 13.8,
+        "durationSec": 1.62,
+        "volume": 1,
+        "fadeInSec": 0.03,
+        "fadeOutSec": 0.08
+      },
+      {
+        "src": "voz/ultimo-onibus-lara.mp3",
+        "startSec": 18.2,
+        "trimStartSec": 0.12,
+        "durationSec": 3.03,
+        "volume": 1.05,
+        "fadeInSec": 0.03,
+        "fadeOutSec": 0.08
+      },
+      {
+        "src": "voz/ultimo-onibus-antonio.mp3",
+        "startSec": 21.6,
+        "trimStartSec": 15.43,
+        "durationSec": 1.32,
+        "volume": 1,
+        "fadeInSec": 0.03,
+        "fadeOutSec": 0.08
+      },
+      {
+        "src": "voz/ultimo-onibus-lara.mp3",
+        "startSec": 23.2,
+        "trimStartSec": 3.3,
+        "durationSec": 3.15,
+        "volume": 1.05,
+        "fadeInSec": 0.03,
+        "fadeOutSec": 0.08
+      },
+      {
+        "src": "voz/ultimo-onibus-antonio.mp3",
+        "startSec": 26.8,
+        "trimStartSec": 16.75,
+        "durationSec": 1.75,
+        "volume": 1,
+        "fadeInSec": 0.03,
+        "fadeOutSec": 0.08
+      },
+      {
+        "src": "voz/ultimo-onibus-lara.mp3",
+        "startSec": 29,
+        "trimStartSec": 6.6,
+        "durationSec": 1.1,
+        "volume": 1.05,
+        "fadeInSec": 0.03,
+        "fadeOutSec": 0.08
+      },
+      {
+        "src": "voz/ultimo-onibus-antonio.mp3",
+        "startSec": 31.4,
+        "trimStartSec": 18.5,
+        "durationSec": 4.97,
+        "volume": 1,
+        "fadeInSec": 0.03,
+        "fadeOutSec": 0.08
+      },
+      {
+        "src": "voz/ultimo-onibus-antonio.mp3",
+        "startSec": 36.9,
+        "trimStartSec": 23.47,
+        "durationSec": 5.68,
+        "volume": 1,
+        "fadeInSec": 0.03,
+        "fadeOutSec": 0.08
+      },
+      {
+        "src": "voz/ultimo-onibus-antonio.mp3",
+        "startSec": 43.3,
+        "trimStartSec": 29.15,
+        "durationSec": 3.7,
+        "volume": 1,
+        "fadeInSec": 0.03,
+        "fadeOutSec": 0.08
+      }
+    ],
+    "music": {
+      "src": "music/ultimo-onibus-trilha.wav",
+      "volume": 0.9,
+      "loop": false,
+      "fadeInSec": 0.2,
+      "fadeOutSec": 1.2,
+      "ducking": {
+        "enabled": true,
+        "duckToVolume": 0.62,
+        "attackSec": 0.2,
+        "releaseSec": 0.5
+      }
+    },
+    "sfx": [
+      {
+        "src": "chime",
+        "startSec": 42.072,
+        "volume": 0.4
+      }
+    ]
+  }
+}

@@ -573,7 +573,11 @@
                   "globe-3d",
                   "cinema-shards",
                   "editorial-paper",
-                  "space-3d"
+                  "space-3d",
+                  "bus-3d",
+                  "marmita-3d",
+                  "locker-3d",
+                  "letter-3d"
                 ]
               },
               "shot": {
@@ -596,8 +600,117 @@
                   "spoon",
                   "stream",
                   "widow",
-                  "mass"
+                  "mass",
+                  "bus-ext-rain",
+                  "driver-close",
+                  "dash-clock",
+                  "empty-seat",
+                  "door-open",
+                  "lara-seat",
+                  "driver-gentle",
+                  "lara-close",
+                  "two-shot",
+                  "lara-name",
+                  "driver-shock",
+                  "badge",
+                  "bus-stop",
+                  "backpack",
+                  "drawing",
+                  "hug",
+                  "bus-end",
+                  "hall-mat",
+                  "cida-door",
+                  "lunch-open",
+                  "note-close",
+                  "suspect-jorge",
+                  "suspect-moca",
+                  "suspect-delivery",
+                  "flour",
+                  "footprints",
+                  "stairs-chase",
+                  "stairs-back",
+                  "cida-recognize",
+                  "photo",
+                  "cida-phone",
+                  "rafael-cook",
+                  "cida-note-door",
+                  "rafael-reads",
+                  "breakfast-end",
+                  "hall-wide",
+                  "locker13",
+                  "mia-phone",
+                  "walk-behind",
+                  "phone-open-it",
+                  "look-around",
+                  "stop-front",
+                  "knock",
+                  "mia-ask",
+                  "phone-dont-ask",
+                  "open",
+                  "inside-phone",
+                  "photo-reveal",
+                  "from-inside",
+                  "turn-around",
+                  "door-slam",
+                  "end-dark",
+                  "lib-wide",
+                  "shelf-letters",
+                  "envelope-name",
+                  "envelope-inscription",
+                  "june-face",
+                  "empty-chair",
+                  "letter-open",
+                  "june-sweater",
+                  "blue-book",
+                  "flashback-writing",
+                  "flashback-hand",
+                  "window-sun",
+                  "june-look-up",
+                  "clock-four",
+                  "two-eras",
+                  "last-line",
+                  "pocket",
+                  "book-back",
+                  "end-wide"
                 ]
+              },
+              "faces": {
+                "type": "object",
+                "propertyNames": {
+                  "type": "string"
+                },
+                "additionalProperties": {
+                  "type": "string"
+                }
+              },
+              "talk": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "properties": {
+                    "who": {
+                      "type": "string"
+                    },
+                    "startSec": {
+                      "type": "number"
+                    },
+                    "endSec": {
+                      "type": "number"
+                    }
+                  },
+                  "required": [
+                    "who",
+                    "startSec",
+                    "endSec"
+                  ],
+                  "additionalProperties": false
+                }
+              },
+              "beats": {
+                "type": "array",
+                "items": {
+                  "type": "number"
+                }
               },
               "colorA": {
                 "type": "string"

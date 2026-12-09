@@ -1,0 +1,958 @@
+{
+  "version": "1.0",
+  "title": "The Locker That Was Never Opened",
+  "format": "short-9x16",
+  "fps": 60,
+  "brand": {
+    "primaryColor": "#E5484D",
+    "secondaryColor": "#3B82F6",
+    "accentColor": "#FACC15",
+    "backgroundColor": "#05070A",
+    "surfaceColor": "#0D1117",
+    "textColor": "#FAFAFA",
+    "mutedTextColor": "#C9D1D9"
+  },
+  "look": {
+    "preset": "moody-dark",
+    "brightness": 1.08,
+    "contrast": 1.08,
+    "saturation": 0.95,
+    "vignette": 0.45,
+    "filmGrain": 0.07,
+    "letterbox": false,
+    "showSafeZones": false
+  },
+  "flow": {
+    "enabled": true,
+    "defaultTransition": "cross-blur",
+    "defaultTransitionDurationSec": 0.75,
+    "overrideCuts": false,
+    "cameraDrift": 0.45
+  },
+  "chrome": {
+    "showProgressBar": true,
+    "progressBarPosition": "top",
+    "showChapterBar": false,
+    "showWatermark": false,
+    "showWaveform": false
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "name": "Gancho: a regra da escola",
+      "durationSec": 3.135,
+      "proceduralBackground": {
+        "preset": "locker-3d",
+        "shot": "hall-wide",
+        "speed": 1,
+        "faces": {},
+        "beats": []
+      },
+      "overlays": [
+        {
+          "id": "o1-1",
+          "startSec": 0.15,
+          "durationSec": 5.05,
+          "animation": "pop",
+          "type": "hook",
+          "position": "upper-third",
+          "eyebrow": "MY SCHOOL HAS ONE RULE",
+          "title": "Never open locker 13.",
+          "highlightWord": "13.",
+          "sfx": "boom"
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "name": "O armario 13",
+      "durationSec": 3.39,
+      "proceduralBackground": {
+        "preset": "locker-3d",
+        "shot": "locker13",
+        "speed": 1,
+        "faces": {},
+        "beats": []
+      },
+      "overlays": [],
+      "transition": {
+        "type": "smooth-fade",
+        "durationSec": 0.75,
+        "sfx": "whoosh-soft",
+        "sfxVolume": 0.08
+      }
+    },
+    {
+      "id": "s03",
+      "name": "O celular mandou abrir",
+      "durationSec": 4.19,
+      "proceduralBackground": {
+        "preset": "locker-3d",
+        "shot": "mia-phone",
+        "speed": 1,
+        "faces": {
+          "mia": "surprised"
+        },
+        "beats": []
+      },
+      "overlays": [],
+      "transition": {
+        "type": "cross-blur",
+        "durationSec": 0.75,
+        "sfx": "whoosh-soft",
+        "sfxVolume": 0.08
+      }
+    },
+    {
+      "id": "s04",
+      "name": "Sozinha no corredor",
+      "durationSec": 2.83,
+      "proceduralBackground": {
+        "preset": "locker-3d",
+        "shot": "walk-behind",
+        "speed": 1,
+        "faces": {
+          "mia": "sad"
+        },
+        "beats": []
+      },
+      "overlays": [],
+      "transition": {
+        "type": "smooth-fade",
+        "durationSec": 0.75,
+        "sfx": "whoosh-soft",
+        "sfxVolume": 0.08
+      }
+    },
+    {
+      "id": "s05",
+      "name": "Notificacao: OPEN IT",
+      "durationSec": 2.09,
+      "proceduralBackground": {
+        "preset": "locker-3d",
+        "shot": "phone-open-it",
+        "speed": 1,
+        "faces": {},
+        "beats": [
+          0.875
+        ]
+      },
+      "overlays": [],
+      "transition": {
+        "type": "whip-up",
+        "durationSec": 0.75,
+        "sfx": "whoosh-soft",
+        "sfxVolume": 0.08
+      }
+    },
+    {
+      "id": "s06",
+      "name": "Ninguem",
+      "durationSec": 2.95,
+      "proceduralBackground": {
+        "preset": "locker-3d",
+        "shot": "look-around",
+        "speed": 1,
+        "faces": {},
+        "beats": []
+      },
+      "overlays": [],
+      "transition": {
+        "type": "whip-left",
+        "durationSec": 0.75,
+        "sfx": "whoosh",
+        "sfxVolume": 0.15
+      }
+    },
+    {
+      "id": "s07",
+      "name": "Na frente do 13",
+      "durationSec": 3.37,
+      "proceduralBackground": {
+        "preset": "locker-3d",
+        "shot": "stop-front",
+        "speed": 1,
+        "faces": {
+          "mia": "sad"
+        },
+        "beats": []
+      },
+      "overlays": [],
+      "transition": {
+        "type": "cross-blur",
+        "durationSec": 0.75,
+        "sfx": "whoosh-soft",
+        "sfxVolume": 0.08
+      }
+    },
+    {
+      "id": "s08",
+      "name": "Batidas de dentro",
+      "durationSec": 6.275,
+      "proceduralBackground": {
+        "preset": "locker-3d",
+        "shot": "knock",
+        "speed": 1,
+        "faces": {},
+        "beats": [
+          2.395,
+          4.635
+        ]
+      },
+      "overlays": [],
+      "transition": {
+        "type": "morph-zoom",
+        "durationSec": 0.75,
+        "sfx": "whoosh-soft",
+        "sfxVolume": 0.08
+      }
+    },
+    {
+      "id": "s09",
+      "name": "Who's there?",
+      "durationSec": 1.945,
+      "proceduralBackground": {
+        "preset": "locker-3d",
+        "shot": "mia-ask",
+        "speed": 1,
+        "faces": {
+          "mia": "sad"
+        },
+        "beats": [],
+        "talk": [
+          {
+            "who": "mia",
+            "startSec": 0.441,
+            "endSec": 1.51
+          }
+        ]
+      },
+      "overlays": [],
+      "transition": {
+        "type": "cross-blur",
+        "durationSec": 0.75,
+        "sfx": "whoosh-soft",
+        "sfxVolume": 0.08
+      }
+    },
+    {
+      "id": "s10",
+      "name": "Notificacao: DON'T ASK",
+      "durationSec": 2.09,
+      "proceduralBackground": {
+        "preset": "locker-3d",
+        "shot": "phone-dont-ask",
+        "speed": 1,
+        "faces": {},
+        "beats": [
+          0.555
+        ]
+      },
+      "overlays": [],
+      "transition": {
+        "type": "whip-up",
+        "durationSec": 0.75,
+        "sfx": "whoosh-soft",
+        "sfxVolume": 0.08
+      }
+    },
+    {
+      "id": "s11",
+      "name": "Ela abre",
+      "durationSec": 3.15,
+      "proceduralBackground": {
+        "preset": "locker-3d",
+        "shot": "open",
+        "speed": 1,
+        "faces": {
+          "mia": "sad"
+        },
+        "beats": [
+          0.735
+        ]
+      },
+      "overlays": [],
+      "transition": {
+        "type": "cross-blur",
+        "durationSec": 0.75,
+        "sfx": "whoosh-soft",
+        "sfxVolume": 0.08
+      }
+    },
+    {
+      "id": "s12",
+      "name": "Outro celular tocando",
+      "durationSec": 3.07,
+      "proceduralBackground": {
+        "preset": "locker-3d",
+        "shot": "inside-phone",
+        "speed": 1,
+        "faces": {},
+        "beats": []
+      },
+      "overlays": [],
+      "transition": {
+        "type": "morph-zoom",
+        "durationSec": 0.75,
+        "sfx": "whoosh-soft",
+        "sfxVolume": 0.08
+      }
+    },
+    {
+      "id": "s13",
+      "name": "A foto dela",
+      "durationSec": 5.63,
+      "proceduralBackground": {
+        "preset": "locker-3d",
+        "shot": "photo-reveal",
+        "speed": 1,
+        "faces": {},
+        "beats": []
+      },
+      "overlays": [],
+      "transition": {
+        "type": "morph-zoom",
+        "durationSec": 0.75,
+        "sfx": "whoosh-soft",
+        "sfxVolume": 0.08
+      }
+    },
+    {
+      "id": "s14",
+      "name": "Tirada de dentro",
+      "durationSec": 3.59,
+      "proceduralBackground": {
+        "preset": "locker-3d",
+        "shot": "from-inside",
+        "speed": 1,
+        "faces": {
+          "mia": "sad"
+        },
+        "beats": []
+      },
+      "overlays": [],
+      "transition": {
+        "type": "smooth-fade",
+        "durationSec": 0.75
+      }
+    },
+    {
+      "id": "s15",
+      "name": "Corredor vazio",
+      "durationSec": 3.53,
+      "proceduralBackground": {
+        "preset": "locker-3d",
+        "shot": "turn-around",
+        "speed": 1,
+        "faces": {
+          "mia": "sad"
+        },
+        "beats": [
+          0.575
+        ]
+      },
+      "overlays": [],
+      "transition": {
+        "type": "whip-right",
+        "durationSec": 0.75
+      }
+    },
+    {
+      "id": "s16",
+      "name": "A porta fecha sozinha",
+      "durationSec": 4.14,
+      "proceduralBackground": {
+        "preset": "locker-3d",
+        "shot": "door-slam",
+        "speed": 1,
+        "faces": {
+          "mia": "cry"
+        },
+        "beats": [
+          2.195
+        ]
+      },
+      "overlays": [],
+      "transition": {
+        "type": "cross-blur",
+        "durationSec": 0.75
+      }
+    },
+    {
+      "id": "s17",
+      "name": "Silencio + PART 2",
+      "durationSec": 7.625,
+      "proceduralBackground": {
+        "preset": "locker-3d",
+        "shot": "end-dark",
+        "speed": 1,
+        "faces": {},
+        "beats": [
+          1.025
+        ]
+      },
+      "overlays": [
+        {
+          "id": "o17-1",
+          "startSec": 3.125,
+          "durationSec": 4.4,
+          "animation": "pop",
+          "type": "cta",
+          "position": "top",
+          "title": "Would you open it?",
+          "highlightWord": "open",
+          "subtitle": "Comment OPEN or RUN.",
+          "buttonText": "PART 2?",
+          "sfx": "boom"
+        }
+      ],
+      "transition": {
+        "type": "smooth-fade",
+        "durationSec": 0.75
+      }
+    }
+  ],
+  "captions": {
+    "enabled": true,
+    "style": "hormozi",
+    "position": "bottom",
+    "maxWordsPerGroup": 3,
+    "highlightColor": "#FACC15",
+    "words": [
+      {
+        "text": "My",
+        "startSec": 0.46,
+        "endSec": 0.62
+      },
+      {
+        "text": "school",
+        "startSec": 0.7,
+        "endSec": 1.1
+      },
+      {
+        "text": "has",
+        "startSec": 1.18,
+        "endSec": 1.42
+      },
+      {
+        "text": "one",
+        "startSec": 1.58,
+        "endSec": 1.74
+      },
+      {
+        "text": "rule.",
+        "startSec": 1.9,
+        "endSec": 2.58,
+        "emphasis": true
+      },
+      {
+        "text": "Never",
+        "startSec": 2.94,
+        "endSec": 3.26,
+        "emphasis": true
+      },
+      {
+        "text": "open",
+        "startSec": 3.5,
+        "endSec": 3.74
+      },
+      {
+        "text": "locker",
+        "startSec": 3.82,
+        "endSec": 4.14,
+        "emphasis": true
+      },
+      {
+        "text": "13.",
+        "startSec": 4.22,
+        "endSec": 5.22,
+        "emphasis": true
+      },
+      {
+        "text": "Tonight...",
+        "startSec": 5.58,
+        "endSec": 6.7
+      },
+      {
+        "text": "my",
+        "startSec": 6.78,
+        "endSec": 6.94
+      },
+      {
+        "text": "phone",
+        "startSec": 7.02,
+        "endSec": 7.26,
+        "emphasis": true
+      },
+      {
+        "text": "told",
+        "startSec": 7.34,
+        "endSec": 7.5
+      },
+      {
+        "text": "me",
+        "startSec": 7.58,
+        "endSec": 7.66,
+        "emphasis": true
+      },
+      {
+        "text": "to",
+        "startSec": 7.74,
+        "endSec": 7.82
+      },
+      {
+        "text": "open",
+        "startSec": 7.9,
+        "endSec": 8.14
+      },
+      {
+        "text": "it.",
+        "startSec": 8.26,
+        "endSec": 8.66
+      },
+      {
+        "text": "I",
+        "startSec": 9.02,
+        "endSec": 9.1
+      },
+      {
+        "text": "was",
+        "startSec": 9.18,
+        "endSec": 9.26
+      },
+      {
+        "text": "alone",
+        "startSec": 9.42,
+        "endSec": 9.66,
+        "emphasis": true
+      },
+      {
+        "text": "in",
+        "startSec": 9.7,
+        "endSec": 9.74
+      },
+      {
+        "text": "the",
+        "startSec": 9.82,
+        "endSec": 9.9
+      },
+      {
+        "text": "hallway.",
+        "startSec": 10.02,
+        "endSec": 10.9
+      },
+      {
+        "text": "Then",
+        "startSec": 10.94,
+        "endSec": 11.02
+      },
+      {
+        "text": "it",
+        "startSec": 11.14,
+        "endSec": 11.26
+      },
+      {
+        "text": "buzzed.",
+        "startSec": 11.42,
+        "endSec": 12.22,
+        "emphasis": true
+      },
+      {
+        "text": "I",
+        "startSec": 12.3,
+        "endSec": 12.353
+      },
+      {
+        "text": "looked",
+        "startSec": 12.407,
+        "endSec": 12.54
+      },
+      {
+        "text": "around.",
+        "startSec": 12.62,
+        "endSec": 13.46
+      },
+      {
+        "text": "Nobody.",
+        "startSec": 13.5,
+        "endSec": 14.22,
+        "emphasis": true
+      },
+      {
+        "text": "I",
+        "startSec": 14.7,
+        "endSec": 14.74
+      },
+      {
+        "text": "stopped",
+        "startSec": 14.78,
+        "endSec": 15.02
+      },
+      {
+        "text": "in",
+        "startSec": 15.1,
+        "endSec": 15.18
+      },
+      {
+        "text": "front",
+        "startSec": 15.26,
+        "endSec": 15.34
+      },
+      {
+        "text": "of",
+        "startSec": 15.42,
+        "endSec": 15.5
+      },
+      {
+        "text": "locker",
+        "startSec": 15.66,
+        "endSec": 15.82,
+        "emphasis": true
+      },
+      {
+        "text": "13.",
+        "startSec": 15.9,
+        "endSec": 17.06,
+        "emphasis": true
+      },
+      {
+        "text": "Something",
+        "startSec": 17.1,
+        "endSec": 17.42
+      },
+      {
+        "text": "knocked",
+        "startSec": 17.5,
+        "endSec": 17.82,
+        "emphasis": true
+      },
+      {
+        "text": "from",
+        "startSec": 17.9,
+        "endSec": 17.98
+      },
+      {
+        "text": "inside.",
+        "startSec": 18.5,
+        "endSec": 19.06,
+        "emphasis": true
+      },
+      {
+        "text": "Three",
+        "startSec": 19.1,
+        "endSec": 19.34,
+        "emphasis": true
+      },
+      {
+        "text": "knocks.",
+        "startSec": 19.42,
+        "endSec": 20.3,
+        "emphasis": true
+      },
+      {
+        "text": "Pause.",
+        "startSec": 20.54,
+        "endSec": 21.26
+      },
+      {
+        "text": "Three",
+        "startSec": 21.34,
+        "endSec": 21.58,
+        "emphasis": true
+      },
+      {
+        "text": "knocks.",
+        "startSec": 21.66,
+        "endSec": 22.54,
+        "emphasis": true
+      },
+      {
+        "text": "\"Who's",
+        "startSec": 22.671,
+        "endSec": 22.78,
+        "emphasis": true
+      },
+      {
+        "text": "there?\"",
+        "startSec": 22.86,
+        "endSec": 23.74,
+        "emphasis": true
+      },
+      {
+        "text": "It",
+        "startSec": 23.86,
+        "endSec": 23.9
+      },
+      {
+        "text": "buzzed",
+        "startSec": 23.98,
+        "endSec": 24.22,
+        "emphasis": true
+      },
+      {
+        "text": "again.",
+        "startSec": 24.3,
+        "endSec": 25.1
+      },
+      {
+        "text": "So",
+        "startSec": 25.18,
+        "endSec": 25.26
+      },
+      {
+        "text": "I",
+        "startSec": 25.42,
+        "endSec": 25.46
+      },
+      {
+        "text": "opened",
+        "startSec": 25.5,
+        "endSec": 25.74,
+        "emphasis": true
+      },
+      {
+        "text": "it.",
+        "startSec": 25.82,
+        "endSec": 26.46
+      },
+      {
+        "text": "No",
+        "startSec": 26.54,
+        "endSec": 26.7
+      },
+      {
+        "text": "books.",
+        "startSec": 26.9,
+        "endSec": 27.5
+      },
+      {
+        "text": "Just",
+        "startSec": 27.58,
+        "endSec": 27.66
+      },
+      {
+        "text": "another",
+        "startSec": 27.74,
+        "endSec": 28.06
+      },
+      {
+        "text": "phone...",
+        "startSec": 28.14,
+        "endSec": 28.86,
+        "emphasis": true
+      },
+      {
+        "text": "ringing.",
+        "startSec": 28.98,
+        "endSec": 29.82,
+        "emphasis": true
+      },
+      {
+        "text": "On",
+        "startSec": 29.9,
+        "endSec": 29.98
+      },
+      {
+        "text": "the",
+        "startSec": 30.02,
+        "endSec": 30.06
+      },
+      {
+        "text": "screen,",
+        "startSec": 30.14,
+        "endSec": 30.86
+      },
+      {
+        "text": "a",
+        "startSec": 30.94,
+        "endSec": 31.02
+      },
+      {
+        "text": "photo",
+        "startSec": 31.18,
+        "endSec": 31.34,
+        "emphasis": true
+      },
+      {
+        "text": "of",
+        "startSec": 31.42,
+        "endSec": 31.5
+      },
+      {
+        "text": "me.",
+        "startSec": 31.58,
+        "endSec": 32.22,
+        "emphasis": true
+      },
+      {
+        "text": "Right",
+        "startSec": 32.34,
+        "endSec": 32.46
+      },
+      {
+        "text": "now.",
+        "startSec": 32.54,
+        "endSec": 33.18
+      },
+      {
+        "text": "Standing",
+        "startSec": 33.42,
+        "endSec": 33.66
+      },
+      {
+        "text": "right",
+        "startSec": 33.74,
+        "endSec": 33.9
+      },
+      {
+        "text": "here.",
+        "startSec": 33.98,
+        "endSec": 34.7,
+        "emphasis": true
+      },
+      {
+        "text": "It",
+        "startSec": 34.78,
+        "endSec": 34.86
+      },
+      {
+        "text": "was",
+        "startSec": 34.98,
+        "endSec": 35.1
+      },
+      {
+        "text": "taken",
+        "startSec": 35.3,
+        "endSec": 35.5,
+        "emphasis": true
+      },
+      {
+        "text": "from",
+        "startSec": 35.58,
+        "endSec": 35.82
+      },
+      {
+        "text": "inside",
+        "startSec": 36.1,
+        "endSec": 36.38,
+        "emphasis": true
+      },
+      {
+        "text": "the",
+        "startSec": 36.42,
+        "endSec": 36.46
+      },
+      {
+        "text": "locker.",
+        "startSec": 36.54,
+        "endSec": 37.511,
+        "emphasis": true
+      },
+      {
+        "text": "I",
+        "startSec": 37.649,
+        "endSec": 37.66
+      },
+      {
+        "text": "turned",
+        "startSec": 37.78,
+        "endSec": 37.9
+      },
+      {
+        "text": "around.",
+        "startSec": 37.98,
+        "endSec": 38.82
+      },
+      {
+        "text": "The",
+        "startSec": 38.86,
+        "endSec": 38.94
+      },
+      {
+        "text": "hallway",
+        "startSec": 39.06,
+        "endSec": 39.26
+      },
+      {
+        "text": "was",
+        "startSec": 39.34,
+        "endSec": 39.5
+      },
+      {
+        "text": "empty.",
+        "startSec": 39.58,
+        "endSec": 40.34,
+        "emphasis": true
+      },
+      {
+        "text": "And",
+        "startSec": 40.38,
+        "endSec": 40.46
+      },
+      {
+        "text": "behind",
+        "startSec": 40.58,
+        "endSec": 40.86
+      },
+      {
+        "text": "me...",
+        "startSec": 41.14,
+        "endSec": 41.46,
+        "emphasis": true
+      },
+      {
+        "text": "the",
+        "startSec": 41.5,
+        "endSec": 41.66
+      },
+      {
+        "text": "door",
+        "startSec": 41.82,
+        "endSec": 41.98,
+        "emphasis": true
+      },
+      {
+        "text": "closed",
+        "startSec": 42.18,
+        "endSec": 42.38,
+        "emphasis": true
+      },
+      {
+        "text": "by",
+        "startSec": 42.42,
+        "endSec": 42.46
+      },
+      {
+        "text": "itself.",
+        "startSec": 42.54,
+        "endSec": 43.5,
+        "emphasis": true
+      }
+    ]
+  },
+  "audio": {
+    "voiceover": [
+      {
+        "src": "voz/locker-mia.mp3",
+        "startSec": 0.3,
+        "volume": 1,
+        "fadeInSec": 0.02,
+        "fadeOutSec": 0.1
+      }
+    ],
+    "music": {
+      "src": "music/locker-trilha.wav",
+      "volume": 0.95,
+      "loop": false,
+      "fadeInSec": 0.1,
+      "fadeOutSec": 0.8,
+      "ducking": {
+        "enabled": true,
+        "duckToVolume": 0.7,
+        "attackSec": 0.15,
+        "releaseSec": 0.4
+      }
+    },
+    "sfx": []
+  }
+}

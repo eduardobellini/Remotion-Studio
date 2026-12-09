@@ -31,7 +31,7 @@ export type SpaceShot =
   | "mass";
 
 // ---------- deterministic helpers ----------
-const mulberry32 = (seed: number) => {
+export const mulberry32 = (seed: number) => {
   let a = seed >>> 0;
   return () => {
     a = (a + 0x6d2b79f5) >>> 0;
@@ -43,7 +43,7 @@ const mulberry32 = (seed: number) => {
 };
 
 const glowTextureCache: Record<string, THREE.Texture> = {};
-const makeGlowTexture = (inner: string, outer: string, key: string) => {
+export const makeGlowTexture = (inner: string, outer: string, key: string) => {
   if (glowTextureCache[key]) return glowTextureCache[key];
   const size = 256;
   const c = document.createElement("canvas");
@@ -88,7 +88,7 @@ const makeStarSurface = () => {
   return starSurfaceTex;
 };
 
-const Glow: React.FC<{
+export const Glow: React.FC<{
   position?: [number, number, number];
   size: number;
   color: string;
@@ -893,7 +893,7 @@ const Binary: React.FC<{ t: number; orbit: number; stretch?: number; dim?: numbe
 );
 
 // ---------- camera ----------
-const CameraRig: React.FC<{ pos: THREE.Vector3; look: THREE.Vector3; fov: number }> = ({ pos, look, fov }) => {
+export const CameraRig: React.FC<{ pos: THREE.Vector3; look: THREE.Vector3; fov: number }> = ({ pos, look, fov }) => {
   const camera = useThree((st) => st.camera) as THREE.PerspectiveCamera;
   camera.position.copy(pos);
   camera.fov = fov;
