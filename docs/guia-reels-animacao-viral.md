@@ -74,18 +74,21 @@ Vídeos verticais curtos (30 a 60 segundos) de animação — 3D low-poly, 3D co
 - **Por que prende:** o mistério de quem é a menina, a revelação em camadas e o final que vira o choro.
 - **Série:** cada episódio, um passageiro da última viagem.
 
-### História 2 — "The Locker That Was Never Opened" (inglês, terror em 1ª pessoa, ~50s)
-- **Personagens fixos:** Mia, 16 anos, cabelo preso e mochila nas costas; uma voz de celular (nunca aparece quem envia).
+### História 2 (reescrita calibrada) — "The Tape in Locker 13" (inglês, terror em 1ª pessoa, 45s)
+- **Calibragem aplicada:** vídeo de 45s, revelação aos ~34s (75%), 4 perguntas novas antes dela — 1 a cada ~8 segundos. Gancho central: a gravação (o menos usado no nicho).
+- **Personagens fixos:** Mia, 16 anos, cabelo preso e mochila nas costas; a voz na fita — a própria voz dela (nunca aparece quem gravou).
 - **Cenário único:** corredor de escola vazia à noite, armário 13, luz de celular.
 - **Estilo:** 2D cartoon escuro, sombras fortes, câmera em POV.
-- **Gancho (0–3s):** texto na tela — "My school has one rule: never open locker 13. Tonight, my phone told me to open it." Som de notificação.
-- **0–10s:** POV da Mia andando sozinha pelo corredor. O celular vibra: "OPEN IT." Ela olha em volta. Ninguém.
-- **10–25s:** ela para diante do armário 13. Batidas vêm de dentro: três batidas, pausa, três batidas. Ela sussurra: "Who's there?" O celular vibra de novo: "DON'T ASK. OPEN."
-- **25–40s:** ela abre. Dentro não há livros — há outro celular, tocando, com a tela acesa. Na tela, uma foto dela, agora, diante do armário. A reviravolta: a foto foi tirada de dentro do armário. Ela vira para trás. O corredor está vazio.
-- **40–50s:** a porta do armário fecha sozinha atrás dela, a tela apaga. Texto final: "PART 2?" Chamada nos comentários: votem "OPEN" ou "RUN".
-- **Áudio:** respiração, passos, silêncio total nos 3 segundos finais.
-- **Por que prende:** regra quebrada, POV que coloca o espectador no lugar dela, e o cliffhanger que obriga a votar.
-- **Série:** cada episódio, um objeto proibido da escola.
+- **Gancho (0–3s):** texto na tela — "My school has one rule: never play the tape in locker 13." Mia segura uma fita cassete empoeirada. **Pergunta 1 (0s):** o que tem nessa fita?
+- **3–10s:** ela coloca a fita num Walkman velho e aperta play. Uma voz — a voz dela mesma — diz: "Don't open the locker." **Pergunta 2 (~8s):** por que a voz é a minha?
+- **10–18s:** a voz continua: "I recorded this yesterday. You won't remember recording it." Ela olha a etiqueta da fita: a data é amanhã. **Pergunta 3 (~15s):** como a fita pode ser de amanhã?
+- **18–26s:** a voz dá uma ordem: "When the bell rings, run. Don't look at the stairs." O sinal da escola toca — de noite, sem ninguém lá. **Pergunta 4 (~24s):** quem tocou o sinal?
+- **26–34s:** ela corre pelo corredor; a fita continua: "You already ran once. This is the third time." Ela olha para os próprios sapatos e percebe: ela já correu esse corredor antes — ela só não lembra.
+- **Revelação (~34s):** a voz diz: "Check your pocket." Ela tira do bolso uma segunda fita, com a data de amanhã — escrita com a letra dela. A reviravolta: foi ela quem gravou as fitas. Ela está presa num loop, avisando a si mesma.
+- **34–45s:** a porta do armário 13 se abre sozinha. Dentro, dezenas de fitas, todas com datas futuras, todas com a letra dela. Texto final: "PART 2?" Chamada nos comentários: votem "PLAY" ou "BURN IT".
+- **Áudio:** chiado de fita, respiração, passos, o sinal da escola e silêncio total nos 3 segundos finais.
+- **Por que prende:** cada pergunta abre outra antes de ser respondida; a revelação reinterpreta tudo (a voz, a data, o sinal); o final em aberto obriga a votar.
+- **Série:** cada episódio, uma fita nova — sempre com a data do dia seguinte.
 
 ### História 3 — "A marmita da Dona Cida" (Brasil, drama familiar, ~45s)
 - **Personagens fixos:** Dona Cida, 68 anos, cabelo branco preso e avental florido; Rafael, 30 anos, uniforme de trabalho noturno — ele só aparece de costas até o final.
@@ -124,3 +127,19 @@ Vídeos verticais curtos (30 a 60 segundos) de animação — 3D low-poly, 3D co
 7. **Chamada no final:** marcar alguém, enviar a alguém ou votar nos comentários — e, quando fizer sentido, "Part 2".
 8. **Legenda do post:** reforce a emoção e peça o compartilhamento, não apenas descreva o vídeo.
 9. **Série, não vídeo solto:** personagens e mundo fixos fazem o público voltar pelo próximo episódio.
+
+## 7. Calibragem de ritmo (análise de retenção)
+
+Medido em 5 reels com muita view (segundos estimados a partir da duração e da posição da virada):
+
+| Reel | Views (curtidas) | Duração | Revelação | Perguntas antes |
+|---|---|---|---|---|
+| A Luz e o Davi (@aluzeodavi) | 72,9 mil | ~38s | ~30s (79%) | 4 |
+| Shelter For Souls | 70,8 mil | ~30s | ~24s (80%) | 3 |
+| O passado do avô (@ferrera_visuals) | 5,7 mil | ~30s | ~19s (63%) | 3 |
+| THE DROP — Part 1 (@inspired_bolt) | 14,9 mil | ~50s | adiada (cliffhanger) | 4 |
+| A cidade que não dorme | 130 mil | ~40s | ~12s (30%, revela o mundo) | 2 |
+
+**Regra calibrada:** nos vídeos com reviravolta, a revelação cai entre 60% e 80% do vídeo (média ~75%), com 3 a 4 perguntas novas antes dela — cerca de 1 pergunta a cada 8 a 10 segundos. Para um roteiro de 45s: revelação nos 33–35s, com 4 perguntas no caminho. Vídeo de lore/mundo pode revelar cedo (~30%) e segurar com o "como". Cliffhanger adia a revelação e troca a resposta por votação nos comentários.
+
+**Ganchos — qual aparece menos no nicho:** as 3h07 é o mais batido (dezenas de séries de terror BR chamadas "3:07", "3:33", "Pedágio das 3H", a maioria com pouco engajamento). O monstro fica no meio ("I'm Not A Monster Part 1", 53 mil curtidas). A gravação é o menos usado como gancho central — nenhum reel viral de historinha animada foi encontrado com uma gravação misteriosa como centro da história. Por isso a História 2 foi reescrita com a gravação como gancho.

@@ -285,6 +285,12 @@ Feedback do usuário depois dos 4 episódios: "as animações estão muito boas,
 - **Monstro/criatura:** meio-termo, usável mas reconhecível ("I'm Not A Monster Part 1", 53 mil curtidas).
 - **Gravação misteriosa** (fita, áudio antigo, câmera de segurança): **o menos usado**; nenhum reel viral de historinha animada com ela como gancho central. Cuidado: a gravação tem que ser o CENTRO da história, não só um celular tocando (isso já existe, ex.: a voz no celular do THE DROP).
 
+**Próxima história escolhida (pelo Muse, guia seção 5, História 2 reescrita): "The Tape in Locker 13"**, em inglês, 45 s. A Mia toca uma fita com a PRÓPRIA voz avisando; a data da fita é amanhã; o sinal toca à noite; "This is the third time"; revelação aos ~34 s: a segunda fita no bolso, com a letra dela (ela está num loop). O armário abre com dezenas de fitas, "PART 2?" e votação PLAY / BURN IT. Notas de produção:
+- Dá para reaproveitar o corredor e o armário do `LockerScene3D.tsx`.
+- A voz da fita é a mesma atriz da Mia, com filtro de fita (passa-banda + chiado) aplicado no mix.
+- O "Don't look at the stairs" fica como gancho aberto para a Parte 2.
+- Aguardando OK do usuário para produzir.
+
 **Ideias pendentes (aguardando escolha do usuário; não produzir sem OK):**
 - **A gravação** (gancho menos usado): *"Minha mãe me mandou um vídeo da câmera da sala. Sou eu, dormindo no sofá. O problema: eu tava viajando."* A "outra eu" olha para a câmera e escreve um bilhete na geladeira com a minha letra, avisando algo de amanhã. Final que emenda no começo.
 - **O monstro das perguntas** (ideia do usuário): roteiro de ~150 palavras já escrito. Ela pergunta "Qual é o seu nome?", o monstro não sabe e chora; CTA "comenta um nome, o mais curtido vira a Parte 2".
