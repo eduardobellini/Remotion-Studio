@@ -1,0 +1,2608 @@
+{
+  "version": "1.0",
+  "title": "The Lurker",
+  "format": "short-9x16",
+  "fps": 60,
+  "brand": {
+    "primaryColor": "#EAB308",
+    "secondaryColor": "#EF4444",
+    "accentColor": "#FACC15",
+    "backgroundColor": "#060811",
+    "surfaceColor": "#111524",
+    "textColor": "#FAFAFA",
+    "mutedTextColor": "#CBD5E1",
+    "channelName": "Remotion AI Studio",
+    "channelHandle": "@remotionstudio"
+  },
+  "look": {
+    "preset": "cinematic",
+    "brightness": 1.03,
+    "contrast": 1.08,
+    "saturation": 1.08,
+    "vignette": 0.28,
+    "filmGrain": 0.04,
+    "letterbox": false,
+    "showSafeZones": false
+  },
+  "flow": {
+    "enabled": true,
+    "defaultTransition": "smooth-fade",
+    "defaultTransitionDurationSec": 0.35,
+    "overrideCuts": false,
+    "cameraDrift": 0.36
+  },
+  "chrome": {
+    "showProgressBar": true,
+    "progressBarPosition": "top",
+    "showChapterBar": false,
+    "showWatermark": false,
+    "showWaveform": false
+  },
+  "scenes": [
+    {
+      "id": "scene-01-rl-hook-street",
+      "name": "01 - Hook: Tall yellow creature in a black top hat",
+      "durationSec": 4.969,
+      "layout": "full",
+      "proceduralBackground": {
+        "preset": "roblox-lurker-3d",
+        "shot": "rl-hook-street",
+        "faces": {},
+        "talk": [
+          {
+            "who": "sam",
+            "startSec": 0.254,
+            "endSec": 0.35
+          },
+          {
+            "who": "sam",
+            "startSec": 0.35,
+            "endSec": 0.542
+          },
+          {
+            "who": "sam",
+            "startSec": 0.542,
+            "endSec": 0.812
+          },
+          {
+            "who": "sam",
+            "startSec": 0.812,
+            "endSec": 1.148
+          },
+          {
+            "who": "sam",
+            "startSec": 1.148,
+            "endSec": 1.244
+          },
+          {
+            "who": "sam",
+            "startSec": 1.244,
+            "endSec": 1.437
+          },
+          {
+            "who": "sam",
+            "startSec": 1.437,
+            "endSec": 1.725
+          },
+          {
+            "who": "sam",
+            "startSec": 1.725,
+            "endSec": 2.11
+          },
+          {
+            "who": "sam",
+            "startSec": 2.11,
+            "endSec": 2.205
+          },
+          {
+            "who": "sam",
+            "startSec": 2.205,
+            "endSec": 2.302
+          },
+          {
+            "who": "sam",
+            "startSec": 2.302,
+            "endSec": 2.542
+          },
+          {
+            "who": "sam",
+            "startSec": 2.542,
+            "endSec": 2.687
+          },
+          {
+            "who": "sam",
+            "startSec": 2.687,
+            "endSec": 2.985
+          },
+          {
+            "who": "sam",
+            "startSec": 3.128,
+            "endSec": 3.213
+          },
+          {
+            "who": "sam",
+            "startSec": 3.213,
+            "endSec": 3.385
+          },
+          {
+            "who": "sam",
+            "startSec": 3.385,
+            "endSec": 3.599
+          },
+          {
+            "who": "sam",
+            "startSec": 3.599,
+            "endSec": 3.771
+          },
+          {
+            "who": "sam",
+            "startSec": 3.771,
+            "endSec": 3.899
+          },
+          {
+            "who": "sam",
+            "startSec": 3.899,
+            "endSec": 4.156
+          },
+          {
+            "who": "sam",
+            "startSec": 4.156,
+            "endSec": 4.593
+          },
+          {
+            "who": "sam",
+            "startSec": 4.807,
+            "endSec": 4.934
+          },
+          {
+            "who": "sam",
+            "startSec": 4.934,
+            "endSec": 4.969
+          }
+        ],
+        "beats": [],
+        "speed": 1
+      },
+      "overlays": [
+        {
+          "type": "hook",
+          "position": "upper-third",
+          "eyebrow": "NEVER LOOK BACK",
+          "title": "It only moves when you don't look.",
+          "highlightWord": "moves",
+          "sfx": "boom",
+          "startSec": 0.1,
+          "durationSec": 4.614
+        }
+      ]
+    },
+    {
+      "id": "scene-02-rl-sam-walk",
+      "name": "02 - Sam walking home nervously",
+      "durationSec": 1.782,
+      "layout": "full",
+      "proceduralBackground": {
+        "preset": "roblox-lurker-3d",
+        "shot": "rl-sam-walk",
+        "faces": {
+          "sam": "nervous"
+        },
+        "talk": [
+          {
+            "who": "sam",
+            "startSec": 0.188,
+            "endSec": 0.315
+          },
+          {
+            "who": "sam",
+            "startSec": 0.315,
+            "endSec": 0.679
+          },
+          {
+            "who": "sam",
+            "startSec": 0.679,
+            "endSec": 0.763
+          },
+          {
+            "who": "sam",
+            "startSec": 0.763,
+            "endSec": 1.102
+          },
+          {
+            "who": "sam",
+            "startSec": 1.102,
+            "endSec": 1.186
+          },
+          {
+            "who": "sam",
+            "startSec": 1.186,
+            "endSec": 1.491
+          },
+          {
+            "who": "sam",
+            "startSec": 1.723,
+            "endSec": 1.782
+          }
+        ],
+        "beats": [],
+        "speed": 1
+      },
+      "overlays": [],
+      "transitionIn": {
+        "type": "smooth-fade",
+        "durationSec": 0.35,
+        "sfx": "none",
+        "sfxVolume": 0
+      }
+    },
+    {
+      "id": "scene-03-rl-lurker-still",
+      "name": "03 - Lurker frozen completely still under streetlamp",
+      "durationSec": 4.312,
+      "layout": "full",
+      "proceduralBackground": {
+        "preset": "roblox-lurker-3d",
+        "shot": "rl-lurker-still",
+        "faces": {
+          "sam": "nervous"
+        },
+        "talk": [
+          {
+            "who": "sam",
+            "startSec": 0,
+            "endSec": 0.059
+          },
+          {
+            "who": "sam",
+            "startSec": 0.291,
+            "endSec": 0.536
+          },
+          {
+            "who": "sam",
+            "startSec": 0.536,
+            "endSec": 0.733
+          },
+          {
+            "who": "sam",
+            "startSec": 0.733,
+            "endSec": 0.831
+          },
+          {
+            "who": "sam",
+            "startSec": 0.831,
+            "endSec": 1.125
+          },
+          {
+            "who": "sam",
+            "startSec": 1.125,
+            "endSec": 1.498
+          },
+          {
+            "who": "sam",
+            "startSec": 1.498,
+            "endSec": 1.596
+          },
+          {
+            "who": "sam",
+            "startSec": 1.596,
+            "endSec": 1.842
+          },
+          {
+            "who": "sam",
+            "startSec": 1.842,
+            "endSec": 2.332
+          },
+          {
+            "who": "sam",
+            "startSec": 2.332,
+            "endSec": 2.578
+          },
+          {
+            "who": "sam",
+            "startSec": 2.578,
+            "endSec": 2.823
+          },
+          {
+            "who": "sam",
+            "startSec": 2.823,
+            "endSec": 2.97
+          },
+          {
+            "who": "sam",
+            "startSec": 2.97,
+            "endSec": 3.618
+          },
+          {
+            "who": "sam",
+            "startSec": 3.832,
+            "endSec": 3.941
+          },
+          {
+            "who": "sam",
+            "startSec": 3.941,
+            "endSec": 4.051
+          },
+          {
+            "who": "sam",
+            "startSec": 4.051,
+            "endSec": 4.269
+          },
+          {
+            "who": "sam",
+            "startSec": 4.269,
+            "endSec": 4.312
+          }
+        ],
+        "beats": [],
+        "speed": 1
+      },
+      "overlays": [],
+      "transitionIn": {
+        "type": "smooth-fade",
+        "durationSec": 0.35,
+        "sfx": "none",
+        "sfxVolume": 0
+      }
+    },
+    {
+      "id": "scene-04-rl-phone-cam",
+      "name": "04 - Phone selfie-cam: one blink, jumps closer",
+      "durationSec": 3.104,
+      "layout": "full",
+      "proceduralBackground": {
+        "preset": "roblox-lurker-3d",
+        "shot": "rl-phone-cam",
+        "faces": {},
+        "talk": [
+          {
+            "who": "sam",
+            "startSec": 0,
+            "endSec": 0.089
+          },
+          {
+            "who": "sam",
+            "startSec": 0.089,
+            "endSec": 0.307
+          },
+          {
+            "who": "sam",
+            "startSec": 0.307,
+            "endSec": 0.416
+          },
+          {
+            "who": "sam",
+            "startSec": 0.416,
+            "endSec": 0.525
+          },
+          {
+            "who": "sam",
+            "startSec": 0.525,
+            "endSec": 0.799
+          },
+          {
+            "who": "sam",
+            "startSec": 0.799,
+            "endSec": 1.126
+          },
+          {
+            "who": "sam",
+            "startSec": 1.126,
+            "endSec": 1.235
+          },
+          {
+            "who": "sam",
+            "startSec": 1.235,
+            "endSec": 1.508
+          },
+          {
+            "who": "sam",
+            "startSec": 1.508,
+            "endSec": 1.617
+          },
+          {
+            "who": "sam",
+            "startSec": 1.617,
+            "endSec": 1.945
+          },
+          {
+            "who": "sam",
+            "startSec": 1.945,
+            "endSec": 2.229
+          },
+          {
+            "who": "sam",
+            "startSec": 2.443,
+            "endSec": 2.581
+          },
+          {
+            "who": "sam",
+            "startSec": 2.581,
+            "endSec": 2.958
+          },
+          {
+            "who": "sam",
+            "startSec": 2.958,
+            "endSec": 3.049
+          },
+          {
+            "who": "sam",
+            "startSec": 3.049,
+            "endSec": 3.104
+          }
+        ],
+        "beats": [
+          2.581
+        ],
+        "speed": 1
+      },
+      "overlays": [],
+      "transitionIn": {
+        "type": "smooth-fade",
+        "durationSec": 0.35,
+        "sfx": "none",
+        "sfxVolume": 0
+      }
+    },
+    {
+      "id": "scene-05-rl-lurker-closer",
+      "name": "05 - Towering Lurker 30 feet closer, lamp flickering",
+      "durationSec": 1.835,
+      "layout": "full",
+      "proceduralBackground": {
+        "preset": "roblox-lurker-3d",
+        "shot": "rl-lurker-closer",
+        "faces": {},
+        "talk": [
+          {
+            "who": "sam",
+            "startSec": 0,
+            "endSec": 0.204
+          },
+          {
+            "who": "sam",
+            "startSec": 0.204,
+            "endSec": 0.295
+          },
+          {
+            "who": "sam",
+            "startSec": 0.295,
+            "endSec": 0.571
+          },
+          {
+            "who": "sam",
+            "startSec": 0.571,
+            "endSec": 0.847
+          },
+          {
+            "who": "sam",
+            "startSec": 0.847,
+            "endSec": 1.031
+          },
+          {
+            "who": "sam",
+            "startSec": 1.031,
+            "endSec": 1.454
+          },
+          {
+            "who": "sam",
+            "startSec": 1.687,
+            "endSec": 1.78
+          },
+          {
+            "who": "sam",
+            "startSec": 1.78,
+            "endSec": 1.835
+          }
+        ],
+        "beats": [],
+        "speed": 1
+      },
+      "overlays": [],
+      "transitionIn": {
+        "type": "whip-up",
+        "durationSec": 0.35,
+        "sfx": "whoosh",
+        "sfxVolume": 0.35
+      }
+    },
+    {
+      "id": "scene-06-rl-sam-sprint",
+      "name": "06 - Sam sprints full speed down wet studded street",
+      "durationSec": 1.301,
+      "layout": "full",
+      "proceduralBackground": {
+        "preset": "roblox-lurker-3d",
+        "shot": "rl-sam-sprint",
+        "faces": {
+          "sam": "terrified"
+        },
+        "talk": [
+          {
+            "who": "sam",
+            "startSec": 0.202,
+            "endSec": 0.295
+          },
+          {
+            "who": "sam",
+            "startSec": 0.295,
+            "endSec": 0.673
+          },
+          {
+            "who": "sam",
+            "startSec": 0.673,
+            "endSec": 1.051
+          },
+          {
+            "who": "sam",
+            "startSec": 1.051,
+            "endSec": 1.145
+          },
+          {
+            "who": "sam",
+            "startSec": 1.145,
+            "endSec": 1.24
+          },
+          {
+            "who": "sam",
+            "startSec": 1.24,
+            "endSec": 1.301
+          }
+        ],
+        "beats": [],
+        "speed": 1
+      },
+      "overlays": [],
+      "transitionIn": {
+        "type": "smooth-fade",
+        "durationSec": 0.35,
+        "sfx": "none",
+        "sfxVolume": 0
+      }
+    },
+    {
+      "id": "scene-07-rl-porch-door",
+      "name": "07 - Sam rushes onto porch and slams front door",
+      "durationSec": 1.639,
+      "layout": "full",
+      "proceduralBackground": {
+        "preset": "roblox-lurker-3d",
+        "shot": "rl-porch-door",
+        "faces": {
+          "sam": "terrified"
+        },
+        "talk": [
+          {
+            "who": "sam",
+            "startSec": 0,
+            "endSec": 0.1
+          },
+          {
+            "who": "sam",
+            "startSec": 0.1,
+            "endSec": 0.194
+          },
+          {
+            "who": "sam",
+            "startSec": 0.194,
+            "endSec": 0.289
+          },
+          {
+            "who": "sam",
+            "startSec": 0.289,
+            "endSec": 0.525
+          },
+          {
+            "who": "sam",
+            "startSec": 0.525,
+            "endSec": 0.836
+          },
+          {
+            "who": "sam",
+            "startSec": 0.836,
+            "endSec": 1.167
+          },
+          {
+            "who": "sam",
+            "startSec": 1.167,
+            "endSec": 1.309
+          },
+          {
+            "who": "sam",
+            "startSec": 1.309,
+            "endSec": 1.573
+          },
+          {
+            "who": "sam",
+            "startSec": 1.573,
+            "endSec": 1.639
+          }
+        ],
+        "beats": [],
+        "speed": 1
+      },
+      "overlays": [],
+      "transitionIn": {
+        "type": "smooth-fade",
+        "durationSec": 0.35,
+        "sfx": "none",
+        "sfxVolume": 0
+      }
+    },
+    {
+      "id": "scene-08-rl-inside-lock",
+      "name": "08 - Inside dark entryway, leaning against locked door",
+      "durationSec": 1.617,
+      "layout": "full",
+      "proceduralBackground": {
+        "preset": "roblox-lurker-3d",
+        "shot": "rl-inside-lock",
+        "faces": {
+          "sam": "terrified"
+        },
+        "talk": [
+          {
+            "who": "sam",
+            "startSec": 0,
+            "endSec": 0.02
+          },
+          {
+            "who": "sam",
+            "startSec": 0.02,
+            "endSec": 0.284
+          },
+          {
+            "who": "sam",
+            "startSec": 0.284,
+            "endSec": 0.425
+          },
+          {
+            "who": "sam",
+            "startSec": 0.425,
+            "endSec": 0.709
+          },
+          {
+            "who": "sam",
+            "startSec": 0.709,
+            "endSec": 0.954
+          },
+          {
+            "who": "sam",
+            "startSec": 1.187,
+            "endSec": 1.363
+          },
+          {
+            "who": "sam",
+            "startSec": 1.363,
+            "endSec": 1.617
+          }
+        ],
+        "beats": [],
+        "speed": 1
+      },
+      "overlays": [],
+      "transitionIn": {
+        "type": "smooth-fade",
+        "durationSec": 0.35,
+        "sfx": "none",
+        "sfxVolume": 0
+      }
+    },
+    {
+      "id": "scene-09-rl-note-floor",
+      "name": "09 - Crumpled note slides under the front door",
+      "durationSec": 2.348,
+      "layout": "full",
+      "proceduralBackground": {
+        "preset": "roblox-lurker-3d",
+        "shot": "rl-note-floor",
+        "faces": {},
+        "talk": [
+          {
+            "who": "sam",
+            "startSec": 0,
+            "endSec": 0.096
+          },
+          {
+            "who": "sam",
+            "startSec": 0.096,
+            "endSec": 0.495
+          },
+          {
+            "who": "sam",
+            "startSec": 0.495,
+            "endSec": 0.672
+          },
+          {
+            "who": "sam",
+            "startSec": 0.672,
+            "endSec": 0.761
+          },
+          {
+            "who": "sam",
+            "startSec": 0.761,
+            "endSec": 1.115
+          },
+          {
+            "who": "sam",
+            "startSec": 1.115,
+            "endSec": 1.293
+          },
+          {
+            "who": "sam",
+            "startSec": 1.293,
+            "endSec": 1.514
+          },
+          {
+            "who": "sam",
+            "startSec": 1.514,
+            "endSec": 1.647
+          },
+          {
+            "who": "sam",
+            "startSec": 1.647,
+            "endSec": 1.966
+          },
+          {
+            "who": "sam",
+            "startSec": 2.18,
+            "endSec": 2.348
+          }
+        ],
+        "beats": [],
+        "speed": 1
+      },
+      "overlays": [],
+      "transitionIn": {
+        "type": "smooth-fade",
+        "durationSec": 0.35,
+        "sfx": "none",
+        "sfxVolume": 0
+      }
+    },
+    {
+      "id": "scene-10-rl-lurker-glass",
+      "name": "10 - Through frosted glass: Lurker pointing past Sam!",
+      "durationSec": 3.907,
+      "layout": "full",
+      "proceduralBackground": {
+        "preset": "roblox-lurker-3d",
+        "shot": "rl-lurker-glass",
+        "faces": {},
+        "talk": [
+          {
+            "who": "sam",
+            "startSec": 0,
+            "endSec": 0.168
+          },
+          {
+            "who": "sam",
+            "startSec": 0.382,
+            "endSec": 0.696
+          },
+          {
+            "who": "sam",
+            "startSec": 0.696,
+            "endSec": 0.83
+          },
+          {
+            "who": "sam",
+            "startSec": 0.83,
+            "endSec": 1.143
+          },
+          {
+            "who": "sam",
+            "startSec": 1.143,
+            "endSec": 1.439
+          },
+          {
+            "who": "sam",
+            "startSec": 1.439,
+            "endSec": 1.572
+          },
+          {
+            "who": "sam",
+            "startSec": 1.572,
+            "endSec": 1.841
+          },
+          {
+            "who": "sam",
+            "startSec": 1.841,
+            "endSec": 2.11
+          },
+          {
+            "who": "sam",
+            "startSec": 2.11,
+            "endSec": 2.468
+          },
+          {
+            "who": "sam",
+            "startSec": 2.468,
+            "endSec": 2.7
+          },
+          {
+            "who": "sam",
+            "startSec": 2.897,
+            "endSec": 2.99
+          },
+          {
+            "who": "sam",
+            "startSec": 2.99,
+            "endSec": 3.13
+          },
+          {
+            "who": "sam",
+            "startSec": 3.13,
+            "endSec": 3.504
+          },
+          {
+            "who": "sam",
+            "startSec": 3.504,
+            "endSec": 3.784
+          },
+          {
+            "who": "sam",
+            "startSec": 3.784,
+            "endSec": 3.907
+          }
+        ],
+        "beats": [],
+        "speed": 1
+      },
+      "overlays": [],
+      "transitionIn": {
+        "type": "cross-blur",
+        "durationSec": 0.55,
+        "sfx": "none",
+        "sfxVolume": 0
+      }
+    },
+    {
+      "id": "scene-11-rl-lurker-whisper",
+      "name": "11 - Lurker whispers Sam's name through glass (silver watch clue)",
+      "durationSec": 6.724,
+      "layout": "full",
+      "proceduralBackground": {
+        "preset": "roblox-lurker-3d",
+        "shot": "rl-lurker-whisper",
+        "faces": {},
+        "talk": [
+          {
+            "who": "sam",
+            "startSec": 0,
+            "endSec": 0.227
+          },
+          {
+            "who": "sam",
+            "startSec": 0.227,
+            "endSec": 0.395
+          },
+          {
+            "who": "sam",
+            "startSec": 0.395,
+            "endSec": 0.862
+          },
+          {
+            "who": "sam",
+            "startSec": 0.862,
+            "endSec": 1.19
+          },
+          {
+            "who": "sam",
+            "startSec": 1.19,
+            "endSec": 1.33
+          },
+          {
+            "who": "sam",
+            "startSec": 1.33,
+            "endSec": 1.759
+          },
+          {
+            "who": "lurker",
+            "startSec": 2.138,
+            "endSec": 2.511
+          },
+          {
+            "who": "lurker",
+            "startSec": 2.511,
+            "endSec": 2.812
+          },
+          {
+            "who": "lurker",
+            "startSec": 2.812,
+            "endSec": 3.054
+          },
+          {
+            "who": "lurker",
+            "startSec": 3.054,
+            "endSec": 3.608
+          },
+          {
+            "who": "lurker",
+            "startSec": 3.608,
+            "endSec": 3.85
+          },
+          {
+            "who": "lurker",
+            "startSec": 3.85,
+            "endSec": 3.97
+          },
+          {
+            "who": "lurker",
+            "startSec": 3.97,
+            "endSec": 4.151
+          },
+          {
+            "who": "lurker",
+            "startSec": 4.151,
+            "endSec": 4.765
+          },
+          {
+            "who": "sam",
+            "startSec": 5.199,
+            "endSec": 5.353
+          },
+          {
+            "who": "sam",
+            "startSec": 5.353,
+            "endSec": 5.508
+          },
+          {
+            "who": "sam",
+            "startSec": 5.508,
+            "endSec": 5.611
+          },
+          {
+            "who": "sam",
+            "startSec": 5.611,
+            "endSec": 5.817
+          },
+          {
+            "who": "sam",
+            "startSec": 5.817,
+            "endSec": 5.92
+          },
+          {
+            "who": "sam",
+            "startSec": 5.92,
+            "endSec": 6.291
+          },
+          {
+            "who": "sam",
+            "startSec": 6.506,
+            "endSec": 6.724
+          }
+        ],
+        "beats": [],
+        "speed": 1
+      },
+      "overlays": [
+        {
+          "type": "callout",
+          "position": "top",
+          "eyebrow": "WHISPER THROUGH GLASS",
+          "title": "\"Sam... look at the kitchen...\"",
+          "animation": "pop",
+          "startSec": 2.079,
+          "durationSec": 2.936
+        }
+      ],
+      "transitionIn": {
+        "type": "smooth-fade",
+        "durationSec": 0.35,
+        "sfx": "none",
+        "sfxVolume": 0
+      }
+    },
+    {
+      "id": "scene-12-rl-hat-lift",
+      "name": "12 - TWIST: Lurker lifts top hat -> Sam's OWN scarred older face!",
+      "durationSec": 6.736,
+      "layout": "full",
+      "proceduralBackground": {
+        "preset": "roblox-lurker-3d",
+        "shot": "rl-hat-lift",
+        "faces": {},
+        "talk": [
+          {
+            "who": "sam",
+            "startSec": 0,
+            "endSec": 0.217
+          },
+          {
+            "who": "sam",
+            "startSec": 0.432,
+            "endSec": 0.851
+          },
+          {
+            "who": "sam",
+            "startSec": 0.851,
+            "endSec": 0.962
+          },
+          {
+            "who": "sam",
+            "startSec": 0.962,
+            "endSec": 1.293
+          },
+          {
+            "who": "sam",
+            "startSec": 1.293,
+            "endSec": 1.459
+          },
+          {
+            "who": "sam",
+            "startSec": 1.459,
+            "endSec": 1.735
+          },
+          {
+            "who": "sam",
+            "startSec": 1.735,
+            "endSec": 1.901
+          },
+          {
+            "who": "sam",
+            "startSec": 1.901,
+            "endSec": 2.067
+          },
+          {
+            "who": "sam",
+            "startSec": 2.067,
+            "endSec": 2.233
+          },
+          {
+            "who": "sam",
+            "startSec": 2.233,
+            "endSec": 2.398
+          },
+          {
+            "who": "sam",
+            "startSec": 2.398,
+            "endSec": 2.796
+          },
+          {
+            "who": "sam",
+            "startSec": 3.046,
+            "endSec": 3.154
+          },
+          {
+            "who": "sam",
+            "startSec": 3.154,
+            "endSec": 3.425
+          },
+          {
+            "who": "sam",
+            "startSec": 3.425,
+            "endSec": 3.869
+          },
+          {
+            "who": "sam",
+            "startSec": 3.869,
+            "endSec": 3.977
+          },
+          {
+            "who": "sam",
+            "startSec": 3.977,
+            "endSec": 4.14
+          },
+          {
+            "who": "sam",
+            "startSec": 4.14,
+            "endSec": 4.248
+          },
+          {
+            "who": "sam",
+            "startSec": 4.248,
+            "endSec": 4.638
+          },
+          {
+            "who": "sam",
+            "startSec": 4.638,
+            "endSec": 4.746
+          },
+          {
+            "who": "sam",
+            "startSec": 4.746,
+            "endSec": 5.136
+          },
+          {
+            "who": "sam",
+            "startSec": 5.136,
+            "endSec": 5.353
+          },
+          {
+            "who": "sam",
+            "startSec": 5.353,
+            "endSec": 5.624
+          },
+          {
+            "who": "sam",
+            "startSec": 5.624,
+            "endSec": 5.786
+          },
+          {
+            "who": "sam",
+            "startSec": 5.786,
+            "endSec": 6.339
+          },
+          {
+            "who": "sam",
+            "startSec": 6.607,
+            "endSec": 6.701
+          },
+          {
+            "who": "sam",
+            "startSec": 6.701,
+            "endSec": 6.736
+          }
+        ],
+        "beats": [
+          0.962
+        ],
+        "speed": 1
+      },
+      "overlays": [],
+      "transitionIn": {
+        "type": "morph-zoom",
+        "durationSec": 0.65,
+        "sfx": "none",
+        "sfxVolume": 0
+      }
+    },
+    {
+      "id": "scene-13-rl-note-read",
+      "name": "13 - Note close-up: DON'T GO INSIDE — YOU (2029)",
+      "durationSec": 6.477,
+      "layout": "full",
+      "proceduralBackground": {
+        "preset": "roblox-lurker-3d",
+        "shot": "rl-note-read",
+        "faces": {},
+        "talk": [
+          {
+            "who": "sam",
+            "startSec": 0.221,
+            "endSec": 0.315
+          },
+          {
+            "who": "sam",
+            "startSec": 0.315,
+            "endSec": 0.601
+          },
+          {
+            "who": "sam",
+            "startSec": 0.601,
+            "endSec": 0.79
+          },
+          {
+            "who": "sam",
+            "startSec": 0.79,
+            "endSec": 0.886
+          },
+          {
+            "who": "sam",
+            "startSec": 0.886,
+            "endSec": 1.028
+          },
+          {
+            "who": "sam",
+            "startSec": 1.028,
+            "endSec": 1.218
+          },
+          {
+            "who": "sam",
+            "startSec": 1.218,
+            "endSec": 1.314
+          },
+          {
+            "who": "sam",
+            "startSec": 1.314,
+            "endSec": 1.408
+          },
+          {
+            "who": "sam",
+            "startSec": 1.408,
+            "endSec": 1.551
+          },
+          {
+            "who": "sam",
+            "startSec": 1.551,
+            "endSec": 2.225
+          },
+          {
+            "who": "sam",
+            "startSec": 2.439,
+            "endSec": 2.684
+          },
+          {
+            "who": "sam",
+            "startSec": 2.684,
+            "endSec": 2.781
+          },
+          {
+            "who": "sam",
+            "startSec": 2.781,
+            "endSec": 3.231
+          },
+          {
+            "who": "sam",
+            "startSec": 3.231,
+            "endSec": 3.426
+          },
+          {
+            "who": "sam",
+            "startSec": 3.426,
+            "endSec": 3.768
+          },
+          {
+            "who": "sam",
+            "startSec": 3.768,
+            "endSec": 3.865
+          },
+          {
+            "who": "sam",
+            "startSec": 3.865,
+            "endSec": 4.012
+          },
+          {
+            "who": "sam",
+            "startSec": 4.012,
+            "endSec": 4.51
+          },
+          {
+            "who": "sam",
+            "startSec": 4.51,
+            "endSec": 4.881
+          },
+          {
+            "who": "sam",
+            "startSec": 4.881,
+            "endSec": 5.106
+          },
+          {
+            "who": "sam",
+            "startSec": 5.106,
+            "endSec": 5.398
+          },
+          {
+            "who": "sam",
+            "startSec": 5.398,
+            "endSec": 5.691
+          },
+          {
+            "who": "sam",
+            "startSec": 5.691,
+            "endSec": 6.043
+          },
+          {
+            "who": "sam",
+            "startSec": 6.329,
+            "endSec": 6.427
+          },
+          {
+            "who": "sam",
+            "startSec": 6.427,
+            "endSec": 6.477
+          }
+        ],
+        "beats": [],
+        "speed": 1
+      },
+      "overlays": [],
+      "transitionIn": {
+        "type": "smooth-fade",
+        "durationSec": 0.35,
+        "sfx": "none",
+        "sfxVolume": 0
+      }
+    },
+    {
+      "id": "scene-14-rl-sam-realize",
+      "name": "14 - Realization: It was trying to STOP him from coming home",
+      "durationSec": 3.509,
+      "layout": "full",
+      "proceduralBackground": {
+        "preset": "roblox-lurker-3d",
+        "shot": "rl-sam-realize",
+        "faces": {
+          "sam": "shocked"
+        },
+        "talk": [
+          {
+            "who": "sam",
+            "startSec": 0.202,
+            "endSec": 0.3
+          },
+          {
+            "who": "sam",
+            "startSec": 0.3,
+            "endSec": 0.595
+          },
+          {
+            "who": "sam",
+            "startSec": 0.595,
+            "endSec": 0.94
+          },
+          {
+            "who": "sam",
+            "startSec": 0.94,
+            "endSec": 1.196
+          },
+          {
+            "who": "sam",
+            "startSec": 1.196,
+            "endSec": 1.295
+          },
+          {
+            "who": "sam",
+            "startSec": 1.295,
+            "endSec": 1.443
+          },
+          {
+            "who": "sam",
+            "startSec": 1.443,
+            "endSec": 1.738
+          },
+          {
+            "who": "sam",
+            "startSec": 1.738,
+            "endSec": 1.837
+          },
+          {
+            "who": "sam",
+            "startSec": 1.837,
+            "endSec": 2.034
+          },
+          {
+            "who": "sam",
+            "startSec": 2.034,
+            "endSec": 2.132
+          },
+          {
+            "who": "sam",
+            "startSec": 2.132,
+            "endSec": 2.329
+          },
+          {
+            "who": "sam",
+            "startSec": 2.329,
+            "endSec": 2.625
+          },
+          {
+            "who": "sam",
+            "startSec": 2.625,
+            "endSec": 2.979
+          },
+          {
+            "who": "sam",
+            "startSec": 3.265,
+            "endSec": 3.509
+          }
+        ],
+        "beats": [],
+        "speed": 1
+      },
+      "overlays": [],
+      "transitionIn": {
+        "type": "smooth-fade",
+        "durationSec": 0.35,
+        "sfx": "none",
+        "sfxVolume": 0
+      }
+    },
+    {
+      "id": "scene-15-rl-kitchen-door",
+      "name": "15 - Kitchen door creaks open revealing glowing red eyes!",
+      "durationSec": 2.901,
+      "layout": "full",
+      "proceduralBackground": {
+        "preset": "roblox-lurker-3d",
+        "shot": "rl-kitchen-door",
+        "faces": {},
+        "talk": [
+          {
+            "who": "sam",
+            "startSec": 0.016,
+            "endSec": 0.332
+          },
+          {
+            "who": "sam",
+            "startSec": 0.332,
+            "endSec": 0.522
+          },
+          {
+            "who": "sam",
+            "startSec": 0.522,
+            "endSec": 0.68
+          },
+          {
+            "who": "sam",
+            "startSec": 0.68,
+            "endSec": 1.05
+          },
+          {
+            "who": "sam",
+            "startSec": 1.05,
+            "endSec": 1.261
+          },
+          {
+            "who": "sam",
+            "startSec": 1.261,
+            "endSec": 1.577
+          },
+          {
+            "who": "sam",
+            "startSec": 1.577,
+            "endSec": 1.946
+          },
+          {
+            "who": "sam",
+            "startSec": 1.946,
+            "endSec": 2.326
+          }
+        ],
+        "beats": [
+          1.427
+        ],
+        "speed": 1
+      },
+      "overlays": [],
+      "transitionIn": {
+        "type": "flash",
+        "durationSec": 0.26,
+        "sfx": "boom",
+        "sfxVolume": 0.32
+      }
+    },
+    {
+      "id": "scene-16-rl-dark-cta",
+      "name": "16 - Lights out (2.0s silence) + glowing red eyes + CTA",
+      "durationSec": 6.125,
+      "layout": "full",
+      "proceduralBackground": {
+        "preset": "roblox-lurker-3d",
+        "shot": "rl-dark-cta",
+        "faces": {},
+        "talk": [],
+        "beats": [
+          0.525
+        ],
+        "speed": 1
+      },
+      "overlays": [
+        {
+          "type": "cta",
+          "position": "upper-third",
+          "eyebrow": "THE LURKER WAS WARNING HIM",
+          "title": "What do you do?",
+          "highlightWord": "do?",
+          "subtitle": "Comment RUN OUTSIDE or HIDE 👇",
+          "buttonText": "PART 2?",
+          "sfx": "boom",
+          "animation": "pop",
+          "startSec": 2.525,
+          "durationSec": 3.6
+        }
+      ],
+      "transitionIn": {
+        "type": "smooth-fade",
+        "durationSec": 0.35,
+        "sfx": "none",
+        "sfxVolume": 0
+      }
+    }
+  ],
+  "captions": {
+    "enabled": true,
+    "style": "hormozi",
+    "position": "bottom",
+    "maxWordsPerGroup": 3,
+    "highlightColor": "#FACC15",
+    "words": [
+      {
+        "text": "In",
+        "startSec": 0.254,
+        "endSec": 0.35,
+        "emphasis": false
+      },
+      {
+        "text": "this",
+        "startSec": 0.35,
+        "endSec": 0.542,
+        "emphasis": false
+      },
+      {
+        "text": "town,",
+        "startSec": 0.542,
+        "endSec": 0.812,
+        "emphasis": false
+      },
+      {
+        "text": "there's",
+        "startSec": 0.812,
+        "endSec": 1.148,
+        "emphasis": false
+      },
+      {
+        "text": "a",
+        "startSec": 1.148,
+        "endSec": 1.244,
+        "emphasis": false
+      },
+      {
+        "text": "tall",
+        "startSec": 1.244,
+        "endSec": 1.437,
+        "emphasis": false
+      },
+      {
+        "text": "yellow",
+        "startSec": 1.437,
+        "endSec": 1.725,
+        "emphasis": true
+      },
+      {
+        "text": "creature",
+        "startSec": 1.725,
+        "endSec": 2.11,
+        "emphasis": false
+      },
+      {
+        "text": "in",
+        "startSec": 2.11,
+        "endSec": 2.205,
+        "emphasis": false
+      },
+      {
+        "text": "a",
+        "startSec": 2.205,
+        "endSec": 2.302,
+        "emphasis": false
+      },
+      {
+        "text": "black",
+        "startSec": 2.302,
+        "endSec": 2.542,
+        "emphasis": false
+      },
+      {
+        "text": "top",
+        "startSec": 2.542,
+        "endSec": 2.687,
+        "emphasis": false
+      },
+      {
+        "text": "hat.",
+        "startSec": 2.687,
+        "endSec": 2.985,
+        "emphasis": true
+      },
+      {
+        "text": "It",
+        "startSec": 3.128,
+        "endSec": 3.213,
+        "emphasis": false
+      },
+      {
+        "text": "only",
+        "startSec": 3.213,
+        "endSec": 3.385,
+        "emphasis": false
+      },
+      {
+        "text": "moves",
+        "startSec": 3.385,
+        "endSec": 3.599,
+        "emphasis": true
+      },
+      {
+        "text": "when",
+        "startSec": 3.599,
+        "endSec": 3.771,
+        "emphasis": false
+      },
+      {
+        "text": "you",
+        "startSec": 3.771,
+        "endSec": 3.899,
+        "emphasis": false
+      },
+      {
+        "text": "aren't",
+        "startSec": 3.899,
+        "endSec": 4.156,
+        "emphasis": false
+      },
+      {
+        "text": "looking.",
+        "startSec": 4.156,
+        "endSec": 4.593,
+        "emphasis": true
+      },
+      {
+        "text": "And",
+        "startSec": 4.807,
+        "endSec": 4.934,
+        "emphasis": false
+      },
+      {
+        "text": "tonight,",
+        "startSec": 4.934,
+        "endSec": 5.298,
+        "emphasis": false
+      },
+      {
+        "text": "it",
+        "startSec": 5.298,
+        "endSec": 5.382,
+        "emphasis": false
+      },
+      {
+        "text": "followed",
+        "startSec": 5.382,
+        "endSec": 5.721,
+        "emphasis": false
+      },
+      {
+        "text": "me",
+        "startSec": 5.721,
+        "endSec": 5.805,
+        "emphasis": false
+      },
+      {
+        "text": "home.",
+        "startSec": 5.805,
+        "endSec": 6.11,
+        "emphasis": false
+      },
+      {
+        "text": "Every",
+        "startSec": 6.342,
+        "endSec": 6.587,
+        "emphasis": false
+      },
+      {
+        "text": "time",
+        "startSec": 6.587,
+        "endSec": 6.784,
+        "emphasis": false
+      },
+      {
+        "text": "I",
+        "startSec": 6.784,
+        "endSec": 6.882,
+        "emphasis": false
+      },
+      {
+        "text": "turned",
+        "startSec": 6.882,
+        "endSec": 7.176,
+        "emphasis": false
+      },
+      {
+        "text": "around,",
+        "startSec": 7.176,
+        "endSec": 7.549,
+        "emphasis": false
+      },
+      {
+        "text": "it",
+        "startSec": 7.549,
+        "endSec": 7.647,
+        "emphasis": false
+      },
+      {
+        "text": "froze",
+        "startSec": 7.647,
+        "endSec": 7.893,
+        "emphasis": true
+      },
+      {
+        "text": "completely",
+        "startSec": 7.893,
+        "endSec": 8.383,
+        "emphasis": false
+      },
+      {
+        "text": "still",
+        "startSec": 8.383,
+        "endSec": 8.629,
+        "emphasis": false
+      },
+      {
+        "text": "under",
+        "startSec": 8.629,
+        "endSec": 8.874,
+        "emphasis": false
+      },
+      {
+        "text": "the",
+        "startSec": 8.874,
+        "endSec": 9.021,
+        "emphasis": false
+      },
+      {
+        "text": "streetlamp.",
+        "startSec": 9.021,
+        "endSec": 9.669,
+        "emphasis": false
+      },
+      {
+        "text": "So",
+        "startSec": 9.883,
+        "endSec": 9.992,
+        "emphasis": false
+      },
+      {
+        "text": "I",
+        "startSec": 9.992,
+        "endSec": 10.102,
+        "emphasis": false
+      },
+      {
+        "text": "held",
+        "startSec": 10.102,
+        "endSec": 10.32,
+        "emphasis": false
+      },
+      {
+        "text": "up",
+        "startSec": 10.32,
+        "endSec": 10.429,
+        "emphasis": false
+      },
+      {
+        "text": "my",
+        "startSec": 10.429,
+        "endSec": 10.538,
+        "emphasis": false
+      },
+      {
+        "text": "phone",
+        "startSec": 10.538,
+        "endSec": 10.812,
+        "emphasis": false
+      },
+      {
+        "text": "camera",
+        "startSec": 10.812,
+        "endSec": 11.139,
+        "emphasis": false
+      },
+      {
+        "text": "to",
+        "startSec": 11.139,
+        "endSec": 11.248,
+        "emphasis": false
+      },
+      {
+        "text": "watch",
+        "startSec": 11.248,
+        "endSec": 11.521,
+        "emphasis": false
+      },
+      {
+        "text": "it",
+        "startSec": 11.521,
+        "endSec": 11.63,
+        "emphasis": false
+      },
+      {
+        "text": "behind",
+        "startSec": 11.63,
+        "endSec": 11.958,
+        "emphasis": false
+      },
+      {
+        "text": "me.",
+        "startSec": 11.958,
+        "endSec": 12.242,
+        "emphasis": false
+      },
+      {
+        "text": "One",
+        "startSec": 12.456,
+        "endSec": 12.594,
+        "emphasis": false
+      },
+      {
+        "text": "blink.",
+        "startSec": 12.594,
+        "endSec": 12.971,
+        "emphasis": true
+      },
+      {
+        "text": "It",
+        "startSec": 12.971,
+        "endSec": 13.062,
+        "emphasis": false
+      },
+      {
+        "text": "jumped",
+        "startSec": 13.062,
+        "endSec": 13.338,
+        "emphasis": false
+      },
+      {
+        "text": "30",
+        "startSec": 13.338,
+        "endSec": 13.614,
+        "emphasis": true
+      },
+      {
+        "text": "feet",
+        "startSec": 13.614,
+        "endSec": 13.798,
+        "emphasis": false
+      },
+      {
+        "text": "closer.",
+        "startSec": 13.798,
+        "endSec": 14.221,
+        "emphasis": true
+      },
+      {
+        "text": "I",
+        "startSec": 14.454,
+        "endSec": 14.547,
+        "emphasis": false
+      },
+      {
+        "text": "sprinted",
+        "startSec": 14.547,
+        "endSec": 14.925,
+        "emphasis": false
+      },
+      {
+        "text": "straight",
+        "startSec": 14.925,
+        "endSec": 15.303,
+        "emphasis": false
+      },
+      {
+        "text": "to",
+        "startSec": 15.303,
+        "endSec": 15.397,
+        "emphasis": false
+      },
+      {
+        "text": "my",
+        "startSec": 15.397,
+        "endSec": 15.492,
+        "emphasis": false
+      },
+      {
+        "text": "front",
+        "startSec": 15.492,
+        "endSec": 15.728,
+        "emphasis": false
+      },
+      {
+        "text": "porch,",
+        "startSec": 15.728,
+        "endSec": 16.039,
+        "emphasis": false
+      },
+      {
+        "text": "slammed",
+        "startSec": 16.039,
+        "endSec": 16.37,
+        "emphasis": true
+      },
+      {
+        "text": "the",
+        "startSec": 16.37,
+        "endSec": 16.512,
+        "emphasis": false
+      },
+      {
+        "text": "door,",
+        "startSec": 16.512,
+        "endSec": 16.776,
+        "emphasis": false
+      },
+      {
+        "text": "and",
+        "startSec": 16.776,
+        "endSec": 16.917,
+        "emphasis": false
+      },
+      {
+        "text": "locked",
+        "startSec": 16.917,
+        "endSec": 17.201,
+        "emphasis": true
+      },
+      {
+        "text": "it.",
+        "startSec": 17.201,
+        "endSec": 17.446,
+        "emphasis": false
+      },
+      {
+        "text": "Then",
+        "startSec": 17.679,
+        "endSec": 17.855,
+        "emphasis": false
+      },
+      {
+        "text": "something",
+        "startSec": 17.855,
+        "endSec": 18.254,
+        "emphasis": false
+      },
+      {
+        "text": "slid",
+        "startSec": 18.254,
+        "endSec": 18.431,
+        "emphasis": false
+      },
+      {
+        "text": "a",
+        "startSec": 18.431,
+        "endSec": 18.52,
+        "emphasis": false
+      },
+      {
+        "text": "crumpled",
+        "startSec": 18.52,
+        "endSec": 18.874,
+        "emphasis": false
+      },
+      {
+        "text": "note",
+        "startSec": 18.874,
+        "endSec": 19.052,
+        "emphasis": true
+      },
+      {
+        "text": "under",
+        "startSec": 19.052,
+        "endSec": 19.273,
+        "emphasis": false
+      },
+      {
+        "text": "the",
+        "startSec": 19.273,
+        "endSec": 19.406,
+        "emphasis": false
+      },
+      {
+        "text": "door.",
+        "startSec": 19.406,
+        "endSec": 19.725,
+        "emphasis": false
+      },
+      {
+        "text": "Through",
+        "startSec": 19.939,
+        "endSec": 20.253,
+        "emphasis": false
+      },
+      {
+        "text": "the",
+        "startSec": 20.253,
+        "endSec": 20.387,
+        "emphasis": false
+      },
+      {
+        "text": "frosted",
+        "startSec": 20.387,
+        "endSec": 20.7,
+        "emphasis": false
+      },
+      {
+        "text": "glass,",
+        "startSec": 20.7,
+        "endSec": 20.996,
+        "emphasis": false
+      },
+      {
+        "text": "the",
+        "startSec": 20.996,
+        "endSec": 21.129,
+        "emphasis": false
+      },
+      {
+        "text": "Lurker",
+        "startSec": 21.129,
+        "endSec": 21.398,
+        "emphasis": true
+      },
+      {
+        "text": "wasn't",
+        "startSec": 21.398,
+        "endSec": 21.667,
+        "emphasis": false
+      },
+      {
+        "text": "breaking",
+        "startSec": 21.667,
+        "endSec": 22.025,
+        "emphasis": false
+      },
+      {
+        "text": "in.",
+        "startSec": 22.025,
+        "endSec": 22.257,
+        "emphasis": false
+      },
+      {
+        "text": "It",
+        "startSec": 22.454,
+        "endSec": 22.547,
+        "emphasis": false
+      },
+      {
+        "text": "was",
+        "startSec": 22.547,
+        "endSec": 22.687,
+        "emphasis": false
+      },
+      {
+        "text": "pointing",
+        "startSec": 22.687,
+        "endSec": 23.061,
+        "emphasis": true
+      },
+      {
+        "text": "behind",
+        "startSec": 23.061,
+        "endSec": 23.341,
+        "emphasis": false
+      },
+      {
+        "text": "me,",
+        "startSec": 23.341,
+        "endSec": 23.509,
+        "emphasis": false
+      },
+      {
+        "text": "whispering",
+        "startSec": 23.509,
+        "endSec": 23.976,
+        "emphasis": false
+      },
+      {
+        "text": "through",
+        "startSec": 23.976,
+        "endSec": 24.304,
+        "emphasis": false
+      },
+      {
+        "text": "the",
+        "startSec": 24.304,
+        "endSec": 24.444,
+        "emphasis": false
+      },
+      {
+        "text": "window.",
+        "startSec": 24.444,
+        "endSec": 24.873,
+        "emphasis": false
+      },
+      {
+        "text": "Sam...",
+        "startSec": 25.252,
+        "endSec": 25.625,
+        "emphasis": false
+      },
+      {
+        "text": "don't",
+        "startSec": 25.625,
+        "endSec": 25.926,
+        "emphasis": false
+      },
+      {
+        "text": "stay",
+        "startSec": 25.926,
+        "endSec": 26.168,
+        "emphasis": false
+      },
+      {
+        "text": "inside...",
+        "startSec": 26.168,
+        "endSec": 26.722,
+        "emphasis": true
+      },
+      {
+        "text": "look",
+        "startSec": 26.722,
+        "endSec": 26.964,
+        "emphasis": false
+      },
+      {
+        "text": "at",
+        "startSec": 26.964,
+        "endSec": 27.084,
+        "emphasis": false
+      },
+      {
+        "text": "the",
+        "startSec": 27.084,
+        "endSec": 27.265,
+        "emphasis": false
+      },
+      {
+        "text": "kitchen...",
+        "startSec": 27.265,
+        "endSec": 27.879,
+        "emphasis": true
+      },
+      {
+        "text": "How",
+        "startSec": 28.313,
+        "endSec": 28.467,
+        "emphasis": false
+      },
+      {
+        "text": "did",
+        "startSec": 28.467,
+        "endSec": 28.622,
+        "emphasis": false
+      },
+      {
+        "text": "it",
+        "startSec": 28.622,
+        "endSec": 28.725,
+        "emphasis": false
+      },
+      {
+        "text": "know",
+        "startSec": 28.725,
+        "endSec": 28.931,
+        "emphasis": false
+      },
+      {
+        "text": "my",
+        "startSec": 28.931,
+        "endSec": 29.034,
+        "emphasis": false
+      },
+      {
+        "text": "name?",
+        "startSec": 29.034,
+        "endSec": 29.405,
+        "emphasis": true
+      },
+      {
+        "text": "Slowly,",
+        "startSec": 29.62,
+        "endSec": 30.039,
+        "emphasis": false
+      },
+      {
+        "text": "it",
+        "startSec": 30.039,
+        "endSec": 30.15,
+        "emphasis": false
+      },
+      {
+        "text": "raised",
+        "startSec": 30.15,
+        "endSec": 30.481,
+        "emphasis": false
+      },
+      {
+        "text": "its",
+        "startSec": 30.481,
+        "endSec": 30.647,
+        "emphasis": false
+      },
+      {
+        "text": "black",
+        "startSec": 30.647,
+        "endSec": 30.923,
+        "emphasis": false
+      },
+      {
+        "text": "top",
+        "startSec": 30.923,
+        "endSec": 31.089,
+        "emphasis": false
+      },
+      {
+        "text": "hat",
+        "startSec": 31.089,
+        "endSec": 31.255,
+        "emphasis": true
+      },
+      {
+        "text": "off",
+        "startSec": 31.255,
+        "endSec": 31.421,
+        "emphasis": false
+      },
+      {
+        "text": "its",
+        "startSec": 31.421,
+        "endSec": 31.586,
+        "emphasis": false
+      },
+      {
+        "text": "face.",
+        "startSec": 31.586,
+        "endSec": 31.984,
+        "emphasis": true
+      },
+      {
+        "text": "My",
+        "startSec": 32.234,
+        "endSec": 32.342,
+        "emphasis": false
+      },
+      {
+        "text": "blood",
+        "startSec": 32.342,
+        "endSec": 32.613,
+        "emphasis": false
+      },
+      {
+        "text": "froze.",
+        "startSec": 32.613,
+        "endSec": 33.057,
+        "emphasis": true
+      },
+      {
+        "text": "It",
+        "startSec": 33.057,
+        "endSec": 33.165,
+        "emphasis": false
+      },
+      {
+        "text": "had",
+        "startSec": 33.165,
+        "endSec": 33.328,
+        "emphasis": false
+      },
+      {
+        "text": "my",
+        "startSec": 33.328,
+        "endSec": 33.436,
+        "emphasis": false
+      },
+      {
+        "text": "eyes.",
+        "startSec": 33.436,
+        "endSec": 33.826,
+        "emphasis": false
+      },
+      {
+        "text": "My",
+        "startSec": 33.826,
+        "endSec": 33.934,
+        "emphasis": false
+      },
+      {
+        "text": "face.",
+        "startSec": 33.934,
+        "endSec": 34.324,
+        "emphasis": true
+      },
+      {
+        "text": "Just",
+        "startSec": 34.324,
+        "endSec": 34.541,
+        "emphasis": false
+      },
+      {
+        "text": "older",
+        "startSec": 34.541,
+        "endSec": 34.812,
+        "emphasis": true
+      },
+      {
+        "text": "and",
+        "startSec": 34.812,
+        "endSec": 34.974,
+        "emphasis": false
+      },
+      {
+        "text": "scarred.",
+        "startSec": 34.974,
+        "endSec": 35.527,
+        "emphasis": true
+      },
+      {
+        "text": "I",
+        "startSec": 35.795,
+        "endSec": 35.889,
+        "emphasis": false
+      },
+      {
+        "text": "looked",
+        "startSec": 35.889,
+        "endSec": 36.175,
+        "emphasis": false
+      },
+      {
+        "text": "down",
+        "startSec": 36.175,
+        "endSec": 36.364,
+        "emphasis": false
+      },
+      {
+        "text": "at",
+        "startSec": 36.364,
+        "endSec": 36.46,
+        "emphasis": false
+      },
+      {
+        "text": "the",
+        "startSec": 36.46,
+        "endSec": 36.602,
+        "emphasis": false
+      },
+      {
+        "text": "note",
+        "startSec": 36.602,
+        "endSec": 36.792,
+        "emphasis": true
+      },
+      {
+        "text": "in",
+        "startSec": 36.792,
+        "endSec": 36.888,
+        "emphasis": false
+      },
+      {
+        "text": "my",
+        "startSec": 36.888,
+        "endSec": 36.982,
+        "emphasis": false
+      },
+      {
+        "text": "own",
+        "startSec": 36.982,
+        "endSec": 37.125,
+        "emphasis": false
+      },
+      {
+        "text": "handwriting.",
+        "startSec": 37.125,
+        "endSec": 37.799,
+        "emphasis": true
+      },
+      {
+        "text": "Don't",
+        "startSec": 38.013,
+        "endSec": 38.258,
+        "emphasis": false
+      },
+      {
+        "text": "go",
+        "startSec": 38.258,
+        "endSec": 38.355,
+        "emphasis": false
+      },
+      {
+        "text": "inside.",
+        "startSec": 38.355,
+        "endSec": 38.805,
+        "emphasis": true
+      },
+      {
+        "text": "He's",
+        "startSec": 38.805,
+        "endSec": 39,
+        "emphasis": false
+      },
+      {
+        "text": "already",
+        "startSec": 39,
+        "endSec": 39.342,
+        "emphasis": false
+      },
+      {
+        "text": "in",
+        "startSec": 39.342,
+        "endSec": 39.439,
+        "emphasis": false
+      },
+      {
+        "text": "the",
+        "startSec": 39.439,
+        "endSec": 39.586,
+        "emphasis": false
+      },
+      {
+        "text": "kitchen.",
+        "startSec": 39.586,
+        "endSec": 40.084,
+        "emphasis": true
+      },
+      {
+        "text": "Signed,",
+        "startSec": 40.084,
+        "endSec": 40.455,
+        "emphasis": false
+      },
+      {
+        "text": "you,",
+        "startSec": 40.455,
+        "endSec": 40.68,
+        "emphasis": false
+      },
+      {
+        "text": "2029.",
+        "startSec": 40.68,
+        "endSec": 41.617,
+        "emphasis": true
+      },
+      {
+        "text": "It",
+        "startSec": 41.903,
+        "endSec": 42.001,
+        "emphasis": false
+      },
+      {
+        "text": "wasn't",
+        "startSec": 42.001,
+        "endSec": 42.296,
+        "emphasis": false
+      },
+      {
+        "text": "hunting",
+        "startSec": 42.296,
+        "endSec": 42.641,
+        "emphasis": true
+      },
+      {
+        "text": "me.",
+        "startSec": 42.641,
+        "endSec": 42.897,
+        "emphasis": false
+      },
+      {
+        "text": "It",
+        "startSec": 42.897,
+        "endSec": 42.996,
+        "emphasis": false
+      },
+      {
+        "text": "was",
+        "startSec": 42.996,
+        "endSec": 43.144,
+        "emphasis": false
+      },
+      {
+        "text": "trying",
+        "startSec": 43.144,
+        "endSec": 43.439,
+        "emphasis": false
+      },
+      {
+        "text": "to",
+        "startSec": 43.439,
+        "endSec": 43.538,
+        "emphasis": false
+      },
+      {
+        "text": "stop",
+        "startSec": 43.538,
+        "endSec": 43.735,
+        "emphasis": true
+      },
+      {
+        "text": "me",
+        "startSec": 43.735,
+        "endSec": 43.833,
+        "emphasis": false
+      },
+      {
+        "text": "from",
+        "startSec": 43.833,
+        "endSec": 44.03,
+        "emphasis": false
+      },
+      {
+        "text": "coming",
+        "startSec": 44.03,
+        "endSec": 44.326,
+        "emphasis": false
+      },
+      {
+        "text": "home.",
+        "startSec": 44.326,
+        "endSec": 44.68,
+        "emphasis": false
+      },
+      {
+        "text": "Behind",
+        "startSec": 44.966,
+        "endSec": 45.282,
+        "emphasis": false
+      },
+      {
+        "text": "me,",
+        "startSec": 45.282,
+        "endSec": 45.472,
+        "emphasis": false
+      },
+      {
+        "text": "the",
+        "startSec": 45.472,
+        "endSec": 45.63,
+        "emphasis": false
+      },
+      {
+        "text": "kitchen",
+        "startSec": 45.63,
+        "endSec": 46,
+        "emphasis": true
+      },
+      {
+        "text": "door",
+        "startSec": 46,
+        "endSec": 46.211,
+        "emphasis": false
+      },
+      {
+        "text": "slowly",
+        "startSec": 46.211,
+        "endSec": 46.527,
+        "emphasis": false
+      },
+      {
+        "text": "creaked",
+        "startSec": 46.527,
+        "endSec": 46.896,
+        "emphasis": true
+      },
+      {
+        "text": "open.",
+        "startSec": 46.896,
+        "endSec": 47.276,
+        "emphasis": true
+      }
+    ]
+  },
+  "audio": {
+    "voiceover": [
+      {
+        "src": "voz/lk-sam-a.wav",
+        "startSec": 0.2,
+        "durationSec": 24.773,
+        "trimStartSec": 0,
+        "volume": 1.08,
+        "playbackRate": 1.12,
+        "fadeInSec": 0.03,
+        "fadeOutSec": 0.06
+      },
+      {
+        "src": "voz/lk-lurker.wav",
+        "startSec": 25.193,
+        "durationSec": 2.786,
+        "trimStartSec": 0,
+        "volume": 1.24,
+        "playbackRate": 1.02,
+        "fadeInSec": 0.03,
+        "fadeOutSec": 0.06
+      },
+      {
+        "src": "voz/lk-sam-b.wav",
+        "startSec": 28.259,
+        "durationSec": 19.117,
+        "trimStartSec": 0,
+        "volume": 1.08,
+        "playbackRate": 1.12,
+        "fadeInSec": 0.03,
+        "fadeOutSec": 0.08
+      }
+    ],
+    "music": {
+      "src": "music/lurker-trilha.wav",
+      "startSec": 0,
+      "trimStartSec": 0,
+      "volume": 0.94,
+      "loop": false,
+      "fadeInSec": 0.3,
+      "fadeOutSec": 0.8,
+      "ducking": {
+        "enabled": true,
+        "duckToVolume": 0.56,
+        "attackSec": 0.16,
+        "releaseSec": 0.32
+      }
+    },
+    "sfx": []
+  }
+}

@@ -2,18 +2,24 @@ Crie um reel animado de historinha fictícia (9:16, 60fps, 30–60 s) a partir d
 
 $ARGUMENTS
 
-Siga a seção 10 de `VIRAL_PLAYBOOK.md` e o guia `docs/guia-reels-animacao-viral.md`:
-1. Escreva a história original: gancho de regra absurda em texto gigante (0–3 s), pessoal em < 10 s, uma pergunta nova a cada ~10 s, reviravolta nos últimos 5–10 s e final com "PARTE 2?", votação ou pedido de compartilhamento. Defina 1–3 personagens fixos (descrição exata) e 1 cenário. Mostre roteiro + storyboard ao usuário e espere o OK.
-2. Voz em 1ª pessoa (Paulo ou Marx, `eleven_v4` com tags de emoção, `generations_count: 1`); salvar `public/voz/<slug>.mp3` e tempos em `public/voz/words/<slug>.json`.
-3. Monte no editor com cenas 3D próprias (personagens com expressões trocáveis), cortes ancorados em palavras (`scripts/build-anchored.mjs`), câmera mudando a cada 1–3 s, legenda hormozi, texto/balões revelados só quando a voz fala, silêncio na revelação.
-   - Modelo pronto de história com 2 vozes + cenário 3D: `scripts/build-ultimo-onibus.mjs` (projeto) + `scripts/mix-ultimo-onibus.mjs` (trilha com ambiente) + `src/components/three/BusScene3D.tsx` (preset `bus-3d`, com `faces`/`talk`/`beats`). Veja a seção 10.4 do playbook.
-   - Modelo com 1 voz, vários cenários e personagens de corpo inteiro (`Person`): `scripts/build-marmita.mjs` + `scripts/mix-marmita.mjs` + `src/components/three/CidaScene3D.tsx` (preset `marmita-3d`). Veja a seção 10.5.
-   - Terror com celular (notificações só na tela, 3 s de silêncio total antes do CTA): `scripts/build-locker.mjs` + `scripts/mix-locker.mjs` + `src/components/three/LockerScene3D.tsx` (preset `locker-3d`). Veja a seção 10.6.
-   - Emotivo com 2 vozes intercaladas e carta revelada linha por linha (`beats[1..]`), flashback por luz: `scripts/build-letter.mjs` + `scripts/mix-letter.mjs` + `src/components/three/LetterScene3D.tsx` (preset `letter-3d`). Veja a seção 10.7.
-   - Terror em loop com a mesma atriz em 2 registros (voz ao vivo + fita com filtro de cassete em Node), 4 perguntas antes da revelação: `scripts/build-tape.mjs` + `scripts/mix-tape.mjs` + `scripts/tape-filter.mjs`. Veja a seção 10.9.
-   - Todo plano escuro precisa de uma luz própria perto do assunto; confira na prévia qualquer texto/data gerado por código.
-   - **Seção 10.10 é obrigatória:** escreva a regra do mundo antes do roteiro, pague todo elemento estranho e deixe só 1 mistério aberto. Cortes discretos (`smooth-fade` 0,3–0,4 s, sem whoosh) na maioria das trocas; transição marcada (whip, cross-blur, morph-zoom, flash) só em 3–4 momentos da história, cada tipo com um significado fixo.
-   - **Ep. 6 (The Voice, 10.11):** confira se cada plano bate com a fala (número do armário etc.); para "outra voz igual", use `scripts/muffle-filter.mjs` no mp3 da mesma atriz; para "o mesmo dia de novo", repita o enquadramento e troque só a luz.
+Siga a seção 10 de `VIRAL_PLAYBOOK.md` e o guia `docs/guia-reels-animacao-viral.md`. **O modelo aprovado é o "Everything Comes Back" (`out/EverythingComesBackV6.mp4`, receita na seção 10.15)**: comece copiando `scripts/build-comeback.mjs`, `scripts/mix-comeback.mjs` e `src/components/three/ComebackScene3D.tsx`.
+
+1. **História:** antes do roteiro, escreva em 1–2 frases a regra do mundo. Gancho de regra absurda em texto gigante (0–3 s), pessoal em < 10 s, uma pergunta nova a cada ~10 s, revelação a ~70% do vídeo e final com "PARTE 2?" ou votação. Pague todo elemento estranho e deixe só 1 mistério aberto (10.10). Planeje 3–5 micro-cenários com props e ação física de verdade (10.12). Mostre roteiro + storyboard ao usuário e espere o OK.
+2. **Voz (ElevenLabs `eleven_v4`, `generations_count: 1`, nunca repetir geração):**
+   - narração = **pensamento** do personagem, em 1ª pessoa, voz limpa e sem eco;
+   - num mp3 separado, com a mesma voz, as **falas de verdade**: só reações curtas (dor, susto, desculpa, chamar alguém), 5 a 8 por vídeo;
+   - salve em `public/voz/<slug>.mp3` e os tempos em `public/voz/words/<slug>.json`.
+3. **Montagem (receita 10.15):**
+   - Personagens com `ToonChar` (via `Person`). A boca só mexe nas falas (`talk`); no pensamento fica fechada, e o susto usa `wide-shut`. Fala tem legenda entre aspas e rosto visível.
+   - Não narre o que a imagem mostra: nos tombos e resgates, ação e som primeiro, reação falada depois.
+   - Toque de desenho só nas partes engraçadas (`CartoonFx.tsx` + `scripts/cartoon-sfx.mjs`: "pá!", quique, poeira, estrelas), **sem balões de quadrinho**. Da virada em diante, sério.
+   - Celular com a tela para quem lê (`HeldPhone`), depois corte para o ponto de vista dele.
+   - Cortes: quase tudo `smooth-fade` de 0,3 s. Só 1 whip (ação), 1 corte seco (susto) e 1 flash (revelação). O campo é `transition`, não `transitionIn`.
+   - **Som:** nenhum som do editor (sfx `"none"` em transições, gancho e CTA). A trilha assada tem só sons de ações visíveis. Tique-taque só com relógio de ponteiro em destaque. Ambiente contínuo quase inaudível (`bed` ~0,02). Silêncio antes do CTA.
+   - Cenas de 2 a 4,5 s, câmera mudando a cada 1–3 s, legenda hormozi, textos revelados só quando a voz fala. Se a regra depende de horário, a hora aparece no cenário.
    - CTA: sempre defina `buttonText` (senão aparece "Subscribe & Follow").
-4. `validate`, preview de um quadro por cena com Read, `npm run lint` se mexeu em `src/`, render em `out/<Nome>.mp4` (sem acento).
-5. Entregue também a legenda do post e registre aprendizados novos no `VIRAL_PLAYBOOK.md`.
+4. **QA e entrega:**
+   - `npm run lint` se mexeu em `src/`, depois `validate`;
+   - prévia de cada cena (e antes/durante/depois dos beats de ação), lida com Read via `scripts/contact-sheet.ps1`, e um close em resolução cheia de cada personagem;
+   - render em `out/<Nome>.mp4` (sem acento), depois `node scripts/loudness.mjs out/<Nome>.mp4` (−14 LUFS) e confira quadros do MP4 final.
+5. Entregue a legenda do post e registre aprendizados novos no `VIRAL_PLAYBOOK.md` (e tire de lá o que o usuário reprovar).

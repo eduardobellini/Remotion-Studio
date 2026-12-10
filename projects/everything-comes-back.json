@@ -1,0 +1,1675 @@
+{
+  "version": "1.0",
+  "title": "Everything Comes Back",
+  "format": "short-9x16",
+  "fps": 60,
+  "brand": {
+    "primaryColor": "#1D4ED8",
+    "secondaryColor": "#EF4444",
+    "accentColor": "#FACC15",
+    "backgroundColor": "#070b14",
+    "surfaceColor": "#111827",
+    "textColor": "#FAFAFA",
+    "mutedTextColor": "#CBD5E1",
+    "channelName": "Remotion AI Studio",
+    "channelHandle": "@remotionstudio"
+  },
+  "look": {
+    "preset": "cinematic",
+    "brightness": 1.03,
+    "contrast": 1.06,
+    "saturation": 1.1,
+    "vignette": 0.18,
+    "filmGrain": 0.03,
+    "letterbox": false,
+    "showSafeZones": false
+  },
+  "flow": {
+    "enabled": true,
+    "defaultTransition": "smooth-fade",
+    "defaultTransitionDurationSec": 0.3,
+    "overrideCuts": false,
+    "cameraDrift": 0.35
+  },
+  "chrome": {
+    "showProgressBar": true,
+    "progressBarPosition": "top",
+    "showChapterBar": false,
+    "showWatermark": false,
+    "showWaveform": false
+  },
+  "scenes": [
+    {
+      "id": "scene-01-cb-school",
+      "name": "01 Saida da escola, relogio 3:00 (gancho: a regra do mundo)",
+      "durationSec": 3.36,
+      "layout": "full",
+      "proceduralBackground": {
+        "preset": "comeback-3d",
+        "shot": "cb-school",
+        "faces": {},
+        "talk": [],
+        "beats": [],
+        "speed": 1
+      },
+      "overlays": [
+        {
+          "type": "hook",
+          "position": "upper-third",
+          "eyebrow": "MY WORLD HAS ONE RULE",
+          "title": "Everything comes back in 24 hours.",
+          "highlightWord": "24 hours.",
+          "sfx": "none",
+          "startSec": 0.15,
+          "durationSec": 2.96
+        }
+      ]
+    },
+    {
+      "id": "scene-02-cb-clock",
+      "name": "01b Close no relogio da escola: exatamente 24 horas depois",
+      "durationSec": 3.4,
+      "layout": "full",
+      "proceduralBackground": {
+        "preset": "comeback-3d",
+        "shot": "cb-clock",
+        "faces": {},
+        "talk": [],
+        "beats": [],
+        "speed": 1
+      },
+      "overlays": [],
+      "transition": {
+        "type": "smooth-fade",
+        "durationSec": 0.3,
+        "sfx": "none",
+        "sfxVolume": 0
+      }
+    },
+    {
+      "id": "scene-03-cb-pool",
+      "name": "02 Flashback segunda 3:00: Max empurra o garoto na piscina",
+      "durationSec": 3.55,
+      "layout": "full",
+      "proceduralBackground": {
+        "preset": "comeback-3d",
+        "shot": "cb-pool",
+        "faces": {},
+        "talk": [],
+        "beats": [
+          2.04
+        ],
+        "speed": 1
+      },
+      "overlays": [],
+      "transition": {
+        "type": "smooth-fade",
+        "durationSec": 0.3,
+        "sfx": "none",
+        "sfxVolume": 0
+      }
+    },
+    {
+      "id": "scene-04-cb-sprinkler",
+      "name": "03 Terca 3:00: um irrigador so, so em cima dele",
+      "durationSec": 3.43,
+      "layout": "full",
+      "proceduralBackground": {
+        "preset": "comeback-3d",
+        "shot": "cb-sprinkler",
+        "faces": {},
+        "talk": [],
+        "beats": [
+          2.19
+        ],
+        "speed": 1
+      },
+      "overlays": [],
+      "transition": {
+        "type": "smooth-fade",
+        "durationSec": 0.3,
+        "sfx": "none",
+        "sfxVolume": 0
+      }
+    },
+    {
+      "id": "scene-05-cb-soaked",
+      "name": "03b Close: encharcado, os outros secos",
+      "durationSec": 3.2,
+      "layout": "full",
+      "proceduralBackground": {
+        "preset": "comeback-3d",
+        "shot": "cb-soaked",
+        "faces": {},
+        "talk": [
+          {
+            "who": "max",
+            "startSec": 1.4,
+            "endSec": 1.72
+          },
+          {
+            "who": "max",
+            "startSec": 1.9,
+            "endSec": 2.14
+          },
+          {
+            "who": "max",
+            "startSec": 2.18,
+            "endSec": 2.46
+          },
+          {
+            "who": "max",
+            "startSec": 2.5,
+            "endSec": 2.8
+          }
+        ],
+        "beats": [],
+        "speed": 1
+      },
+      "overlays": [],
+      "transition": {
+        "type": "smooth-fade",
+        "durationSec": 0.3,
+        "sfx": "none",
+        "sfxVolume": 0
+      }
+    },
+    {
+      "id": "scene-06-cb-bench",
+      "name": "04 Max encharcado pegando o celular",
+      "durationSec": 1.8,
+      "layout": "full",
+      "proceduralBackground": {
+        "preset": "comeback-3d",
+        "shot": "cb-bench",
+        "faces": {
+          "max": "nervous"
+        },
+        "talk": [],
+        "beats": [],
+        "speed": 1
+      },
+      "overlays": [],
+      "transition": {
+        "type": "smooth-fade",
+        "durationSec": 0.3,
+        "sfx": "none",
+        "sfxVolume": 0
+      }
+    },
+    {
+      "id": "scene-07-cb-phone",
+      "name": "05 Celular: o diario de ontem (linha 4:10 aparece na fala)",
+      "durationSec": 2.79,
+      "layout": "full",
+      "proceduralBackground": {
+        "preset": "comeback-3d",
+        "shot": "cb-phone",
+        "faces": {},
+        "talk": [],
+        "beats": [
+          2.18
+        ],
+        "speed": 1
+      },
+      "overlays": [],
+      "transition": {
+        "type": "smooth-fade",
+        "durationSec": 0.3,
+        "sfx": "none",
+        "sfxVolume": 0
+      }
+    },
+    {
+      "id": "scene-08-cb-brother",
+      "name": "06 Flashback segunda 4:10: ele passa o pe no irmao",
+      "durationSec": 2.02,
+      "layout": "full",
+      "proceduralBackground": {
+        "preset": "comeback-3d",
+        "shot": "cb-brother",
+        "faces": {},
+        "talk": [],
+        "beats": [
+          0.73
+        ],
+        "speed": 1
+      },
+      "overlays": [],
+      "transition": {
+        "type": "smooth-fade",
+        "durationSec": 0.3,
+        "sfx": "none",
+        "sfxVolume": 0
+      }
+    },
+    {
+      "id": "scene-09-cb-watch",
+      "name": "07 Relogio da escola 3:07: 'tenho ate 4:10'",
+      "durationSec": 2.26,
+      "layout": "full",
+      "proceduralBackground": {
+        "preset": "comeback-3d",
+        "shot": "cb-watch",
+        "faces": {},
+        "talk": [],
+        "beats": [],
+        "speed": 1
+      },
+      "overlays": [],
+      "transition": {
+        "type": "smooth-fade",
+        "durationSec": 0.3,
+        "sfx": "none",
+        "sfxVolume": 0
+      }
+    },
+    {
+      "id": "scene-10-cb-sorry",
+      "name": "08 Corre e para pra pedir desculpa ao garoto da piscina",
+      "durationSec": 3.31,
+      "layout": "full",
+      "proceduralBackground": {
+        "preset": "comeback-3d",
+        "shot": "cb-sorry",
+        "faces": {},
+        "talk": [
+          {
+            "who": "max",
+            "startSec": 1.57,
+            "endSec": 1.83
+          },
+          {
+            "who": "max",
+            "startSec": 1.87,
+            "endSec": 2.11
+          },
+          {
+            "who": "max",
+            "startSec": 2.17,
+            "endSec": 2.53
+          },
+          {
+            "who": "max",
+            "startSec": 2.57,
+            "endSec": 2.85
+          }
+        ],
+        "beats": [],
+        "speed": 1
+      },
+      "overlays": [],
+      "transition": {
+        "type": "whip-right",
+        "durationSec": 0.32,
+        "sfx": "none",
+        "sfxVolume": 0
+      }
+    },
+    {
+      "id": "scene-11-cb-groceries",
+      "name": "09 Carrega as compras da Sra. Ortiz (GROCERY)",
+      "durationSec": 1.96,
+      "layout": "full",
+      "proceduralBackground": {
+        "preset": "comeback-3d",
+        "shot": "cb-groceries",
+        "faces": {},
+        "talk": [],
+        "beats": [],
+        "speed": 1
+      },
+      "overlays": [],
+      "transition": {
+        "type": "smooth-fade",
+        "durationSec": 0.3,
+        "sfx": "none",
+        "sfxVolume": 0
+      }
+    },
+    {
+      "id": "scene-12-cb-wallet",
+      "name": "10 Um cara deixa a carteira cair",
+      "durationSec": 1.34,
+      "layout": "full",
+      "proceduralBackground": {
+        "preset": "comeback-3d",
+        "shot": "cb-wallet",
+        "faces": {},
+        "talk": [],
+        "beats": [
+          0.45
+        ],
+        "speed": 1
+      },
+      "overlays": [],
+      "transition": {
+        "type": "smooth-fade",
+        "durationSec": 0.3,
+        "sfx": "none",
+        "sfxVolume": 0
+      }
+    },
+    {
+      "id": "scene-13-cb-chase",
+      "name": "11 Max corre atras dele gritando: Sir! Wait!",
+      "durationSec": 1.49,
+      "layout": "full",
+      "proceduralBackground": {
+        "preset": "comeback-3d",
+        "shot": "cb-chase",
+        "faces": {},
+        "talk": [
+          {
+            "who": "max",
+            "startSec": 0.36,
+            "endSec": 0.62
+          },
+          {
+            "who": "max",
+            "startSec": 0.84,
+            "endSec": 1.12
+          }
+        ],
+        "beats": [],
+        "speed": 1
+      },
+      "overlays": [],
+      "transition": {
+        "type": "smooth-fade",
+        "durationSec": 0.3,
+        "sfx": "none",
+        "sfxVolume": 0
+      }
+    },
+    {
+      "id": "scene-14-cb-give",
+      "name": "12 Devolve a carteira: Your wallet!",
+      "durationSec": 1.68,
+      "layout": "full",
+      "proceduralBackground": {
+        "preset": "comeback-3d",
+        "shot": "cb-give",
+        "faces": {},
+        "talk": [
+          {
+            "who": "max",
+            "startSec": 0.33,
+            "endSec": 0.46
+          },
+          {
+            "who": "max",
+            "startSec": 0.48,
+            "endSec": 0.95
+          }
+        ],
+        "beats": [],
+        "speed": 1
+      },
+      "overlays": [],
+      "transition": {
+        "type": "smooth-fade",
+        "durationSec": 0.3,
+        "sfx": "none",
+        "sfxVolume": 0
+      }
+    },
+    {
+      "id": "scene-15-cb-trip",
+      "name": "13 Painel do banco 4:10: tropeca no nada (sem narracao)",
+      "durationSec": 2.48,
+      "layout": "full",
+      "proceduralBackground": {
+        "preset": "comeback-3d",
+        "shot": "cb-trip",
+        "faces": {},
+        "talk": [],
+        "beats": [
+          1.13
+        ],
+        "speed": 1
+      },
+      "overlays": [],
+      "transition": {
+        "type": "smooth-fade",
+        "durationSec": 0.3,
+        "sfx": "none",
+        "sfxVolume": 0
+      }
+    },
+    {
+      "id": "scene-16-cb-ground",
+      "name": "14 No chao com as maos na cabeca: Oww... my head",
+      "durationSec": 2.29,
+      "layout": "full",
+      "proceduralBackground": {
+        "preset": "comeback-3d",
+        "shot": "cb-ground",
+        "faces": {},
+        "talk": [
+          {
+            "who": "max",
+            "startSec": 0.45,
+            "endSec": 0.89
+          },
+          {
+            "who": "max",
+            "startSec": 1.19,
+            "endSec": 1.43
+          },
+          {
+            "who": "max",
+            "startSec": 1.49,
+            "endSec": 1.91
+          }
+        ],
+        "beats": [],
+        "speed": 1
+      },
+      "overlays": [],
+      "transition": {
+        "type": "smooth-fade",
+        "durationSec": 0.3,
+        "sfx": "none",
+        "sfxVolume": 0
+      }
+    },
+    {
+      "id": "scene-17-cb-situp",
+      "name": "14b Sentado esfregando a cabeca: Okay... I deserved that",
+      "durationSec": 2.93,
+      "layout": "full",
+      "proceduralBackground": {
+        "preset": "comeback-3d",
+        "shot": "cb-situp",
+        "faces": {},
+        "talk": [
+          {
+            "who": "max",
+            "startSec": 0.87,
+            "endSec": 1.31
+          },
+          {
+            "who": "max",
+            "startSec": 1.75,
+            "endSec": 1.81
+          },
+          {
+            "who": "max",
+            "startSec": 1.83,
+            "endSec": 2.2
+          },
+          {
+            "who": "max",
+            "startSec": 2.29,
+            "endSec": 2.51
+          }
+        ],
+        "beats": [],
+        "speed": 1
+      },
+      "overlays": [],
+      "transition": {
+        "type": "smooth-fade",
+        "durationSec": 0.3,
+        "sfx": "none",
+        "sfxVolume": 0
+      }
+    },
+    {
+      "id": "scene-18-cb-crosswalk",
+      "name": "15 5:12, faixa de pedestre: o homem desce olhando o celular",
+      "durationSec": 3.24,
+      "layout": "full",
+      "proceduralBackground": {
+        "preset": "comeback-3d",
+        "shot": "cb-crosswalk",
+        "faces": {},
+        "talk": [],
+        "beats": [
+          2.24
+        ],
+        "speed": 1
+      },
+      "overlays": [],
+      "transition": {
+        "type": "smooth-fade",
+        "durationSec": 0.3,
+        "sfx": "none",
+        "sfxVolume": 0
+      }
+    },
+    {
+      "id": "scene-19-cb-truck",
+      "name": "16 O caminhao (corte seco)",
+      "durationSec": 0.77,
+      "layout": "full",
+      "proceduralBackground": {
+        "preset": "comeback-3d",
+        "shot": "cb-truck",
+        "faces": {},
+        "talk": [
+          {
+            "who": "max",
+            "startSec": 0.46,
+            "endSec": 0.66
+          },
+          {
+            "who": "max",
+            "startSec": 0.7,
+            "endSec": 0.77
+          }
+        ],
+        "beats": [],
+        "speed": 1
+      },
+      "overlays": [],
+      "transition": {
+        "type": "cut",
+        "durationSec": 0,
+        "sfx": "none",
+        "sfxVolume": 0
+      }
+    },
+    {
+      "id": "scene-20-cb-pull",
+      "name": "17 WATCH OUT! Max puxa o homem pela jaqueta, o caminhao passa",
+      "durationSec": 2.2,
+      "layout": "full",
+      "proceduralBackground": {
+        "preset": "comeback-3d",
+        "shot": "cb-pull",
+        "faces": {},
+        "talk": [
+          {
+            "who": "max",
+            "startSec": 0,
+            "endSec": 0.19
+          },
+          {
+            "who": "max",
+            "startSec": 0.23,
+            "endSec": 0.63
+          }
+        ],
+        "beats": [
+          1.1
+        ],
+        "speed": 1
+      },
+      "overlays": [],
+      "transition": {
+        "type": "smooth-fade",
+        "durationSec": 0.3,
+        "sfx": "none",
+        "sfxVolume": 0
+      }
+    },
+    {
+      "id": "scene-21-cb-claps",
+      "name": "18 Todo mundo aplaude",
+      "durationSec": 2.57,
+      "layout": "full",
+      "proceduralBackground": {
+        "preset": "comeback-3d",
+        "shot": "cb-claps",
+        "faces": {},
+        "talk": [],
+        "beats": [],
+        "speed": 1
+      },
+      "overlays": [],
+      "transition": {
+        "type": "smooth-fade",
+        "durationSec": 0.3,
+        "sfx": "none",
+        "sfxVolume": 0
+      }
+    },
+    {
+      "id": "scene-22-cb-math",
+      "name": "19 Close: ele faz a conta",
+      "durationSec": 1.66,
+      "layout": "full",
+      "proceduralBackground": {
+        "preset": "comeback-3d",
+        "shot": "cb-math",
+        "faces": {},
+        "talk": [],
+        "beats": [
+          0.9
+        ],
+        "speed": 1
+      },
+      "overlays": [],
+      "transition": {
+        "type": "smooth-fade",
+        "durationSec": 0.3,
+        "sfx": "none",
+        "sfxVolume": 0
+      }
+    },
+    {
+      "id": "scene-23-cb-vision",
+      "name": "20 Painel: PROXIMO QUA 5:12, contagem 23:59:xx",
+      "durationSec": 2.025,
+      "layout": "full",
+      "proceduralBackground": {
+        "preset": "comeback-3d",
+        "shot": "cb-vision",
+        "faces": {},
+        "talk": [],
+        "beats": [],
+        "speed": 1
+      },
+      "overlays": [],
+      "transition": {
+        "type": "smooth-fade",
+        "durationSec": 0.3,
+        "sfx": "none",
+        "sfxVolume": 0
+      }
+    },
+    {
+      "id": "scene-24-cb-tomorrow",
+      "name": "21 Amanha 5:12, entardecer: alguem atras dele estende a mao",
+      "durationSec": 4.285,
+      "layout": "full",
+      "proceduralBackground": {
+        "preset": "comeback-3d",
+        "shot": "cb-tomorrow",
+        "faces": {},
+        "talk": [],
+        "beats": [
+          3.125
+        ],
+        "speed": 1
+      },
+      "overlays": [],
+      "transition": {
+        "type": "flash",
+        "durationSec": 0.25,
+        "sfx": "none",
+        "sfxVolume": 0
+      }
+    },
+    {
+      "id": "scene-25-cb-empty",
+      "name": "22 A rua vazia, semaforo piscando; silencio; CTA",
+      "durationSec": 6.19,
+      "layout": "full",
+      "proceduralBackground": {
+        "preset": "comeback-3d",
+        "shot": "cb-empty",
+        "faces": {},
+        "talk": [],
+        "beats": [],
+        "speed": 1
+      },
+      "overlays": [
+        {
+          "type": "cta",
+          "position": "upper-third",
+          "eyebrow": "TOMORROW · 5:12",
+          "title": "Who pulls him back?",
+          "highlightWord": "back?",
+          "subtitle": "Comment WHO 👇",
+          "buttonText": "PART 2?",
+          "sfx": "none",
+          "animation": "pop",
+          "startSec": 2.87,
+          "durationSec": 3.32
+        }
+      ],
+      "transition": {
+        "type": "smooth-fade",
+        "durationSec": 0.3,
+        "sfx": "none",
+        "sfxVolume": 0
+      }
+    }
+  ],
+  "captions": {
+    "enabled": true,
+    "style": "hormozi",
+    "position": "bottom",
+    "maxWordsPerGroup": 3,
+    "highlightColor": "#FACC15",
+    "words": [
+      {
+        "text": "In",
+        "startSec": 0.48,
+        "endSec": 0.6,
+        "emphasis": false
+      },
+      {
+        "text": "my",
+        "startSec": 0.66,
+        "endSec": 0.84,
+        "emphasis": false
+      },
+      {
+        "text": "world,",
+        "startSec": 0.9,
+        "endSec": 1.22,
+        "emphasis": false
+      },
+      {
+        "text": "everything",
+        "startSec": 1.76,
+        "endSec": 2.18,
+        "emphasis": true
+      },
+      {
+        "text": "you",
+        "startSec": 2.22,
+        "endSec": 2.32,
+        "emphasis": false
+      },
+      {
+        "text": "do",
+        "startSec": 2.36,
+        "endSec": 2.48,
+        "emphasis": false
+      },
+      {
+        "text": "to",
+        "startSec": 2.52,
+        "endSec": 2.62,
+        "emphasis": false
+      },
+      {
+        "text": "someone",
+        "startSec": 2.68,
+        "endSec": 3.08,
+        "emphasis": false
+      },
+      {
+        "text": "happens",
+        "startSec": 3.34,
+        "endSec": 3.66,
+        "emphasis": false
+      },
+      {
+        "text": "to",
+        "startSec": 3.74,
+        "endSec": 3.82,
+        "emphasis": false
+      },
+      {
+        "text": "you",
+        "startSec": 3.88,
+        "endSec": 4.02,
+        "emphasis": false
+      },
+      {
+        "text": "exactly",
+        "startSec": 4.08,
+        "endSec": 4.78,
+        "emphasis": false
+      },
+      {
+        "text": "24",
+        "startSec": 4.84,
+        "endSec": 5.3,
+        "emphasis": true
+      },
+      {
+        "text": "hours",
+        "startSec": 5.38,
+        "endSec": 5.64,
+        "emphasis": true
+      },
+      {
+        "text": "later.",
+        "startSec": 5.72,
+        "endSec": 6.04,
+        "emphasis": false
+      },
+      {
+        "text": "Monday,",
+        "startSec": 6.58,
+        "endSec": 6.92,
+        "emphasis": false
+      },
+      {
+        "text": "3:00",
+        "startSec": 7.2,
+        "endSec": 7.4,
+        "emphasis": false
+      },
+      {
+        "text": "PM,",
+        "startSec": 7.44,
+        "endSec": 7.72,
+        "emphasis": false
+      },
+      {
+        "text": "I",
+        "startSec": 8.12,
+        "endSec": 8.16,
+        "emphasis": false
+      },
+      {
+        "text": "pushed",
+        "startSec": 8.2,
+        "endSec": 8.38,
+        "emphasis": false
+      },
+      {
+        "text": "a",
+        "startSec": 8.419,
+        "endSec": 8.46,
+        "emphasis": false
+      },
+      {
+        "text": "kid",
+        "startSec": 8.52,
+        "endSec": 8.64,
+        "emphasis": false
+      },
+      {
+        "text": "into",
+        "startSec": 8.68,
+        "endSec": 8.84,
+        "emphasis": false
+      },
+      {
+        "text": "the",
+        "startSec": 8.88,
+        "endSec": 8.96,
+        "emphasis": false
+      },
+      {
+        "text": "pool.",
+        "startSec": 9.02,
+        "endSec": 9.28,
+        "emphasis": true
+      },
+      {
+        "text": "Tuesday,",
+        "startSec": 9.84,
+        "endSec": 10.2,
+        "emphasis": false
+      },
+      {
+        "text": "3:00",
+        "startSec": 10.44,
+        "endSec": 10.62,
+        "emphasis": false
+      },
+      {
+        "text": "PM,",
+        "startSec": 10.66,
+        "endSec": 10.96,
+        "emphasis": false
+      },
+      {
+        "text": "the",
+        "startSec": 11.44,
+        "endSec": 11.5,
+        "emphasis": false
+      },
+      {
+        "text": "sprinklers",
+        "startSec": 11.6,
+        "endSec": 11.98,
+        "emphasis": true
+      },
+      {
+        "text": "turned",
+        "startSec": 12.04,
+        "endSec": 12.22,
+        "emphasis": false
+      },
+      {
+        "text": "on,",
+        "startSec": 12.3,
+        "endSec": 12.44,
+        "emphasis": false
+      },
+      {
+        "text": "only",
+        "startSec": 12.94,
+        "endSec": 13.12,
+        "emphasis": false
+      },
+      {
+        "text": "above",
+        "startSec": 13.18,
+        "endSec": 13.44,
+        "emphasis": true
+      },
+      {
+        "text": "me.",
+        "startSec": 13.5,
+        "endSec": 13.66,
+        "emphasis": true
+      },
+      {
+        "text": "“Hey!",
+        "startSec": 13.94,
+        "endSec": 14.26,
+        "emphasis": true
+      },
+      {
+        "text": "Why",
+        "startSec": 14.44,
+        "endSec": 14.68,
+        "emphasis": false
+      },
+      {
+        "text": "only",
+        "startSec": 14.72,
+        "endSec": 15,
+        "emphasis": false
+      },
+      {
+        "text": "me?!”",
+        "startSec": 15.04,
+        "endSec": 15.34,
+        "emphasis": true
+      },
+      {
+        "text": "So",
+        "startSec": 15.84,
+        "endSec": 16.16,
+        "emphasis": false
+      },
+      {
+        "text": "I",
+        "startSec": 16.28,
+        "endSec": 16.36,
+        "emphasis": false
+      },
+      {
+        "text": "checked.",
+        "startSec": 16.48,
+        "endSec": 16.82,
+        "emphasis": false
+      },
+      {
+        "text": "What",
+        "startSec": 17.36,
+        "endSec": 17.46,
+        "emphasis": true
+      },
+      {
+        "text": "else",
+        "startSec": 17.5,
+        "endSec": 17.66,
+        "emphasis": false
+      },
+      {
+        "text": "did",
+        "startSec": 17.7,
+        "endSec": 17.8,
+        "emphasis": false
+      },
+      {
+        "text": "I",
+        "startSec": 17.86,
+        "endSec": 17.899,
+        "emphasis": false
+      },
+      {
+        "text": "do",
+        "startSec": 17.94,
+        "endSec": 18.02,
+        "emphasis": false
+      },
+      {
+        "text": "yesterday?",
+        "startSec": 18.08,
+        "endSec": 18.54,
+        "emphasis": true
+      },
+      {
+        "text": "4:10,",
+        "startSec": 19.12,
+        "endSec": 19.58,
+        "emphasis": false
+      },
+      {
+        "text": "I",
+        "startSec": 20.02,
+        "endSec": 20.08,
+        "emphasis": false
+      },
+      {
+        "text": "tripped",
+        "startSec": 20.16,
+        "endSec": 20.4,
+        "emphasis": true
+      },
+      {
+        "text": "my",
+        "startSec": 20.44,
+        "endSec": 20.54,
+        "emphasis": false
+      },
+      {
+        "text": "little",
+        "startSec": 20.58,
+        "endSec": 20.72,
+        "emphasis": false
+      },
+      {
+        "text": "brother.",
+        "startSec": 20.78,
+        "endSec": 21.1,
+        "emphasis": true
+      },
+      {
+        "text": "Okay,",
+        "startSec": 21.5,
+        "endSec": 21.72,
+        "emphasis": false
+      },
+      {
+        "text": "I",
+        "startSec": 22.16,
+        "endSec": 22.2,
+        "emphasis": false
+      },
+      {
+        "text": "have",
+        "startSec": 22.24,
+        "endSec": 22.34,
+        "emphasis": false
+      },
+      {
+        "text": "until",
+        "startSec": 22.38,
+        "endSec": 22.58,
+        "emphasis": false
+      },
+      {
+        "text": "4:10.",
+        "startSec": 22.64,
+        "endSec": 23.06,
+        "emphasis": false
+      },
+      {
+        "text": "Run!",
+        "startSec": 23.44,
+        "endSec": 23.64,
+        "emphasis": true
+      },
+      {
+        "text": "“I'm",
+        "startSec": 24.66,
+        "endSec": 24.92,
+        "emphasis": false
+      },
+      {
+        "text": "so",
+        "startSec": 24.96,
+        "endSec": 25.2,
+        "emphasis": false
+      },
+      {
+        "text": "sorry,",
+        "startSec": 25.26,
+        "endSec": 25.62,
+        "emphasis": true
+      },
+      {
+        "text": "man!”",
+        "startSec": 25.66,
+        "endSec": 25.94,
+        "emphasis": false
+      },
+      {
+        "text": "I",
+        "startSec": 26.27,
+        "endSec": 26.33,
+        "emphasis": false
+      },
+      {
+        "text": "carry",
+        "startSec": 26.39,
+        "endSec": 26.57,
+        "emphasis": false
+      },
+      {
+        "text": "Mrs.",
+        "startSec": 26.61,
+        "endSec": 26.71,
+        "emphasis": false
+      },
+      {
+        "text": "Ortiz's",
+        "startSec": 26.87,
+        "endSec": 27.25,
+        "emphasis": false
+      },
+      {
+        "text": "groceries.",
+        "startSec": 27.31,
+        "endSec": 27.73,
+        "emphasis": true
+      },
+      {
+        "text": "A",
+        "startSec": 27.95,
+        "endSec": 27.99,
+        "emphasis": false
+      },
+      {
+        "text": "guy",
+        "startSec": 28.05,
+        "endSec": 28.17,
+        "emphasis": false
+      },
+      {
+        "text": "drops",
+        "startSec": 28.21,
+        "endSec": 28.41,
+        "emphasis": false
+      },
+      {
+        "text": "his",
+        "startSec": 28.45,
+        "endSec": 28.55,
+        "emphasis": false
+      },
+      {
+        "text": "wallet.",
+        "startSec": 28.59,
+        "endSec": 28.87,
+        "emphasis": true
+      },
+      {
+        "text": "“Sir!",
+        "startSec": 29.16,
+        "endSec": 29.42,
+        "emphasis": false
+      },
+      {
+        "text": "Wait!”",
+        "startSec": 29.64,
+        "endSec": 29.92,
+        "emphasis": true
+      },
+      {
+        "text": "“Your",
+        "startSec": 30.32,
+        "endSec": 30.45,
+        "emphasis": false
+      },
+      {
+        "text": "wallet!”",
+        "startSec": 30.47,
+        "endSec": 30.94,
+        "emphasis": true
+      },
+      {
+        "text": "4:10,",
+        "startSec": 31.7,
+        "endSec": 32.16,
+        "emphasis": false
+      },
+      {
+        "text": "“Oww...",
+        "startSec": 34,
+        "endSec": 34.44,
+        "emphasis": false
+      },
+      {
+        "text": "my",
+        "startSec": 34.74,
+        "endSec": 34.98,
+        "emphasis": false
+      },
+      {
+        "text": "head.”",
+        "startSec": 35.04,
+        "endSec": 35.46,
+        "emphasis": true
+      },
+      {
+        "text": "“Okay...",
+        "startSec": 36.41,
+        "endSec": 36.85,
+        "emphasis": false
+      },
+      {
+        "text": "I",
+        "startSec": 37.29,
+        "endSec": 37.35,
+        "emphasis": false
+      },
+      {
+        "text": "deserved",
+        "startSec": 37.37,
+        "endSec": 37.74,
+        "emphasis": true
+      },
+      {
+        "text": "that.”",
+        "startSec": 37.83,
+        "endSec": 38.05,
+        "emphasis": false
+      },
+      {
+        "text": "Then,",
+        "startSec": 38.59,
+        "endSec": 38.79,
+        "emphasis": false
+      },
+      {
+        "text": "5:12,",
+        "startSec": 39.13,
+        "endSec": 39.69,
+        "emphasis": false
+      },
+      {
+        "text": "a",
+        "startSec": 40.03,
+        "endSec": 40.07,
+        "emphasis": false
+      },
+      {
+        "text": "man",
+        "startSec": 40.15,
+        "endSec": 40.33,
+        "emphasis": false
+      },
+      {
+        "text": "steps",
+        "startSec": 40.41,
+        "endSec": 40.61,
+        "emphasis": false
+      },
+      {
+        "text": "into",
+        "startSec": 40.65,
+        "endSec": 40.81,
+        "emphasis": false
+      },
+      {
+        "text": "the",
+        "startSec": 40.85,
+        "endSec": 40.91,
+        "emphasis": false
+      },
+      {
+        "text": "road.",
+        "startSec": 40.97,
+        "endSec": 41.19,
+        "emphasis": true
+      },
+      {
+        "text": "“WATCH",
+        "startSec": 41.87,
+        "endSec": 42.07,
+        "emphasis": true
+      },
+      {
+        "text": "OUT!”",
+        "startSec": 42.11,
+        "endSec": 42.51,
+        "emphasis": true
+      },
+      {
+        "text": "Everybody",
+        "startSec": 44.11,
+        "endSec": 44.51,
+        "emphasis": false
+      },
+      {
+        "text": "claps.",
+        "startSec": 44.57,
+        "endSec": 44.91,
+        "emphasis": false
+      },
+      {
+        "text": "I",
+        "startSec": 45.13,
+        "endSec": 45.17,
+        "emphasis": false
+      },
+      {
+        "text": "feel",
+        "startSec": 45.23,
+        "endSec": 45.37,
+        "emphasis": false
+      },
+      {
+        "text": "like",
+        "startSec": 45.39,
+        "endSec": 45.51,
+        "emphasis": false
+      },
+      {
+        "text": "a",
+        "startSec": 45.55,
+        "endSec": 45.59,
+        "emphasis": false
+      },
+      {
+        "text": "hero.",
+        "startSec": 45.65,
+        "endSec": 46.01,
+        "emphasis": true
+      },
+      {
+        "text": "Then",
+        "startSec": 46.39,
+        "endSec": 46.53,
+        "emphasis": false
+      },
+      {
+        "text": "I",
+        "startSec": 46.59,
+        "endSec": 46.65,
+        "emphasis": false
+      },
+      {
+        "text": "do",
+        "startSec": 46.69,
+        "endSec": 46.77,
+        "emphasis": false
+      },
+      {
+        "text": "the",
+        "startSec": 46.81,
+        "endSec": 46.89,
+        "emphasis": false
+      },
+      {
+        "text": "math.",
+        "startSec": 46.95,
+        "endSec": 47.31,
+        "emphasis": true
+      },
+      {
+        "text": "Good",
+        "startSec": 47.81,
+        "endSec": 47.97,
+        "emphasis": true
+      },
+      {
+        "text": "things",
+        "startSec": 48.01,
+        "endSec": 48.27,
+        "emphasis": false
+      },
+      {
+        "text": "come",
+        "startSec": 48.33,
+        "endSec": 48.47,
+        "emphasis": false
+      },
+      {
+        "text": "back,",
+        "startSec": 48.53,
+        "endSec": 48.71,
+        "emphasis": false
+      },
+      {
+        "text": "too.",
+        "startSec": 48.81,
+        "endSec": 49.07,
+        "emphasis": false
+      },
+      {
+        "text": "Tomorrow,",
+        "startSec": 49.55,
+        "endSec": 49.99,
+        "emphasis": true
+      },
+      {
+        "text": "at",
+        "startSec": 50.31,
+        "endSec": 50.43,
+        "emphasis": false
+      },
+      {
+        "text": "5:12,",
+        "startSec": 50.51,
+        "endSec": 51.13,
+        "emphasis": false
+      },
+      {
+        "text": "somebody",
+        "startSec": 51.65,
+        "endSec": 51.95,
+        "emphasis": false
+      },
+      {
+        "text": "has",
+        "startSec": 51.99,
+        "endSec": 52.13,
+        "emphasis": false
+      },
+      {
+        "text": "to",
+        "startSec": 52.17,
+        "endSec": 52.25,
+        "emphasis": false
+      },
+      {
+        "text": "pull",
+        "startSec": 52.31,
+        "endSec": 52.51,
+        "emphasis": false
+      },
+      {
+        "text": "me",
+        "startSec": 52.57,
+        "endSec": 52.73,
+        "emphasis": true
+      },
+      {
+        "text": "back.",
+        "startSec": 52.79,
+        "endSec": 53.07,
+        "emphasis": false
+      },
+      {
+        "text": "From",
+        "startSec": 53.57,
+        "endSec": 53.75,
+        "emphasis": false
+      },
+      {
+        "text": "what?",
+        "startSec": 53.81,
+        "endSec": 54.09,
+        "emphasis": true
+      },
+      {
+        "text": "Comment",
+        "startSec": 56.31,
+        "endSec": 56.67,
+        "emphasis": false
+      },
+      {
+        "text": "\"who\"",
+        "startSec": 56.69,
+        "endSec": 56.97,
+        "emphasis": false
+      },
+      {
+        "text": "for",
+        "startSec": 57.13,
+        "endSec": 57.25,
+        "emphasis": false
+      },
+      {
+        "text": "part",
+        "startSec": 57.29,
+        "endSec": 57.49,
+        "emphasis": false
+      },
+      {
+        "text": "two.",
+        "startSec": 57.55,
+        "endSec": 57.77,
+        "emphasis": false
+      }
+    ]
+  },
+  "audio": {
+    "voiceover": [
+      {
+        "src": "voz/ev-max.mp3",
+        "startSec": 0.3,
+        "trimStartSec": 0,
+        "durationSec": 13.5,
+        "volume": 1,
+        "playbackRate": 1,
+        "fadeInSec": 0.02,
+        "fadeOutSec": 0.04
+      },
+      {
+        "src": "voz/ev-max-say.wav",
+        "startSec": 13.9,
+        "trimStartSec": 0.04,
+        "durationSec": 1.52,
+        "volume": 1,
+        "playbackRate": 1,
+        "fadeInSec": 0.02,
+        "fadeOutSec": 0.04
+      },
+      {
+        "src": "voz/ev-max.mp3",
+        "startSec": 15.72,
+        "trimStartSec": 13.9,
+        "durationSec": 8.05,
+        "volume": 1,
+        "playbackRate": 1,
+        "fadeInSec": 0.02,
+        "fadeOutSec": 0.04
+      },
+      {
+        "src": "voz/ev-max-say.wav",
+        "startSec": 24.62,
+        "trimStartSec": 1.9,
+        "durationSec": 1.38,
+        "volume": 1,
+        "playbackRate": 1,
+        "fadeInSec": 0.02,
+        "fadeOutSec": 0.04
+      },
+      {
+        "src": "voz/ev-max.mp3",
+        "startSec": 26.2,
+        "trimStartSec": 23.55,
+        "durationSec": 2.7,
+        "volume": 1,
+        "playbackRate": 1,
+        "fadeInSec": 0.02,
+        "fadeOutSec": 0.04
+      },
+      {
+        "src": "voz/ev-max-say.wav",
+        "startSec": 29,
+        "trimStartSec": 3.58,
+        "durationSec": 1.12,
+        "volume": 1,
+        "playbackRate": 1,
+        "fadeInSec": 0.02,
+        "fadeOutSec": 0.04
+      },
+      {
+        "src": "voz/ev-max-say.wav",
+        "startSec": 30.24,
+        "trimStartSec": 4.72,
+        "durationSec": 0.83,
+        "volume": 1,
+        "playbackRate": 1,
+        "fadeInSec": 0.02,
+        "fadeOutSec": 0.04
+      },
+      {
+        "src": "voz/ev-max.mp3",
+        "startSec": 31.62,
+        "trimStartSec": 28.22,
+        "durationSec": 0.73,
+        "volume": 1,
+        "playbackRate": 1,
+        "fadeInSec": 0.02,
+        "fadeOutSec": 0.04
+      },
+      {
+        "src": "voz/ev-max-say.wav",
+        "startSec": 33.9,
+        "trimStartSec": 5.76,
+        "durationSec": 1.69,
+        "volume": 1,
+        "playbackRate": 1,
+        "fadeInSec": 0.02,
+        "fadeOutSec": 0.04
+      },
+      {
+        "src": "voz/ev-max-say.wav",
+        "startSec": 35.79,
+        "trimStartSec": 8.1,
+        "durationSec": 2.4,
+        "volume": 1,
+        "playbackRate": 1,
+        "fadeInSec": 0.02,
+        "fadeOutSec": 0.04
+      },
+      {
+        "src": "voz/ev-max.mp3",
+        "startSec": 38.49,
+        "trimStartSec": 33.46,
+        "durationSec": 2.82,
+        "volume": 1,
+        "playbackRate": 1,
+        "fadeInSec": 0.02,
+        "fadeOutSec": 0.04
+      },
+      {
+        "src": "voz/ev-max-say.wav",
+        "startSec": 41.81,
+        "trimStartSec": 10.8,
+        "durationSec": 0.85,
+        "volume": 1,
+        "playbackRate": 1,
+        "fadeInSec": 0.02,
+        "fadeOutSec": 0.04
+      },
+      {
+        "src": "voz/ev-max.mp3",
+        "startSec": 44.03,
+        "trimStartSec": 38.96,
+        "durationSec": 10.16,
+        "volume": 1,
+        "playbackRate": 1,
+        "fadeInSec": 0.02,
+        "fadeOutSec": 0.04
+      },
+      {
+        "src": "voz/ev-max.mp3",
+        "startSec": 56.19,
+        "trimStartSec": 49.38,
+        "durationSec": 1.77,
+        "volume": 1,
+        "playbackRate": 1,
+        "fadeInSec": 0.02,
+        "fadeOutSec": 0.04
+      }
+    ],
+    "music": {
+      "src": "music/comeback-trilha.wav",
+      "startSec": 0,
+      "trimStartSec": 0,
+      "volume": 0.9,
+      "loop": false,
+      "fadeInSec": 0.2,
+      "fadeOutSec": 0.6,
+      "ducking": {
+        "enabled": true,
+        "duckToVolume": 0.55,
+        "attackSec": 0.12,
+        "releaseSec": 0.3
+      }
+    },
+    "sfx": []
+  }
+}

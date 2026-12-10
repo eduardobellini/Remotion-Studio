@@ -1,0 +1,2162 @@
+{
+  "version": "1.0",
+  "title": "One Million Steps",
+  "format": "short-9x16",
+  "fps": 60,
+  "brand": {
+    "primaryColor": "#38BDF8",
+    "secondaryColor": "#F59E0B",
+    "accentColor": "#FACC15",
+    "backgroundColor": "#0E1324",
+    "surfaceColor": "#141A2E",
+    "textColor": "#FAFAFA",
+    "mutedTextColor": "#CBD5E1",
+    "channelName": "Remotion AI Studio",
+    "channelHandle": "@remotionstudio"
+  },
+  "look": {
+    "preset": "cinematic",
+    "brightness": 1.03,
+    "contrast": 1.06,
+    "saturation": 1.1,
+    "vignette": 0.22,
+    "filmGrain": 0.03,
+    "letterbox": false,
+    "showSafeZones": false
+  },
+  "flow": {
+    "enabled": true,
+    "defaultTransition": "smooth-fade",
+    "defaultTransitionDurationSec": 0.35,
+    "overrideCuts": false,
+    "cameraDrift": 0.38
+  },
+  "chrome": {
+    "showProgressBar": true,
+    "progressBarPosition": "top",
+    "showChapterBar": false,
+    "showWatermark": false,
+    "showWaveform": false
+  },
+  "scenes": [
+    {
+      "id": "scene-01-rs-born-million",
+      "name": "01 - Hook: In this world, born with 1,000,000 steps",
+      "durationSec": 3.058,
+      "layout": "full",
+      "proceduralBackground": {
+        "preset": "roblox-steps-3d",
+        "shot": "rs-born-million",
+        "faces": {
+          "leo": "worried",
+          "grandma": "gentle"
+        },
+        "talk": [
+          {
+            "who": "leo",
+            "startSec": 0.257,
+            "endSec": 0.371
+          },
+          {
+            "who": "leo",
+            "startSec": 0.371,
+            "endSec": 0.6
+          },
+          {
+            "who": "leo",
+            "startSec": 0.6,
+            "endSec": 0.976
+          },
+          {
+            "who": "leo",
+            "startSec": 0.976,
+            "endSec": 1.32
+          },
+          {
+            "who": "leo",
+            "startSec": 1.32,
+            "endSec": 1.548
+          },
+          {
+            "who": "leo",
+            "startSec": 1.548,
+            "endSec": 1.777
+          },
+          {
+            "who": "leo",
+            "startSec": 1.777,
+            "endSec": 1.948
+          },
+          {
+            "who": "leo",
+            "startSec": 1.948,
+            "endSec": 2.349
+          },
+          {
+            "who": "leo",
+            "startSec": 2.349,
+            "endSec": 2.817
+          },
+          {
+            "who": "leo",
+            "startSec": 2.949,
+            "endSec": 3.058
+          }
+        ],
+        "beats": [],
+        "speed": 1
+      },
+      "overlays": [
+        {
+          "type": "hook",
+          "position": "upper-third",
+          "eyebrow": "IN THIS WORLD",
+          "title": "Born with 1,000,000 steps.",
+          "highlightWord": "1,000,000",
+          "sfx": "none",
+          "startSec": 0.1,
+          "durationSec": 2.703
+        }
+      ]
+    },
+    {
+      "id": "scene-02-rs-hook-chest",
+      "name": "02 - Leo chest counter: 3 STEPS LEFT",
+      "durationSec": 2.171,
+      "layout": "full",
+      "proceduralBackground": {
+        "preset": "roblox-steps-3d",
+        "shot": "rs-hook-chest",
+        "faces": {
+          "leo": "worried"
+        },
+        "talk": [
+          {
+            "who": "leo",
+            "startSec": 0,
+            "endSec": 0.109
+          },
+          {
+            "who": "leo",
+            "startSec": 0.241,
+            "endSec": 0.614
+          },
+          {
+            "who": "leo",
+            "startSec": 0.614,
+            "endSec": 0.726
+          },
+          {
+            "who": "leo",
+            "startSec": 0.726,
+            "endSec": 0.951
+          },
+          {
+            "who": "leo",
+            "startSec": 0.951,
+            "endSec": 1.177
+          },
+          {
+            "who": "leo",
+            "startSec": 1.177,
+            "endSec": 1.458
+          },
+          {
+            "who": "leo",
+            "startSec": 1.458,
+            "endSec": 1.864
+          },
+          {
+            "who": "leo",
+            "startSec": 2.128,
+            "endSec": 2.171
+          }
+        ],
+        "beats": [],
+        "speed": 1
+      },
+      "overlays": [],
+      "transitionIn": {
+        "type": "smooth-fade",
+        "durationSec": 0.35,
+        "sfx": "none",
+        "sfxVolume": 0
+      }
+    },
+    {
+      "id": "scene-03-rs-frozen-street",
+      "name": "03 - World rule: frozen Roblox citizens at 0",
+      "durationSec": 1.828,
+      "layout": "full",
+      "proceduralBackground": {
+        "preset": "roblox-steps-3d",
+        "shot": "rs-frozen-street",
+        "faces": {},
+        "talk": [
+          {
+            "who": "leo",
+            "startSec": 0,
+            "endSec": 0.043
+          },
+          {
+            "who": "leo",
+            "startSec": 0.307,
+            "endSec": 0.526
+          },
+          {
+            "who": "leo",
+            "startSec": 0.526,
+            "endSec": 0.745
+          },
+          {
+            "who": "leo",
+            "startSec": 0.745,
+            "endSec": 1.129
+          },
+          {
+            "who": "leo",
+            "startSec": 1.129,
+            "endSec": 1.347
+          },
+          {
+            "who": "leo",
+            "startSec": 1.347,
+            "endSec": 1.653
+          },
+          {
+            "who": "leo",
+            "startSec": 1.653,
+            "endSec": 1.817
+          },
+          {
+            "who": "leo",
+            "startSec": 1.817,
+            "endSec": 1.828
+          }
+        ],
+        "beats": [],
+        "speed": 1
+      },
+      "overlays": [],
+      "transitionIn": {
+        "type": "smooth-fade",
+        "durationSec": 0.35,
+        "sfx": "none",
+        "sfxVolume": 0
+      }
+    },
+    {
+      "id": "scene-04-rs-frozen-close",
+      "name": "04 - Close-up: freeze right where you stand forever",
+      "durationSec": 3.317,
+      "layout": "full",
+      "proceduralBackground": {
+        "preset": "roblox-steps-3d",
+        "shot": "rs-frozen-close",
+        "faces": {},
+        "talk": [
+          {
+            "who": "leo",
+            "startSec": 0,
+            "endSec": 0.175
+          },
+          {
+            "who": "leo",
+            "startSec": 0.175,
+            "endSec": 0.339
+          },
+          {
+            "who": "leo",
+            "startSec": 0.339,
+            "endSec": 0.614
+          },
+          {
+            "who": "leo",
+            "startSec": 0.614,
+            "endSec": 0.952
+          },
+          {
+            "who": "leo",
+            "startSec": 1.103,
+            "endSec": 1.251
+          },
+          {
+            "who": "leo",
+            "startSec": 1.251,
+            "endSec": 1.548
+          },
+          {
+            "who": "leo",
+            "startSec": 1.548,
+            "endSec": 1.795
+          },
+          {
+            "who": "leo",
+            "startSec": 1.795,
+            "endSec": 2.041
+          },
+          {
+            "who": "leo",
+            "startSec": 2.041,
+            "endSec": 2.189
+          },
+          {
+            "who": "leo",
+            "startSec": 2.189,
+            "endSec": 2.516
+          },
+          {
+            "who": "leo",
+            "startSec": 2.516,
+            "endSec": 3.019
+          },
+          {
+            "who": "leo",
+            "startSec": 3.265,
+            "endSec": 3.317
+          }
+        ],
+        "beats": [],
+        "speed": 1
+      },
+      "overlays": [],
+      "transitionIn": {
+        "type": "smooth-fade",
+        "durationSec": 0.35,
+        "sfx": "none",
+        "sfxVolume": 0
+      }
+    },
+    {
+      "id": "scene-05-rs-leo-regret",
+      "name": "05 - Most people save their steps for decades",
+      "durationSec": 2.772,
+      "layout": "full",
+      "proceduralBackground": {
+        "preset": "roblox-steps-3d",
+        "shot": "rs-leo-regret",
+        "faces": {
+          "leo": "worried"
+        },
+        "talk": [
+          {
+            "who": "leo",
+            "startSec": 0,
+            "endSec": 0.052
+          },
+          {
+            "who": "leo",
+            "startSec": 0.298,
+            "endSec": 0.526
+          },
+          {
+            "who": "leo",
+            "startSec": 0.526,
+            "endSec": 0.869
+          },
+          {
+            "who": "leo",
+            "startSec": 0.869,
+            "endSec": 1.099
+          },
+          {
+            "who": "leo",
+            "startSec": 1.099,
+            "endSec": 1.384
+          },
+          {
+            "who": "leo",
+            "startSec": 1.384,
+            "endSec": 1.671
+          },
+          {
+            "who": "leo",
+            "startSec": 1.671,
+            "endSec": 1.843
+          },
+          {
+            "who": "leo",
+            "startSec": 1.843,
+            "endSec": 2.426
+          },
+          {
+            "who": "leo",
+            "startSec": 2.596,
+            "endSec": 2.712
+          },
+          {
+            "who": "leo",
+            "startSec": 2.712,
+            "endSec": 2.772
+          }
+        ],
+        "beats": [],
+        "speed": 1
+      },
+      "overlays": [],
+      "transitionIn": {
+        "type": "smooth-fade",
+        "durationSec": 0.35,
+        "sfx": "none",
+        "sfxVolume": 0
+      }
+    },
+    {
+      "id": "scene-06-rs-flashback-run",
+      "name": "06 - Flashback: Leo running away burning 412 -> 3",
+      "durationSec": 3.072,
+      "layout": "full",
+      "proceduralBackground": {
+        "preset": "roblox-steps-3d",
+        "shot": "rs-flashback-run",
+        "faces": {
+          "leo": "crying"
+        },
+        "talk": [
+          {
+            "who": "leo",
+            "startSec": 0,
+            "endSec": 0.054
+          },
+          {
+            "who": "leo",
+            "startSec": 0.224,
+            "endSec": 0.34
+          },
+          {
+            "who": "leo",
+            "startSec": 0.34,
+            "endSec": 0.686
+          },
+          {
+            "who": "leo",
+            "startSec": 0.686,
+            "endSec": 0.916
+          },
+          {
+            "who": "leo",
+            "startSec": 0.916,
+            "endSec": 1.32
+          },
+          {
+            "who": "leo",
+            "startSec": 1.32,
+            "endSec": 1.551
+          },
+          {
+            "who": "leo",
+            "startSec": 1.551,
+            "endSec": 1.84
+          },
+          {
+            "who": "leo",
+            "startSec": 1.84,
+            "endSec": 1.955
+          },
+          {
+            "who": "leo",
+            "startSec": 1.955,
+            "endSec": 2.301
+          },
+          {
+            "who": "leo",
+            "startSec": 2.301,
+            "endSec": 2.774
+          },
+          {
+            "who": "leo",
+            "startSec": 3.019,
+            "endSec": 3.072
+          }
+        ],
+        "beats": [],
+        "speed": 1
+      },
+      "overlays": [],
+      "transitionIn": {
+        "type": "whip-left",
+        "durationSec": 0.4,
+        "sfx": "whoosh-soft",
+        "sfxVolume": 0.3
+      }
+    },
+    {
+      "id": "scene-07-rs-grandma-porch",
+      "name": "07 - Across the street: Grandma waiting on porch",
+      "durationSec": 5.064,
+      "layout": "full",
+      "proceduralBackground": {
+        "preset": "roblox-steps-3d",
+        "shot": "rs-grandma-porch",
+        "faces": {
+          "leo": "crying",
+          "grandma": "gentle"
+        },
+        "talk": [
+          {
+            "who": "leo",
+            "startSec": 0,
+            "endSec": 0.052
+          },
+          {
+            "who": "leo",
+            "startSec": 0.297,
+            "endSec": 0.681
+          },
+          {
+            "who": "leo",
+            "startSec": 0.681,
+            "endSec": 0.873
+          },
+          {
+            "who": "leo",
+            "startSec": 0.873,
+            "endSec": 1.257
+          },
+          {
+            "who": "leo",
+            "startSec": 1.257,
+            "endSec": 1.384
+          },
+          {
+            "who": "leo",
+            "startSec": 1.384,
+            "endSec": 1.512
+          },
+          {
+            "who": "leo",
+            "startSec": 1.512,
+            "endSec": 2.087
+          },
+          {
+            "who": "leo",
+            "startSec": 2.087,
+            "endSec": 2.611
+          },
+          {
+            "who": "leo",
+            "startSec": 2.781,
+            "endSec": 3.055
+          },
+          {
+            "who": "leo",
+            "startSec": 3.055,
+            "endSec": 3.492
+          },
+          {
+            "who": "leo",
+            "startSec": 3.492,
+            "endSec": 3.963
+          },
+          {
+            "who": "leo",
+            "startSec": 3.963,
+            "endSec": 4.346
+          },
+          {
+            "who": "leo",
+            "startSec": 4.346,
+            "endSec": 4.51
+          },
+          {
+            "who": "leo",
+            "startSec": 4.51,
+            "endSec": 4.795
+          },
+          {
+            "who": "leo",
+            "startSec": 4.983,
+            "endSec": 5.064
+          }
+        ],
+        "beats": [],
+        "speed": 1
+      },
+      "overlays": [],
+      "transitionIn": {
+        "type": "smooth-fade",
+        "durationSec": 0.35,
+        "sfx": "none",
+        "sfxVolume": 0
+      }
+    },
+    {
+      "id": "scene-08-rs-grandma-counter",
+      "name": "08 - Grandma chest counter glows amber: 2",
+      "durationSec": 1.769,
+      "layout": "full",
+      "proceduralBackground": {
+        "preset": "roblox-steps-3d",
+        "shot": "rs-grandma-counter",
+        "faces": {
+          "grandma": "gentle"
+        },
+        "talk": [
+          {
+            "who": "leo",
+            "startSec": 0,
+            "endSec": 0.081
+          },
+          {
+            "who": "leo",
+            "startSec": 0.269,
+            "endSec": 0.437
+          },
+          {
+            "who": "leo",
+            "startSec": 0.437,
+            "endSec": 0.826
+          },
+          {
+            "who": "leo",
+            "startSec": 0.826,
+            "endSec": 1.049
+          },
+          {
+            "who": "leo",
+            "startSec": 1.049,
+            "endSec": 1.394
+          }
+        ],
+        "beats": [],
+        "speed": 1
+      },
+      "overlays": [],
+      "transitionIn": {
+        "type": "smooth-fade",
+        "durationSec": 0.35,
+        "sfx": "none",
+        "sfxVolume": 0
+      }
+    },
+    {
+      "id": "scene-09-rs-grandma-call",
+      "name": "09 - Grandma calls out: Don't move, I'm coming!",
+      "durationSec": 4.314,
+      "layout": "full",
+      "proceduralBackground": {
+        "preset": "roblox-steps-3d",
+        "shot": "rs-grandma-call",
+        "faces": {
+          "grandma": "gentle"
+        },
+        "talk": [
+          {
+            "who": "grandma",
+            "startSec": 0.354,
+            "endSec": 0.595
+          },
+          {
+            "who": "grandma",
+            "startSec": 0.595,
+            "endSec": 0.858
+          },
+          {
+            "who": "grandma",
+            "startSec": 0.858,
+            "endSec": 1.236
+          },
+          {
+            "who": "grandma",
+            "startSec": 1.236,
+            "endSec": 1.446
+          },
+          {
+            "who": "grandma",
+            "startSec": 1.446,
+            "endSec": 1.656
+          },
+          {
+            "who": "grandma",
+            "startSec": 1.656,
+            "endSec": 2.002
+          },
+          {
+            "who": "grandma",
+            "startSec": 2.002,
+            "endSec": 2.695
+          },
+          {
+            "who": "grandma",
+            "startSec": 2.695,
+            "endSec": 2.853
+          },
+          {
+            "who": "grandma",
+            "startSec": 2.853,
+            "endSec": 3.168
+          },
+          {
+            "who": "grandma",
+            "startSec": 3.168,
+            "endSec": 3.272
+          },
+          {
+            "who": "grandma",
+            "startSec": 3.272,
+            "endSec": 3.598
+          },
+          {
+            "who": "leo",
+            "startSec": 4.015,
+            "endSec": 4.179
+          },
+          {
+            "who": "leo",
+            "startSec": 4.179,
+            "endSec": 4.314
+          }
+        ],
+        "beats": [],
+        "speed": 1
+      },
+      "overlays": [
+        {
+          "type": "callout",
+          "position": "top",
+          "eyebrow": "GRANDMA · 2 STEPS",
+          "title": "\"Save your steps — I'm coming!\"",
+          "animation": "pop",
+          "startSec": 0.295,
+          "durationSec": 3.503
+        }
+      ],
+      "transitionIn": {
+        "type": "smooth-fade",
+        "durationSec": 0.35,
+        "sfx": "none",
+        "sfxVolume": 0
+      }
+    },
+    {
+      "id": "scene-10-rs-grandma-freeze",
+      "name": "10 - Grandma steps off porch (2 -> 1 -> 0) and freezes!",
+      "durationSec": 6.8,
+      "layout": "full",
+      "proceduralBackground": {
+        "preset": "roblox-steps-3d",
+        "shot": "rs-grandma-freeze",
+        "faces": {
+          "leo": "shocked",
+          "grandma": "gentle"
+        },
+        "talk": [
+          {
+            "who": "leo",
+            "startSec": 0.251,
+            "endSec": 0.415
+          },
+          {
+            "who": "leo",
+            "startSec": 0.415,
+            "endSec": 0.8
+          },
+          {
+            "who": "leo",
+            "startSec": 0.8,
+            "endSec": 0.964
+          },
+          {
+            "who": "leo",
+            "startSec": 0.964,
+            "endSec": 1.128
+          },
+          {
+            "who": "leo",
+            "startSec": 1.128,
+            "endSec": 1.578
+          },
+          {
+            "who": "leo",
+            "startSec": 1.748,
+            "endSec": 2.151
+          },
+          {
+            "who": "leo",
+            "startSec": 2.151,
+            "endSec": 2.618
+          },
+          {
+            "who": "leo",
+            "startSec": 2.938,
+            "endSec": 3.126
+          },
+          {
+            "who": "leo",
+            "startSec": 3.126,
+            "endSec": 3.438
+          },
+          {
+            "who": "leo",
+            "startSec": 3.438,
+            "endSec": 3.877
+          },
+          {
+            "who": "leo",
+            "startSec": 3.877,
+            "endSec": 4.252
+          },
+          {
+            "who": "leo",
+            "startSec": 4.252,
+            "endSec": 4.44
+          },
+          {
+            "who": "leo",
+            "startSec": 4.44,
+            "endSec": 4.916
+          },
+          {
+            "who": "leo",
+            "startSec": 4.916,
+            "endSec": 5.166
+          },
+          {
+            "who": "leo",
+            "startSec": 5.166,
+            "endSec": 5.479
+          },
+          {
+            "who": "leo",
+            "startSec": 5.479,
+            "endSec": 5.98
+          },
+          {
+            "who": "leo",
+            "startSec": 5.98,
+            "endSec": 6.168
+          },
+          {
+            "who": "leo",
+            "startSec": 6.168,
+            "endSec": 6.493
+          },
+          {
+            "who": "leo",
+            "startSec": 6.757,
+            "endSec": 6.8
+          }
+        ],
+        "beats": [
+          1.748,
+          2.151
+        ],
+        "speed": 1
+      },
+      "overlays": [],
+      "transitionIn": {
+        "type": "cross-blur",
+        "durationSec": 0.55,
+        "sfx": "none",
+        "sfxVolume": 0
+      }
+    },
+    {
+      "id": "scene-11-rs-leo-question",
+      "name": "11 - Leo asks: Why did she only have 2 steps left?",
+      "durationSec": 2.976,
+      "layout": "full",
+      "proceduralBackground": {
+        "preset": "roblox-steps-3d",
+        "shot": "rs-leo-question",
+        "faces": {
+          "leo": "shocked"
+        },
+        "talk": [
+          {
+            "who": "leo",
+            "startSec": 0,
+            "endSec": 0.043
+          },
+          {
+            "who": "leo",
+            "startSec": 0.307,
+            "endSec": 0.713
+          },
+          {
+            "who": "leo",
+            "startSec": 0.713,
+            "endSec": 0.882
+          },
+          {
+            "who": "leo",
+            "startSec": 0.882,
+            "endSec": 1.052
+          },
+          {
+            "who": "leo",
+            "startSec": 1.052,
+            "endSec": 1.22
+          },
+          {
+            "who": "leo",
+            "startSec": 1.22,
+            "endSec": 1.446
+          },
+          {
+            "who": "leo",
+            "startSec": 1.446,
+            "endSec": 1.671
+          },
+          {
+            "who": "leo",
+            "startSec": 1.671,
+            "endSec": 1.84
+          },
+          {
+            "who": "leo",
+            "startSec": 1.84,
+            "endSec": 2.122
+          },
+          {
+            "who": "leo",
+            "startSec": 2.122,
+            "endSec": 2.528
+          },
+          {
+            "who": "leo",
+            "startSec": 2.773,
+            "endSec": 2.976
+          }
+        ],
+        "beats": [],
+        "speed": 1
+      },
+      "overlays": [],
+      "transitionIn": {
+        "type": "smooth-fade",
+        "durationSec": 0.35,
+        "sfx": "none",
+        "sfxVolume": 0
+      }
+    },
+    {
+      "id": "scene-12-rs-footprints-twist",
+      "name": "12 - TWIST: Endless glowing golden footprints behind her",
+      "durationSec": 3.134,
+      "layout": "full",
+      "proceduralBackground": {
+        "preset": "roblox-steps-3d",
+        "shot": "rs-footprints-twist",
+        "faces": {
+          "leo": "shocked"
+        },
+        "talk": [
+          {
+            "who": "leo",
+            "startSec": 0,
+            "endSec": 0.202
+          },
+          {
+            "who": "leo",
+            "startSec": 0.447,
+            "endSec": 0.665
+          },
+          {
+            "who": "leo",
+            "startSec": 0.665,
+            "endSec": 0.774
+          },
+          {
+            "who": "leo",
+            "startSec": 0.774,
+            "endSec": 0.937
+          },
+          {
+            "who": "leo",
+            "startSec": 0.937,
+            "endSec": 1.099
+          },
+          {
+            "who": "leo",
+            "startSec": 1.099,
+            "endSec": 1.48
+          },
+          {
+            "who": "leo",
+            "startSec": 1.48,
+            "endSec": 2.024
+          },
+          {
+            "who": "leo",
+            "startSec": 2.024,
+            "endSec": 2.349
+          },
+          {
+            "who": "leo",
+            "startSec": 2.349,
+            "endSec": 2.686
+          },
+          {
+            "who": "leo",
+            "startSec": 2.931,
+            "endSec": 3.119
+          },
+          {
+            "who": "leo",
+            "startSec": 3.119,
+            "endSec": 3.134
+          }
+        ],
+        "beats": [],
+        "speed": 1
+      },
+      "overlays": [],
+      "transitionIn": {
+        "type": "morph-zoom",
+        "durationSec": 0.65,
+        "sfx": "chime",
+        "sfxVolume": 0.28
+      }
+    },
+    {
+      "id": "scene-13-rs-flashback-rain",
+      "name": "13 - Flashback: Grandma walking the town in rain looking for Leo",
+      "durationSec": 5.268,
+      "layout": "full",
+      "proceduralBackground": {
+        "preset": "roblox-steps-3d",
+        "shot": "rs-flashback-rain",
+        "faces": {
+          "grandma": "worried"
+        },
+        "talk": [
+          {
+            "who": "leo",
+            "startSec": 0.147,
+            "endSec": 0.335
+          },
+          {
+            "who": "leo",
+            "startSec": 0.335,
+            "endSec": 0.648
+          },
+          {
+            "who": "leo",
+            "startSec": 0.648,
+            "endSec": 0.837
+          },
+          {
+            "who": "leo",
+            "startSec": 0.837,
+            "endSec": 1.087
+          },
+          {
+            "who": "leo",
+            "startSec": 1.087,
+            "endSec": 1.588
+          },
+          {
+            "who": "leo",
+            "startSec": 1.588,
+            "endSec": 1.901
+          },
+          {
+            "who": "leo",
+            "startSec": 1.901,
+            "endSec": 2.34
+          },
+          {
+            "who": "leo",
+            "startSec": 2.34,
+            "endSec": 2.527
+          },
+          {
+            "who": "leo",
+            "startSec": 2.527,
+            "endSec": 2.903
+          },
+          {
+            "who": "leo",
+            "startSec": 2.903,
+            "endSec": 3.154
+          },
+          {
+            "who": "leo",
+            "startSec": 3.154,
+            "endSec": 3.279
+          },
+          {
+            "who": "leo",
+            "startSec": 3.279,
+            "endSec": 3.467
+          },
+          {
+            "who": "leo",
+            "startSec": 3.467,
+            "endSec": 3.818
+          },
+          {
+            "who": "leo",
+            "startSec": 3.818,
+            "endSec": 4.256
+          },
+          {
+            "who": "leo",
+            "startSec": 4.256,
+            "endSec": 4.443
+          },
+          {
+            "who": "leo",
+            "startSec": 4.443,
+            "endSec": 4.77
+          },
+          {
+            "who": "leo",
+            "startSec": 5.109,
+            "endSec": 5.233
+          },
+          {
+            "who": "leo",
+            "startSec": 5.233,
+            "endSec": 5.268
+          }
+        ],
+        "beats": [],
+        "speed": 1
+      },
+      "overlays": [],
+      "transitionIn": {
+        "type": "smooth-fade",
+        "durationSec": 0.35,
+        "sfx": "none",
+        "sfxVolume": 0
+      }
+    },
+    {
+      "id": "scene-14-rs-leo-steps",
+      "name": "14 - Leo takes his last 3 steps across the street (3 -> 2 -> 1 -> 0)",
+      "durationSec": 5.019,
+      "layout": "full",
+      "proceduralBackground": {
+        "preset": "roblox-steps-3d",
+        "shot": "rs-leo-steps",
+        "faces": {
+          "leo": "crying"
+        },
+        "talk": [
+          {
+            "who": "leo",
+            "startSec": 0.191,
+            "endSec": 0.315
+          },
+          {
+            "who": "leo",
+            "startSec": 0.315,
+            "endSec": 0.686
+          },
+          {
+            "who": "leo",
+            "startSec": 0.686,
+            "endSec": 0.933
+          },
+          {
+            "who": "leo",
+            "startSec": 0.933,
+            "endSec": 1.057
+          },
+          {
+            "who": "leo",
+            "startSec": 1.057,
+            "endSec": 1.18
+          },
+          {
+            "who": "leo",
+            "startSec": 1.18,
+            "endSec": 1.688
+          },
+          {
+            "who": "leo",
+            "startSec": 1.688,
+            "endSec": 1.997
+          },
+          {
+            "who": "leo",
+            "startSec": 1.997,
+            "endSec": 2.504
+          },
+          {
+            "who": "leo",
+            "startSec": 2.749,
+            "endSec": 2.997
+          },
+          {
+            "who": "leo",
+            "startSec": 2.997,
+            "endSec": 3.568
+          },
+          {
+            "who": "leo",
+            "startSec": 3.87,
+            "endSec": 4.297
+          },
+          {
+            "who": "leo",
+            "startSec": 4.297,
+            "endSec": 4.621
+          },
+          {
+            "who": "leo",
+            "startSec": 4.621,
+            "endSec": 4.944
+          },
+          {
+            "who": "leo",
+            "startSec": 4.944,
+            "endSec": 5.019
+          }
+        ],
+        "beats": [
+          3.87,
+          4.297,
+          4.621
+        ],
+        "speed": 1
+      },
+      "overlays": [],
+      "transitionIn": {
+        "type": "smooth-fade",
+        "durationSec": 0.35,
+        "sfx": "none",
+        "sfxVolume": 0
+      }
+    },
+    {
+      "id": "scene-15-rs-final-hug",
+      "name": "15 - Climax & CTA: Both freeze hugging at 0 in golden twilight",
+      "durationSec": 6.451,
+      "layout": "full",
+      "proceduralBackground": {
+        "preset": "roblox-steps-3d",
+        "shot": "rs-final-hug",
+        "faces": {
+          "leo": "smile",
+          "grandma": "frozen"
+        },
+        "talk": [
+          {
+            "who": "leo",
+            "startSec": 0,
+            "endSec": 0.275
+          },
+          {
+            "who": "leo",
+            "startSec": 0.275,
+            "endSec": 0.651
+          }
+        ],
+        "beats": [
+          1.201
+        ],
+        "speed": 1
+      },
+      "overlays": [
+        {
+          "type": "cta",
+          "position": "upper-third",
+          "eyebrow": "0 STEPS LEFT",
+          "title": "Some hugs are worth freezing for.",
+          "highlightWord": "freezing",
+          "subtitle": "Send this to someone you love ❤️",
+          "buttonText": "PART 2?",
+          "animation": "pop",
+          "startSec": 2.851,
+          "durationSec": 3.6
+        }
+      ],
+      "transitionIn": {
+        "type": "smooth-fade",
+        "durationSec": 0.35,
+        "sfx": "none",
+        "sfxVolume": 0
+      }
+    }
+  ],
+  "captions": {
+    "enabled": true,
+    "style": "hormozi",
+    "position": "bottom",
+    "maxWordsPerGroup": 3,
+    "highlightColor": "#FACC15",
+    "words": [
+      {
+        "text": "In",
+        "startSec": 0.257,
+        "endSec": 0.371,
+        "emphasis": false
+      },
+      {
+        "text": "this",
+        "startSec": 0.371,
+        "endSec": 0.6,
+        "emphasis": false
+      },
+      {
+        "text": "world,",
+        "startSec": 0.6,
+        "endSec": 0.976,
+        "emphasis": false
+      },
+      {
+        "text": "you're",
+        "startSec": 0.976,
+        "endSec": 1.32,
+        "emphasis": false
+      },
+      {
+        "text": "born",
+        "startSec": 1.32,
+        "endSec": 1.548,
+        "emphasis": false
+      },
+      {
+        "text": "with",
+        "startSec": 1.548,
+        "endSec": 1.777,
+        "emphasis": false
+      },
+      {
+        "text": "1,000,000",
+        "startSec": 1.777,
+        "endSec": 2.349,
+        "emphasis": true
+      },
+      {
+        "text": "steps.",
+        "startSec": 2.349,
+        "endSec": 2.817,
+        "emphasis": false
+      },
+      {
+        "text": "Today,",
+        "startSec": 2.949,
+        "endSec": 3.322,
+        "emphasis": false
+      },
+      {
+        "text": "I",
+        "startSec": 3.322,
+        "endSec": 3.434,
+        "emphasis": false
+      },
+      {
+        "text": "only",
+        "startSec": 3.434,
+        "endSec": 3.659,
+        "emphasis": false
+      },
+      {
+        "text": "have",
+        "startSec": 3.659,
+        "endSec": 3.885,
+        "emphasis": false
+      },
+      {
+        "text": "three",
+        "startSec": 3.885,
+        "endSec": 4.166,
+        "emphasis": true
+      },
+      {
+        "text": "left.",
+        "startSec": 4.166,
+        "endSec": 4.572,
+        "emphasis": false
+      },
+      {
+        "text": "When",
+        "startSec": 4.836,
+        "endSec": 5.055,
+        "emphasis": false
+      },
+      {
+        "text": "your",
+        "startSec": 5.055,
+        "endSec": 5.274,
+        "emphasis": false
+      },
+      {
+        "text": "counter",
+        "startSec": 5.274,
+        "endSec": 5.658,
+        "emphasis": false
+      },
+      {
+        "text": "hits",
+        "startSec": 5.658,
+        "endSec": 5.876,
+        "emphasis": false
+      },
+      {
+        "text": "zero,",
+        "startSec": 5.876,
+        "endSec": 6.182,
+        "emphasis": true
+      },
+      {
+        "text": "you",
+        "startSec": 6.182,
+        "endSec": 6.346,
+        "emphasis": false
+      },
+      {
+        "text": "don't",
+        "startSec": 6.346,
+        "endSec": 6.621,
+        "emphasis": false
+      },
+      {
+        "text": "die.",
+        "startSec": 6.621,
+        "endSec": 6.959,
+        "emphasis": false
+      },
+      {
+        "text": "You",
+        "startSec": 7.11,
+        "endSec": 7.258,
+        "emphasis": false
+      },
+      {
+        "text": "freeze",
+        "startSec": 7.258,
+        "endSec": 7.555,
+        "emphasis": true
+      },
+      {
+        "text": "right",
+        "startSec": 7.555,
+        "endSec": 7.802,
+        "emphasis": false
+      },
+      {
+        "text": "where",
+        "startSec": 7.802,
+        "endSec": 8.048,
+        "emphasis": false
+      },
+      {
+        "text": "you",
+        "startSec": 8.048,
+        "endSec": 8.196,
+        "emphasis": false
+      },
+      {
+        "text": "stand,",
+        "startSec": 8.196,
+        "endSec": 8.523,
+        "emphasis": false
+      },
+      {
+        "text": "forever.",
+        "startSec": 8.523,
+        "endSec": 9.026,
+        "emphasis": true
+      },
+      {
+        "text": "Most",
+        "startSec": 9.272,
+        "endSec": 9.5,
+        "emphasis": false
+      },
+      {
+        "text": "people",
+        "startSec": 9.5,
+        "endSec": 9.843,
+        "emphasis": false
+      },
+      {
+        "text": "save",
+        "startSec": 9.843,
+        "endSec": 10.073,
+        "emphasis": false
+      },
+      {
+        "text": "their",
+        "startSec": 10.073,
+        "endSec": 10.358,
+        "emphasis": false
+      },
+      {
+        "text": "steps",
+        "startSec": 10.358,
+        "endSec": 10.645,
+        "emphasis": false
+      },
+      {
+        "text": "for",
+        "startSec": 10.645,
+        "endSec": 10.817,
+        "emphasis": false
+      },
+      {
+        "text": "decades.",
+        "startSec": 10.817,
+        "endSec": 11.4,
+        "emphasis": false
+      },
+      {
+        "text": "I",
+        "startSec": 11.57,
+        "endSec": 11.686,
+        "emphasis": false
+      },
+      {
+        "text": "burned",
+        "startSec": 11.686,
+        "endSec": 12.032,
+        "emphasis": true
+      },
+      {
+        "text": "mine",
+        "startSec": 12.032,
+        "endSec": 12.262,
+        "emphasis": false
+      },
+      {
+        "text": "running",
+        "startSec": 12.262,
+        "endSec": 12.666,
+        "emphasis": false
+      },
+      {
+        "text": "away",
+        "startSec": 12.666,
+        "endSec": 12.897,
+        "emphasis": false
+      },
+      {
+        "text": "after",
+        "startSec": 12.897,
+        "endSec": 13.186,
+        "emphasis": false
+      },
+      {
+        "text": "a",
+        "startSec": 13.186,
+        "endSec": 13.301,
+        "emphasis": false
+      },
+      {
+        "text": "stupid",
+        "startSec": 13.301,
+        "endSec": 13.647,
+        "emphasis": false
+      },
+      {
+        "text": "fight.",
+        "startSec": 13.647,
+        "endSec": 14.12,
+        "emphasis": true
+      },
+      {
+        "text": "Across",
+        "startSec": 14.365,
+        "endSec": 14.749,
+        "emphasis": false
+      },
+      {
+        "text": "the",
+        "startSec": 14.749,
+        "endSec": 14.941,
+        "emphasis": false
+      },
+      {
+        "text": "street",
+        "startSec": 14.941,
+        "endSec": 15.325,
+        "emphasis": false
+      },
+      {
+        "text": "is",
+        "startSec": 15.325,
+        "endSec": 15.452,
+        "emphasis": false
+      },
+      {
+        "text": "my",
+        "startSec": 15.452,
+        "endSec": 15.58,
+        "emphasis": false
+      },
+      {
+        "text": "grandma's",
+        "startSec": 15.58,
+        "endSec": 16.155,
+        "emphasis": true
+      },
+      {
+        "text": "porch.",
+        "startSec": 16.155,
+        "endSec": 16.679,
+        "emphasis": false
+      },
+      {
+        "text": "She's",
+        "startSec": 16.849,
+        "endSec": 17.123,
+        "emphasis": false
+      },
+      {
+        "text": "standing",
+        "startSec": 17.123,
+        "endSec": 17.56,
+        "emphasis": false
+      },
+      {
+        "text": "outside,",
+        "startSec": 17.56,
+        "endSec": 18.031,
+        "emphasis": false
+      },
+      {
+        "text": "waiting",
+        "startSec": 18.031,
+        "endSec": 18.414,
+        "emphasis": false
+      },
+      {
+        "text": "for",
+        "startSec": 18.414,
+        "endSec": 18.578,
+        "emphasis": false
+      },
+      {
+        "text": "me.",
+        "startSec": 18.578,
+        "endSec": 18.863,
+        "emphasis": false
+      },
+      {
+        "text": "Her",
+        "startSec": 19.051,
+        "endSec": 19.219,
+        "emphasis": false
+      },
+      {
+        "text": "counter",
+        "startSec": 19.219,
+        "endSec": 19.608,
+        "emphasis": false
+      },
+      {
+        "text": "says",
+        "startSec": 19.608,
+        "endSec": 19.831,
+        "emphasis": false
+      },
+      {
+        "text": "two.",
+        "startSec": 19.831,
+        "endSec": 20.176,
+        "emphasis": true
+      },
+      {
+        "text": "Leo,",
+        "startSec": 20.555,
+        "endSec": 20.796,
+        "emphasis": false
+      },
+      {
+        "text": "don't",
+        "startSec": 20.796,
+        "endSec": 21.059,
+        "emphasis": false
+      },
+      {
+        "text": "move!",
+        "startSec": 21.059,
+        "endSec": 21.437,
+        "emphasis": false
+      },
+      {
+        "text": "Save",
+        "startSec": 21.437,
+        "endSec": 21.647,
+        "emphasis": false
+      },
+      {
+        "text": "your",
+        "startSec": 21.647,
+        "endSec": 21.857,
+        "emphasis": false
+      },
+      {
+        "text": "steps,",
+        "startSec": 21.857,
+        "endSec": 22.203,
+        "emphasis": false
+      },
+      {
+        "text": "sweetheart.",
+        "startSec": 22.203,
+        "endSec": 22.896,
+        "emphasis": false
+      },
+      {
+        "text": "I'm",
+        "startSec": 22.896,
+        "endSec": 23.054,
+        "emphasis": false
+      },
+      {
+        "text": "coming",
+        "startSec": 23.054,
+        "endSec": 23.369,
+        "emphasis": false
+      },
+      {
+        "text": "to",
+        "startSec": 23.369,
+        "endSec": 23.473,
+        "emphasis": false
+      },
+      {
+        "text": "you.",
+        "startSec": 23.473,
+        "endSec": 23.799,
+        "emphasis": false
+      },
+      {
+        "text": "She",
+        "startSec": 24.216,
+        "endSec": 24.38,
+        "emphasis": false
+      },
+      {
+        "text": "stepped",
+        "startSec": 24.38,
+        "endSec": 24.765,
+        "emphasis": false
+      },
+      {
+        "text": "off",
+        "startSec": 24.765,
+        "endSec": 24.929,
+        "emphasis": false
+      },
+      {
+        "text": "the",
+        "startSec": 24.929,
+        "endSec": 25.093,
+        "emphasis": false
+      },
+      {
+        "text": "porch.",
+        "startSec": 25.093,
+        "endSec": 25.543,
+        "emphasis": false
+      },
+      {
+        "text": "One.",
+        "startSec": 25.713,
+        "endSec": 26.116,
+        "emphasis": true
+      },
+      {
+        "text": "Zero.",
+        "startSec": 26.116,
+        "endSec": 26.583,
+        "emphasis": true
+      },
+      {
+        "text": "She",
+        "startSec": 26.903,
+        "endSec": 27.091,
+        "emphasis": false
+      },
+      {
+        "text": "froze",
+        "startSec": 27.091,
+        "endSec": 27.403,
+        "emphasis": true
+      },
+      {
+        "text": "halfway",
+        "startSec": 27.403,
+        "endSec": 27.842,
+        "emphasis": false
+      },
+      {
+        "text": "across",
+        "startSec": 27.842,
+        "endSec": 28.217,
+        "emphasis": false
+      },
+      {
+        "text": "the",
+        "startSec": 28.217,
+        "endSec": 28.405,
+        "emphasis": false
+      },
+      {
+        "text": "street,",
+        "startSec": 28.405,
+        "endSec": 28.881,
+        "emphasis": false
+      },
+      {
+        "text": "arms",
+        "startSec": 28.881,
+        "endSec": 29.131,
+        "emphasis": false
+      },
+      {
+        "text": "still",
+        "startSec": 29.131,
+        "endSec": 29.444,
+        "emphasis": false
+      },
+      {
+        "text": "reaching",
+        "startSec": 29.444,
+        "endSec": 29.945,
+        "emphasis": false
+      },
+      {
+        "text": "for",
+        "startSec": 29.945,
+        "endSec": 30.133,
+        "emphasis": false
+      },
+      {
+        "text": "me.",
+        "startSec": 30.133,
+        "endSec": 30.458,
+        "emphasis": false
+      },
+      {
+        "text": "Wait.",
+        "startSec": 30.722,
+        "endSec": 31.128,
+        "emphasis": false
+      },
+      {
+        "text": "Why",
+        "startSec": 31.128,
+        "endSec": 31.297,
+        "emphasis": false
+      },
+      {
+        "text": "did",
+        "startSec": 31.297,
+        "endSec": 31.467,
+        "emphasis": false
+      },
+      {
+        "text": "she",
+        "startSec": 31.467,
+        "endSec": 31.635,
+        "emphasis": false
+      },
+      {
+        "text": "only",
+        "startSec": 31.635,
+        "endSec": 31.861,
+        "emphasis": false
+      },
+      {
+        "text": "have",
+        "startSec": 31.861,
+        "endSec": 32.086,
+        "emphasis": false
+      },
+      {
+        "text": "two",
+        "startSec": 32.086,
+        "endSec": 32.255,
+        "emphasis": true
+      },
+      {
+        "text": "steps",
+        "startSec": 32.255,
+        "endSec": 32.537,
+        "emphasis": false
+      },
+      {
+        "text": "left?",
+        "startSec": 32.537,
+        "endSec": 32.943,
+        "emphasis": false
+      },
+      {
+        "text": "Then",
+        "startSec": 33.188,
+        "endSec": 33.406,
+        "emphasis": false
+      },
+      {
+        "text": "I",
+        "startSec": 33.406,
+        "endSec": 33.515,
+        "emphasis": false
+      },
+      {
+        "text": "saw",
+        "startSec": 33.515,
+        "endSec": 33.678,
+        "emphasis": false
+      },
+      {
+        "text": "the",
+        "startSec": 33.678,
+        "endSec": 33.84,
+        "emphasis": false
+      },
+      {
+        "text": "glowing",
+        "startSec": 33.84,
+        "endSec": 34.221,
+        "emphasis": false
+      },
+      {
+        "text": "footprints",
+        "startSec": 34.221,
+        "endSec": 34.765,
+        "emphasis": true
+      },
+      {
+        "text": "behind",
+        "startSec": 34.765,
+        "endSec": 35.09,
+        "emphasis": false
+      },
+      {
+        "text": "her.",
+        "startSec": 35.09,
+        "endSec": 35.427,
+        "emphasis": false
+      },
+      {
+        "text": "She",
+        "startSec": 35.672,
+        "endSec": 35.86,
+        "emphasis": false
+      },
+      {
+        "text": "spent",
+        "startSec": 35.86,
+        "endSec": 36.173,
+        "emphasis": false
+      },
+      {
+        "text": "her",
+        "startSec": 36.173,
+        "endSec": 36.362,
+        "emphasis": false
+      },
+      {
+        "text": "last",
+        "startSec": 36.362,
+        "endSec": 36.612,
+        "emphasis": false
+      },
+      {
+        "text": "thousand",
+        "startSec": 36.612,
+        "endSec": 37.113,
+        "emphasis": true
+      },
+      {
+        "text": "steps",
+        "startSec": 37.113,
+        "endSec": 37.426,
+        "emphasis": false
+      },
+      {
+        "text": "walking",
+        "startSec": 37.426,
+        "endSec": 37.865,
+        "emphasis": false
+      },
+      {
+        "text": "the",
+        "startSec": 37.865,
+        "endSec": 38.052,
+        "emphasis": false
+      },
+      {
+        "text": "entire",
+        "startSec": 38.052,
+        "endSec": 38.428,
+        "emphasis": false
+      },
+      {
+        "text": "town",
+        "startSec": 38.428,
+        "endSec": 38.679,
+        "emphasis": false
+      },
+      {
+        "text": "in",
+        "startSec": 38.679,
+        "endSec": 38.804,
+        "emphasis": false
+      },
+      {
+        "text": "the",
+        "startSec": 38.804,
+        "endSec": 38.992,
+        "emphasis": false
+      },
+      {
+        "text": "rain,",
+        "startSec": 38.992,
+        "endSec": 39.343,
+        "emphasis": true
+      },
+      {
+        "text": "looking",
+        "startSec": 39.343,
+        "endSec": 39.781,
+        "emphasis": false
+      },
+      {
+        "text": "for",
+        "startSec": 39.781,
+        "endSec": 39.968,
+        "emphasis": false
+      },
+      {
+        "text": "me.",
+        "startSec": 39.968,
+        "endSec": 40.295,
+        "emphasis": false
+      },
+      {
+        "text": "I",
+        "startSec": 40.634,
+        "endSec": 40.758,
+        "emphasis": false
+      },
+      {
+        "text": "looked",
+        "startSec": 40.758,
+        "endSec": 41.129,
+        "emphasis": false
+      },
+      {
+        "text": "down",
+        "startSec": 41.129,
+        "endSec": 41.376,
+        "emphasis": false
+      },
+      {
+        "text": "at",
+        "startSec": 41.376,
+        "endSec": 41.5,
+        "emphasis": false
+      },
+      {
+        "text": "my",
+        "startSec": 41.5,
+        "endSec": 41.623,
+        "emphasis": false
+      },
+      {
+        "text": "chest.",
+        "startSec": 41.623,
+        "endSec": 42.131,
+        "emphasis": false
+      },
+      {
+        "text": "Three",
+        "startSec": 42.131,
+        "endSec": 42.44,
+        "emphasis": true
+      },
+      {
+        "text": "steps.",
+        "startSec": 42.44,
+        "endSec": 42.947,
+        "emphasis": false
+      },
+      {
+        "text": "Just",
+        "startSec": 43.192,
+        "endSec": 43.44,
+        "emphasis": false
+      },
+      {
+        "text": "enough.",
+        "startSec": 43.44,
+        "endSec": 44.011,
+        "emphasis": true
+      },
+      {
+        "text": "Three.",
+        "startSec": 44.313,
+        "endSec": 44.74,
+        "emphasis": true
+      },
+      {
+        "text": "Two.",
+        "startSec": 44.74,
+        "endSec": 45.064,
+        "emphasis": true
+      },
+      {
+        "text": "One.",
+        "startSec": 45.064,
+        "endSec": 45.387,
+        "emphasis": true
+      },
+      {
+        "text": "Zero.",
+        "startSec": 45.387,
+        "endSec": 45.763,
+        "emphasis": true
+      }
+    ]
+  },
+  "audio": {
+    "voiceover": [
+      {
+        "src": "voz/ms-leo-a.wav",
+        "startSec": 0.2,
+        "durationSec": 20.076,
+        "trimStartSec": 0,
+        "volume": 1.08,
+        "playbackRate": 1.06,
+        "fadeInSec": 0.03,
+        "fadeOutSec": 0.06
+      },
+      {
+        "src": "voz/ms-grandma.wav",
+        "startSec": 20.496,
+        "durationSec": 3.403,
+        "trimStartSec": 0,
+        "volume": 1.12,
+        "playbackRate": 1.02,
+        "fadeInSec": 0.03,
+        "fadeOutSec": 0.06
+      },
+      {
+        "src": "voz/ms-leo-b.wav",
+        "startSec": 24.159,
+        "durationSec": 21.704,
+        "trimStartSec": 0,
+        "volume": 1.08,
+        "playbackRate": 1.06,
+        "fadeInSec": 0.03,
+        "fadeOutSec": 0.08
+      }
+    ],
+    "music": {
+      "src": "music/million-steps-trilha.wav",
+      "startSec": 0,
+      "trimStartSec": 0,
+      "volume": 0.92,
+      "loop": false,
+      "fadeInSec": 0.35,
+      "fadeOutSec": 1,
+      "ducking": {
+        "enabled": true,
+        "duckToVolume": 0.56,
+        "attackSec": 0.18,
+        "releaseSec": 0.38
+      }
+    },
+    "sfx": []
+  }
+}

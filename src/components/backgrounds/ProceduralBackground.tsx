@@ -11,6 +11,12 @@ import { LetterScene3D, type LetterShot } from "../three/LetterScene3D";
 import { CidaScene3D, CidaShot } from "../three/CidaScene3D";
 import { ElevatorScene3D, type ElevatorShot } from "../three/ElevatorScene3D";
 import { Floor50Scene3D, type Floor50Shot } from "../three/Floor50Scene3D";
+import { RobloxStepsScene3D, type RobloxStepsShot } from "../three/RobloxStepsScene3D";
+import { RobloxLurkerScene3D, type RobloxLurkerShot } from "../three/RobloxLurkerScene3D";
+import { RobloxLurkerV2Scene3D, type RobloxLurkerV2Shot } from "../three/RobloxLurkerV2Scene3D";
+import { RobloxLurkerV3Scene3D, type RobloxLurkerV3Shot } from "../three/RobloxLurkerV3Scene3D";
+import { ClockTownScene3D, type ClockTownShot } from "../three/ClockTownScene3D";
+import { ComebackScene3D, type ComebackShot } from "../three/ComebackScene3D";
 
 interface ProceduralBackgroundProps {
   config?: ProceduralBgConfig;
@@ -282,6 +288,26 @@ export const ProceduralBackground: React.FC<ProceduralBackgroundProps> = ({
   }
   if (config?.preset === "floor50-3d") {
     return <Floor50Scene3D shot={(config.shot ?? "f50-display-24") as Floor50Shot} durationInFrames={durationInFrames} faces={config.faces} beats={config.beats} talk={config.talk} />;
+  }
+  if (config?.preset === "roblox-steps-3d") {
+    return <RobloxStepsScene3D shot={(config.shot ?? "rs-hook-chest") as RobloxStepsShot} durationInFrames={durationInFrames} faces={config.faces} beats={config.beats} talk={config.talk} />;
+  }
+  if (config?.preset === "roblox-lurker-3d") {
+    return <RobloxLurkerScene3D shot={(config.shot ?? "rl-hook-street") as RobloxLurkerShot} durationInFrames={durationInFrames} faces={config.faces} beats={config.beats} talk={config.talk} />;
+  }
+  if (config?.preset === "roblox-lurker-v2-3d") {
+    return <RobloxLurkerV2Scene3D shot={(config.shot ?? "lv2-store-walk") as RobloxLurkerV2Shot} durationInFrames={durationInFrames} faces={config.faces} beats={config.beats} talk={config.talk} />;
+  }
+  if (config?.preset === "roblox-lurker-v3-3d") {
+    return <RobloxLurkerV3Scene3D shot={(config.shot ?? "lv3-street-walk") as RobloxLurkerV3Shot} durationInFrames={durationInFrames} faces={config.faces} beats={config.beats} talk={config.talk} />;
+  }
+
+  if (config?.preset === "clock-town-3d") {
+    return <ClockTownScene3D shot={(config.shot ?? "ct-tower") as ClockTownShot} durationInFrames={durationInFrames} faces={config.faces} beats={config.beats} talk={config.talk} />;
+  }
+
+  if (config?.preset === "comeback-3d") {
+    return <ComebackScene3D shot={(config.shot ?? "cb-school") as ComebackShot} durationInFrames={durationInFrames} faces={config.faces} beats={config.beats} talk={config.talk} />;
   }
 
   const preset = config?.preset ?? "mesh-gradient";

@@ -16,14 +16,19 @@
    - `validate <projects/nome.json>` — valida schema Zod, arquivos em `public/` e avisos de ritmo.
    - `preview <projects/nome.json> --count=4 --safe-zones` — gera PNGs em `out/previews/<nome>/`.
    - `render <projects/nome.json> --quality=draft|medium|high` — renderiza MP4 em `out/`.
-3. **QA Visual Obrigatório**:
+3. **Cenários Vivos, Ação Completa e Narração Reativa (Obrigatório em historinhas animadas — ver `VIRAL_PLAYBOOK.md` 10.12)**:
+   - Nunca foque só na edição/transição deixando o cenário vazio ou resumindo uma perseguição/fuga em 1 plano parado.
+   - Planeje **3 a 5 micro-cenários detalhados** por onde o personagem passa (rua com lojas/placas/carros → beco com lixeiras/canos/muro → esquina/cruzamento → porta/varanda → interior mobiliado).
+   - Mostre **ação e atuação física de verdade**: corrida com cenário passando atrás, personagem virando de rota, **suando**, ofegante, mão tremendo, olhando para trás enquanto **algo concreto acontece** no cenário.
+   - Narração vivida no momento (*"Eita, ele tá me seguindo, vou cortar por esse beco..."*) em vez de resumo frio no passado.
+4. **QA Visual Obrigatório**:
    - Sempre rode `validate` e `preview --count=4 --safe-zones`.
    - Use sua ferramenta **Read** para abrir e inspecionar visualmente os PNGs gerados em `out/previews/<nome>/`.
    - Confirme que nenhum texto, card ou legenda invade as zonas vermelhas de UI (Safe Zones) antes de renderizar o MP4 final.
-4. **Editor Visual Ao Vivo com Cursores Multiplayer (`npm run editor` → `http://localhost:3005`)**:
+5. **Editor Visual Ao Vivo com Cursores Multiplayer (`npm run editor` → `http://localhost:3005`)**:
    - O usuário acompanha seu trabalho ao vivo no navegador vendo **cursores coloridos de IA** (`director`, `motion`, `captions`, `audio`, `colorist`) mexendo na timeline e no canvas em tempo real.
    - Sempre que você salva `projects/<nome>.json`, o servidor detecta o diff e move os cursores automaticamente.
-   - **Regra Obrigatória de Fluidez Contínua (`flow` + 60fps)**: TODO vídeo criado no estúdio deve ser fluido e contínuo, sem cortes secos visíveis. Prefira `fps: 60`, mantenha `flow.enabled: true` (`cameraDrift: 0.45–0.65`) e use transições cinematográficas sobrepostas de **`0.75s` a `1.0s`** (`morph-zoom`, `cross-blur`, `whip-left`, `whip-right`, `whip-up`, `smooth-fade`) entre todas as cenas. **Exceção para historinhas animadas (feedback do usuário, ver `VIRAL_PLAYBOOK.md` 10.10):** a maioria dos cortes é um `smooth-fade` curto e discreto, e as transições marcadas ficam só para 3–4 momentos da história.
+   - **Regra Obrigatória de Fluidez Contínua (`flow` + 60fps)**: TODO vídeo criado no estúdio deve ser fluido e contínuo, sem cortes secos visíveis. Prefira `fps: 60`, mantenha `flow.enabled: true` (`cameraDrift: 0.45–0.65`) e use transições cinematográficas sobrepostas de **`0.75s` a `1.0s`** (`morph-zoom`, `cross-blur`, `whip-left`, `whip-right`, `whip-up`, `smooth-fade`) entre todas as cenas. **Exceção para historinhas animadas (feedback do usuário, ver `VIRAL_PLAYBOOK.md` 10.15, receita validada):** quase todo corte é `smooth-fade` de 0,3 s, com só 1 whip + 1 corte seco + 1 flash, e **nenhum som de transição ou overlay** (o som vem da trilha da cena).
    - **Para vídeos estilo comercial Apple/SaaS ou 3D cinematográfico**, aproveite os presets avançados:
      - Fundos procedurais: `editorial-paper` (claro minimalista), `globe-3d` (planeta 3D giratório) e `cinema-shards` (fragmentos 3D luminosos com feixe de luz).
      - Overlays: `editorial-text` (`theme: "light"|"dark"`, `serif: true`, marca-texto animado no `highlightWord`), `phone-mockup` (celular iPhone com mídia + texto) e `browser-mockup` (janela macOS/app flutuante).
@@ -35,5 +40,5 @@
    - Ao terminar a edição, acione o Play no editor do usuário:
      - `npm run studio -- agent-play --project=<nome> --frame=0`
    - (O Remotion Studio padrão em `http://localhost:3000` também atualiza `Live-Projects` automaticamente.)
-5. **Arquivos de mídia**: Vídeos, imagens, músicas e locuções devem ficar dentro de `public/`. Os 8 SFX embutidos (`whoosh`, `whoosh-soft`, `pop`, `ding`, `riser`, `click`, `boom`, `chime`) já estão em `public/sfx/`.
-6. Se alterar código em `src/`, rode `npm run lint` e garanta zero erros.
+6. **Arquivos de mídia**: Vídeos, imagens, músicas e locuções devem ficar dentro de `public/`. Os 8 SFX embutidos (`whoosh`, `whoosh-soft`, `pop`, `ding`, `riser`, `click`, `boom`, `chime`) já estão em `public/sfx/`.
+7. Se alterar código em `src/`, rode `npm run lint` e garanta zero erros.

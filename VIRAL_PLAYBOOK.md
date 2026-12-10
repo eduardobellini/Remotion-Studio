@@ -329,7 +329,7 @@ Arquivos: `projects/tape-locker-13.json`, `out/TapeLocker13.mp4` (55 s, 18 cenas
 - Teste antes de gravar a voz: resuma a história em 3 frases (começo → virada → por que a virada faz sentido). Se não der, o roteiro não está pronto.
 - A reviravolta tem que ser **inevitável olhando para trás**: as pistas estavam lá (ex.: a voz era dela, a data era amanhã), e não inventadas na hora.
 
-**Transições com intenção (substitui "transição de 0,75–1,0 s em todo corte" nas historinhas):**
+**Transições com intenção (substitui "transição de 0,75–1,0 s em todo corte" nas historinhas).** *Atualizado em 10.13/10.15: no máximo 1 whip + 1 corte seco + 1 flash, e nenhum som de transição. A lista abaixo vale só para o significado de cada tipo.*
 - **A maioria dos cortes (~70%) é discreta:** `smooth-fade` curto (0,3–0,4 s), sempre o MESMO tipo, e sem whoosh. Isso vale para cortes dentro do mesmo momento (close → plano geral → detalhe).
 - **Transição marcada só quando a história muda,** no máximo 3–4 por vídeo, cada uma ligada a UM significado e sempre o mesmo:
   - `whip-left`/`whip-right` = ação brusca ou susto (sinal toca, começa a correr);
@@ -337,7 +337,7 @@ Arquivos: `projects/tape-locker-13.json`, `out/TapeLocker13.mp4` (55 s, 18 cenas
   - `morph-zoom` = mergulho num detalhe que importa (etiqueta, bilhete);
   - `flash` curto = revelação (no máximo 1 por vídeo).
 - **Nunca** coloque duas transições marcadas seguidas, nem uma transição marcada durante uma frase importante. A transição cai na pausa e o significado da cena manda no tipo.
-- Whoosh só nas transições marcadas.
+- Nenhum whoosh, nem nas transições marcadas (10.13).
 - Antes de renderizar, liste os cortes com tipo e motivo. Se não houver motivo, o corte é discreto.
 
 ### 10.11 Sexto episódio: "The Voice in Locker 13" (08/12/2026, inglês, terror com regra clara; primeiro com as regras 10.10)
@@ -371,3 +371,147 @@ Arquivos: `projects/voice-locker-13.json`, `out/VoiceLocker13.mp4` (~68 s, 20 ce
 5. Gravar uma voz "imitada" com filtro na mesma atriz.
 
 Ponto a melhorar: o ritmo da voz (68 s ficou longo; mirar 45–55 s).
+
+### 10.12 Feedback crítico do usuário (09/12/2026): Cenários Vivos, Ação Completa e Narração Reativa (**OBRIGATÓRIO**)
+> *"A edição está muito boa, mas você não está acrescentando cenários nem detalhes. Quando o bicho persegue o cara, tem só 1 cena dele atrás — não tem perseguição de verdade, não tem o cara fugindo, virando pra outro lado, suando, tentando sair e vendo algo acontecer quando olha pra trás. Você está pensando só na edição e esquecendo dos cenários e da ação."*
+
+**Regras obrigatórias para TODA historinha animada daqui em diante (valem acima de qualquer efeito de edição):**
+
+1. **Edição boa é o básico — CENÁRIO + AÇÃO + ATUAÇÃO são o filme.**
+   - Nunca sacrifique o desenvolvimento de uma perseguição, fuga ou tentativa de saída para correr direto para o próximo corte ou para a conclusão.
+2. **Ação NUNCA se resume a 1 plano estático (Decupagem obrigatória em 4–5 etapas):**
+   - Se a história envolve perseguição, fuga ou busca, **mostre o processo inteiro acontecendo em movimento**:
+     1. **Percepção & Decisão:** personagem em um ambiente rico percebe a ameaça e reage em voz alta (*"Eita, ele tá me seguindo… vou dobrar por esse beco pra despistar"*).
+     2. **Mudança Real de Cenário / Rota:** o personagem atravessa **múltiplos micro-cenários distintos** (ex.: rua principal com lojas/placas → esquina → beco estreito com lixeiras e muro → cruzamento com carro estacionado/poça → portão/escada/varanda → interior da casa). Nunca deixar a história inteira no mesmo fundo repetido.
+     3. **Movimento & Reação Física Visível:** câmera acompanhando a corrida com o cenário passando atrás, plano lateral correndo, pés batendo no chão/poça, POV olhando por cima do ombro, **gotas de suor escorrendo no rosto, respiração ofegante, olhos arregalados checando os lados, mãos tremendo na chave/porta**.
+     4. **Olhar para trás → Algo ACONTECE no cenário:** sempre que o personagem olha para trás ou vira uma esquina, **um micro-evento físico acontece** (a criatura cortou caminho e já apareceu na frente, a luz do poste estoura, o portão emperra, algo cai no beco, uma sombra cruza a parede).
+     5. **Consequência / Chegada:** entrada no ambiente seguinte com ação física real (trancar o ferrolho tremendo, encostar ofegante, olhar pelo vidro/olho mágico).
+3. **Narração Reativa no Momento ("Viver a cena", não resumir no passado):**
+   - **Errado (resumo seco):** *"Corri direto para a varanda, bati a porta e tranquei."*
+   - **Certo (vivido na hora):** *"Eita, ele tá me perseguindo. Virei à direita no beco pra despistar. Olhei pra trás — nada. Achei que tinha escapado… até dobrar a esquina e dar de cara com ele."*
+   - O espectador precisa acompanhar o raciocínio do personagem tentando sobreviver/resolver o problema passo a passo.
+4. **Cenários Cheios de Detalhes de Mundo (Zero "chão vazio com 2 caixas"):**
+   - Todo cenário 3D/2D deve ter **props e camadas ambientais reais** que dão vida ao lugar:
+     - **Rua / Bairro:** calçada com textura/studs, carros estacionados, postes de luz, placas de rua/PARE, lixeiras, bancos, fachadas de lojas com letreiro luminoso, árvores, cercas, poças refletindo luz.
+     - **Beco / Atalho:** muros de tijolo/bloco, canos na parede, caçamba de lixo, portão/grade de ferro, lâmpada piscando, caixas empilhadas.
+     - **Interior (casa/escola):** tapetes, quadros/fotos na parede, móveis (mesa, sofá, bancada), fechadura/maçaneta visível, interruptor, objetos cotidianos sobre a mesa.
+5. **Storyboard de Cenários & Atuação ANTES de escrever JSON ou código:**
+   - Antes de gerar voz ou montar cena, escreva obrigatoriamente um mini-mapa:
+     - **Rota espacial (3 a 5 micro-cenários):** onde começa → para onde desvia → onde acontece o obstáculo → onde termina.
+     - **Atuação física por plano:** o que o corpo/rosto faz (suor, tremor, corrida atravessando o cenário, tropeço, virada brusca de cabeça).
+     - **Props do cenário:** pelo menos 4–5 elementos físicos visíveis em cada ambiente.
+6. **Padrões Técnicos Consolidados do Motor Roblox R6 3D (`roblox-steps-3d`, `roblox-lurker-3d`):**
+   - **Personagem:** hoje use o `ToonChar` (10.15). **Rostos:** sempre usar decal transparente curvado em `cylinderGeometry` aberto rente à cabeça cilíndrica (nunca `<Plane>` quadrado chapado).
+   - **Compensação de overlap das transições:** nos scripts `build-*.mjs`, expandir cada cena em `start = cut - dIn/2` e `end = nextCut + dOut/2` para que o vídeo final tenha exatamente a duração da trilha/voz e zero dessincronia nas legendas.
+   - **Render 3D no Windows:** usar `--concurrency=3` (já automático no `scripts/studio.mjs` para presets `*-3d`).
+
+### 10.13 Sétimo episódio: "The Lurker V3" (09/12/2026, inglês, perseguição com as regras 10.12)
+Arquivos: `projects/the-lurker-v3.json`, `out/TheLurkerV3.mp4` (~59 s, 23 cenas), `scripts/build-lurker-v3.mjs`, `scripts/mix-lurker-v3.mjs`, `scripts/glass-filter.mjs` e `src/components/three/RobloxLurkerV3Scene3D.tsx` (preset `roblox-lurker-v3-3d`). As V1 e V2 foram feitas pelo Gemini, sem ElevenLabs. A V3 refaz a história com voz de verdade e com perseguição de verdade.
+- **Regra do mundo, reescrita antes da voz:** o Lurker é o próprio Sam do futuro. Ele não persegue o Sam: ele bloqueia todo caminho que leva para casa porque a coisa já está na cozinha. O bilhete tem a mesma letra da lista de compras ("— S."). Fica um mistério só: o que há na cozinha.
+- **6 ambientes com props e a rota inteira (10.12 aplicada):**
+  1. rua do centro: lojas com letreiro, carros, táxi, ponto de ônibus, hidrante, vapor de bueiro;
+  2. beco: caçambas, escada de incêndio, varal, gato, lata que cai;
+  3. esquina Maple St: placa, semáforo piscando, poste que estoura;
+  4. quintal da casa 27: cerca, portão, caixa de correio;
+  5. porta: chave tremendo, ferrolho;
+  6. corredor mobiliado: mesinha, cabideiro, quadros e luz vermelha vazando por baixo da porta da cozinha (pista plantada cedo).
+- **Etapas da perseguição:** percepção → desvio pelo beco → o Lurker acompanha do outro lado do muro → ele já está na frente na esquina, de braços abertos → o Sam dá a volta nele → corrida até a porta → ferrolho.
+- **Voz (ElevenLabs, `eleven_v4`, `generations_count: 1`), 1.009 créditos no total:** a mesma voz faz o Sam e o Sam do futuro. O sussurro pelo vidro passa pelo `scripts/glass-filter.mjs` (passa-baixa + eco curto), sem gastar crédito. Quando o status da geração não trouxe os tempos das palavras, `creative_transcribe_audio` (scribe) resolveu.
+- **Compressão segura de pausas:** só corte silêncios maiores que 0,4 s **em que nenhuma palavra começa**. Assim os sussurros, que têm pouca energia, não são cortados.
+- **Transições (10.10):** a maioria é `smooth-fade` de 0,3 s. Só 4 são marcadas:
+  - `whip-right`: o Sam começa a correr;
+  - `whip-left`: o Lurker aparece na frente na esquina;
+  - `morph-zoom`: o bilhete;
+  - `flash`: o rosto revelado.
+- **QA pegou (corrigido):**
+  1. **Câmera dentro de um carro ou de um personagem:** no plano da rua, a câmera ficava dentro do carro vermelho. No plano da esquina, ficava dentro da cabeça do Sam. **Plano POV = esconda o narrador.**
+  2. **Objeto entre a câmera e o assunto:** a árvore tapava a casa, a caixa de correio tapava o Sam no quintal e a caçamba tapava o muro. Antes de cada plano, trace a linha câmera → assunto e tire o que estiver no meio.
+  3. **Plano aberto sem personagem:** a câmera alta da esquina mostrava só o chão. Confira os ângulos: o personagem precisa estar dentro de metade do FOV horizontal (~15° em 9:16 com FOV vertical de 50°). Para mostrar perseguidor e fugitivo juntos, ponha os dois no mesmo z (lado a lado) e recue a câmera.
+  4. **Papel sumindo dentro do tapete:** a folha em y 0,016 ficava abaixo do capacho (topo em 0,026). Papel deitado sempre fica 1 cm acima da superfície em que está.
+  5. **Duas folhas no mesmo lugar:** o bilhete cobria a lista de compras, então a comparação da letra não aparecia. Coloque as duas lado a lado, com a câmera do lado de quem lê.
+  6. **Plano "consegui" sem o Sam:** a câmera ficava ao lado dele. Coloque o personagem encostado na porta com a câmera de frente. Na cena "percebi", use o ombro dele em primeiro plano e a porta da cozinha ao fundo.
+
+**Feedback do usuário sobre a V3 (09/12/2026): "ficou muito bom".** Ele gostou da voz, da corrida, do suor e da volta para casa, e pediu duas coisas: (a) ambientes ainda melhores; (b) **"os sons das transições se repetem e incomodam"**. A regra abaixo vale daqui em diante:
+- **Zero som de transição do editor nas historinhas:** whoosh/boom em `transition.sfx` e `overlay.sfx` ficam `"none"`, inclusive no gancho e no CTA. Os sons vêm só da trilha assada e **são da cena** (passos, poste estourando, ferrolho, porta). Antes de renderizar, conte os impactos e confira se algum toca em dobro: na V3, o boom do CTA e o da esquina saíam do editor E da trilha.
+- **No máximo 2 transições marcadas** por vídeo: a que inicia a ação (whip) e a da revelação (flash). O susto funciona melhor como **corte seco** (`type: "cut"`), sem efeito nem som. O resto é `smooth-fade` de 0,3 s.
+- **Ambiente vivo, de forma barata:**
+  - **chuva fina determinística:** um `lineSegments` só, com as posições em função de `t`, centrado à frente da câmera (`Rain` em `RobloxLurkerV3Scene3D.tsx`). A chuva também aparece pelo vidro nas cenas de dentro de casa, e o chiado dela fica na trilha, abafado depois que a porta fecha;
+  - **pessoas comuns ao fundo** que não percebem a ameaça (ponto de ônibus com celular, gente andando, alguém na porta do restaurante);
+  - **profundidade nos vãos:** todo beco ou vão visível precisa de uma parede de fundo com uma luz, senão vira um buraco preto;
+  - **interiores com textura:** papel de parede (`MeshStandardMaterial` + `canvasTex` em repeat), espelho, relógio, sapatos na porta e luminária de teto.
+- **Causa real do "whoosh em todo corte" (achada depois):** o `build-lurker-v3.mjs` gravava `scene.transitionIn`, mas o editor só lê `scene.transition`. Toda cena ficava sem transição e caía no padrão do `flow`, que é um fade **com `whoosh-soft`** (`src/utils/timeline.ts`). Resultado: 22 whooshes, e nenhuma das transições planejadas era aplicada. O mesmo erro está no `build-lurker.mjs`, no `build-lurker-v2.mjs` e no `build-million-steps.mjs` (feitos pelo Gemini). **Antes de renderizar, liste `scenes[].transition` (tipo/sfx) no JSON gerado.** Se aparecer `NONE` em alguma cena depois da primeira, essa cena vai ter whoosh.
+
+### 10.14 Oitavo e nono episódios: "The Clock Town" e "Everything Comes Back in 24 Hours" (10/12/2026, inglês)
+
+| | The Clock Town | Everything Comes Back (**aprovado**) |
+|---|---|---|
+| Arquivos | `projects/clock-town.json`, `out/ClockTown.mp4` (57 s) | `projects/everything-comes-back.json`, **`out/EverythingComesBackV6.mp4`** (59 s, 25 cenas): versão final |
+| Scripts | `build-clock-town.mjs`, `mix-clock-town.mjs` | `build-comeback.mjs`, `mix-comeback.mjs` |
+| Preset | `clock-town-3d` (`ClockTownScene3D.tsx`, ainda com o `RobloxChar` antigo) | `comeback-3d` (`ComebackScene3D.tsx`, com `ToonChar`) |
+| Vozes | Leo: Chase (`6AeMEyThQGg0j3LDTqnQ`); pai: Nick (`i7oCeRHIZbW2A6cmVWY9`) | Max: Zeko (`NbwUXrHWHf4AU3TvmqfP`) |
+| Regra do mundo | A cidade fica em cima de um relógio em contagem regressiva; a cada hora a sombra leva quem toca o chão | Tudo o que você faz a alguém acontece com você 24 h depois, o bem também |
+| Mistério aberto | O que acontece no zero | Do que ele precisará ser salvo (e por quem) |
+
+Reação do usuário ao "Everything Comes Back" final: **"ficou incrível… isso aí mesmo"**. É o modelo atual de historinha; a receita está na 10.15.
+
+### 10.15 RECEITA VALIDADA (10/12/2026): o padrão para toda historinha daqui em diante
+Tudo abaixo saiu das 6 versões do "Everything Comes Back", com o feedback do usuário em cada uma. Vale junto com as regras de história (10.10: regra do mundo, 1 mistério aberto) e de cenário/ação (10.12).
+
+**Personagens e atuação**
+- Use `src/components/three/ToonChar.tsx` (via `Person`), não o `RobloxChar`: gola e pescoço, manga sobre o braço, quadril unindo as pernas, tênis, cabelo arredondado (`short`, `long`, `bun`), jaqueta, capuz e boné com aba que não tapa os olhos.
+- Acessórios fazem sentido: toalha sobre os ombros, sacola com alça na mão, o pé que derruba é a própria perna.
+- Objeto com tela fica virado para quem usa (`HeldPhone` + `PHONE_ARM_L/R`): primeiro um plano de 3/4 com ele olhando o celular, depois corte para o ponto de vista dele (`hideHead`), com a tela legível.
+- Contato físico de verdade: no resgate ele segura a jaqueta, os dois recuam e só então o caminhão passa (objeto perigoso amarrado ao `beat`).
+
+**Voz: a narração é a MENTE do personagem**
+- A maior parte é **pensamento**: boca fechada, a mesma voz limpa (sem eco nem filtro; o eco foi reprovado), legenda normal.
+- Ele **fala de verdade só em reações curtas** (5 a 8 por vídeo): boca mexendo e legenda entre aspas. Exemplos: "Hey! Why only me?!", "I'm so sorry, man!", "Sir! Wait!", "Oww... my head.", "Okay... I deserved that.", "WATCH OUT!".
+- Fala é o que alguém diria naquela hora (dor, susto, desculpa, chamar alguém); contexto, regra e conclusão ficam no pensamento.
+- Não narre o que a imagem já mostra: no tombo e no resgate a voz some. A ordem é ação e som, depois a reação falada com atuação (mãos na cabeça no chão, sentado esfregando a cabeça).
+- Susto durante pensamento = rosto `wide-shut` (olhos arregalados, boca fechada). Boca aberta sem fala só em queda ou resgate (`gasp`).
+- Quem fala aparece de rosto (na corrida a câmera vai à frente dele).
+- Gere as reações num mp3 separado da narração, com a mesma voz (~116 créditos), e intercale no build com `place("mind" | "max", ...)`.
+
+**Toque de desenho animado, com equilíbrio**
+- Kit visual `CartoonFx.tsx` (`hop`, `squash`, `shake`, `DustRing`, `RunDust`, `DizzyStars`) e kit de sons `scripts/cartoon-sfx.mjs` (`smack`, o "pá!", `bonk`, `boing`, `whistle`, `splash`, `scramble`, `skid`, `yoink`, `plop`, `birds`), sem crédito nem licença.
+- Tombo: fica no ar ~0,5 s com os braços girando e um assobio, depois "pá!", poeira e 2 quiques, e estrelas e passarinhos no plano seguinte. Som e imagem usam o mesmo número (`HIT`).
+- Só nas ações engraçadas. Da virada em diante, zero cartoon: o final fica sério.
+- **Sem balões de quadrinho** (SPLASH!, BONK!): o som basta.
+
+**Som: pouco e só o que a cena justifica**
+- Nenhum som do editor (`transition.sfx` e `overlay.sfx` = `"none"`, inclusive no gancho e no CTA). Toda a trilha é assada no `mix-*.mjs`.
+- Todo som pertence a uma ação visível: som de corrida exige o personagem correndo na tela desde o primeiro quadro.
+- **Tique-taque só enquanto um relógio DE PONTEIRO está em destaque na tela.** Nada de tique-taque contínuo nem de badaladas (reprovado: "tá tocando toda hora"). Relógio de fundo e painel digital não fazem som.
+- **Ambiente contínuo (ar, rua, passarinhos) quase inaudível:** `bed(..., 0.02)` no ar, `0.08` na rua. Num nível mais alto ele vira um chiado constante ("um shadow que toca toda hora").
+- O "pá!" é o som mais alto e cai numa pausa da voz. Ganho fixo na trilha (não normalizar pelo pico).
+- Silêncio total ~1,5 s antes do CTA. Depois do render, `node scripts/loudness.mjs out/<Nome>.mp4` (−14 LUFS).
+
+**Montagem**
+- Cortes: quase tudo `smooth-fade` de 0,3 s. Só **1 whip** (a ação começa), **1 corte seco** (o susto) e **1 flash** (a revelação).
+- O campo no JSON é `transition` (não `transitionIn`). Liste `scenes[].transition` antes de renderizar.
+- Quando a regra depende de horário, a hora aparece no cenário (relógio da escola, "MONDAY 3:00 PM", painel do banco 4:10 / 5:12 / "NEXT: WED 5:12"). Leia a hora de todo relógio na prévia e compare com a fala.
+- Legenda: o grupo termina em `.`/`!`/`?` mesmo com aspas depois (`Wait!”` não pode juntar com `“Your wallet!”`).
+- Final espelhado: alguém repete atrás dele o mesmo gesto do resgate, e entra o CTA "Who pulls him back? / PART 2?".
+
+**QA que pegou problemas reais**
+- Folha de contato: `powershell -File scripts/contact-sheet.ps1 out/previews/<nome>` (6 quadros por imagem). Em cena de ação, gere quadros antes, durante e depois do beat. Abra um close em resolução cheia de cada personagem (roupa torta some na folha).
+- Erros já vistos:
+  - piscina sem água (buraco no chão = piso em 4 placas);
+  - painel visto de lado (câmera na direção da normal);
+  - câmera dentro de prédio ou colada num figurante;
+  - pessoa deitada fora do quadro (`tiltX` −90° leva a cabeça para −z);
+  - braços cruzando o corpo (z positivo em `armL` leva a mão para dentro);
+  - mãos tapando a tela;
+  - chave de `canvasTex` que não inclui tudo o que muda;
+  - texto maior que a textura;
+  - letreiro atrás do texto do gancho;
+  - cenas acima de 4,5 s (divida em plano geral + close).
+
+**Reprovado: não repetir**
+- Balões de quadrinho.
+- Eco ou filtro na voz do pensamento (`mind-filter.mjs`).
+- Personagem narrando a história toda de boca mexendo.
+- Tique-taque contínuo e badaladas.
+- Chiado de ambiente alto.
+- Whoosh em transição.
+- Mais de 3 transições marcadas.

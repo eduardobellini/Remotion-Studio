@@ -38,7 +38,7 @@ function buildCaptionGroups(
     const word = words[i];
     const prev = current[current.length - 1];
     const hasPause = prev && word.startSec - prev.endSec > 0.45;
-    const prevEndedSentence = prev && /[.!?]$/.test(prev.text.trim());
+    const prevEndedSentence = prev && /[.!?][”"']?$/.test(prev.text.trim());
 
     if (
       current.length > 0 &&

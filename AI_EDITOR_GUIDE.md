@@ -59,7 +59,8 @@ This studio is a **declarative, multi-track NLE (Non-Linear Video Editor)** buil
 
 ## 2. Pro Directing Rules for Short-Form Videos (`short-9x16`, 1080×1920)
 
-- **0–3s Visual Hook**: Always open with a high-contrast `hook` overlay (`highlightWord` set to the strongest 1–2 words) + `boom` or `pop` SFX.
+- **Rich Worlds, Real Action & Reactive Narration (MANDATORY for Story/3D Shorts — see `VIRAL_PLAYBOOK.md` 10.12)**: Never focus only on editing/transitions while leaving bare sets or skipping action. Never collapse a chase or escape into a single static shot — break action into real stages across **3–5 distinct micro-locations** (e.g., main street with shops/cars → alley shortcut with dumpsters/pipes → corner ambush → porch/doorway → furnished interior), animate physical character acting (**sweat drops, panting, trembling hands, real running across moving scenery, over-the-shoulder look-backs where something happens**), and write reactive in-the-moment narration (*"Wait, it's chasing me—I'm cutting through this alley!"*) rather than dry past-tense summaries.
+- **0–3s Visual Hook**: Always open with a high-contrast `hook` overlay (`highlightWord` set to the strongest 1–2 words) + `boom` or `pop` SFX (not in animated stories: there the hook has no SFX, see `VIRAL_PLAYBOOK.md` 10.15).
 - **Fluid Motion First (MANDATORY)**: NEVER leave abrupt hard cuts between scenes unless the user explicitly asks for raw jump cuts. Always keep `flow.enabled: true` (`cameraDrift: 0.45–0.65`) and use generous overlapping transitions (`0.75s–1.0s`) such as `morph-zoom`, `whip-left`, `whip-right`, `cross-blur`, and `smooth-fade` so the entire video feels like one continuous, silky shot.
 - **Pacing / Pattern Interrupts**: Keep individual scenes between **2.0s and 4.5s**. Change layout, motion (`punch-in`, `zoom-in`, `ken-burns`), B-roll, or overlay card every 2–4 seconds.
 - **Safe Zones**:
@@ -69,7 +70,7 @@ This studio is a **declarative, multi-track NLE (Non-Linear Video Editor)** buil
   - Our `CaptionEngine` and `OverlayRenderer` default positions respect these margins automatically; verify with `preview --safe-zones`.
 - **Captions**: Use `style: "hormozi"` or `"mrbeast"` with `maxWordsPerGroup: 2` or `3`, `position: "bottom"` (or `"center"` for faceless explainers). Mark punch words with `"emphasis": true`.
 - **Reframing 16:9 Footage to 9:16**: Set `objectFit: "cover"` and tune `focalPoint: { "x": 0.5, "y": 0.32 }` to keep the speaker's face centered.
-- **Audio**: Add `whoosh` / `whoosh-soft` on scene transitions, `pop` / `ding` on stats & checklists, and enable `audio.music.ducking.enabled: true` so music drops cleanly under speech.
+- **Audio**: Add `whoosh` / `whoosh-soft` on scene transitions, `pop` / `ding` on stats & checklists, and enable `audio.music.ducking.enabled: true` so music drops cleanly under speech. **Animated stories are the exception:** no editor SFX at all; every sound is baked into the scene track (`VIRAL_PLAYBOOK.md` 10.15).
 
 ---
 
@@ -101,7 +102,7 @@ This studio is a **declarative, multi-track NLE (Non-Linear Video Editor)** buil
 | **Overlays (13)** | `hook`, `title-card`, `lower-third`, `stat-card`, `callout`, `checklist`, `code-block`, `social-card`, `cta`, `image-overlay`, `phone-mockup`, `browser-mockup`, `editorial-text` (supports `theme: "light"|"dark"`, `serif: true`, animated highlighter marker on `highlightWord`) |
 | **Caption Styles (6)** | `hormozi`, `mrbeast`, `minimal`, `karaoke-glow`, `cinema`, `typewriter` |
 | **Color Grades (8)** | `none`, `cinematic`, `warm-film`, `noir`, `vibrant-shorts`, `clean-tech`, `moody-dark`, `vintage` + vignette, grain, letterbox |
-| **Procedural BGs (9)** | `mesh-gradient`, `dark-grid`, `spotlight`, `particles`, `solid`, `aurora`, `globe-3d` (3D rotating planet), `cinema-shards` (volumetric 3D crystals & light beam), `editorial-paper` (light Apple/SaaS canvas) |
+| **Procedural BGs** | `mesh-gradient`, `dark-grid`, `spotlight`, `particles`, `solid`, `aurora`, `globe-3d`, `cinema-shards`, `editorial-paper`, `space-3d`, `bus-3d`, `marmita-3d`, `locker-3d`, `letter-3d`, `elevator-3d`, `floor50-3d`, `roblox-steps-3d`, `roblox-lurker-3d`, `roblox-lurker-v3-3d`, `clock-town-3d`, `comeback-3d` |
 | **Built-In SFX (8)** | `whoosh`, `whoosh-soft`, `pop`, `ding`, `riser`, `click`, `boom`, `chime` (in `public/sfx/`) |
 | **Audio Engine** | Multi-track `voiceover[]`, `music` with automatic speech-window ducking, and manual + auto-triggered `sfx[]` |
 

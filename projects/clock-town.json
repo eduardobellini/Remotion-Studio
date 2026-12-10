@@ -1,0 +1,2337 @@
+{
+  "version": "1.0",
+  "title": "The Clock Town",
+  "format": "short-9x16",
+  "fps": 60,
+  "brand": {
+    "primaryColor": "#C9A227",
+    "secondaryColor": "#EF4444",
+    "accentColor": "#FACC15",
+    "backgroundColor": "#0b0906",
+    "surfaceColor": "#17120c",
+    "textColor": "#FAFAFA",
+    "mutedTextColor": "#E7DCC8",
+    "channelName": "Remotion AI Studio",
+    "channelHandle": "@remotionstudio"
+  },
+  "look": {
+    "preset": "cinematic",
+    "brightness": 1.03,
+    "contrast": 1.06,
+    "saturation": 1.08,
+    "vignette": 0.2,
+    "filmGrain": 0.03,
+    "letterbox": false,
+    "showSafeZones": false
+  },
+  "flow": {
+    "enabled": true,
+    "defaultTransition": "smooth-fade",
+    "defaultTransitionDurationSec": 0.3,
+    "overrideCuts": false,
+    "cameraDrift": 0.35
+  },
+  "chrome": {
+    "showProgressBar": true,
+    "progressBarPosition": "top",
+    "showChapterBar": false,
+    "showWatermark": false,
+    "showWaveform": false
+  },
+  "scenes": [
+    {
+      "id": "scene-01-ct-tower",
+      "name": "01 Praca: torre do relogio 11:59, feira, Leo e Biscuit de costas (gancho)",
+      "durationSec": 2.75,
+      "layout": "full",
+      "proceduralBackground": {
+        "preset": "clock-town-3d",
+        "shot": "ct-tower",
+        "faces": {},
+        "talk": [
+          {
+            "who": "leo",
+            "startSec": 0.38,
+            "endSec": 0.46
+          },
+          {
+            "who": "leo",
+            "startSec": 0.54,
+            "endSec": 0.7
+          },
+          {
+            "who": "leo",
+            "startSec": 0.78,
+            "endSec": 1.5
+          },
+          {
+            "who": "leo",
+            "startSec": 1.58,
+            "endSec": 1.82
+          },
+          {
+            "who": "leo",
+            "startSec": 1.9,
+            "endSec": 2.38
+          },
+          {
+            "who": "leo",
+            "startSec": 2.46,
+            "endSec": 2.54
+          },
+          {
+            "who": "leo",
+            "startSec": 2.66,
+            "endSec": 2.75
+          }
+        ],
+        "beats": [],
+        "speed": 1
+      },
+      "overlays": [
+        {
+          "type": "hook",
+          "position": "upper-third",
+          "eyebrow": "MY TOWN HAS ONE RULE",
+          "title": "Never touch the ground at the bell.",
+          "highlightWord": "ground",
+          "sfx": "none",
+          "startSec": 0.15,
+          "durationSec": 2.35
+        }
+      ]
+    },
+    {
+      "id": "scene-02-ct-shadow-street",
+      "name": "02 Vista alta: a sombra da torre varre a Main Street",
+      "durationSec": 3.12,
+      "layout": "full",
+      "proceduralBackground": {
+        "preset": "clock-town-3d",
+        "shot": "ct-shadow-street",
+        "faces": {},
+        "talk": [
+          {
+            "who": "leo",
+            "startSec": 0.01,
+            "endSec": 0.09
+          },
+          {
+            "who": "leo",
+            "startSec": 0.21,
+            "endSec": 0.33
+          },
+          {
+            "who": "leo",
+            "startSec": 0.41,
+            "endSec": 0.73
+          },
+          {
+            "who": "leo",
+            "startSec": 0.93,
+            "endSec": 1.13
+          },
+          {
+            "who": "leo",
+            "startSec": 1.21,
+            "endSec": 1.61
+          },
+          {
+            "who": "leo",
+            "startSec": 1.73,
+            "endSec": 1.85
+          },
+          {
+            "who": "leo",
+            "startSec": 1.93,
+            "endSec": 2.01
+          },
+          {
+            "who": "leo",
+            "startSec": 2.09,
+            "endSec": 2.97
+          },
+          {
+            "who": "leo",
+            "startSec": 3.01,
+            "endSec": 3.05
+          }
+        ],
+        "beats": [],
+        "speed": 1
+      },
+      "overlays": [],
+      "transition": {
+        "type": "smooth-fade",
+        "durationSec": 0.3,
+        "sfx": "none",
+        "sfxVolume": 0
+      }
+    },
+    {
+      "id": "scene-03-ct-jump",
+      "name": "03 Lateral: as pessoas pulam em onda quando a sombra passa",
+      "durationSec": 2.78,
+      "layout": "full",
+      "proceduralBackground": {
+        "preset": "clock-town-3d",
+        "shot": "ct-jump",
+        "faces": {},
+        "talk": [
+          {
+            "who": "leo",
+            "startSec": 0,
+            "endSec": 0.15
+          },
+          {
+            "who": "leo",
+            "startSec": 0.19,
+            "endSec": 0.23
+          },
+          {
+            "who": "leo",
+            "startSec": 0.31,
+            "endSec": 0.39
+          },
+          {
+            "who": "leo",
+            "startSec": 0.63,
+            "endSec": 1.19
+          },
+          {
+            "who": "leo",
+            "startSec": 1.39,
+            "endSec": 1.59
+          },
+          {
+            "who": "leo",
+            "startSec": 1.67,
+            "endSec": 2.55
+          },
+          {
+            "who": "leo",
+            "startSec": 2.71,
+            "endSec": 2.78
+          }
+        ],
+        "beats": [],
+        "speed": 1
+      },
+      "overlays": [],
+      "transition": {
+        "type": "smooth-fade",
+        "durationSec": 0.3,
+        "sfx": "none",
+        "sfxVolume": 0
+      }
+    },
+    {
+      "id": "scene-04-ct-leo-look",
+      "name": "04 Close do Leo olhando a torre, Biscuit sentado",
+      "durationSec": 2.66,
+      "layout": "full",
+      "proceduralBackground": {
+        "preset": "clock-town-3d",
+        "shot": "ct-leo-look",
+        "faces": {
+          "leo": "nervous"
+        },
+        "talk": [
+          {
+            "who": "leo",
+            "startSec": 0,
+            "endSec": 0.07
+          },
+          {
+            "who": "leo",
+            "startSec": 0.23,
+            "endSec": 0.39
+          },
+          {
+            "who": "leo",
+            "startSec": 0.43,
+            "endSec": 0.63
+          },
+          {
+            "who": "leo",
+            "startSec": 0.79,
+            "endSec": 1.43
+          },
+          {
+            "who": "leo",
+            "startSec": 1.51,
+            "endSec": 1.59
+          },
+          {
+            "who": "leo",
+            "startSec": 1.71,
+            "endSec": 1.83
+          },
+          {
+            "who": "leo",
+            "startSec": 1.95,
+            "endSec": 2.47
+          },
+          {
+            "who": "leo",
+            "startSec": 2.55,
+            "endSec": 2.66
+          }
+        ],
+        "beats": [],
+        "speed": 1
+      },
+      "overlays": [],
+      "transition": {
+        "type": "smooth-fade",
+        "durationSec": 0.3,
+        "sfx": "none",
+        "sfxVolume": 0
+      }
+    },
+    {
+      "id": "scene-05-ct-posters",
+      "name": "05 Mural de desaparecidos (pista: TOM REED, 3 anos)",
+      "durationSec": 3.055,
+      "layout": "full",
+      "proceduralBackground": {
+        "preset": "clock-town-3d",
+        "shot": "ct-posters",
+        "faces": {},
+        "talk": [
+          {
+            "who": "leo",
+            "startSec": 0,
+            "endSec": 0.11
+          },
+          {
+            "who": "leo",
+            "startSec": 0.19,
+            "endSec": 0.51
+          },
+          {
+            "who": "leo",
+            "startSec": 0.63,
+            "endSec": 0.83
+          },
+          {
+            "who": "leo",
+            "startSec": 0.87,
+            "endSec": 0.91
+          },
+          {
+            "who": "leo",
+            "startSec": 0.99,
+            "endSec": 1.87
+          },
+          {
+            "who": "leo",
+            "startSec": 1.95,
+            "endSec": 2.67
+          }
+        ],
+        "beats": [],
+        "speed": 1
+      },
+      "overlays": [],
+      "transition": {
+        "type": "smooth-fade",
+        "durationSec": 0.3,
+        "sfx": "none",
+        "sfxVolume": 0
+      }
+    },
+    {
+      "id": "scene-06-ct-bell",
+      "name": "06 Relogio bate 12:00, o sino balanca, pombos voam",
+      "durationSec": 2.158,
+      "layout": "full",
+      "proceduralBackground": {
+        "preset": "clock-town-3d",
+        "shot": "ct-bell",
+        "faces": {},
+        "talk": [
+          {
+            "who": "leo",
+            "startSec": 0.385,
+            "endSec": 0.475
+          },
+          {
+            "who": "leo",
+            "startSec": 0.555,
+            "endSec": 1.195
+          },
+          {
+            "who": "leo",
+            "startSec": 1.235,
+            "endSec": 1.275
+          },
+          {
+            "who": "leo",
+            "startSec": 1.355,
+            "endSec": 1.995
+          },
+          {
+            "who": "leo",
+            "startSec": 2.048,
+            "endSec": 2.155
+          }
+        ],
+        "beats": [
+          1.355
+        ],
+        "speed": 1
+      },
+      "overlays": [],
+      "transition": {
+        "type": "smooth-fade",
+        "durationSec": 0.3,
+        "sfx": "none",
+        "sfxVolume": 0
+      }
+    },
+    {
+      "id": "scene-07-ct-market-walk",
+      "name": "07 Leo atravessa a feira com o Biscuit na coleira",
+      "durationSec": 2.577,
+      "layout": "full",
+      "proceduralBackground": {
+        "preset": "clock-town-3d",
+        "shot": "ct-market-walk",
+        "faces": {},
+        "talk": [
+          {
+            "who": "leo",
+            "startSec": 0,
+            "endSec": 0.137
+          },
+          {
+            "who": "leo",
+            "startSec": 0.19,
+            "endSec": 0.297
+          },
+          {
+            "who": "leo",
+            "startSec": 0.377,
+            "endSec": 0.617
+          },
+          {
+            "who": "leo",
+            "startSec": 0.657,
+            "endSec": 0.697
+          },
+          {
+            "who": "leo",
+            "startSec": 0.817,
+            "endSec": 0.937
+          },
+          {
+            "who": "leo",
+            "startSec": 1.017,
+            "endSec": 1.097
+          },
+          {
+            "who": "leo",
+            "startSec": 1.177,
+            "endSec": 1.537
+          },
+          {
+            "who": "leo",
+            "startSec": 1.577,
+            "endSec": 1.657
+          },
+          {
+            "who": "leo",
+            "startSec": 1.737,
+            "endSec": 2.297
+          },
+          {
+            "who": "leo",
+            "startSec": 2.35,
+            "endSec": 2.404
+          },
+          {
+            "who": "leo",
+            "startSec": 2.457,
+            "endSec": 2.577
+          }
+        ],
+        "beats": [],
+        "speed": 1
+      },
+      "overlays": [],
+      "transition": {
+        "type": "smooth-fade",
+        "durationSec": 0.3,
+        "sfx": "none",
+        "sfxVolume": 0
+      }
+    },
+    {
+      "id": "scene-08-ct-shadow-coming",
+      "name": "08 Por cima do ombro: a sombra vindo rapido, gente pulando",
+      "durationSec": 1.817,
+      "layout": "full",
+      "proceduralBackground": {
+        "preset": "clock-town-3d",
+        "shot": "ct-shadow-coming",
+        "faces": {},
+        "talk": [
+          {
+            "who": "leo",
+            "startSec": 0,
+            "endSec": 0.04
+          },
+          {
+            "who": "leo",
+            "startSec": 0.093,
+            "endSec": 0.147
+          },
+          {
+            "who": "leo",
+            "startSec": 0.2,
+            "endSec": 0.52
+          },
+          {
+            "who": "leo",
+            "startSec": 0.64,
+            "endSec": 0.92
+          },
+          {
+            "who": "leo",
+            "startSec": 1,
+            "endSec": 1.56
+          },
+          {
+            "who": "leo",
+            "startSec": 1.773,
+            "endSec": 1.817
+          }
+        ],
+        "beats": [],
+        "speed": 1
+      },
+      "overlays": [],
+      "transition": {
+        "type": "whip-right",
+        "durationSec": 0.32,
+        "sfx": "none",
+        "sfxVolume": 0
+      }
+    },
+    {
+      "id": "scene-09-ct-jump-dog",
+      "name": "09 Leo pula gritando, o Biscuit nao",
+      "durationSec": 1.662,
+      "layout": "full",
+      "proceduralBackground": {
+        "preset": "clock-town-3d",
+        "shot": "ct-jump-dog",
+        "faces": {},
+        "talk": [
+          {
+            "who": "leo",
+            "startSec": 0,
+            "endSec": 0.043
+          },
+          {
+            "who": "leo",
+            "startSec": 0.256,
+            "endSec": 0.363
+          },
+          {
+            "who": "leo",
+            "startSec": 0.416,
+            "endSec": 0.763
+          },
+          {
+            "who": "leo",
+            "startSec": 0.803,
+            "endSec": 1.483
+          },
+          {
+            "who": "leo",
+            "startSec": 1.552,
+            "endSec": 1.563
+          },
+          {
+            "who": "leo",
+            "startSec": 1.643,
+            "endSec": 1.662
+          }
+        ],
+        "beats": [
+          0.106
+        ],
+        "speed": 1
+      },
+      "overlays": [],
+      "transition": {
+        "type": "smooth-fade",
+        "durationSec": 0.3,
+        "sfx": "none",
+        "sfxVolume": 0
+      }
+    },
+    {
+      "id": "scene-10-ct-grab",
+      "name": "10 Leo agarra o Biscuit",
+      "durationSec": 1.791,
+      "layout": "full",
+      "proceduralBackground": {
+        "preset": "clock-town-3d",
+        "shot": "ct-grab",
+        "faces": {},
+        "talk": [
+          {
+            "who": "leo",
+            "startSec": 0,
+            "endSec": 0.121
+          },
+          {
+            "who": "leo",
+            "startSec": 0.19,
+            "endSec": 0.201
+          },
+          {
+            "who": "leo",
+            "startSec": 0.281,
+            "endSec": 0.841
+          },
+          {
+            "who": "leo",
+            "startSec": 0.881,
+            "endSec": 0.921
+          },
+          {
+            "who": "leo",
+            "startSec": 1.001,
+            "endSec": 1.241
+          },
+          {
+            "who": "leo",
+            "startSec": 1.321,
+            "endSec": 1.641
+          },
+          {
+            "who": "leo",
+            "startSec": 1.681,
+            "endSec": 1.721
+          }
+        ],
+        "beats": [],
+        "speed": 1
+      },
+      "overlays": [],
+      "transition": {
+        "type": "smooth-fade",
+        "durationSec": 0.3,
+        "sfx": "none",
+        "sfxVolume": 0
+      }
+    },
+    {
+      "id": "scene-11-ct-grate",
+      "name": "11 O pe preso no bueiro, a sombra a 1 metro",
+      "durationSec": 1.899,
+      "layout": "full",
+      "proceduralBackground": {
+        "preset": "clock-town-3d",
+        "shot": "ct-grate",
+        "faces": {},
+        "talk": [
+          {
+            "who": "leo",
+            "startSec": 0,
+            "endSec": 0.15
+          },
+          {
+            "who": "leo",
+            "startSec": 0.19,
+            "endSec": 0.23
+          },
+          {
+            "who": "leo",
+            "startSec": 0.31,
+            "endSec": 0.39
+          },
+          {
+            "who": "leo",
+            "startSec": 0.47,
+            "endSec": 0.55
+          },
+          {
+            "who": "leo",
+            "startSec": 0.63,
+            "endSec": 0.79
+          },
+          {
+            "who": "leo",
+            "startSec": 0.83,
+            "endSec": 0.95
+          },
+          {
+            "who": "leo",
+            "startSec": 1.03,
+            "endSec": 1.07
+          },
+          {
+            "who": "leo",
+            "startSec": 1.11,
+            "endSec": 1.19
+          },
+          {
+            "who": "leo",
+            "startSec": 1.27,
+            "endSec": 1.83
+          }
+        ],
+        "beats": [],
+        "speed": 1
+      },
+      "overlays": [],
+      "transition": {
+        "type": "smooth-fade",
+        "durationSec": 0.3,
+        "sfx": "none",
+        "sfxVolume": 0
+      }
+    },
+    {
+      "id": "scene-12-ct-hit",
+      "name": "12 A sombra engole os dois (corte seco)",
+      "durationSec": 1.201,
+      "layout": "full",
+      "proceduralBackground": {
+        "preset": "clock-town-3d",
+        "shot": "ct-hit",
+        "faces": {},
+        "talk": [
+          {
+            "who": "leo",
+            "startSec": 0.068,
+            "endSec": 0.091
+          },
+          {
+            "who": "leo",
+            "startSec": 0.211,
+            "endSec": 0.331
+          },
+          {
+            "who": "leo",
+            "startSec": 0.411,
+            "endSec": 0.571
+          },
+          {
+            "who": "leo",
+            "startSec": 0.651,
+            "endSec": 1.051
+          },
+          {
+            "who": "leo",
+            "startSec": 1.091,
+            "endSec": 1.131
+          }
+        ],
+        "beats": [],
+        "speed": 1
+      },
+      "overlays": [],
+      "transition": {
+        "type": "cut",
+        "durationSec": 0,
+        "sfx": "none",
+        "sfxVolume": 0
+      }
+    },
+    {
+      "id": "scene-13-ct-open",
+      "name": "13 A rua abre como uma boca, brilho laranja",
+      "durationSec": 2.18,
+      "layout": "full",
+      "proceduralBackground": {
+        "preset": "clock-town-3d",
+        "shot": "ct-open",
+        "faces": {},
+        "talk": [
+          {
+            "who": "leo",
+            "startSec": 0,
+            "endSec": 0.15
+          },
+          {
+            "who": "leo",
+            "startSec": 0.19,
+            "endSec": 0.23
+          },
+          {
+            "who": "leo",
+            "startSec": 0.31,
+            "endSec": 0.55
+          },
+          {
+            "who": "leo",
+            "startSec": 0.63,
+            "endSec": 0.95
+          },
+          {
+            "who": "leo",
+            "startSec": 0.99,
+            "endSec": 1.03
+          },
+          {
+            "who": "leo",
+            "startSec": 1.11,
+            "endSec": 1.19
+          },
+          {
+            "who": "leo",
+            "startSec": 1.39,
+            "endSec": 1.99
+          },
+          {
+            "who": "leo",
+            "startSec": 2.07,
+            "endSec": 2.18
+          }
+        ],
+        "beats": [
+          0.63
+        ],
+        "speed": 1
+      },
+      "overlays": [],
+      "transition": {
+        "type": "smooth-fade",
+        "durationSec": 0.3,
+        "sfx": "none",
+        "sfxVolume": 0
+      }
+    },
+    {
+      "id": "scene-14-ct-fall",
+      "name": "14 Queda pelo poco, luz do dia ficando pequena",
+      "durationSec": 2.1,
+      "layout": "full",
+      "proceduralBackground": {
+        "preset": "clock-town-3d",
+        "shot": "ct-fall",
+        "faces": {},
+        "talk": [
+          {
+            "who": "leo",
+            "startSec": 0,
+            "endSec": 0.11
+          },
+          {
+            "who": "leo",
+            "startSec": 0.19,
+            "endSec": 0.35
+          },
+          {
+            "who": "leo",
+            "startSec": 0.47,
+            "endSec": 0.59
+          },
+          {
+            "who": "leo",
+            "startSec": 0.71,
+            "endSec": 0.83
+          },
+          {
+            "who": "leo",
+            "startSec": 0.91,
+            "endSec": 0.99
+          },
+          {
+            "who": "leo",
+            "startSec": 1.15,
+            "endSec": 1.95
+          },
+          {
+            "who": "leo",
+            "startSec": 1.99,
+            "endSec": 2.1
+          }
+        ],
+        "beats": [],
+        "speed": 1
+      },
+      "overlays": [],
+      "transition": {
+        "type": "smooth-fade",
+        "durationSec": 0.3,
+        "sfx": "none",
+        "sfxVolume": 0
+      }
+    },
+    {
+      "id": "scene-15-ct-gears",
+      "name": "15 A caverna: engrenagens gigantes debaixo da cidade",
+      "durationSec": 3.327,
+      "layout": "full",
+      "proceduralBackground": {
+        "preset": "clock-town-3d",
+        "shot": "ct-gears",
+        "faces": {},
+        "talk": [
+          {
+            "who": "leo",
+            "startSec": 0,
+            "endSec": 0.15
+          },
+          {
+            "who": "leo",
+            "startSec": 0.19,
+            "endSec": 0.95
+          },
+          {
+            "who": "leo",
+            "startSec": 1.03,
+            "endSec": 1.43
+          },
+          {
+            "who": "leo",
+            "startSec": 1.47,
+            "endSec": 1.83
+          },
+          {
+            "who": "leo",
+            "startSec": 1.91,
+            "endSec": 1.99
+          },
+          {
+            "who": "leo",
+            "startSec": 2.07,
+            "endSec": 2.23
+          },
+          {
+            "who": "leo",
+            "startSec": 2.35,
+            "endSec": 2.47
+          },
+          {
+            "who": "leo",
+            "startSec": 2.79,
+            "endSec": 3.163
+          },
+          {
+            "who": "leo",
+            "startSec": 3.217,
+            "endSec": 3.27
+          }
+        ],
+        "beats": [],
+        "speed": 1
+      },
+      "overlays": [],
+      "transition": {
+        "type": "smooth-fade",
+        "durationSec": 0.3,
+        "sfx": "none",
+        "sfxVolume": 0
+      }
+    },
+    {
+      "id": "scene-16-ct-people",
+      "name": "16 Centenas de pessoas empurrando as engrenagens pra tras",
+      "durationSec": 3.553,
+      "layout": "full",
+      "proceduralBackground": {
+        "preset": "clock-town-3d",
+        "shot": "ct-people",
+        "faces": {},
+        "talk": [
+          {
+            "who": "leo",
+            "startSec": 0,
+            "endSec": 0.136
+          },
+          {
+            "who": "leo",
+            "startSec": 0.19,
+            "endSec": 0.243
+          },
+          {
+            "who": "leo",
+            "startSec": 0.323,
+            "endSec": 0.963
+          },
+          {
+            "who": "leo",
+            "startSec": 1.163,
+            "endSec": 1.363
+          },
+          {
+            "who": "leo",
+            "startSec": 1.443,
+            "endSec": 1.523
+          },
+          {
+            "who": "leo",
+            "startSec": 1.563,
+            "endSec": 1.683
+          },
+          {
+            "who": "leo",
+            "startSec": 1.763,
+            "endSec": 2.003
+          },
+          {
+            "who": "leo",
+            "startSec": 2.083,
+            "endSec": 2.163
+          },
+          {
+            "who": "leo",
+            "startSec": 2.243,
+            "endSec": 2.403
+          },
+          {
+            "who": "leo",
+            "startSec": 2.483,
+            "endSec": 3.363
+          },
+          {
+            "who": "leo",
+            "startSec": 3.443,
+            "endSec": 3.523
+          }
+        ],
+        "beats": [],
+        "speed": 1
+      },
+      "overlays": [],
+      "transition": {
+        "type": "smooth-fade",
+        "durationSec": 0.3,
+        "sfx": "none",
+        "sfxVolume": 0
+      }
+    },
+    {
+      "id": "scene-17-ct-man-turns",
+      "name": "17 Um homem de costas se vira",
+      "durationSec": 1.675,
+      "layout": "full",
+      "proceduralBackground": {
+        "preset": "clock-town-3d",
+        "shot": "ct-man-turns",
+        "faces": {},
+        "talk": [
+          {
+            "who": "leo",
+            "startSec": 0,
+            "endSec": 0.11
+          },
+          {
+            "who": "leo",
+            "startSec": 0.19,
+            "endSec": 0.27
+          },
+          {
+            "who": "leo",
+            "startSec": 0.39,
+            "endSec": 0.51
+          },
+          {
+            "who": "leo",
+            "startSec": 0.59,
+            "endSec": 0.75
+          },
+          {
+            "who": "leo",
+            "startSec": 0.83,
+            "endSec": 1.55
+          },
+          {
+            "who": "leo",
+            "startSec": 1.59,
+            "endSec": 1.675
+          }
+        ],
+        "beats": [
+          0.59
+        ],
+        "speed": 1
+      },
+      "overlays": [],
+      "transition": {
+        "type": "smooth-fade",
+        "durationSec": 0.3,
+        "sfx": "none",
+        "sfxVolume": 0
+      }
+    },
+    {
+      "id": "scene-18-ct-dad",
+      "name": "18 O rosto do pai (barba, o mesmo do cartaz)",
+      "durationSec": 1.355,
+      "layout": "full",
+      "proceduralBackground": {
+        "preset": "clock-town-3d",
+        "shot": "ct-dad",
+        "faces": {},
+        "talk": [
+          {
+            "who": "leo",
+            "startSec": 0,
+            "endSec": 0.125
+          },
+          {
+            "who": "leo",
+            "startSec": 0.165,
+            "endSec": 0.285
+          },
+          {
+            "who": "leo",
+            "startSec": 0.365,
+            "endSec": 0.445
+          },
+          {
+            "who": "leo",
+            "startSec": 0.605,
+            "endSec": 1.165
+          },
+          {
+            "who": "leo",
+            "startSec": 1.245,
+            "endSec": 1.325
+          }
+        ],
+        "beats": [],
+        "speed": 1
+      },
+      "overlays": [],
+      "transition": {
+        "type": "flash",
+        "durationSec": 0.25,
+        "sfx": "none",
+        "sfxVolume": 0
+      }
+    },
+    {
+      "id": "scene-19-ct-leo-shock",
+      "name": "19 Leo em choque, abracando o Biscuit",
+      "durationSec": 2.295,
+      "layout": "full",
+      "proceduralBackground": {
+        "preset": "clock-town-3d",
+        "shot": "ct-leo-shock",
+        "faces": {},
+        "talk": [
+          {
+            "who": "leo",
+            "startSec": 0,
+            "endSec": 0.11
+          },
+          {
+            "who": "leo",
+            "startSec": 0.19,
+            "endSec": 0.27
+          },
+          {
+            "who": "leo",
+            "startSec": 0.47,
+            "endSec": 0.67
+          },
+          {
+            "who": "leo",
+            "startSec": 0.79,
+            "endSec": 0.91
+          },
+          {
+            "who": "leo",
+            "startSec": 1.03,
+            "endSec": 1.15
+          },
+          {
+            "who": "leo",
+            "startSec": 1.27,
+            "endSec": 1.87
+          }
+        ],
+        "beats": [],
+        "speed": 1
+      },
+      "overlays": [],
+      "transition": {
+        "type": "smooth-fade",
+        "durationSec": 0.3,
+        "sfx": "none",
+        "sfxVolume": 0
+      }
+    },
+    {
+      "id": "scene-20-ct-dad-talk",
+      "name": "20 O pai fala com o Leo",
+      "durationSec": 3.975,
+      "layout": "full",
+      "proceduralBackground": {
+        "preset": "clock-town-3d",
+        "shot": "ct-dad-talk",
+        "faces": {},
+        "talk": [
+          {
+            "who": "dad",
+            "startSec": 0.425,
+            "endSec": 1.305
+          },
+          {
+            "who": "dad",
+            "startSec": 1.385,
+            "endSec": 1.545
+          },
+          {
+            "who": "dad",
+            "startSec": 1.705,
+            "endSec": 1.865
+          },
+          {
+            "who": "dad",
+            "startSec": 1.945,
+            "endSec": 2.185
+          },
+          {
+            "who": "dad",
+            "startSec": 2.345,
+            "endSec": 2.505
+          },
+          {
+            "who": "dad",
+            "startSec": 2.585,
+            "endSec": 2.665
+          },
+          {
+            "who": "dad",
+            "startSec": 2.745,
+            "endSec": 2.825
+          },
+          {
+            "who": "dad",
+            "startSec": 3.025,
+            "endSec": 3.785
+          },
+          {
+            "who": "dad",
+            "startSec": 3.865,
+            "endSec": 3.975
+          }
+        ],
+        "beats": [],
+        "speed": 1
+      },
+      "overlays": [],
+      "transition": {
+        "type": "smooth-fade",
+        "durationSec": 0.3,
+        "sfx": "none",
+        "sfxVolume": 0
+      }
+    },
+    {
+      "id": "scene-21-ct-dial",
+      "name": "21 O mostrador do ZERO na parede da caverna",
+      "durationSec": 3.489,
+      "layout": "full",
+      "proceduralBackground": {
+        "preset": "clock-town-3d",
+        "shot": "ct-dial",
+        "faces": {},
+        "talk": [
+          {
+            "who": "dad",
+            "startSec": 0,
+            "endSec": 0.11
+          },
+          {
+            "who": "dad",
+            "startSec": 0.19,
+            "endSec": 0.51
+          },
+          {
+            "who": "dad",
+            "startSec": 0.67,
+            "endSec": 0.91
+          },
+          {
+            "who": "dad",
+            "startSec": 0.99,
+            "endSec": 1.15
+          },
+          {
+            "who": "dad",
+            "startSec": 1.31,
+            "endSec": 1.47
+          },
+          {
+            "who": "dad",
+            "startSec": 1.63,
+            "endSec": 1.79
+          },
+          {
+            "who": "dad",
+            "startSec": 1.87,
+            "endSec": 1.95
+          },
+          {
+            "who": "dad",
+            "startSec": 2.03,
+            "endSec": 2.19
+          },
+          {
+            "who": "dad",
+            "startSec": 2.27,
+            "endSec": 2.35
+          },
+          {
+            "who": "dad",
+            "startSec": 2.43,
+            "endSec": 3.15
+          }
+        ],
+        "beats": [],
+        "speed": 1
+      },
+      "overlays": [],
+      "transition": {
+        "type": "smooth-fade",
+        "durationSec": 0.3,
+        "sfx": "none",
+        "sfxVolume": 0
+      }
+    },
+    {
+      "id": "scene-22-ct-dial-close",
+      "name": "22 Close: o ponteiro a 1 minuto do ZERO",
+      "durationSec": 2.476,
+      "layout": "full",
+      "proceduralBackground": {
+        "preset": "clock-town-3d",
+        "shot": "ct-dial-close",
+        "faces": {},
+        "talk": [
+          {
+            "who": "dad",
+            "startSec": 0.338,
+            "endSec": 0.521
+          },
+          {
+            "who": "dad",
+            "startSec": 0.601,
+            "endSec": 0.681
+          },
+          {
+            "who": "dad",
+            "startSec": 0.841,
+            "endSec": 1.081
+          },
+          {
+            "who": "dad",
+            "startSec": 1.161,
+            "endSec": 1.241
+          },
+          {
+            "who": "dad",
+            "startSec": 1.321,
+            "endSec": 2.041
+          }
+        ],
+        "beats": [],
+        "speed": 1
+      },
+      "overlays": [],
+      "transition": {
+        "type": "smooth-fade",
+        "durationSec": 0.3,
+        "sfx": "none",
+        "sfxVolume": 0
+      }
+    },
+    {
+      "id": "scene-23-ct-bell-once",
+      "name": "23 Olhando pro buraco: o sino toca uma vez; tudo para; CTA",
+      "durationSec": 9.625,
+      "layout": "full",
+      "proceduralBackground": {
+        "preset": "clock-town-3d",
+        "shot": "ct-bell-once",
+        "faces": {},
+        "talk": [
+          {
+            "who": "leo",
+            "startSec": 0.435,
+            "endSec": 0.675
+          },
+          {
+            "who": "leo",
+            "startSec": 0.755,
+            "endSec": 1.235
+          },
+          {
+            "who": "leo",
+            "startSec": 1.315,
+            "endSec": 1.395
+          },
+          {
+            "who": "leo",
+            "startSec": 1.515,
+            "endSec": 1.635
+          },
+          {
+            "who": "leo",
+            "startSec": 1.675,
+            "endSec": 2.515
+          },
+          {
+            "who": "leo",
+            "startSec": 2.715,
+            "endSec": 3.395
+          },
+          {
+            "who": "leo",
+            "startSec": 6.205,
+            "endSec": 6.525
+          },
+          {
+            "who": "leo",
+            "startSec": 6.605,
+            "endSec": 7.005
+          },
+          {
+            "who": "leo",
+            "startSec": 7.085,
+            "endSec": 7.165
+          },
+          {
+            "who": "leo",
+            "startSec": 7.245,
+            "endSec": 7.485
+          },
+          {
+            "who": "leo",
+            "startSec": 7.605,
+            "endSec": 8.045
+          }
+        ],
+        "beats": [
+          2.715,
+          4.415
+        ],
+        "speed": 1
+      },
+      "overlays": [
+        {
+          "type": "cta",
+          "position": "upper-third",
+          "eyebrow": "ONE MINUTE TO ZERO",
+          "title": "What happens at zero?",
+          "highlightWord": "zero?",
+          "subtitle": "Comment ZERO 👇",
+          "buttonText": "PART 2?",
+          "sfx": "none",
+          "animation": "pop",
+          "startSec": 6.015,
+          "durationSec": 3.61
+        }
+      ],
+      "transition": {
+        "type": "smooth-fade",
+        "durationSec": 0.3,
+        "sfx": "none",
+        "sfxVolume": 0
+      }
+    }
+  ],
+  "captions": {
+    "enabled": true,
+    "style": "hormozi",
+    "position": "bottom",
+    "maxWordsPerGroup": 3,
+    "highlightColor": "#FACC15",
+    "words": [
+      {
+        "text": "In",
+        "startSec": 0.38,
+        "endSec": 0.46,
+        "emphasis": false
+      },
+      {
+        "text": "my",
+        "startSec": 0.54,
+        "endSec": 0.7,
+        "emphasis": false
+      },
+      {
+        "text": "town,",
+        "startSec": 0.78,
+        "endSec": 1.5,
+        "emphasis": false
+      },
+      {
+        "text": "every",
+        "startSec": 1.58,
+        "endSec": 1.82,
+        "emphasis": false
+      },
+      {
+        "text": "hour,",
+        "startSec": 1.9,
+        "endSec": 2.38,
+        "emphasis": false
+      },
+      {
+        "text": "the",
+        "startSec": 2.46,
+        "endSec": 2.54,
+        "emphasis": false
+      },
+      {
+        "text": "clock",
+        "startSec": 2.66,
+        "endSec": 2.78,
+        "emphasis": true
+      },
+      {
+        "text": "tower's",
+        "startSec": 2.86,
+        "endSec": 3.18,
+        "emphasis": false
+      },
+      {
+        "text": "shadow",
+        "startSec": 3.38,
+        "endSec": 3.58,
+        "emphasis": true
+      },
+      {
+        "text": "sweeps",
+        "startSec": 3.66,
+        "endSec": 4.06,
+        "emphasis": false
+      },
+      {
+        "text": "down",
+        "startSec": 4.18,
+        "endSec": 4.3,
+        "emphasis": false
+      },
+      {
+        "text": "Main",
+        "startSec": 4.38,
+        "endSec": 4.46,
+        "emphasis": false
+      },
+      {
+        "text": "Street.",
+        "startSec": 4.54,
+        "endSec": 5.42,
+        "emphasis": false
+      },
+      {
+        "text": "When",
+        "startSec": 5.46,
+        "endSec": 5.5,
+        "emphasis": false
+      },
+      {
+        "text": "it",
+        "startSec": 5.58,
+        "endSec": 5.66,
+        "emphasis": false
+      },
+      {
+        "text": "passes,",
+        "startSec": 5.9,
+        "endSec": 6.46,
+        "emphasis": false
+      },
+      {
+        "text": "everyone",
+        "startSec": 6.66,
+        "endSec": 6.86,
+        "emphasis": false
+      },
+      {
+        "text": "jumps.",
+        "startSec": 6.94,
+        "endSec": 7.82,
+        "emphasis": true
+      },
+      {
+        "text": "Nobody",
+        "startSec": 7.98,
+        "endSec": 8.14,
+        "emphasis": false
+      },
+      {
+        "text": "knows",
+        "startSec": 8.18,
+        "endSec": 8.38,
+        "emphasis": false
+      },
+      {
+        "text": "why.",
+        "startSec": 8.54,
+        "endSec": 9.18,
+        "emphasis": false
+      },
+      {
+        "text": "They",
+        "startSec": 9.26,
+        "endSec": 9.34,
+        "emphasis": false
+      },
+      {
+        "text": "just",
+        "startSec": 9.46,
+        "endSec": 9.58,
+        "emphasis": false
+      },
+      {
+        "text": "know:",
+        "startSec": 9.7,
+        "endSec": 10.22,
+        "emphasis": false
+      },
+      {
+        "text": "whoever's",
+        "startSec": 10.3,
+        "endSec": 10.62,
+        "emphasis": false
+      },
+      {
+        "text": "touching",
+        "startSec": 10.74,
+        "endSec": 10.94,
+        "emphasis": false
+      },
+      {
+        "text": "the",
+        "startSec": 10.98,
+        "endSec": 11.02,
+        "emphasis": false
+      },
+      {
+        "text": "ground...",
+        "startSec": 11.1,
+        "endSec": 11.98,
+        "emphasis": false
+      },
+      {
+        "text": "disappears.",
+        "startSec": 12.06,
+        "endSec": 12.78,
+        "emphasis": true
+      },
+      {
+        "text": "12",
+        "startSec": 13.25,
+        "endSec": 13.34,
+        "emphasis": true
+      },
+      {
+        "text": "o'clock.",
+        "startSec": 13.42,
+        "endSec": 14.06,
+        "emphasis": false
+      },
+      {
+        "text": "The",
+        "startSec": 14.1,
+        "endSec": 14.14,
+        "emphasis": false
+      },
+      {
+        "text": "bell.",
+        "startSec": 14.22,
+        "endSec": 14.86,
+        "emphasis": true
+      },
+      {
+        "text": "I'm",
+        "startSec": 14.913,
+        "endSec": 15.02,
+        "emphasis": false
+      },
+      {
+        "text": "crossing",
+        "startSec": 15.1,
+        "endSec": 15.34,
+        "emphasis": false
+      },
+      {
+        "text": "the",
+        "startSec": 15.38,
+        "endSec": 15.42,
+        "emphasis": false
+      },
+      {
+        "text": "market",
+        "startSec": 15.54,
+        "endSec": 15.66,
+        "emphasis": false
+      },
+      {
+        "text": "with",
+        "startSec": 15.74,
+        "endSec": 15.82,
+        "emphasis": false
+      },
+      {
+        "text": "Biscuit,",
+        "startSec": 15.9,
+        "endSec": 16.26,
+        "emphasis": true
+      },
+      {
+        "text": "my",
+        "startSec": 16.3,
+        "endSec": 16.38,
+        "emphasis": false
+      },
+      {
+        "text": "dog.",
+        "startSec": 16.46,
+        "endSec": 17.02,
+        "emphasis": false
+      },
+      {
+        "text": "The",
+        "startSec": 17.073,
+        "endSec": 17.127,
+        "emphasis": false
+      },
+      {
+        "text": "shadow's",
+        "startSec": 17.18,
+        "endSec": 17.5,
+        "emphasis": false
+      },
+      {
+        "text": "coming,",
+        "startSec": 17.62,
+        "endSec": 17.9,
+        "emphasis": false
+      },
+      {
+        "text": "fast.",
+        "startSec": 17.98,
+        "endSec": 18.54,
+        "emphasis": false
+      },
+      {
+        "text": "Jump,",
+        "startSec": 18.753,
+        "endSec": 18.86,
+        "emphasis": true
+      },
+      {
+        "text": "Biscuit,",
+        "startSec": 18.913,
+        "endSec": 19.26,
+        "emphasis": true
+      },
+      {
+        "text": "JUMP!",
+        "startSec": 19.3,
+        "endSec": 19.98,
+        "emphasis": true
+      },
+      {
+        "text": "He",
+        "startSec": 20.049,
+        "endSec": 20.06,
+        "emphasis": false
+      },
+      {
+        "text": "doesn't.",
+        "startSec": 20.14,
+        "endSec": 20.7,
+        "emphasis": false
+      },
+      {
+        "text": "I",
+        "startSec": 20.74,
+        "endSec": 20.78,
+        "emphasis": false
+      },
+      {
+        "text": "grab",
+        "startSec": 20.86,
+        "endSec": 21.1,
+        "emphasis": false
+      },
+      {
+        "text": "him...",
+        "startSec": 21.18,
+        "endSec": 21.5,
+        "emphasis": false
+      },
+      {
+        "text": "and",
+        "startSec": 21.54,
+        "endSec": 21.58,
+        "emphasis": false
+      },
+      {
+        "text": "my",
+        "startSec": 21.66,
+        "endSec": 21.74,
+        "emphasis": false
+      },
+      {
+        "text": "foot",
+        "startSec": 21.82,
+        "endSec": 21.9,
+        "emphasis": false
+      },
+      {
+        "text": "gets",
+        "startSec": 21.98,
+        "endSec": 22.14,
+        "emphasis": false
+      },
+      {
+        "text": "stuck",
+        "startSec": 22.18,
+        "endSec": 22.3,
+        "emphasis": true
+      },
+      {
+        "text": "in",
+        "startSec": 22.38,
+        "endSec": 22.42,
+        "emphasis": false
+      },
+      {
+        "text": "a",
+        "startSec": 22.46,
+        "endSec": 22.54,
+        "emphasis": false
+      },
+      {
+        "text": "grate.",
+        "startSec": 22.62,
+        "endSec": 23.18,
+        "emphasis": true
+      },
+      {
+        "text": "The",
+        "startSec": 23.317,
+        "endSec": 23.34,
+        "emphasis": false
+      },
+      {
+        "text": "shadow",
+        "startSec": 23.46,
+        "endSec": 23.58,
+        "emphasis": true
+      },
+      {
+        "text": "hits",
+        "startSec": 23.66,
+        "endSec": 23.82,
+        "emphasis": false
+      },
+      {
+        "text": "us.",
+        "startSec": 23.9,
+        "endSec": 24.3,
+        "emphasis": false
+      },
+      {
+        "text": "The",
+        "startSec": 24.34,
+        "endSec": 24.38,
+        "emphasis": false
+      },
+      {
+        "text": "street",
+        "startSec": 24.46,
+        "endSec": 24.7,
+        "emphasis": false
+      },
+      {
+        "text": "opens",
+        "startSec": 24.78,
+        "endSec": 25.1,
+        "emphasis": false
+      },
+      {
+        "text": "like",
+        "startSec": 25.14,
+        "endSec": 25.18,
+        "emphasis": false
+      },
+      {
+        "text": "a",
+        "startSec": 25.26,
+        "endSec": 25.34,
+        "emphasis": false
+      },
+      {
+        "text": "mouth.",
+        "startSec": 25.54,
+        "endSec": 26.14,
+        "emphasis": true
+      },
+      {
+        "text": "I",
+        "startSec": 26.22,
+        "endSec": 26.38,
+        "emphasis": false
+      },
+      {
+        "text": "fall",
+        "startSec": 26.5,
+        "endSec": 26.62,
+        "emphasis": false
+      },
+      {
+        "text": "into",
+        "startSec": 26.74,
+        "endSec": 26.86,
+        "emphasis": false
+      },
+      {
+        "text": "the",
+        "startSec": 26.94,
+        "endSec": 27.02,
+        "emphasis": false
+      },
+      {
+        "text": "dark.",
+        "startSec": 27.18,
+        "endSec": 27.98,
+        "emphasis": true
+      },
+      {
+        "text": "Gears.",
+        "startSec": 28.02,
+        "endSec": 28.78,
+        "emphasis": true
+      },
+      {
+        "text": "Huge",
+        "startSec": 28.86,
+        "endSec": 29.26,
+        "emphasis": false
+      },
+      {
+        "text": "gears,",
+        "startSec": 29.3,
+        "endSec": 29.66,
+        "emphasis": true
+      },
+      {
+        "text": "under",
+        "startSec": 29.74,
+        "endSec": 29.82,
+        "emphasis": false
+      },
+      {
+        "text": "the",
+        "startSec": 29.9,
+        "endSec": 30.06,
+        "emphasis": false
+      },
+      {
+        "text": "whole",
+        "startSec": 30.18,
+        "endSec": 30.3,
+        "emphasis": false
+      },
+      {
+        "text": "town.",
+        "startSec": 30.62,
+        "endSec": 30.993,
+        "emphasis": false
+      },
+      {
+        "text": "And",
+        "startSec": 31.047,
+        "endSec": 31.1,
+        "emphasis": false
+      },
+      {
+        "text": "people.",
+        "startSec": 31.18,
+        "endSec": 31.82,
+        "emphasis": false
+      },
+      {
+        "text": "Hundreds",
+        "startSec": 32.02,
+        "endSec": 32.22,
+        "emphasis": true
+      },
+      {
+        "text": "of",
+        "startSec": 32.3,
+        "endSec": 32.38,
+        "emphasis": false
+      },
+      {
+        "text": "them,",
+        "startSec": 32.42,
+        "endSec": 32.54,
+        "emphasis": false
+      },
+      {
+        "text": "pushing",
+        "startSec": 32.62,
+        "endSec": 32.86,
+        "emphasis": false
+      },
+      {
+        "text": "the",
+        "startSec": 32.94,
+        "endSec": 33.02,
+        "emphasis": false
+      },
+      {
+        "text": "gears",
+        "startSec": 33.1,
+        "endSec": 33.26,
+        "emphasis": true
+      },
+      {
+        "text": "backwards.",
+        "startSec": 33.34,
+        "endSec": 34.22,
+        "emphasis": true
+      },
+      {
+        "text": "A",
+        "startSec": 34.3,
+        "endSec": 34.38,
+        "emphasis": false
+      },
+      {
+        "text": "man",
+        "startSec": 34.5,
+        "endSec": 34.62,
+        "emphasis": false
+      },
+      {
+        "text": "turns",
+        "startSec": 34.7,
+        "endSec": 34.86,
+        "emphasis": false
+      },
+      {
+        "text": "around.",
+        "startSec": 34.94,
+        "endSec": 35.66,
+        "emphasis": false
+      },
+      {
+        "text": "It's",
+        "startSec": 35.7,
+        "endSec": 35.82,
+        "emphasis": false
+      },
+      {
+        "text": "my",
+        "startSec": 35.9,
+        "endSec": 35.98,
+        "emphasis": false
+      },
+      {
+        "text": "dad.",
+        "startSec": 36.14,
+        "endSec": 36.7,
+        "emphasis": true
+      },
+      {
+        "text": "He",
+        "startSec": 36.78,
+        "endSec": 36.86,
+        "emphasis": false
+      },
+      {
+        "text": "vanished",
+        "startSec": 37.06,
+        "endSec": 37.26,
+        "emphasis": true
+      },
+      {
+        "text": "3",
+        "startSec": 37.38,
+        "endSec": 37.5,
+        "emphasis": false
+      },
+      {
+        "text": "years",
+        "startSec": 37.62,
+        "endSec": 37.74,
+        "emphasis": false
+      },
+      {
+        "text": "ago.",
+        "startSec": 37.86,
+        "endSec": 38.46,
+        "emphasis": false
+      },
+      {
+        "text": "Leo...",
+        "startSec": 39.01,
+        "endSec": 39.89,
+        "emphasis": false
+      },
+      {
+        "text": "the",
+        "startSec": 39.97,
+        "endSec": 40.13,
+        "emphasis": false
+      },
+      {
+        "text": "town",
+        "startSec": 40.29,
+        "endSec": 40.45,
+        "emphasis": false
+      },
+      {
+        "text": "is",
+        "startSec": 40.53,
+        "endSec": 40.77,
+        "emphasis": false
+      },
+      {
+        "text": "built",
+        "startSec": 40.93,
+        "endSec": 41.09,
+        "emphasis": false
+      },
+      {
+        "text": "on",
+        "startSec": 41.17,
+        "endSec": 41.25,
+        "emphasis": false
+      },
+      {
+        "text": "a",
+        "startSec": 41.33,
+        "endSec": 41.41,
+        "emphasis": false
+      },
+      {
+        "text": "clock.",
+        "startSec": 41.61,
+        "endSec": 42.37,
+        "emphasis": true
+      },
+      {
+        "text": "Every",
+        "startSec": 42.45,
+        "endSec": 42.77,
+        "emphasis": false
+      },
+      {
+        "text": "hour,",
+        "startSec": 42.93,
+        "endSec": 43.17,
+        "emphasis": false
+      },
+      {
+        "text": "it",
+        "startSec": 43.25,
+        "endSec": 43.41,
+        "emphasis": false
+      },
+      {
+        "text": "takes",
+        "startSec": 43.57,
+        "endSec": 43.73,
+        "emphasis": false
+      },
+      {
+        "text": "people",
+        "startSec": 43.89,
+        "endSec": 44.05,
+        "emphasis": false
+      },
+      {
+        "text": "to",
+        "startSec": 44.13,
+        "endSec": 44.21,
+        "emphasis": false
+      },
+      {
+        "text": "hold",
+        "startSec": 44.29,
+        "endSec": 44.45,
+        "emphasis": false
+      },
+      {
+        "text": "it",
+        "startSec": 44.53,
+        "endSec": 44.61,
+        "emphasis": false
+      },
+      {
+        "text": "back.",
+        "startSec": 44.69,
+        "endSec": 45.41,
+        "emphasis": false
+      },
+      {
+        "text": "It's",
+        "startSec": 45.787,
+        "endSec": 45.97,
+        "emphasis": false
+      },
+      {
+        "text": "one",
+        "startSec": 46.05,
+        "endSec": 46.13,
+        "emphasis": false
+      },
+      {
+        "text": "minute",
+        "startSec": 46.29,
+        "endSec": 46.53,
+        "emphasis": false
+      },
+      {
+        "text": "to",
+        "startSec": 46.61,
+        "endSec": 46.69,
+        "emphasis": false
+      },
+      {
+        "text": "zero.",
+        "startSec": 46.77,
+        "endSec": 47.49,
+        "emphasis": true
+      },
+      {
+        "text": "Above",
+        "startSec": 48.06,
+        "endSec": 48.3,
+        "emphasis": false
+      },
+      {
+        "text": "us,",
+        "startSec": 48.38,
+        "endSec": 48.86,
+        "emphasis": false
+      },
+      {
+        "text": "the",
+        "startSec": 48.94,
+        "endSec": 49.02,
+        "emphasis": false
+      },
+      {
+        "text": "bell",
+        "startSec": 49.14,
+        "endSec": 49.26,
+        "emphasis": true
+      },
+      {
+        "text": "rings...",
+        "startSec": 49.3,
+        "endSec": 50.14,
+        "emphasis": false
+      },
+      {
+        "text": "once.",
+        "startSec": 50.34,
+        "endSec": 51.02,
+        "emphasis": true
+      },
+      {
+        "text": "Comment",
+        "startSec": 53.83,
+        "endSec": 54.15,
+        "emphasis": false
+      },
+      {
+        "text": "ZERO",
+        "startSec": 54.23,
+        "endSec": 54.63,
+        "emphasis": true
+      },
+      {
+        "text": "for",
+        "startSec": 54.71,
+        "endSec": 54.79,
+        "emphasis": false
+      },
+      {
+        "text": "part",
+        "startSec": 54.87,
+        "endSec": 55.11,
+        "emphasis": false
+      },
+      {
+        "text": "two.",
+        "startSec": 55.23,
+        "endSec": 55.67,
+        "emphasis": false
+      }
+    ]
+  },
+  "audio": {
+    "voiceover": [
+      {
+        "src": "voz/ct-leo.mp3",
+        "startSec": 0.3,
+        "trimStartSec": 0,
+        "durationSec": 38.2,
+        "volume": 1,
+        "playbackRate": 1,
+        "fadeInSec": 0.02,
+        "fadeOutSec": 0.04
+      },
+      {
+        "src": "voz/ct-dad.mp3",
+        "startSec": 38.95,
+        "trimStartSec": 0.1,
+        "durationSec": 8.62,
+        "volume": 1.05,
+        "playbackRate": 1,
+        "fadeInSec": 0.02,
+        "fadeOutSec": 0.04
+      },
+      {
+        "src": "voz/ct-leo.mp3",
+        "startSec": 48.02,
+        "trimStartSec": 38.2,
+        "durationSec": 3.04,
+        "volume": 1,
+        "playbackRate": 1,
+        "fadeInSec": 0.02,
+        "fadeOutSec": 0.04
+      },
+      {
+        "src": "voz/ct-leo.mp3",
+        "startSec": 53.79,
+        "trimStartSec": 41.24,
+        "durationSec": 2.06,
+        "volume": 1,
+        "playbackRate": 1,
+        "fadeInSec": 0.02,
+        "fadeOutSec": 0.04
+      }
+    ],
+    "music": {
+      "src": "music/clock-town-trilha.wav",
+      "startSec": 0,
+      "trimStartSec": 0,
+      "volume": 0.9,
+      "loop": false,
+      "fadeInSec": 0.2,
+      "fadeOutSec": 0.6,
+      "ducking": {
+        "enabled": true,
+        "duckToVolume": 0.55,
+        "attackSec": 0.12,
+        "releaseSec": 0.3
+      }
+    },
+    "sfx": []
+  }
+}

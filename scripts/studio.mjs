@@ -1174,7 +1174,7 @@ async function main() {
       cliArgs.push(`--concurrency=${flags.concurrency}`);
     } else {
       const rawJson = fs.readFileSync(abs, "utf8");
-      if (/"(elevator-3d|floor50-3d|locker-3d|bus-3d|marmita-3d|letter-3d|space-3d)"/.test(rawJson)) {
+      if (/"(elevator-3d|floor50-3d|roblox-steps-3d|roblox-lurker-3d|roblox-lurker-v2-3d|roblox-lurker-v3-3d|clock-town-3d|comeback-3d|locker-3d|bus-3d|marmita-3d|letter-3d|space-3d)"/.test(rawJson)) {
         cliArgs.push("--concurrency=3");
       }
     }
