@@ -613,3 +613,52 @@ Antes de animar, pense como diretor e não só como editor. Para cada plano, res
 - **Ambiente vivo:** árvores com vento, carro passando na rua, vapor de bueiro, letreiro "OPEN 24/7" falhando, gota fazendo ondas na poça, cortina mexendo.
 - **Câmera com motivo:** aproximação lenta na descoberta (olhos), câmera alta olhando para baixo no "every way I go", câmera baixa olhando para cima no "shine", câmera na mão no pânico e na corrida.
 - **Erros desta rodada (já na lista da 10.15):** ação forte empurrou o rosto para fora do quadro ("Ow!"): confira o enquadramento NO PICO da ação, não no começo do plano; inclinação maior levou as pernas sentadas do tio para a câmera: plano de 3/4; personagem recuando entrou na linha câmera → olho da janela: câmera mais alta, por cima do ombro.
+
+---
+
+## 11. Base de conhecimento de animação 3D/2D (enviada pelo usuário em 11/12/2026)
+O documento inteiro está em **`docs/base-conhecimento-animacao.md`** (carregado sempre pelo `CLAUDE.md`). Ele cobre os 12 princípios, o pipeline 3D/2D, lente, luz, cor, retenção, som e vocabulário para IA generativa. **Consulte antes de todo vídeo animado.** Esta seção traduz a base para as ferramentas deste estúdio (Three.js + Remotion). O que o usuário já tinha reprovado (whoosh em transição, whip como transição) foi retirado da base a pedido dele.
+
+### 11.1 Os 12 princípios no nosso código
+| Princípio | Ferramenta aqui | Observação |
+|---|---|---|
+| Comprimir e esticar | `squash` do `RobloxR6` (volume constante, base nos pés); `jumpCycle` | Objetos também: `squash()` do `CartoonFx` na batida |
+| Antecipação | `keyed`/`key1` com uma pose contrária antes da ação | Ação rápida: 3–6 quadros a 24 fps = **0,1–0,25 s**. Esforço pesado (erguer carro) pode durar mais |
+| Encenação | Câmera + luz | O cenário não pode disputar contraste/saturação com o personagem: fundo mais escuro ou menos saturado, luz de recorte no personagem |
+| Pose a pose / direto | `keyed` para atuação; função de `t` para partículas, chuva, vapor, vagalumes | |
+| Continuidade e sobreposição | `settle()` e atraso (`key1(t - 0.08, ...)`) | Acessórios (boné, cabelo, rabo, mochila) devem seguir com atraso: ainda falta no `RobloxR6` (backlog) |
+| Acelerar e desacelerar | Easing `io`/`in`/`out`/`back`; nunca `lin` em atuação | |
+| Arcos | Trilhas de x e y com easings diferentes, ou um `sin` de arco somado | Mão e cabeça em linha reta parecem robô. Ainda pouco usado (backlog) |
+| Ação secundária | `idle` do `RobloxR6` (respiração, olhar, piscar) | Não pode roubar a cena |
+| Timing | Render a 60 fps | Opção estilizada: "animação em 2" (12 fps) só num momento de impacto, quantizando `t` (`Math.floor(t*12)/12`). Experimento, não padrão |
+| Exagero | Poses além do real | Só nas partes engraçadas (10.15); no drama, exagerar a pausa |
+| Pose sólida, sem gêmeos | Defasar um lado (~0,06–0,1 s) ou mudar a amplitude | Contraposto: peso num quadril (`idle` já faz) |
+| Apelo | `RobloxR6` + rostos expressivos | |
+
+### 11.2 Lente: FOV do Three.js → milímetros (vertical 9:16)
+No 9:16, a altura do quadro é o lado de 36 mm: `mm ≈ 18 / tan(fov/2)`.
+- `fov 70` ≈ 26 mm (grande-angular: ação, POV, corredor, humor absurdo);
+- `fov 50` ≈ 39 mm (padrão: narrativa, diálogo);
+- `fov 30` ≈ 67 mm; `fov 24` ≈ 85 mm (close emocional, fundo comprimido).
+Close de emoção = FOV fechado com a câmera mais longe, não FOV aberto colado no rosto (que distorce).
+
+### 11.3 Luz, atmosfera e cor
+- **Três pontos em todo plano com personagem:** key (~45°, quente no rosto), fill (mais fraca, temperatura oposta) e **rim/contraluz atrás do personagem** (indispensável: é o que resolve "personagem escuro sumindo no fundo escuro", erro que já se repetiu várias vezes).
+- **Volumetria:** a névoa (`fog`) já existe. Raios de luz = plano aditivo só nos planos abertos (10.7: a faixa na frente da câmera estraga o close).
+- **Cor:** teal & orange (sombras azul-petróleo, pele e luzes quentes) é o padrão da noite; *color pop* (tudo dessaturado e um elemento vibrante) serve para o objeto da história (vagalume, contador, bilhete). Roteiro de cor por ato (10.19).
+- **Profundidade de campo:** ainda não temos pós-processamento de desfoque; até ter, separe planos com névoa, luz e cenário menos saturado (backlog: testar DoF no `@react-three/postprocessing`).
+
+### 11.4 Retenção
+- **Movimento já no quadro 1.** Nada de tela preta nem câmera parada esperando: o gancho começa com ação acontecendo (o leão já está erguendo o carro).
+- Troca de ângulo ou micro-evento a cada 2–3 s (já é a nossa regra de 1–3 s).
+- Final que convida a rever: quando der, a última imagem conversa com a primeira (loop), ou a pergunta do CTA faz voltar ao vídeo.
+- Checklist da base (silhueta 9:16 e zonas seguras, peso e física, separação de planos, gancho em 1,5 s, loop/compartilhamento) entrou no QA do `/historia`.
+
+### 11.5 Som
+- **Foley** detalhado de toda ação visível (passos, tecido, clique, vento): já é a nossa regra.
+- **Grave de impacto (40–80 Hz)** no quadro exato da colisão ou do achatamento dá peso no alto-falante do celular: usar no "pá!", na batida de porta e na freada.
+- Som de passagem só quando um OBJETO passa rápido na tela (patinete, carro, bola), como parte da cena.
+
+### 11.6 Escolhas do estúdio
+- **Câmera:** a câmera tem deriva suave em todo plano (`lerpCam` + easing); a câmera na mão (`handheld`) fica só no pânico e na ação, para ter significado.
+- **Estilos para IA generativa (Spider-Verse, cel shading, Pixar, massinha):** o vocabulário da seção 6 da base serve para pedir imagens/vídeos a outras IAs e para propor estilos novos ao usuário. O padrão aprovado continua sendo Roblox R6 (10.16).

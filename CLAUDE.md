@@ -2,6 +2,7 @@
 
 @AI_EDITOR_GUIDE.md
 @VIRAL_PLAYBOOK.md
+@docs/base-conhecimento-animacao.md
 
 ## Regras Rápidas para o Claude Code
 
@@ -42,3 +43,4 @@
    - (O Remotion Studio padrão em `http://localhost:3000` também atualiza `Live-Projects` automaticamente.)
 6. **Arquivos de mídia**: Vídeos, imagens, músicas e locuções devem ficar dentro de `public/`. Os 8 SFX embutidos (`whoosh`, `whoosh-soft`, `pop`, `ding`, `riser`, `click`, `boom`, `chime`) já estão em `public/sfx/`.
 7. Se alterar código em `src/`, rode `npm run lint` e garanta zero erros.
+8. **Direção de animação (todo vídeo animado):** consulte `docs/base-conhecimento-animacao.md` (12 princípios, lente, luz de três pontos com contraluz, cor, retenção, som) e a tradução dela para este estúdio em `VIRAL_PLAYBOOK.md` seção 11 (+ 10.18/10.19). Atuação em poses-chave com `src/components/three/animKeys.ts` (antecipação, passar do ponto, continuação, sem braços gêmeos), nunca seno contínuo.

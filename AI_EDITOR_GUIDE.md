@@ -3,6 +3,8 @@
 This studio is a **declarative, multi-track NLE (Non-Linear Video Editor)** built on Remotion 4 + Zod v4, designed so AI agents can direct, cut, caption, color-grade, and render **professional Short-Form (9:16)** and **Long-Form (16:9 / 4K)** videos without writing fragile boilerplate React code for every video.
 
 > **Viral Storytelling, Voiceover (ElevenLabs) & Production Learnings**: Also consult `VIRAL_PLAYBOOK.md` whenever writing viral story scripts, generating PT-BR voiceovers (`Micael - Narrador`, `eleven_v4`, `generations_count: 1`, `eleven_scribe_v1`), framing vertical 3D/2D animations, or exporting deliverables (`-14 LUFS`, ASCII filenames).
+>
+> **Animation Direction (any animated video)**: consult `docs/base-conhecimento-animacao.md` (12 principles, lenses, three-point lighting with rim light, color, retention, sound design) and its studio translation in `VIRAL_PLAYBOOK.md` section 11. Act in key poses with `src/components/three/animKeys.ts`.
 
 ---
 

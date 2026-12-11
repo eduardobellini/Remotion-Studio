@@ -2,7 +2,7 @@ Crie um vídeo curto 3D de curiosidade (9:16, 60fps) sobre:
 
 $ARGUMENTS
 
-Siga a seção 9 de `VIRAL_PLAYBOOK.md` (formato validado da viúva negra):
+Siga a seção 9 de `VIRAL_PLAYBOOK.md` (formato validado da viúva negra) e a direção de animação da seção 11 + `docs/base-conhecimento-animacao.md` (movimento já no quadro 1, luz de três pontos com contraluz, lente com motivo, peso e física críveis):
 1. Se vier uma lista, escolha a melhor curiosidade (9.1) e diga o porquê.
 2. Escreva o roteiro com gancho forte nos 3 primeiros segundos, escala do dia a dia, apelido/imagem mental, recorde, virada e final aberto com "Comenta PARTE 2" (9.2). Números só verdadeiros, com fonte. Mostre o roteiro ao usuário.
 3. Gere a voz (Paulo ou Marx, `eleven_v4`, `generations_count: 1`), salve o mp3 em `public/voz/<slug>.mp3` e os tempos das palavras em `public/voz/words/<slug>.json`.
