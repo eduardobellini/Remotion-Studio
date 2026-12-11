@@ -1,0 +1,1833 @@
+{
+  "version": "1.0",
+  "title": "Monster Under the Bridge",
+  "format": "short-9x16",
+  "fps": 60,
+  "brand": {
+    "primaryColor": "#ffb347",
+    "secondaryColor": "#5cc8ff",
+    "accentColor": "#FACC15",
+    "backgroundColor": "#0b1020",
+    "surfaceColor": "#111827",
+    "textColor": "#FAFAFA",
+    "mutedTextColor": "#CBD5E1",
+    "channelName": "Remotion AI Studio",
+    "channelHandle": "@remotionstudio"
+  },
+  "look": {
+    "preset": "cinematic",
+    "brightness": 1.04,
+    "contrast": 1.05,
+    "saturation": 1.06,
+    "vignette": 0.16,
+    "filmGrain": 0.03,
+    "letterbox": false,
+    "showSafeZones": false
+  },
+  "flow": {
+    "enabled": true,
+    "defaultTransition": "smooth-fade",
+    "defaultTransitionDurationSec": 0.3,
+    "overrideCuts": false,
+    "cameraDrift": 0.35
+  },
+  "chrome": {
+    "showProgressBar": true,
+    "progressBarPosition": "top",
+    "showChapterBar": false,
+    "showWatermark": false,
+    "showWaveform": false
+  },
+  "scenes": [
+    {
+      "id": "scene-01-mb-hook",
+      "name": "01 Olhos gigantes abrem no escuro do arco da ponte (camera baixa, 26 mm)",
+      "durationSec": 4.42,
+      "layout": "full",
+      "proceduralBackground": {
+        "preset": "monster-3d",
+        "shot": "mb-hook",
+        "faces": {
+          "cue": "0"
+        },
+        "talk": [],
+        "beats": [],
+        "speed": 1
+      },
+      "overlays": [
+        {
+          "type": "hook",
+          "position": "upper-third",
+          "eyebrow": "IN THIS WORLD",
+          "title": "Ask the monster ONE question.",
+          "highlightWord": "ONE",
+          "subtitle": "If it answers right… you vanish.",
+          "sfx": "none",
+          "startSec": 0.15,
+          "durationSec": 4.02
+        }
+      ]
+    },
+    {
+      "id": "scene-02-mb-square",
+      "name": "02 Praca, manha: faixa QUESTION DAY, multidao, bandeirinhas, pombos",
+      "durationSec": 3.94,
+      "layout": "full",
+      "proceduralBackground": {
+        "preset": "monster-3d",
+        "shot": "mb-square",
+        "faces": {
+          "cue": "0.15"
+        },
+        "talk": [],
+        "beats": [],
+        "speed": 1
+      },
+      "overlays": [],
+      "transition": {
+        "type": "smooth-fade",
+        "durationSec": 0.3,
+        "sfx": "none",
+        "sfxVolume": 0
+      }
+    },
+    {
+      "id": "scene-03-mb-wall",
+      "name": "03 Mural dos sumidos: retratos, velas, flores (aproximacao lenta)",
+      "durationSec": 3.39,
+      "layout": "full",
+      "proceduralBackground": {
+        "preset": "monster-3d",
+        "shot": "mb-wall",
+        "faces": {
+          "cue": "0.15"
+        },
+        "talk": [],
+        "beats": [],
+        "speed": 1
+      },
+      "overlays": [],
+      "transition": {
+        "type": "smooth-fade",
+        "durationSec": 0.3,
+        "sfx": "none",
+        "sfxVolume": 0
+      }
+    },
+    {
+      "id": "scene-04-mb-board",
+      "name": "04 Painel de sorteio girando as letras ate L-I-L-Y",
+      "durationSec": 2.105,
+      "layout": "full",
+      "proceduralBackground": {
+        "preset": "monster-3d",
+        "shot": "mb-board",
+        "faces": {
+          "cue": "0.15"
+        },
+        "talk": [],
+        "beats": [
+          1.53
+        ],
+        "speed": 1
+      },
+      "overlays": [],
+      "transition": {
+        "type": "smooth-fade",
+        "durationSec": 0.3,
+        "sfx": "none",
+        "sfxVolume": 0
+      }
+    },
+    {
+      "id": "scene-05-mb-picked",
+      "name": "05 Close 85 mm: a Lily gela, recua e aperta a alca da mochila",
+      "durationSec": 1.665,
+      "layout": "full",
+      "proceduralBackground": {
+        "preset": "monster-3d",
+        "shot": "mb-picked",
+        "faces": {
+          "cue": "0.175"
+        },
+        "talk": [],
+        "beats": [
+          0.275
+        ],
+        "speed": 1
+      },
+      "overlays": [],
+      "transition": {
+        "type": "whip-right",
+        "durationSec": 0.35,
+        "sfx": "none",
+        "sfxVolume": 0
+      }
+    },
+    {
+      "id": "scene-06-mb-crowd",
+      "name": "06 Por cima do ombro dela: a multidao vira para olhar",
+      "durationSec": 2.05,
+      "layout": "full",
+      "proceduralBackground": {
+        "preset": "monster-3d",
+        "shot": "mb-crowd",
+        "faces": {
+          "cue": "0.15"
+        },
+        "talk": [],
+        "beats": [],
+        "speed": 1
+      },
+      "overlays": [],
+      "transition": {
+        "type": "smooth-fade",
+        "durationSec": 0.3,
+        "sfx": "none",
+        "sfxVolume": 0
+      }
+    },
+    {
+      "id": "scene-07-mb-tom",
+      "name": "07 Flashback sepia, mesmo enquadramento da ponte: Tom confiante contando nos dedos",
+      "durationSec": 3.34,
+      "layout": "full",
+      "proceduralBackground": {
+        "preset": "monster-3d",
+        "shot": "mb-tom",
+        "faces": {
+          "cue": "0.15"
+        },
+        "talk": [],
+        "beats": [],
+        "speed": 1
+      },
+      "overlays": [],
+      "transition": {
+        "type": "smooth-fade",
+        "durationSec": 0.3,
+        "sfx": "none",
+        "sfxVolume": 0
+      }
+    },
+    {
+      "id": "scene-08-mb-tom-ask",
+      "name": "08 Tom pergunta a conta, peito estufado",
+      "durationSec": 4.25,
+      "layout": "full",
+      "proceduralBackground": {
+        "preset": "monster-3d",
+        "shot": "mb-tom-ask",
+        "faces": {
+          "cue": "0.15"
+        },
+        "talk": [
+          {
+            "who": "tom",
+            "startSec": 0.48,
+            "endSec": 0.72
+          },
+          {
+            "who": "tom",
+            "startSec": 0.8,
+            "endSec": 2.72
+          },
+          {
+            "who": "tom",
+            "startSec": 2.92,
+            "endSec": 3.12
+          },
+          {
+            "who": "tom",
+            "startSec": 3.2,
+            "endSec": 4
+          }
+        ],
+        "beats": [
+          0.5
+        ],
+        "speed": 1
+      },
+      "overlays": [],
+      "transition": {
+        "type": "smooth-fade",
+        "durationSec": 0.3,
+        "sfx": "none",
+        "sfxVolume": 0
+      }
+    },
+    {
+      "id": "scene-09-mb-tom-answer",
+      "name": "09 O monstro responde com a voz do professor; o Tom arregala os olhos",
+      "durationSec": 4.475,
+      "layout": "full",
+      "proceduralBackground": {
+        "preset": "monster-3d",
+        "shot": "mb-tom-answer",
+        "faces": {
+          "cue": "0.15"
+        },
+        "talk": [
+          {
+            "who": "tom",
+            "startSec": 0,
+            "endSec": 0.05
+          },
+          {
+            "who": "monster",
+            "startSec": 0.76,
+            "endSec": 4.2
+          }
+        ],
+        "beats": [
+          0.45
+        ],
+        "speed": 1
+      },
+      "overlays": [],
+      "transition": {
+        "type": "smooth-fade",
+        "durationSec": 0.3,
+        "sfx": "none",
+        "sfxVolume": 0
+      }
+    },
+    {
+      "id": "scene-10-mb-tom-vanish",
+      "name": "10 Flash: o Tom vira faiscas e some. Gone.",
+      "durationSec": 1.555,
+      "layout": "full",
+      "proceduralBackground": {
+        "preset": "monster-3d",
+        "shot": "mb-tom-vanish",
+        "faces": {
+          "cue": "0.125"
+        },
+        "talk": [],
+        "beats": [
+          0.175
+        ],
+        "speed": 1
+      },
+      "overlays": [],
+      "transition": {
+        "type": "flash",
+        "durationSec": 0.25,
+        "sfx": "none",
+        "sfxVolume": 0
+      }
+    },
+    {
+      "id": "scene-11-mb-teacher",
+      "name": "11 O professor na margem, mao na boca: era a voz dele",
+      "durationSec": 2.51,
+      "layout": "full",
+      "proceduralBackground": {
+        "preset": "monster-3d",
+        "shot": "mb-teacher",
+        "faces": {
+          "cue": "0.15"
+        },
+        "talk": [],
+        "beats": [],
+        "speed": 1
+      },
+      "overlays": [],
+      "transition": {
+        "type": "smooth-fade",
+        "durationSec": 0.3,
+        "sfx": "none",
+        "sfxVolume": 0
+      }
+    },
+    {
+      "id": "scene-12-mb-joe",
+      "name": "12 Flashback na chuva fina: Joe velho com guarda-chuva fechado e uma foto",
+      "durationSec": 2.64,
+      "layout": "full",
+      "proceduralBackground": {
+        "preset": "monster-3d",
+        "shot": "mb-joe",
+        "faces": {
+          "cue": "0.15"
+        },
+        "talk": [],
+        "beats": [],
+        "speed": 1
+      },
+      "overlays": [],
+      "transition": {
+        "type": "smooth-fade",
+        "durationSec": 0.3,
+        "sfx": "none",
+        "sfxVolume": 0
+      }
+    },
+    {
+      "id": "scene-13-mb-joe-photo",
+      "name": "13 Close 85 mm: a foto da esposa nas maos dele",
+      "durationSec": 2.87,
+      "layout": "full",
+      "proceduralBackground": {
+        "preset": "monster-3d",
+        "shot": "mb-joe-photo",
+        "faces": {
+          "cue": "0.15"
+        },
+        "talk": [],
+        "beats": [],
+        "speed": 1
+      },
+      "overlays": [],
+      "transition": {
+        "type": "smooth-fade",
+        "durationSec": 0.3,
+        "sfx": "none",
+        "sfxVolume": 0
+      }
+    },
+    {
+      "id": "scene-14-mb-joe-answer",
+      "name": "14 Take your umbrella, Joe: a voz dela; ele sorri",
+      "durationSec": 2.67,
+      "layout": "full",
+      "proceduralBackground": {
+        "preset": "monster-3d",
+        "shot": "mb-joe-answer",
+        "faces": {
+          "cue": "0.15"
+        },
+        "talk": [
+          {
+            "who": "monster",
+            "startSec": 0.66,
+            "endSec": 0.9
+          },
+          {
+            "who": "monster",
+            "startSec": 0.98,
+            "endSec": 1.06
+          },
+          {
+            "who": "monster",
+            "startSec": 1.18,
+            "endSec": 1.62
+          },
+          {
+            "who": "monster",
+            "startSec": 1.7,
+            "endSec": 2.42
+          }
+        ],
+        "beats": [
+          0.55
+        ],
+        "speed": 1
+      },
+      "overlays": [],
+      "transition": {
+        "type": "smooth-fade",
+        "durationSec": 0.3,
+        "sfx": "none",
+        "sfxVolume": 0
+      }
+    },
+    {
+      "id": "scene-15-mb-joe-vanish",
+      "name": "15 Ele abre o guarda-chuva sorrindo e vira luz; o guarda-chuva cai",
+      "durationSec": 3.3,
+      "layout": "full",
+      "proceduralBackground": {
+        "preset": "monster-3d",
+        "shot": "mb-joe-vanish",
+        "faces": {
+          "cue": "0.15"
+        },
+        "talk": [
+          {
+            "who": "monster",
+            "startSec": 0,
+            "endSec": 0.05
+          }
+        ],
+        "beats": [
+          2.22
+        ],
+        "speed": 1
+      },
+      "overlays": [],
+      "transition": {
+        "type": "smooth-fade",
+        "durationSec": 0.3,
+        "sfx": "none",
+        "sfxVolume": 0
+      }
+    },
+    {
+      "id": "scene-16-mb-walk",
+      "name": "16 Rua ao entardecer: Lily andando ate a ponte (camera na mao leve)",
+      "durationSec": 3.58,
+      "layout": "full",
+      "proceduralBackground": {
+        "preset": "monster-3d",
+        "shot": "mb-walk",
+        "faces": {
+          "cue": "0.15"
+        },
+        "talk": [],
+        "beats": [
+          1.35
+        ],
+        "speed": 1
+      },
+      "overlays": [],
+      "transition": {
+        "type": "smooth-fade",
+        "durationSec": 0.3,
+        "sfx": "none",
+        "sfxVolume": 0
+      }
+    },
+    {
+      "id": "scene-17-mb-high",
+      "name": "17 Camera alta: ela pequena na margem, para, olha para tras e segue",
+      "durationSec": 3.4,
+      "layout": "full",
+      "proceduralBackground": {
+        "preset": "monster-3d",
+        "shot": "mb-high",
+        "faces": {
+          "cue": "0.15"
+        },
+        "talk": [],
+        "beats": [
+          1.15
+        ],
+        "speed": 1
+      },
+      "overlays": [],
+      "transition": {
+        "type": "smooth-fade",
+        "durationSec": 0.3,
+        "sfx": "none",
+        "sfxVolume": 0
+      }
+    },
+    {
+      "id": "scene-18-mb-rail",
+      "name": "18 Na pedra das perguntas: mao tremendo no corrimao (aproximacao lenta)",
+      "durationSec": 3.75,
+      "layout": "full",
+      "proceduralBackground": {
+        "preset": "monster-3d",
+        "shot": "mb-rail",
+        "faces": {
+          "cue": "0.15"
+        },
+        "talk": [],
+        "beats": [],
+        "speed": 1
+      },
+      "overlays": [],
+      "transition": {
+        "type": "smooth-fade",
+        "durationSec": 0.3,
+        "sfx": "none",
+        "sfxVolume": 0
+      }
+    },
+    {
+      "id": "scene-19-mb-ask",
+      "name": "19 What's... your name? (antecipacao antes de falar)",
+      "durationSec": 3.33,
+      "layout": "full",
+      "proceduralBackground": {
+        "preset": "monster-3d",
+        "shot": "mb-ask",
+        "faces": {
+          "cue": "0.15"
+        },
+        "talk": [
+          {
+            "who": "lily",
+            "startSec": 0.92,
+            "endSec": 1.72
+          },
+          {
+            "who": "lily",
+            "startSec": 2.04,
+            "endSec": 2.28
+          },
+          {
+            "who": "lily",
+            "startSec": 2.36,
+            "endSec": 3.08
+          }
+        ],
+        "beats": [
+          0.75
+        ],
+        "speed": 1
+      },
+      "overlays": [],
+      "transition": {
+        "type": "smooth-fade",
+        "durationSec": 0.3,
+        "sfx": "none",
+        "sfxVolume": 0
+      }
+    },
+    {
+      "id": "scene-20-mb-eyes",
+      "name": "20 Corte seco: close dos olhos; a boca abre e nada sai. Nothing.",
+      "durationSec": 4.16,
+      "layout": "full",
+      "proceduralBackground": {
+        "preset": "monster-3d",
+        "shot": "mb-eyes",
+        "faces": {
+          "cue": "0"
+        },
+        "talk": [],
+        "beats": [
+          0.35
+        ],
+        "speed": 1
+      },
+      "overlays": [],
+      "transition": {
+        "type": "cut",
+        "durationSec": 0,
+        "sfx": "none",
+        "sfxVolume": 0
+      }
+    },
+    {
+      "id": "scene-21-mb-level",
+      "name": "21 O monstro na altura dos olhos: azul-frio vira ambar",
+      "durationSec": 2.36,
+      "layout": "full",
+      "proceduralBackground": {
+        "preset": "monster-3d",
+        "shot": "mb-level",
+        "faces": {
+          "cue": "0.15"
+        },
+        "talk": [],
+        "beats": [],
+        "speed": 1
+      },
+      "overlays": [],
+      "transition": {
+        "type": "smooth-fade",
+        "durationSec": 0.3,
+        "sfx": "none",
+        "sfxVolume": 0
+      }
+    },
+    {
+      "id": "scene-22-mb-cry",
+      "name": "22 Lagrimas enormes; ele baixa a cabeca; ela solta o corrimao e se aproxima",
+      "durationSec": 2.56,
+      "layout": "full",
+      "proceduralBackground": {
+        "preset": "monster-3d",
+        "shot": "mb-cry",
+        "faces": {
+          "cue": "0.15"
+        },
+        "talk": [],
+        "beats": [
+          0.35
+        ],
+        "speed": 1
+      },
+      "overlays": [],
+      "transition": {
+        "type": "smooth-fade",
+        "durationSec": 0.3,
+        "sfx": "none",
+        "sfxVolume": 0
+      }
+    },
+    {
+      "id": "scene-23-mb-reach",
+      "name": "23 Silencio: ela estende a mao para ele",
+      "durationSec": 1.45,
+      "layout": "full",
+      "proceduralBackground": {
+        "preset": "monster-3d",
+        "shot": "mb-reach",
+        "faces": {
+          "cue": "0.15"
+        },
+        "talk": [],
+        "beats": [
+          0.35
+        ],
+        "speed": 1
+      },
+      "overlays": [],
+      "transition": {
+        "type": "smooth-fade",
+        "durationSec": 0.3,
+        "sfx": "none",
+        "sfxVolume": 0
+      }
+    },
+    {
+      "id": "scene-24-mb-final",
+      "name": "24 Plano aberto: os dois na ponte; CTA",
+      "durationSec": 4.41,
+      "layout": "full",
+      "proceduralBackground": {
+        "preset": "monster-3d",
+        "shot": "mb-final",
+        "faces": {
+          "cue": "0.15"
+        },
+        "talk": [],
+        "beats": [],
+        "speed": 1
+      },
+      "overlays": [
+        {
+          "type": "cta",
+          "position": "upper-third",
+          "eyebrow": "IN THIS WORLD",
+          "title": "Name the monster",
+          "highlightWord": "monster",
+          "subtitle": "Comment its name 👇 the top one is Part 2",
+          "buttonText": "PART 2?",
+          "sfx": "none",
+          "animation": "pop",
+          "startSec": 0.25,
+          "durationSec": 4.16
+        }
+      ],
+      "transition": {
+        "type": "smooth-fade",
+        "durationSec": 0.3,
+        "sfx": "none",
+        "sfxVolume": 0
+      }
+    }
+  ],
+  "captions": {
+    "enabled": true,
+    "style": "hormozi",
+    "position": "bottom",
+    "maxWordsPerGroup": 3,
+    "highlightColor": "#FACC15",
+    "words": [
+      {
+        "text": "In",
+        "startSec": 0.38,
+        "endSec": 0.54,
+        "emphasis": false
+      },
+      {
+        "text": "my",
+        "startSec": 0.62,
+        "endSec": 0.86,
+        "emphasis": false
+      },
+      {
+        "text": "town,",
+        "startSec": 1.06,
+        "endSec": 1.46,
+        "emphasis": false
+      },
+      {
+        "text": "a",
+        "startSec": 1.66,
+        "endSec": 1.74,
+        "emphasis": false
+      },
+      {
+        "text": "monster",
+        "startSec": 1.82,
+        "endSec": 2.3,
+        "emphasis": true
+      },
+      {
+        "text": "lives",
+        "startSec": 2.38,
+        "endSec": 2.62,
+        "emphasis": false
+      },
+      {
+        "text": "under",
+        "startSec": 2.74,
+        "endSec": 2.86,
+        "emphasis": false
+      },
+      {
+        "text": "the",
+        "startSec": 2.9,
+        "endSec": 2.94,
+        "emphasis": false
+      },
+      {
+        "text": "old",
+        "startSec": 3.02,
+        "endSec": 3.18,
+        "emphasis": false
+      },
+      {
+        "text": "bridge.",
+        "startSec": 3.26,
+        "endSec": 4.06,
+        "emphasis": true
+      },
+      {
+        "text": "Once",
+        "startSec": 4.53,
+        "endSec": 4.69,
+        "emphasis": false
+      },
+      {
+        "text": "a",
+        "startSec": 4.77,
+        "endSec": 4.85,
+        "emphasis": false
+      },
+      {
+        "text": "year,",
+        "startSec": 4.93,
+        "endSec": 5.33,
+        "emphasis": false
+      },
+      {
+        "text": "someone",
+        "startSec": 5.49,
+        "endSec": 5.73,
+        "emphasis": false
+      },
+      {
+        "text": "has",
+        "startSec": 5.81,
+        "endSec": 5.97,
+        "emphasis": false
+      },
+      {
+        "text": "to",
+        "startSec": 6.01,
+        "endSec": 6.05,
+        "emphasis": false
+      },
+      {
+        "text": "ask",
+        "startSec": 6.13,
+        "endSec": 6.29,
+        "emphasis": false
+      },
+      {
+        "text": "it",
+        "startSec": 6.37,
+        "endSec": 6.53,
+        "emphasis": false
+      },
+      {
+        "text": "one",
+        "startSec": 6.69,
+        "endSec": 6.85,
+        "emphasis": true
+      },
+      {
+        "text": "question.",
+        "startSec": 6.93,
+        "endSec": 7.69,
+        "emphasis": true
+      },
+      {
+        "text": "If",
+        "startSec": 8.12,
+        "endSec": 8.2,
+        "emphasis": false
+      },
+      {
+        "text": "it",
+        "startSec": 8.24,
+        "endSec": 8.28,
+        "emphasis": false
+      },
+      {
+        "text": "answers",
+        "startSec": 8.36,
+        "endSec": 8.68,
+        "emphasis": false
+      },
+      {
+        "text": "right...",
+        "startSec": 8.76,
+        "endSec": 9.64,
+        "emphasis": false
+      },
+      {
+        "text": "you",
+        "startSec": 9.72,
+        "endSec": 9.8,
+        "emphasis": false
+      },
+      {
+        "text": "vanish.",
+        "startSec": 9.88,
+        "endSec": 10.9,
+        "emphasis": true
+      },
+      {
+        "text": "This",
+        "startSec": 11.2,
+        "endSec": 11.36,
+        "emphasis": false
+      },
+      {
+        "text": "year...",
+        "startSec": 11.44,
+        "endSec": 12.13,
+        "emphasis": false
+      },
+      {
+        "text": "they",
+        "startSec": 13.04,
+        "endSec": 13.12,
+        "emphasis": false
+      },
+      {
+        "text": "picked",
+        "startSec": 13.24,
+        "endSec": 13.36,
+        "emphasis": false
+      },
+      {
+        "text": "me.",
+        "startSec": 13.52,
+        "endSec": 13.96,
+        "emphasis": true
+      },
+      {
+        "text": "Nobody",
+        "startSec": 14.39,
+        "endSec": 14.71,
+        "emphasis": true
+      },
+      {
+        "text": "has",
+        "startSec": 14.79,
+        "endSec": 15.03,
+        "emphasis": false
+      },
+      {
+        "text": "ever",
+        "startSec": 15.19,
+        "endSec": 15.35,
+        "emphasis": false
+      },
+      {
+        "text": "won.",
+        "startSec": 15.47,
+        "endSec": 15.72,
+        "emphasis": true
+      },
+      {
+        "text": "Last",
+        "startSec": 16.21,
+        "endSec": 16.37,
+        "emphasis": false
+      },
+      {
+        "text": "year,",
+        "startSec": 16.45,
+        "endSec": 16.69,
+        "emphasis": false
+      },
+      {
+        "text": "Tom",
+        "startSec": 16.81,
+        "endSec": 16.93,
+        "emphasis": true
+      },
+      {
+        "text": "asked",
+        "startSec": 17.01,
+        "endSec": 17.25,
+        "emphasis": false
+      },
+      {
+        "text": "the",
+        "startSec": 17.33,
+        "endSec": 17.41,
+        "emphasis": false
+      },
+      {
+        "text": "hardest",
+        "startSec": 17.49,
+        "endSec": 17.81,
+        "emphasis": true
+      },
+      {
+        "text": "math",
+        "startSec": 17.89,
+        "endSec": 18.05,
+        "emphasis": false
+      },
+      {
+        "text": "he",
+        "startSec": 18.13,
+        "endSec": 18.21,
+        "emphasis": false
+      },
+      {
+        "text": "knew.",
+        "startSec": 18.29,
+        "endSec": 18.85,
+        "emphasis": false
+      },
+      {
+        "text": "“What's",
+        "startSec": 19.24,
+        "endSec": 19.48,
+        "emphasis": false
+      },
+      {
+        "text": "7,382",
+        "startSec": 19.56,
+        "endSec": 21.48,
+        "emphasis": true
+      },
+      {
+        "text": "times",
+        "startSec": 21.68,
+        "endSec": 21.88,
+        "emphasis": false
+      },
+      {
+        "text": "41?”",
+        "startSec": 21.96,
+        "endSec": 22.76,
+        "emphasis": true
+      },
+      {
+        "text": "“302,662.”",
+        "startSec": 23.47,
+        "endSec": 26.91,
+        "emphasis": true
+      },
+      {
+        "text": "Gone.",
+        "startSec": 27.644,
+        "endSec": 28.29,
+        "emphasis": true
+      },
+      {
+        "text": "And",
+        "startSec": 28.53,
+        "endSec": 28.61,
+        "emphasis": false
+      },
+      {
+        "text": "that",
+        "startSec": 28.69,
+        "endSec": 28.77,
+        "emphasis": false
+      },
+      {
+        "text": "was",
+        "startSec": 28.85,
+        "endSec": 28.93,
+        "emphasis": false
+      },
+      {
+        "text": "our",
+        "startSec": 29.01,
+        "endSec": 29.09,
+        "emphasis": false
+      },
+      {
+        "text": "teacher's",
+        "startSec": 29.17,
+        "endSec": 29.57,
+        "emphasis": false
+      },
+      {
+        "text": "voice.",
+        "startSec": 29.65,
+        "endSec": 30.37,
+        "emphasis": true
+      },
+      {
+        "text": "Old",
+        "startSec": 30.75,
+        "endSec": 30.91,
+        "emphasis": false
+      },
+      {
+        "text": "Joe",
+        "startSec": 30.99,
+        "endSec": 31.23,
+        "emphasis": true
+      },
+      {
+        "text": "didn't",
+        "startSec": 31.31,
+        "endSec": 31.47,
+        "emphasis": false
+      },
+      {
+        "text": "even",
+        "startSec": 31.63,
+        "endSec": 31.79,
+        "emphasis": false
+      },
+      {
+        "text": "try",
+        "startSec": 31.91,
+        "endSec": 32.03,
+        "emphasis": false
+      },
+      {
+        "text": "to",
+        "startSec": 32.11,
+        "endSec": 32.19,
+        "emphasis": false
+      },
+      {
+        "text": "win.",
+        "startSec": 32.31,
+        "endSec": 32.83,
+        "emphasis": false
+      },
+      {
+        "text": "He",
+        "startSec": 33.06,
+        "endSec": 33.14,
+        "emphasis": false
+      },
+      {
+        "text": "asked",
+        "startSec": 33.22,
+        "endSec": 33.46,
+        "emphasis": false
+      },
+      {
+        "text": "for",
+        "startSec": 33.5,
+        "endSec": 33.54,
+        "emphasis": false
+      },
+      {
+        "text": "his",
+        "startSec": 33.66,
+        "endSec": 33.78,
+        "emphasis": false
+      },
+      {
+        "text": "wife's",
+        "startSec": 33.9,
+        "endSec": 34.1,
+        "emphasis": false
+      },
+      {
+        "text": "last",
+        "startSec": 34.26,
+        "endSec": 34.42,
+        "emphasis": false
+      },
+      {
+        "text": "words.",
+        "startSec": 34.5,
+        "endSec": 35.3,
+        "emphasis": false
+      },
+      {
+        "text": "“Take",
+        "startSec": 35.97,
+        "endSec": 36.21,
+        "emphasis": false
+      },
+      {
+        "text": "your",
+        "startSec": 36.29,
+        "endSec": 36.37,
+        "emphasis": false
+      },
+      {
+        "text": "umbrella,",
+        "startSec": 36.49,
+        "endSec": 36.93,
+        "emphasis": true
+      },
+      {
+        "text": "Joe.”",
+        "startSec": 37.01,
+        "endSec": 37.73,
+        "emphasis": true
+      },
+      {
+        "text": "He",
+        "startSec": 38.214,
+        "endSec": 38.23,
+        "emphasis": false
+      },
+      {
+        "text": "smiled.",
+        "startSec": 38.31,
+        "endSec": 39.27,
+        "emphasis": true
+      },
+      {
+        "text": "Then",
+        "startSec": 39.35,
+        "endSec": 39.43,
+        "emphasis": false
+      },
+      {
+        "text": "he",
+        "startSec": 39.51,
+        "endSec": 39.59,
+        "emphasis": false
+      },
+      {
+        "text": "was",
+        "startSec": 39.67,
+        "endSec": 39.83,
+        "emphasis": false
+      },
+      {
+        "text": "gone",
+        "startSec": 39.95,
+        "endSec": 40.07,
+        "emphasis": true
+      },
+      {
+        "text": "too.",
+        "startSec": 40.15,
+        "endSec": 40.71,
+        "emphasis": false
+      },
+      {
+        "text": "That's",
+        "startSec": 41.04,
+        "endSec": 41.28,
+        "emphasis": false
+      },
+      {
+        "text": "when",
+        "startSec": 41.32,
+        "endSec": 41.36,
+        "emphasis": false
+      },
+      {
+        "text": "I",
+        "startSec": 41.6,
+        "endSec": 41.68,
+        "emphasis": false
+      },
+      {
+        "text": "got",
+        "startSec": 41.76,
+        "endSec": 41.84,
+        "emphasis": false
+      },
+      {
+        "text": "it.",
+        "startSec": 41.92,
+        "endSec": 42.32,
+        "emphasis": false
+      },
+      {
+        "text": "It",
+        "startSec": 42.44,
+        "endSec": 42.56,
+        "emphasis": false
+      },
+      {
+        "text": "never",
+        "startSec": 42.68,
+        "endSec": 42.8,
+        "emphasis": true
+      },
+      {
+        "text": "uses",
+        "startSec": 42.88,
+        "endSec": 43.12,
+        "emphasis": false
+      },
+      {
+        "text": "its",
+        "startSec": 43.24,
+        "endSec": 43.36,
+        "emphasis": false
+      },
+      {
+        "text": "own",
+        "startSec": 43.44,
+        "endSec": 43.6,
+        "emphasis": true
+      },
+      {
+        "text": "voice.",
+        "startSec": 43.68,
+        "endSec": 44.06,
+        "emphasis": true
+      },
+      {
+        "text": "It",
+        "startSec": 44.47,
+        "endSec": 44.55,
+        "emphasis": false
+      },
+      {
+        "text": "only",
+        "startSec": 44.63,
+        "endSec": 44.87,
+        "emphasis": false
+      },
+      {
+        "text": "knows",
+        "startSec": 44.95,
+        "endSec": 45.11,
+        "emphasis": false
+      },
+      {
+        "text": "what",
+        "startSec": 45.19,
+        "endSec": 45.27,
+        "emphasis": false
+      },
+      {
+        "text": "someone",
+        "startSec": 45.39,
+        "endSec": 45.51,
+        "emphasis": false
+      },
+      {
+        "text": "has",
+        "startSec": 45.59,
+        "endSec": 45.67,
+        "emphasis": false
+      },
+      {
+        "text": "already",
+        "startSec": 45.75,
+        "endSec": 46.15,
+        "emphasis": false
+      },
+      {
+        "text": "said",
+        "startSec": 46.23,
+        "endSec": 46.31,
+        "emphasis": false
+      },
+      {
+        "text": "out",
+        "startSec": 46.39,
+        "endSec": 46.47,
+        "emphasis": false
+      },
+      {
+        "text": "loud.",
+        "startSec": 46.55,
+        "endSec": 47.16,
+        "emphasis": true
+      },
+      {
+        "text": "So",
+        "startSec": 47.42,
+        "endSec": 47.58,
+        "emphasis": false
+      },
+      {
+        "text": "I",
+        "startSec": 47.74,
+        "endSec": 47.78,
+        "emphasis": false
+      },
+      {
+        "text": "need",
+        "startSec": 47.82,
+        "endSec": 47.9,
+        "emphasis": false
+      },
+      {
+        "text": "a",
+        "startSec": 47.98,
+        "endSec": 48.02,
+        "emphasis": false
+      },
+      {
+        "text": "question",
+        "startSec": 48.06,
+        "endSec": 48.46,
+        "emphasis": true
+      },
+      {
+        "text": "nobody",
+        "startSec": 48.62,
+        "endSec": 48.94,
+        "emphasis": true
+      },
+      {
+        "text": "here",
+        "startSec": 49.02,
+        "endSec": 49.18,
+        "emphasis": false
+      },
+      {
+        "text": "has",
+        "startSec": 49.26,
+        "endSec": 49.42,
+        "emphasis": false
+      },
+      {
+        "text": "ever",
+        "startSec": 49.5,
+        "endSec": 49.66,
+        "emphasis": false
+      },
+      {
+        "text": "answered.",
+        "startSec": 49.82,
+        "endSec": 50.54,
+        "emphasis": false
+      },
+      {
+        "text": "“What's...",
+        "startSec": 51.43,
+        "endSec": 52.23,
+        "emphasis": false
+      },
+      {
+        "text": "your",
+        "startSec": 52.55,
+        "endSec": 52.79,
+        "emphasis": false
+      },
+      {
+        "text": "name?”",
+        "startSec": 52.87,
+        "endSec": 53.59,
+        "emphasis": true
+      },
+      {
+        "text": "Nothing.",
+        "startSec": 55.3,
+        "endSec": 55.76,
+        "emphasis": true
+      },
+      {
+        "text": "Nobody",
+        "startSec": 55.96,
+        "endSec": 56.16,
+        "emphasis": true
+      },
+      {
+        "text": "in",
+        "startSec": 56.2,
+        "endSec": 56.24,
+        "emphasis": false
+      },
+      {
+        "text": "this",
+        "startSec": 56.32,
+        "endSec": 56.48,
+        "emphasis": false
+      },
+      {
+        "text": "town",
+        "startSec": 56.64,
+        "endSec": 56.8,
+        "emphasis": false
+      },
+      {
+        "text": "ever",
+        "startSec": 56.88,
+        "endSec": 57.12,
+        "emphasis": false
+      },
+      {
+        "text": "asked",
+        "startSec": 57.2,
+        "endSec": 57.44,
+        "emphasis": false
+      },
+      {
+        "text": "it.",
+        "startSec": 57.52,
+        "endSec": 57.8,
+        "emphasis": false
+      },
+      {
+        "text": "So",
+        "startSec": 58.15,
+        "endSec": 58.31,
+        "emphasis": false
+      },
+      {
+        "text": "nobody",
+        "startSec": 58.39,
+        "endSec": 58.71,
+        "emphasis": true
+      },
+      {
+        "text": "ever",
+        "startSec": 58.79,
+        "endSec": 59.03,
+        "emphasis": false
+      },
+      {
+        "text": "told",
+        "startSec": 59.07,
+        "endSec": 59.35,
+        "emphasis": true
+      },
+      {
+        "text": "it.",
+        "startSec": 59.59,
+        "endSec": 59.845,
+        "emphasis": false
+      },
+      {
+        "text": "And",
+        "startSec": 60.125,
+        "endSec": 60.14,
+        "emphasis": false
+      },
+      {
+        "text": "now...",
+        "startSec": 60.22,
+        "endSec": 60.82,
+        "emphasis": false
+      },
+      {
+        "text": "it's",
+        "startSec": 60.86,
+        "endSec": 61.02,
+        "emphasis": false
+      },
+      {
+        "text": "crying.",
+        "startSec": 61.1,
+        "endSec": 61.82,
+        "emphasis": true
+      },
+      {
+        "text": "Give",
+        "startSec": 63.467,
+        "endSec": 63.48,
+        "emphasis": false
+      },
+      {
+        "text": "it",
+        "startSec": 63.56,
+        "endSec": 63.6,
+        "emphasis": false
+      },
+      {
+        "text": "a",
+        "startSec": 63.64,
+        "endSec": 63.68,
+        "emphasis": false
+      },
+      {
+        "text": "name",
+        "startSec": 63.72,
+        "endSec": 63.88,
+        "emphasis": true
+      },
+      {
+        "text": "in",
+        "startSec": 63.92,
+        "endSec": 63.96,
+        "emphasis": false
+      },
+      {
+        "text": "the",
+        "startSec": 64,
+        "endSec": 64.04,
+        "emphasis": false
+      },
+      {
+        "text": "comments.",
+        "startSec": 64.12,
+        "endSec": 64.84,
+        "emphasis": false
+      },
+      {
+        "text": "Tomorrow,",
+        "startSec": 65.08,
+        "endSec": 65.56,
+        "emphasis": false
+      },
+      {
+        "text": "I'll",
+        "startSec": 65.613,
+        "endSec": 65.72,
+        "emphasis": false
+      },
+      {
+        "text": "tell",
+        "startSec": 65.8,
+        "endSec": 65.88,
+        "emphasis": false
+      },
+      {
+        "text": "it.",
+        "startSec": 65.96,
+        "endSec": 66.28,
+        "emphasis": false
+      }
+    ]
+  },
+  "audio": {
+    "voiceover": [
+      {
+        "src": "voz/mb-lily.mp3",
+        "startSec": 0.3,
+        "trimStartSec": 0,
+        "durationSec": 3.92,
+        "volume": 1,
+        "playbackRate": 1,
+        "fadeInSec": 0.02,
+        "fadeOutSec": 0.04
+      },
+      {
+        "src": "voz/mb-lily.mp3",
+        "startSec": 4.37,
+        "trimStartSec": 3.92,
+        "durationSec": 3.49,
+        "volume": 1,
+        "playbackRate": 1,
+        "fadeInSec": 0.02,
+        "fadeOutSec": 0.04
+      },
+      {
+        "src": "voz/mb-lily.mp3",
+        "startSec": 8.01,
+        "trimStartSec": 7.41,
+        "durationSec": 2.89,
+        "volume": 1,
+        "playbackRate": 1,
+        "fadeInSec": 0.02,
+        "fadeOutSec": 0.04
+      },
+      {
+        "src": "voz/mb-lily.mp3",
+        "startSec": 11.1,
+        "trimStartSec": 10.3,
+        "durationSec": 1.03,
+        "volume": 1,
+        "playbackRate": 1,
+        "fadeInSec": 0.02,
+        "fadeOutSec": 0.04
+      },
+      {
+        "src": "voz/mb-lily.mp3",
+        "startSec": 12.93,
+        "trimStartSec": 11.33,
+        "durationSec": 1.14,
+        "volume": 1,
+        "playbackRate": 1,
+        "fadeInSec": 0.02,
+        "fadeOutSec": 0.04
+      },
+      {
+        "src": "voz/mb-lily.mp3",
+        "startSec": 14.22,
+        "trimStartSec": 12.47,
+        "durationSec": 1.5,
+        "volume": 1,
+        "playbackRate": 1,
+        "fadeInSec": 0.02,
+        "fadeOutSec": 0.04
+      },
+      {
+        "src": "voz/mb-lily.mp3",
+        "startSec": 16.02,
+        "trimStartSec": 14.21,
+        "durationSec": 2.84,
+        "volume": 1,
+        "playbackRate": 1,
+        "fadeInSec": 0.02,
+        "fadeOutSec": 0.04
+      },
+      {
+        "src": "voz/mb-tom.mp3",
+        "startSec": 19.16,
+        "trimStartSec": 0,
+        "durationSec": 3.6,
+        "volume": 1,
+        "playbackRate": 1,
+        "fadeInSec": 0.02,
+        "fadeOutSec": 0.04
+      },
+      {
+        "src": "voz/mb-teacher.mp3",
+        "startSec": 23.36,
+        "trimStartSec": 0.05,
+        "durationSec": 3.55,
+        "volume": 1,
+        "playbackRate": 1,
+        "fadeInSec": 0.02,
+        "fadeOutSec": 0.04
+      },
+      {
+        "src": "voz/mb-lily.mp3",
+        "startSec": 27.51,
+        "trimStartSec": 17.05,
+        "durationSec": 0.78,
+        "volume": 1,
+        "playbackRate": 1,
+        "fadeInSec": 0.02,
+        "fadeOutSec": 0.04
+      },
+      {
+        "src": "voz/mb-lily.mp3",
+        "startSec": 28.44,
+        "trimStartSec": 17.83,
+        "durationSec": 1.96,
+        "volume": 1,
+        "playbackRate": 1,
+        "fadeInSec": 0.02,
+        "fadeOutSec": 0.04
+      },
+      {
+        "src": "voz/mb-lily.mp3",
+        "startSec": 30.7,
+        "trimStartSec": 19.79,
+        "durationSec": 2.14,
+        "volume": 1,
+        "playbackRate": 1,
+        "fadeInSec": 0.02,
+        "fadeOutSec": 0.04
+      },
+      {
+        "src": "voz/mb-lily.mp3",
+        "startSec": 32.99,
+        "trimStartSec": 21.93,
+        "durationSec": 2.37,
+        "volume": 1,
+        "playbackRate": 1,
+        "fadeInSec": 0.02,
+        "fadeOutSec": 0.04
+      },
+      {
+        "src": "voz/mb-wife.mp3",
+        "startSec": 35.86,
+        "trimStartSec": 0.05,
+        "durationSec": 1.87,
+        "volume": 1.1,
+        "playbackRate": 1,
+        "fadeInSec": 0.02,
+        "fadeOutSec": 0.04
+      },
+      {
+        "src": "voz/mb-lily.mp3",
+        "startSec": 38.13,
+        "trimStartSec": 24.3,
+        "durationSec": 2.6,
+        "volume": 1,
+        "playbackRate": 1,
+        "fadeInSec": 0.02,
+        "fadeOutSec": 0.04
+      },
+      {
+        "src": "voz/mb-lily.mp3",
+        "startSec": 40.98,
+        "trimStartSec": 26.9,
+        "durationSec": 3.08,
+        "volume": 1,
+        "playbackRate": 1,
+        "fadeInSec": 0.02,
+        "fadeOutSec": 0.04
+      },
+      {
+        "src": "voz/mb-lily.mp3",
+        "startSec": 44.21,
+        "trimStartSec": 29.98,
+        "durationSec": 2.95,
+        "volume": 1,
+        "playbackRate": 1,
+        "fadeInSec": 0.02,
+        "fadeOutSec": 0.04
+      },
+      {
+        "src": "voz/mb-lily.mp3",
+        "startSec": 47.31,
+        "trimStartSec": 32.93,
+        "durationSec": 3.25,
+        "volume": 1,
+        "playbackRate": 1,
+        "fadeInSec": 0.02,
+        "fadeOutSec": 0.04
+      },
+      {
+        "src": "voz/mb-lily-say.mp3",
+        "startSec": 51.26,
+        "trimStartSec": 0.15,
+        "durationSec": 2.33,
+        "volume": 1.05,
+        "playbackRate": 1,
+        "fadeInSec": 0.02,
+        "fadeOutSec": 0.04
+      },
+      {
+        "src": "voz/mb-lily.mp3",
+        "startSec": 55.24,
+        "trimStartSec": 36.52,
+        "durationSec": 2.56,
+        "volume": 1,
+        "playbackRate": 1,
+        "fadeInSec": 0.02,
+        "fadeOutSec": 0.04
+      },
+      {
+        "src": "voz/mb-lily.mp3",
+        "startSec": 57.95,
+        "trimStartSec": 39.08,
+        "durationSec": 1.91,
+        "volume": 1,
+        "playbackRate": 1,
+        "fadeInSec": 0.02,
+        "fadeOutSec": 0.04
+      },
+      {
+        "src": "voz/mb-lily.mp3",
+        "startSec": 60.01,
+        "trimStartSec": 40.99,
+        "durationSec": 1.81,
+        "volume": 1,
+        "playbackRate": 1,
+        "fadeInSec": 0.02,
+        "fadeOutSec": 0.04
+      },
+      {
+        "src": "voz/mb-lily.mp3",
+        "startSec": 63.32,
+        "trimStartSec": 42.88,
+        "durationSec": 2.96,
+        "volume": 1,
+        "playbackRate": 1,
+        "fadeInSec": 0.02,
+        "fadeOutSec": 0.04
+      }
+    ],
+    "music": {
+      "src": "music/monster-trilha.wav",
+      "startSec": 0,
+      "trimStartSec": 0,
+      "volume": 0.9,
+      "loop": false,
+      "fadeInSec": 0.2,
+      "fadeOutSec": 0.6,
+      "ducking": {
+        "enabled": true,
+        "duckToVolume": 0.55,
+        "attackSec": 0.12,
+        "releaseSec": 0.3
+      }
+    },
+    "sfx": []
+  }
+}

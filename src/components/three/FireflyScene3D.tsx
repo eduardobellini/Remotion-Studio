@@ -13,7 +13,7 @@ import { hop } from "./CartoonFx";
 import { handheld, jumpCycle, key1, keyed, settle } from "./animKeys";
 
 /** a tree whose crown sways in the wind (ambient layer: the world moves without the characters) */
-const SwayTree: React.FC<{ p: V3; s?: number; t: number }> = ({ p, s = 1, t }) => (
+export const SwayTree: React.FC<{ p: V3; s?: number; t: number }> = ({ p, s = 1, t }) => (
   <group position={p} rotation={[Math.sin(t * 0.9 + p[2]) * 0.015, 0, Math.sin(t * 1.3 + p[0]) * 0.025]}>
     <Tree p={[0, 0, 0]} s={s} />
   </group>
@@ -75,7 +75,7 @@ const VISION: FireflyShot[] = ["ff-cone-vision", "ff-vision-cross", "ff-alley-vi
 const COUNTDOWN: FireflyShot[] = ["ff-panic", "ff-turn", "ff-alley-run", "ff-alley-stop", "ff-hide", "ff-stand", "ff-shine"];
 
 // ---------------------------------------------------------------- textures
-function signTex(key: string, text: string, bg: string, fg: string, w = 512, h = 150, font = 70): THREE.Texture {
+export function signTex(key: string, text: string, bg: string, fg: string, w = 512, h = 150, font = 70): THREE.Texture {
   return canvasTex(`ff_sign_${key}`, w, h, (g) => {
     g.fillStyle = bg;
     g.fillRect(0, 0, w, h);
@@ -89,7 +89,7 @@ function signTex(key: string, text: string, bg: string, fg: string, w = 512, h =
     g.fillText(text, w / 2, h / 2 + 4);
   });
 }
-function windowsTex(key: string, cols: number, rows: number, seed: number, wall: string, lit: boolean): THREE.Texture {
+export function windowsTex(key: string, cols: number, rows: number, seed: number, wall: string, lit: boolean): THREE.Texture {
   return canvasTex(`ff_win_${key}`, 512, 512, (g) => {
     const rnd = mulberry32(seed);
     g.fillStyle = wall;
@@ -107,7 +107,7 @@ function windowsTex(key: string, cols: number, rows: number, seed: number, wall:
 }
 const surfCache = new Map<string, THREE.MeshStandardMaterial>();
 /** Roblox-style smooth surfaces (no studs) with a material texture */
-function surfMat(kind: "grass" | "concrete" | "asphalt" | "brick" | "wood", color: string, rx: number, ry: number): THREE.MeshStandardMaterial {
+export function surfMat(kind: "grass" | "concrete" | "asphalt" | "brick" | "wood", color: string, rx: number, ry: number): THREE.MeshStandardMaterial {
   const key = `${kind}_${color}_${rx}_${ry}`;
   const hit = surfCache.get(key);
   if (hit) return hit;
@@ -183,7 +183,7 @@ function glowTex(color: string): THREE.Texture {
     g.fillRect(0, 0, 256, 256);
   });
 }
-const glowMat = (color: string, op: number) => {
+export const glowMat = (color: string, op: number) => {
   const k = Math.round(op * 20) / 20;
   return basic(`ff_glowm_${color}_${k}`, glowTex(color), { transparent: true, opacity: k, blending: THREE.AdditiveBlending, depthWrite: false, fog: false });
 };
@@ -930,7 +930,7 @@ const Bedroom: React.FC<{ t: number; eye: number }> = ({ t, eye }) => (
 );
 
 // ---------------------------------------------------------------- HUD (camera-locked planes)
-const Hud: React.FC<{ cam: Cam; aspect: number; children: (W: number, H: number) => React.ReactNode }> = ({ cam, aspect, children }) => {
+export const Hud: React.FC<{ cam: Cam; aspect: number; children: (W: number, H: number) => React.ReactNode }> = ({ cam, aspect, children }) => {
   const D = 0.3;
   const H = 2 * D * Math.tan((cam.fov * Math.PI) / 360);
   const W = H * aspect;
@@ -941,7 +941,7 @@ const Hud: React.FC<{ cam: Cam; aspect: number; children: (W: number, H: number)
     </group>
   );
 };
-const hudMat = (key: string, tex: THREE.Texture | null, color: string, opacity: number) => {
+export const hudMat = (key: string, tex: THREE.Texture | null, color: string, opacity: number) => {
   const k = Math.round(opacity * 40) / 40;
   return basic(`ff_hud_${key}_${k}`, tex ?? canvasTex("ff_white", 4, 4, (g) => ((g.fillStyle = "#ffffff"), g.fillRect(0, 0, 4, 4))), {
     color,
