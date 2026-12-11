@@ -10,7 +10,7 @@ Siga a seção 10 de `VIRAL_PLAYBOOK.md` e o guia `docs/guia-reels-animacao-vira
    - num mp3 separado, com a mesma voz, as **falas de verdade**: só reações curtas (dor, susto, desculpa, chamar alguém), 5 a 8 por vídeo;
    - salve em `public/voz/<slug>.mp3` e os tempos em `public/voz/words/<slug>.json`.
 3. **Montagem (receita 10.15):**
-   - Personagens com `ToonChar` (via `Person`). A boca só mexe nas falas (`talk`); no pensamento fica fechada, e o susto usa `wide-shut`. Fala tem legenda entre aspas e rosto visível.
+   - Personagens no estilo Roblox com `RobloxR6` (via `Person`), chão liso com textura (sem studs) e movimento vivo (`idle`/`seed`: respiração, peso, cabeça olhando em volta; `idle={0}` em quem está congelado). A boca só mexe nas falas (`talk`); no pensamento fica fechada, e o susto usa `wide-shut`. Fala tem legenda entre aspas e rosto visível.
    - Não narre o que a imagem mostra: nos tombos e resgates, ação e som primeiro, reação falada depois.
    - Toque de desenho só nas partes engraçadas (`CartoonFx.tsx` + `scripts/cartoon-sfx.mjs`: "pá!", quique, poeira, estrelas), **sem balões de quadrinho**. Da virada em diante, sério.
    - Celular com a tela para quem lê (`HeldPhone`), depois corte para o ponto de vista dele.
@@ -20,6 +20,7 @@ Siga a seção 10 de `VIRAL_PLAYBOOK.md` e o guia `docs/guia-reels-animacao-vira
    - CTA: sempre defina `buttonText` (senão aparece "Subscribe & Follow").
 4. **QA e entrega:**
    - `npm run lint` se mexeu em `src/`, depois `validate`;
-   - prévia de cada cena (e antes/durante/depois dos beats de ação), lida com Read via `scripts/contact-sheet.ps1`, e um close em resolução cheia de cada personagem;
-   - render em `out/<Nome>.mp4` (sem acento), depois `node scripts/loudness.mjs out/<Nome>.mp4` (−14 LUFS) e confira quadros do MP4 final.
+   - prévia de cada cena (e antes/durante/depois dos beats de ação), lida com Read via `scripts/contact-sheet.ps1`, e um close em resolução cheia de cada personagem. Confira o encaixe cabeça/tronco, objetos apoiados em personagens (nada flutuando), se a legenda ou um HUD cobre algum número ou rosto, se janelas/portas têm vão de verdade na parede e se personagem pequeno/grande tem referência de escala no quadro;
+   - render em `out/<Nome>.mp4` (sem acento), depois `node scripts/loudness.mjs out/<Nome>.mp4` (−14 LUFS) e confira quadros do MP4 final;
+   - gere também `out/<Nome>-Insta.mp4` (yuv420p, bt709, 30 fps; comando na seção 7 do playbook).
 5. Entregue a legenda do post e registre aprendizados novos no `VIRAL_PLAYBOOK.md` (e tire de lá o que o usuário reprovar).

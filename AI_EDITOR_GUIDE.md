@@ -102,7 +102,7 @@ This studio is a **declarative, multi-track NLE (Non-Linear Video Editor)** buil
 | **Overlays (13)** | `hook`, `title-card`, `lower-third`, `stat-card`, `callout`, `checklist`, `code-block`, `social-card`, `cta`, `image-overlay`, `phone-mockup`, `browser-mockup`, `editorial-text` (supports `theme: "light"|"dark"`, `serif: true`, animated highlighter marker on `highlightWord`) |
 | **Caption Styles (6)** | `hormozi`, `mrbeast`, `minimal`, `karaoke-glow`, `cinema`, `typewriter` |
 | **Color Grades (8)** | `none`, `cinematic`, `warm-film`, `noir`, `vibrant-shorts`, `clean-tech`, `moody-dark`, `vintage` + vignette, grain, letterbox |
-| **Procedural BGs** | `mesh-gradient`, `dark-grid`, `spotlight`, `particles`, `solid`, `aurora`, `globe-3d`, `cinema-shards`, `editorial-paper`, `space-3d`, `bus-3d`, `marmita-3d`, `locker-3d`, `letter-3d`, `elevator-3d`, `floor50-3d`, `roblox-steps-3d`, `roblox-lurker-3d`, `roblox-lurker-v3-3d`, `clock-town-3d`, `comeback-3d` |
+| **Procedural BGs** | `mesh-gradient`, `dark-grid`, `spotlight`, `particles`, `solid`, `aurora`, `globe-3d`, `cinema-shards`, `editorial-paper`, `space-3d`, `bus-3d`, `marmita-3d`, `locker-3d`, `letter-3d`, `elevator-3d`, `floor50-3d`, `roblox-steps-3d`, `roblox-lurker-3d`, `roblox-lurker-v3-3d`, `clock-town-3d`, `comeback-3d`, `million-3d` |
 | **Built-In SFX (8)** | `whoosh`, `whoosh-soft`, `pop`, `ding`, `riser`, `click`, `boom`, `chime` (in `public/sfx/`) |
 | **Audio Engine** | Multi-track `voiceover[]`, `music` with automatic speech-window ducking, and manual + auto-triggered `sfx[]` |
 

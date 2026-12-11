@@ -17,6 +17,8 @@ import { RobloxLurkerV2Scene3D, type RobloxLurkerV2Shot } from "../three/RobloxL
 import { RobloxLurkerV3Scene3D, type RobloxLurkerV3Shot } from "../three/RobloxLurkerV3Scene3D";
 import { ClockTownScene3D, type ClockTownShot } from "../three/ClockTownScene3D";
 import { ComebackScene3D, type ComebackShot } from "../three/ComebackScene3D";
+import { MillionScene3D, type MillionShot } from "../three/MillionScene3D";
+import { FireflyScene3D, type FireflyShot } from "../three/FireflyScene3D";
 
 interface ProceduralBackgroundProps {
   config?: ProceduralBgConfig;
@@ -308,6 +310,14 @@ export const ProceduralBackground: React.FC<ProceduralBackgroundProps> = ({
 
   if (config?.preset === "comeback-3d") {
     return <ComebackScene3D shot={(config.shot ?? "cb-school") as ComebackShot} durationInFrames={durationInFrames} faces={config.faces} beats={config.beats} talk={config.talk} />;
+  }
+
+  if (config?.preset === "firefly-3d") {
+    return <FireflyScene3D shot={(config.shot ?? "ff-hook") as FireflyShot} durationInFrames={durationInFrames} faces={config.faces} beats={config.beats} talk={config.talk} />;
+  }
+
+  if (config?.preset === "million-3d") {
+    return <MillionScene3D shot={(config.shot ?? "ms-hook") as MillionShot} durationInFrames={durationInFrames} faces={config.faces} beats={config.beats} talk={config.talk} />;
   }
 
   const preset = config?.preset ?? "mesh-gradient";

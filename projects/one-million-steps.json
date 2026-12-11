@@ -1,0 +1,1425 @@
+{
+  "version": "1.0",
+  "title": "One Million Steps",
+  "format": "short-9x16",
+  "fps": 60,
+  "brand": {
+    "primaryColor": "#0EA5E9",
+    "secondaryColor": "#F59E0B",
+    "accentColor": "#FACC15",
+    "backgroundColor": "#070b14",
+    "surfaceColor": "#111827",
+    "textColor": "#FAFAFA",
+    "mutedTextColor": "#CBD5E1",
+    "channelName": "Remotion AI Studio",
+    "channelHandle": "@remotionstudio"
+  },
+  "look": {
+    "preset": "cinematic",
+    "brightness": 1.03,
+    "contrast": 1.05,
+    "saturation": 1.08,
+    "vignette": 0.18,
+    "filmGrain": 0.03,
+    "letterbox": false,
+    "showSafeZones": false
+  },
+  "flow": {
+    "enabled": true,
+    "defaultTransition": "smooth-fade",
+    "defaultTransitionDurationSec": 0.3,
+    "overrideCuts": false,
+    "cameraDrift": 0.35
+  },
+  "chrome": {
+    "showProgressBar": true,
+    "progressBarPosition": "top",
+    "showChapterBar": false,
+    "showWatermark": false,
+    "showWaveform": false
+  },
+  "scenes": [
+    {
+      "id": "scene-01-ms-hook",
+      "name": "01 Rua principal: todo mundo parado na esteira, contadores no peito (gancho)",
+      "durationSec": 2.57,
+      "layout": "full",
+      "proceduralBackground": {
+        "preset": "million-3d",
+        "shot": "ms-hook",
+        "faces": {},
+        "talk": [],
+        "beats": [],
+        "speed": 1
+      },
+      "overlays": [
+        {
+          "type": "hook",
+          "position": "upper-third",
+          "eyebrow": "IN THIS WORLD",
+          "title": "You're born with 1,000,000 steps.",
+          "highlightWord": "1,000,000 steps.",
+          "sfx": "none",
+          "startSec": 0.15,
+          "durationSec": 2.42
+        }
+      ]
+    },
+    {
+      "id": "scene-02-ms-baby",
+      "name": "02 Bebe no carrinho: 1,000,000",
+      "durationSec": 2.085,
+      "layout": "full",
+      "proceduralBackground": {
+        "preset": "million-3d",
+        "shot": "ms-baby",
+        "faces": {},
+        "talk": [],
+        "beats": [],
+        "speed": 1
+      },
+      "overlays": [],
+      "transition": {
+        "type": "smooth-fade",
+        "durationSec": 0.3,
+        "sfx": "none",
+        "sfxVolume": 0
+      }
+    },
+    {
+      "id": "scene-03-ms-walkway",
+      "name": "03 Esteira rolante: ninguem anda",
+      "durationSec": 3.045,
+      "layout": "full",
+      "proceduralBackground": {
+        "preset": "million-3d",
+        "shot": "ms-walkway",
+        "faces": {},
+        "talk": [],
+        "beats": [],
+        "speed": 1
+      },
+      "overlays": [],
+      "transition": {
+        "type": "smooth-fade",
+        "durationSec": 0.3,
+        "sfx": "none",
+        "sfxVolume": 0
+      }
+    },
+    {
+      "id": "scene-04-ms-chair",
+      "name": "04 O cara na cadeira de escritorio puxada pelo cachorro",
+      "durationSec": 1.815,
+      "layout": "full",
+      "proceduralBackground": {
+        "preset": "million-3d",
+        "shot": "ms-chair",
+        "faces": {},
+        "talk": [],
+        "beats": [],
+        "speed": 1
+      },
+      "overlays": [],
+      "transition": {
+        "type": "smooth-fade",
+        "durationSec": 0.3,
+        "sfx": "none",
+        "sfxVolume": 0
+      }
+    },
+    {
+      "id": "scene-05-ms-statue",
+      "name": "05 O homem congelado no meio do passo, pombo na cabeca",
+      "durationSec": 2.175,
+      "layout": "full",
+      "proceduralBackground": {
+        "preset": "million-3d",
+        "shot": "ms-statue",
+        "faces": {},
+        "talk": [],
+        "beats": [],
+        "speed": 1
+      },
+      "overlays": [],
+      "transition": {
+        "type": "smooth-fade",
+        "durationSec": 0.3,
+        "sfx": "none",
+        "sfxVolume": 0
+      }
+    },
+    {
+      "id": "scene-06-ms-statue-close",
+      "name": "06 Close: rosto parado, contador 0 apagado",
+      "durationSec": 2.38,
+      "layout": "full",
+      "proceduralBackground": {
+        "preset": "million-3d",
+        "shot": "ms-statue-close",
+        "faces": {},
+        "talk": [],
+        "beats": [],
+        "speed": 1
+      },
+      "overlays": [],
+      "transition": {
+        "type": "smooth-fade",
+        "durationSec": 0.3,
+        "sfx": "none",
+        "sfxVolume": 0
+      }
+    },
+    {
+      "id": "scene-07-ms-theo-chest",
+      "name": "07 Theo: do rosto ao peito, contador 3",
+      "durationSec": 3.41,
+      "layout": "full",
+      "proceduralBackground": {
+        "preset": "million-3d",
+        "shot": "ms-theo-chest",
+        "faces": {},
+        "talk": [],
+        "beats": [],
+        "speed": 1
+      },
+      "overlays": [],
+      "transition": {
+        "type": "smooth-fade",
+        "durationSec": 0.3,
+        "sfx": "none",
+        "sfxVolume": 0
+      }
+    },
+    {
+      "id": "scene-08-ms-grandma",
+      "name": "08 A avo na frente da casa dela: 2",
+      "durationSec": 1.99,
+      "layout": "full",
+      "proceduralBackground": {
+        "preset": "million-3d",
+        "shot": "ms-grandma",
+        "faces": {},
+        "talk": [],
+        "beats": [],
+        "speed": 1
+      },
+      "overlays": [],
+      "transition": {
+        "type": "smooth-fade",
+        "durationSec": 0.3,
+        "sfx": "none",
+        "sfxVolume": 0
+      }
+    },
+    {
+      "id": "scene-09-ms-top",
+      "name": "09 De cima: as 5 pedras acendem uma a uma",
+      "durationSec": 3.87,
+      "layout": "full",
+      "proceduralBackground": {
+        "preset": "million-3d",
+        "shot": "ms-top",
+        "faces": {},
+        "talk": [],
+        "beats": [
+          0.52
+        ],
+        "speed": 1
+      },
+      "overlays": [],
+      "transition": {
+        "type": "smooth-fade",
+        "durationSec": 0.3,
+        "sfx": "none",
+        "sfxVolume": 0
+      }
+    },
+    {
+      "id": "scene-10-ms-fb-day",
+      "name": "10 Flashback: o Theo pequeno indo pra casa dela todo dia",
+      "durationSec": 4.05,
+      "layout": "full",
+      "proceduralBackground": {
+        "preset": "million-3d",
+        "shot": "ms-fb-day",
+        "faces": {},
+        "talk": [],
+        "beats": [],
+        "speed": 1
+      },
+      "overlays": [],
+      "transition": {
+        "type": "cross-blur",
+        "durationSec": 0.6,
+        "sfx": "none",
+        "sfxVolume": 0
+      }
+    },
+    {
+      "id": "scene-11-ms-fb-rain",
+      "name": "11 Mesmo caminho na chuva: ela o leva de volta",
+      "durationSec": 3.26,
+      "layout": "full",
+      "proceduralBackground": {
+        "preset": "million-3d",
+        "shot": "ms-fb-rain",
+        "faces": {},
+        "talk": [],
+        "beats": [],
+        "speed": 1
+      },
+      "overlays": [],
+      "transition": {
+        "type": "smooth-fade",
+        "durationSec": 0.3,
+        "sfx": "none",
+        "sfxVolume": 0
+      }
+    },
+    {
+      "id": "scene-12-ms-theo-call",
+      "name": "12 De volta: Grandma... I can't reach you!",
+      "durationSec": 3.557,
+      "layout": "full",
+      "proceduralBackground": {
+        "preset": "million-3d",
+        "shot": "ms-theo-call",
+        "faces": {},
+        "talk": [
+          {
+            "who": "theo",
+            "startSec": 0.871,
+            "endSec": 1.831
+          },
+          {
+            "who": "theo",
+            "startSec": 1.911,
+            "endSec": 1.991
+          },
+          {
+            "who": "theo",
+            "startSec": 2.071,
+            "endSec": 2.311
+          },
+          {
+            "who": "theo",
+            "startSec": 2.471,
+            "endSec": 2.631
+          },
+          {
+            "who": "theo",
+            "startSec": 2.711,
+            "endSec": 3.1
+          }
+        ],
+        "beats": [],
+        "speed": 1
+      },
+      "overlays": [],
+      "transition": {
+        "type": "cross-blur",
+        "durationSec": 0.6,
+        "sfx": "none",
+        "sfxVolume": 0
+      }
+    },
+    {
+      "id": "scene-13-ms-grandma-reply",
+      "name": "13 A avo: Then we meet in the middle",
+      "durationSec": 2.135,
+      "layout": "full",
+      "proceduralBackground": {
+        "preset": "million-3d",
+        "shot": "ms-grandma-reply",
+        "faces": {},
+        "talk": [
+          {
+            "who": "grandma",
+            "startSec": 0.456,
+            "endSec": 0.616
+          },
+          {
+            "who": "grandma",
+            "startSec": 0.696,
+            "endSec": 0.776
+          },
+          {
+            "who": "grandma",
+            "startSec": 0.856,
+            "endSec": 0.936
+          },
+          {
+            "who": "grandma",
+            "startSec": 1.016,
+            "endSec": 1.056
+          },
+          {
+            "who": "grandma",
+            "startSec": 1.096,
+            "endSec": 1.176
+          },
+          {
+            "who": "grandma",
+            "startSec": 1.376,
+            "endSec": 1.616
+          }
+        ],
+        "beats": [],
+        "speed": 1
+      },
+      "overlays": [],
+      "transition": {
+        "type": "smooth-fade",
+        "durationSec": 0.3,
+        "sfx": "none",
+        "sfxVolume": 0
+      }
+    },
+    {
+      "id": "scene-14-ms-fear",
+      "name": "14 Close do Theo com medo: se eu andar, chego a zero",
+      "durationSec": 3.008,
+      "layout": "full",
+      "proceduralBackground": {
+        "preset": "million-3d",
+        "shot": "ms-fear",
+        "faces": {},
+        "talk": [],
+        "beats": [],
+        "speed": 1
+      },
+      "overlays": [],
+      "transition": {
+        "type": "smooth-fade",
+        "durationSec": 0.3,
+        "sfx": "none",
+        "sfxVolume": 0
+      }
+    },
+    {
+      "id": "scene-15-ms-point",
+      "name": "15 A avo aponta o banco: Zero isn't the end",
+      "durationSec": 3.37,
+      "layout": "full",
+      "proceduralBackground": {
+        "preset": "million-3d",
+        "shot": "ms-point",
+        "faces": {},
+        "talk": [
+          {
+            "who": "grandma",
+            "startSec": 0.86,
+            "endSec": 0.993
+          },
+          {
+            "who": "grandma",
+            "startSec": 1.073,
+            "endSec": 1.393
+          },
+          {
+            "who": "grandma",
+            "startSec": 1.473,
+            "endSec": 1.553
+          },
+          {
+            "who": "grandma",
+            "startSec": 1.633,
+            "endSec": 1.913
+          },
+          {
+            "who": "grandma",
+            "startSec": 1.953,
+            "endSec": 2.913
+          }
+        ],
+        "beats": [
+          0.66
+        ],
+        "speed": 1
+      },
+      "overlays": [],
+      "transition": {
+        "type": "smooth-fade",
+        "durationSec": 0.3,
+        "sfx": "none",
+        "sfxVolume": 0
+      }
+    },
+    {
+      "id": "scene-16-ms-bench",
+      "name": "16 REVELACAO: o casal congelado ha 40 anos, flores em volta",
+      "durationSec": 2.99,
+      "layout": "full",
+      "proceduralBackground": {
+        "preset": "million-3d",
+        "shot": "ms-bench",
+        "faces": {},
+        "talk": [
+          {
+            "who": "grandma",
+            "startSec": 0.523,
+            "endSec": 0.683
+          },
+          {
+            "who": "grandma",
+            "startSec": 0.763,
+            "endSec": 1.443
+          },
+          {
+            "who": "grandma",
+            "startSec": 1.483,
+            "endSec": 2.003
+          }
+        ],
+        "beats": [],
+        "speed": 1
+      },
+      "overlays": [],
+      "transition": {
+        "type": "smooth-fade",
+        "durationSec": 0.3,
+        "sfx": "none",
+        "sfxVolume": 0
+      }
+    },
+    {
+      "id": "scene-17-ms-count-theo",
+      "name": "17 Theo: Three...",
+      "durationSec": 1.45,
+      "layout": "full",
+      "proceduralBackground": {
+        "preset": "million-3d",
+        "shot": "ms-count-theo",
+        "faces": {},
+        "talk": [
+          {
+            "who": "theo",
+            "startSec": 0.891,
+            "endSec": 1.15
+          }
+        ],
+        "beats": [],
+        "speed": 1
+      },
+      "overlays": [],
+      "transition": {
+        "type": "smooth-fade",
+        "durationSec": 0.3,
+        "sfx": "none",
+        "sfxVolume": 0
+      }
+    },
+    {
+      "id": "scene-18-ms-count-grandma",
+      "name": "18 Avo: Two...",
+      "durationSec": 1.9,
+      "layout": "full",
+      "proceduralBackground": {
+        "preset": "million-3d",
+        "shot": "ms-count-grandma",
+        "faces": {},
+        "talk": [
+          {
+            "who": "grandma",
+            "startSec": 0.703,
+            "endSec": 1.583
+          }
+        ],
+        "beats": [],
+        "speed": 1
+      },
+      "overlays": [],
+      "transition": {
+        "type": "smooth-fade",
+        "durationSec": 0.3,
+        "sfx": "none",
+        "sfxVolume": 0
+      }
+    },
+    {
+      "id": "scene-19-ms-count-theo",
+      "name": "19 Theo: One.",
+      "durationSec": 1.5,
+      "layout": "full",
+      "proceduralBackground": {
+        "preset": "million-3d",
+        "shot": "ms-count-theo",
+        "faces": {},
+        "talk": [
+          {
+            "who": "theo",
+            "startSec": 0.511,
+            "endSec": 1.031
+          }
+        ],
+        "beats": [],
+        "speed": 1
+      },
+      "overlays": [],
+      "transition": {
+        "type": "smooth-fade",
+        "durationSec": 0.3,
+        "sfx": "none",
+        "sfxVolume": 0
+      }
+    },
+    {
+      "id": "scene-20-ms-walk",
+      "name": "20 Os cinco passos: 3 dele, 2 dela",
+      "durationSec": 3.75,
+      "layout": "full",
+      "proceduralBackground": {
+        "preset": "million-3d",
+        "shot": "ms-walk",
+        "faces": {},
+        "talk": [],
+        "beats": [
+          0.6
+        ],
+        "speed": 1
+      },
+      "overlays": [],
+      "transition": {
+        "type": "smooth-fade",
+        "durationSec": 0.3,
+        "sfx": "none",
+        "sfxVolume": 0
+      }
+    },
+    {
+      "id": "scene-21-ms-hug",
+      "name": "21 O abraco: os contadores chegam a 0",
+      "durationSec": 1.625,
+      "layout": "full",
+      "proceduralBackground": {
+        "preset": "million-3d",
+        "shot": "ms-hug",
+        "faces": {},
+        "talk": [],
+        "beats": [
+          -2.85
+        ],
+        "speed": 1
+      },
+      "overlays": [],
+      "transition": {
+        "type": "smooth-fade",
+        "durationSec": 0.3,
+        "sfx": "none",
+        "sfxVolume": 0
+      }
+    },
+    {
+      "id": "scene-22-ms-frozen",
+      "name": "22 Ficaram: luz dourada, alguem para e deixa uma flor",
+      "durationSec": 3.125,
+      "layout": "full",
+      "proceduralBackground": {
+        "preset": "million-3d",
+        "shot": "ms-frozen",
+        "faces": {},
+        "talk": [],
+        "beats": [
+          -4.225
+        ],
+        "speed": 1
+      },
+      "overlays": [],
+      "transition": {
+        "type": "flash",
+        "durationSec": 0.25,
+        "sfx": "none",
+        "sfxVolume": 0
+      }
+    },
+    {
+      "id": "scene-23-ms-frozen-end",
+      "name": "23 Os dois parados, abracados; So now we stay. Together.; CTA",
+      "durationSec": 7.54,
+      "layout": "full",
+      "proceduralBackground": {
+        "preset": "million-3d",
+        "shot": "ms-frozen-end",
+        "faces": {},
+        "talk": [],
+        "beats": [
+          -7.05
+        ],
+        "speed": 1
+      },
+      "overlays": [
+        {
+          "type": "cta",
+          "position": "upper-third",
+          "eyebrow": "IN THIS WORLD",
+          "title": "Who would you spend your last step on?",
+          "highlightWord": "last step",
+          "subtitle": "Send this to them 👣",
+          "buttonText": "PART 2?",
+          "sfx": "none",
+          "animation": "pop",
+          "startSec": 3.34,
+          "durationSec": 4.2
+        }
+      ],
+      "transition": {
+        "type": "smooth-fade",
+        "durationSec": 0.3,
+        "sfx": "none",
+        "sfxVolume": 0
+      }
+    }
+  ],
+  "captions": {
+    "enabled": true,
+    "style": "hormozi",
+    "position": "bottom",
+    "maxWordsPerGroup": 3,
+    "highlightColor": "#FACC15",
+    "words": [
+      {
+        "text": "In",
+        "startSec": 0.38,
+        "endSec": 0.54,
+        "emphasis": false
+      },
+      {
+        "text": "this",
+        "startSec": 0.62,
+        "endSec": 0.7,
+        "emphasis": false
+      },
+      {
+        "text": "world,",
+        "startSec": 0.78,
+        "endSec": 1.42,
+        "emphasis": true
+      },
+      {
+        "text": "you're",
+        "startSec": 1.66,
+        "endSec": 1.82,
+        "emphasis": false
+      },
+      {
+        "text": "born",
+        "startSec": 1.98,
+        "endSec": 2.14,
+        "emphasis": false
+      },
+      {
+        "text": "with",
+        "startSec": 2.26,
+        "endSec": 2.38,
+        "emphasis": false
+      },
+      {
+        "text": "one",
+        "startSec": 2.46,
+        "endSec": 2.54,
+        "emphasis": true
+      },
+      {
+        "text": "million",
+        "startSec": 2.7,
+        "endSec": 3.02,
+        "emphasis": true
+      },
+      {
+        "text": "steps.",
+        "startSec": 3.1,
+        "endSec": 3.82,
+        "emphasis": true
+      },
+      {
+        "text": "Nobody",
+        "startSec": 4.59,
+        "endSec": 4.67,
+        "emphasis": false
+      },
+      {
+        "text": "runs.",
+        "startSec": 4.75,
+        "endSec": 5.55,
+        "emphasis": true
+      },
+      {
+        "text": "Nobody",
+        "startSec": 5.71,
+        "endSec": 5.87,
+        "emphasis": false
+      },
+      {
+        "text": "dances.",
+        "startSec": 5.91,
+        "endSec": 6.91,
+        "emphasis": true
+      },
+      {
+        "text": "Everybody",
+        "startSec": 6.99,
+        "endSec": 7.47,
+        "emphasis": false
+      },
+      {
+        "text": "saves.",
+        "startSec": 7.51,
+        "endSec": 8.23,
+        "emphasis": true
+      },
+      {
+        "text": "And",
+        "startSec": 8.7,
+        "endSec": 8.78,
+        "emphasis": false
+      },
+      {
+        "text": "when",
+        "startSec": 8.86,
+        "endSec": 8.94,
+        "emphasis": false
+      },
+      {
+        "text": "it",
+        "startSec": 9.02,
+        "endSec": 9.1,
+        "emphasis": false
+      },
+      {
+        "text": "hits",
+        "startSec": 9.22,
+        "endSec": 9.34,
+        "emphasis": false
+      },
+      {
+        "text": "zero...",
+        "startSec": 9.54,
+        "endSec": 10.3,
+        "emphasis": true
+      },
+      {
+        "text": "nobody",
+        "startSec": 10.38,
+        "endSec": 10.7,
+        "emphasis": false
+      },
+      {
+        "text": "tells",
+        "startSec": 10.74,
+        "endSec": 10.94,
+        "emphasis": false
+      },
+      {
+        "text": "you",
+        "startSec": 11.02,
+        "endSec": 11.1,
+        "emphasis": false
+      },
+      {
+        "text": "what",
+        "startSec": 11.18,
+        "endSec": 11.26,
+        "emphasis": false
+      },
+      {
+        "text": "happens.",
+        "startSec": 11.34,
+        "endSec": 12.12,
+        "emphasis": false
+      },
+      {
+        "text": "I'm",
+        "startSec": 12.72,
+        "endSec": 12.88,
+        "emphasis": false
+      },
+      {
+        "text": "twelve.",
+        "startSec": 12.96,
+        "endSec": 13.76,
+        "emphasis": false
+      },
+      {
+        "text": "And",
+        "startSec": 13.8,
+        "endSec": 13.84,
+        "emphasis": false
+      },
+      {
+        "text": "I",
+        "startSec": 13.92,
+        "endSec": 13.96,
+        "emphasis": false
+      },
+      {
+        "text": "have",
+        "startSec": 14,
+        "endSec": 14.16,
+        "emphasis": false
+      },
+      {
+        "text": "three",
+        "startSec": 14.24,
+        "endSec": 14.32,
+        "emphasis": true
+      },
+      {
+        "text": "steps",
+        "startSec": 14.4,
+        "endSec": 14.72,
+        "emphasis": true
+      },
+      {
+        "text": "left.",
+        "startSec": 14.8,
+        "endSec": 15.29,
+        "emphasis": false
+      },
+      {
+        "text": "My",
+        "startSec": 15.77,
+        "endSec": 15.85,
+        "emphasis": false
+      },
+      {
+        "text": "grandma",
+        "startSec": 15.97,
+        "endSec": 16.17,
+        "emphasis": true
+      },
+      {
+        "text": "has",
+        "startSec": 16.25,
+        "endSec": 16.49,
+        "emphasis": false
+      },
+      {
+        "text": "two.",
+        "startSec": 16.61,
+        "endSec": 16.95,
+        "emphasis": true
+      },
+      {
+        "text": "Five",
+        "startSec": 17.49,
+        "endSec": 17.65,
+        "emphasis": true
+      },
+      {
+        "text": "steps",
+        "startSec": 17.73,
+        "endSec": 17.97,
+        "emphasis": true
+      },
+      {
+        "text": "between",
+        "startSec": 18.05,
+        "endSec": 18.37,
+        "emphasis": false
+      },
+      {
+        "text": "us.",
+        "startSec": 18.49,
+        "endSec": 19.01,
+        "emphasis": false
+      },
+      {
+        "text": "Exactly",
+        "startSec": 19.09,
+        "endSec": 19.65,
+        "emphasis": true
+      },
+      {
+        "text": "five.",
+        "startSec": 19.73,
+        "endSec": 20.34,
+        "emphasis": true
+      },
+      {
+        "text": "I",
+        "startSec": 21.315,
+        "endSec": 21.33,
+        "emphasis": false
+      },
+      {
+        "text": "spent",
+        "startSec": 21.45,
+        "endSec": 21.57,
+        "emphasis": false
+      },
+      {
+        "text": "mine",
+        "startSec": 21.65,
+        "endSec": 21.89,
+        "emphasis": false
+      },
+      {
+        "text": "walking",
+        "startSec": 22.05,
+        "endSec": 22.21,
+        "emphasis": false
+      },
+      {
+        "text": "to",
+        "startSec": 22.25,
+        "endSec": 22.29,
+        "emphasis": false
+      },
+      {
+        "text": "her",
+        "startSec": 22.37,
+        "endSec": 22.45,
+        "emphasis": false
+      },
+      {
+        "text": "house.",
+        "startSec": 22.53,
+        "endSec": 23.25,
+        "emphasis": false
+      },
+      {
+        "text": "Every",
+        "startSec": 23.37,
+        "endSec": 23.49,
+        "emphasis": true
+      },
+      {
+        "text": "day.",
+        "startSec": 23.57,
+        "endSec": 23.98,
+        "emphasis": false
+      },
+      {
+        "text": "And",
+        "startSec": 24.5,
+        "endSec": 24.58,
+        "emphasis": false
+      },
+      {
+        "text": "she",
+        "startSec": 24.62,
+        "endSec": 24.66,
+        "emphasis": false
+      },
+      {
+        "text": "spent",
+        "startSec": 24.74,
+        "endSec": 24.98,
+        "emphasis": false
+      },
+      {
+        "text": "hers...",
+        "startSec": 25.06,
+        "endSec": 25.807,
+        "emphasis": false
+      },
+      {
+        "text": "walking",
+        "startSec": 25.913,
+        "endSec": 26.02,
+        "emphasis": false
+      },
+      {
+        "text": "me",
+        "startSec": 26.1,
+        "endSec": 26.18,
+        "emphasis": false
+      },
+      {
+        "text": "back.",
+        "startSec": 26.34,
+        "endSec": 26.7,
+        "emphasis": true
+      },
+      {
+        "text": "“Grandma...",
+        "startSec": 27.621,
+        "endSec": 28.581,
+        "emphasis": true
+      },
+      {
+        "text": "I",
+        "startSec": 28.661,
+        "endSec": 28.741,
+        "emphasis": false
+      },
+      {
+        "text": "can't",
+        "startSec": 28.821,
+        "endSec": 29.061,
+        "emphasis": false
+      },
+      {
+        "text": "reach",
+        "startSec": 29.221,
+        "endSec": 29.381,
+        "emphasis": true
+      },
+      {
+        "text": "you!”",
+        "startSec": 29.461,
+        "endSec": 29.85,
+        "emphasis": false
+      },
+      {
+        "text": "“Then",
+        "startSec": 30.463,
+        "endSec": 30.623,
+        "emphasis": false
+      },
+      {
+        "text": "we",
+        "startSec": 30.703,
+        "endSec": 30.783,
+        "emphasis": false
+      },
+      {
+        "text": "meet",
+        "startSec": 30.863,
+        "endSec": 30.943,
+        "emphasis": false
+      },
+      {
+        "text": "in",
+        "startSec": 31.023,
+        "endSec": 31.063,
+        "emphasis": false
+      },
+      {
+        "text": "the",
+        "startSec": 31.103,
+        "endSec": 31.183,
+        "emphasis": false
+      },
+      {
+        "text": "middle.”",
+        "startSec": 31.383,
+        "endSec": 31.623,
+        "emphasis": true
+      },
+      {
+        "text": "If",
+        "startSec": 32.361,
+        "endSec": 32.441,
+        "emphasis": false
+      },
+      {
+        "text": "I",
+        "startSec": 32.601,
+        "endSec": 32.641,
+        "emphasis": false
+      },
+      {
+        "text": "walk,",
+        "startSec": 32.681,
+        "endSec": 33.401,
+        "emphasis": false
+      },
+      {
+        "text": "I",
+        "startSec": 33.441,
+        "endSec": 33.481,
+        "emphasis": false
+      },
+      {
+        "text": "hit",
+        "startSec": 33.561,
+        "endSec": 33.721,
+        "emphasis": false
+      },
+      {
+        "text": "zero.",
+        "startSec": 33.801,
+        "endSec": 34.4,
+        "emphasis": true
+      },
+      {
+        "text": "“Zero",
+        "startSec": 35.41,
+        "endSec": 35.543,
+        "emphasis": true
+      },
+      {
+        "text": "isn't",
+        "startSec": 35.623,
+        "endSec": 35.943,
+        "emphasis": false
+      },
+      {
+        "text": "the",
+        "startSec": 36.023,
+        "endSec": 36.103,
+        "emphasis": false
+      },
+      {
+        "text": "end,",
+        "startSec": 36.183,
+        "endSec": 36.463,
+        "emphasis": true
+      },
+      {
+        "text": "sweetheart.”",
+        "startSec": 36.503,
+        "endSec": 37.463,
+        "emphasis": false
+      },
+      {
+        "text": "“You",
+        "startSec": 38.143,
+        "endSec": 38.303,
+        "emphasis": false
+      },
+      {
+        "text": "just...",
+        "startSec": 38.383,
+        "endSec": 39.063,
+        "emphasis": false
+      },
+      {
+        "text": "stay.”",
+        "startSec": 39.103,
+        "endSec": 39.623,
+        "emphasis": true
+      },
+      {
+        "text": "“Three...”",
+        "startSec": 41.201,
+        "endSec": 41.46,
+        "emphasis": true
+      },
+      {
+        "text": "“Two...”",
+        "startSec": 42.163,
+        "endSec": 43.043,
+        "emphasis": true
+      },
+      {
+        "text": "“One.”",
+        "startSec": 43.571,
+        "endSec": 44.091,
+        "emphasis": true
+      },
+      {
+        "text": "So",
+        "startSec": 52.691,
+        "endSec": 52.771,
+        "emphasis": false
+      },
+      {
+        "text": "now",
+        "startSec": 52.851,
+        "endSec": 52.931,
+        "emphasis": false
+      },
+      {
+        "text": "we",
+        "startSec": 53.011,
+        "endSec": 53.171,
+        "emphasis": false
+      },
+      {
+        "text": "stay.",
+        "startSec": 53.331,
+        "endSec": 53.891,
+        "emphasis": true
+      },
+      {
+        "text": "Together.",
+        "startSec": 54.131,
+        "endSec": 54.691,
+        "emphasis": true
+      }
+    ]
+  },
+  "audio": {
+    "voiceover": [
+      {
+        "src": "voz/st-theo.mp3",
+        "startSec": 0.3,
+        "trimStartSec": 0,
+        "durationSec": 3.56,
+        "volume": 1,
+        "playbackRate": 1,
+        "fadeInSec": 0.02,
+        "fadeOutSec": 0.04
+      },
+      {
+        "src": "voz/st-theo.mp3",
+        "startSec": 4.11,
+        "trimStartSec": 3.6,
+        "durationSec": 4.12,
+        "volume": 1,
+        "playbackRate": 1,
+        "fadeInSec": 0.02,
+        "fadeOutSec": 0.04
+      },
+      {
+        "src": "voz/st-theo.mp3",
+        "startSec": 8.53,
+        "trimStartSec": 7.75,
+        "durationSec": 3.59,
+        "volume": 1,
+        "playbackRate": 1,
+        "fadeInSec": 0.02,
+        "fadeOutSec": 0.04
+      },
+      {
+        "src": "voz/st-theo.mp3",
+        "startSec": 12.52,
+        "trimStartSec": 11.4,
+        "durationSec": 2.77,
+        "volume": 1,
+        "playbackRate": 1,
+        "fadeInSec": 0.02,
+        "fadeOutSec": 0.04
+      },
+      {
+        "src": "voz/st-theo.mp3",
+        "startSec": 15.54,
+        "trimStartSec": 14.17,
+        "durationSec": 1.41,
+        "volume": 1,
+        "playbackRate": 1,
+        "fadeInSec": 0.02,
+        "fadeOutSec": 0.04
+      },
+      {
+        "src": "voz/st-theo.mp3",
+        "startSec": 17.25,
+        "trimStartSec": 15.6,
+        "durationSec": 3.09,
+        "volume": 1,
+        "playbackRate": 1,
+        "fadeInSec": 0.02,
+        "fadeOutSec": 0.04
+      },
+      {
+        "src": "voz/st-theo.mp3",
+        "startSec": 20.99,
+        "trimStartSec": 18.7,
+        "durationSec": 2.99,
+        "volume": 1,
+        "playbackRate": 1,
+        "fadeInSec": 0.02,
+        "fadeOutSec": 0.04
+      },
+      {
+        "src": "voz/st-theo.mp3",
+        "startSec": 24.28,
+        "trimStartSec": 21.7,
+        "durationSec": 2.42,
+        "volume": 1,
+        "playbackRate": 1,
+        "fadeInSec": 0.02,
+        "fadeOutSec": 0.04
+      },
+      {
+        "src": "voz/st-theo.mp3",
+        "startSec": 27.45,
+        "trimStartSec": 24.15,
+        "durationSec": 2.4,
+        "volume": 1,
+        "playbackRate": 1,
+        "fadeInSec": 0.02,
+        "fadeOutSec": 0.04
+      },
+      {
+        "src": "voz/st-grandma.mp3",
+        "startSec": 30.3,
+        "trimStartSec": 0,
+        "durationSec": 1.5,
+        "volume": 1.05,
+        "playbackRate": 1,
+        "fadeInSec": 0.02,
+        "fadeOutSec": 0.04
+      },
+      {
+        "src": "voz/st-theo.mp3",
+        "startSec": 32.2,
+        "trimStartSec": 26.56,
+        "durationSec": 2.2,
+        "volume": 1,
+        "playbackRate": 1,
+        "fadeInSec": 0.02,
+        "fadeOutSec": 0.04
+      },
+      {
+        "src": "voz/st-grandma.mp3",
+        "startSec": 35.1,
+        "trimStartSec": 2.2,
+        "durationSec": 2.52,
+        "volume": 1.05,
+        "playbackRate": 1,
+        "fadeInSec": 0.02,
+        "fadeOutSec": 0.04
+      },
+      {
+        "src": "voz/st-grandma.mp3",
+        "startSec": 38.02,
+        "trimStartSec": 4.76,
+        "durationSec": 1.84,
+        "volume": 1.05,
+        "playbackRate": 1,
+        "fadeInSec": 0.02,
+        "fadeOutSec": 0.04
+      },
+      {
+        "src": "voz/st-theo.mp3",
+        "startSec": 40.66,
+        "trimStartSec": 28.8,
+        "durationSec": 0.8,
+        "volume": 1,
+        "playbackRate": 1,
+        "fadeInSec": 0.02,
+        "fadeOutSec": 0.04
+      },
+      {
+        "src": "voz/st-grandma.mp3",
+        "startSec": 41.81,
+        "trimStartSec": 6.85,
+        "durationSec": 1.25,
+        "volume": 1.05,
+        "playbackRate": 1,
+        "fadeInSec": 0.02,
+        "fadeOutSec": 0.04
+      },
+      {
+        "src": "voz/st-theo.mp3",
+        "startSec": 43.41,
+        "trimStartSec": 30,
+        "durationSec": 0.75,
+        "volume": 1,
+        "playbackRate": 1,
+        "fadeInSec": 0.02,
+        "fadeOutSec": 0.04
+      },
+      {
+        "src": "voz/st-theo.mp3",
+        "startSec": 52.41,
+        "trimStartSec": 30.76,
+        "durationSec": 2.34,
+        "volume": 1,
+        "playbackRate": 1,
+        "fadeInSec": 0.02,
+        "fadeOutSec": 0.04
+      }
+    ],
+    "music": {
+      "src": "music/million-trilha.wav",
+      "startSec": 0,
+      "trimStartSec": 0,
+      "volume": 0.9,
+      "loop": false,
+      "fadeInSec": 0.2,
+      "fadeOutSec": 0.6,
+      "ducking": {
+        "enabled": true,
+        "duckToVolume": 0.55,
+        "attackSec": 0.12,
+        "releaseSec": 0.3
+      }
+    },
+    "sfx": []
+  }
+}

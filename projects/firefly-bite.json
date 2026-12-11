@@ -1,0 +1,1611 @@
+{
+  "version": "1.0",
+  "title": "Firefly Bite",
+  "format": "short-9x16",
+  "fps": 60,
+  "brand": {
+    "primaryColor": "#84cc16",
+    "secondaryColor": "#38bdf8",
+    "accentColor": "#FACC15",
+    "backgroundColor": "#070b14",
+    "surfaceColor": "#111827",
+    "textColor": "#FAFAFA",
+    "mutedTextColor": "#CBD5E1",
+    "channelName": "Remotion AI Studio",
+    "channelHandle": "@remotionstudio"
+  },
+  "look": {
+    "preset": "cinematic",
+    "brightness": 1.04,
+    "contrast": 1.05,
+    "saturation": 1.08,
+    "vignette": 0.16,
+    "filmGrain": 0.03,
+    "letterbox": false,
+    "showSafeZones": false
+  },
+  "flow": {
+    "enabled": true,
+    "defaultTransition": "smooth-fade",
+    "defaultTransitionDurationSec": 0.3,
+    "overrideCuts": false,
+    "cameraDrift": 0.35
+  },
+  "chrome": {
+    "showProgressBar": true,
+    "progressBarPosition": "top",
+    "showChapterBar": false,
+    "showWatermark": false,
+    "showWaveform": false
+  },
+  "scenes": [
+    {
+      "id": "scene-01-ff-hook",
+      "name": "01 Rua: o cara mordido por leao levantando um carro (gancho)",
+      "durationSec": 5.05,
+      "layout": "full",
+      "proceduralBackground": {
+        "preset": "firefly-3d",
+        "shot": "ff-hook",
+        "faces": {
+          "cdA": "29.89",
+          "cdB": "50.08"
+        },
+        "talk": [],
+        "beats": [],
+        "speed": 1
+      },
+      "overlays": [
+        {
+          "type": "hook",
+          "position": "upper-third",
+          "eyebrow": "IN THIS WORLD",
+          "title": "Animal bites give you powers.",
+          "highlightWord": "powers.",
+          "sfx": "none",
+          "startSec": 0.15,
+          "durationSec": 4.65
+        }
+      ]
+    },
+    {
+      "id": "scene-02-ff-lion",
+      "name": "02 Leao: forca, o carro balancando sobre a cabeca",
+      "durationSec": 2.45,
+      "layout": "full",
+      "proceduralBackground": {
+        "preset": "firefly-3d",
+        "shot": "ff-lion",
+        "faces": {
+          "cdA": "25.14",
+          "cdB": "45.33"
+        },
+        "talk": [],
+        "beats": [],
+        "speed": 1
+      },
+      "overlays": [],
+      "transition": {
+        "type": "smooth-fade",
+        "durationSec": 0.3,
+        "sfx": "none",
+        "sfxVolume": 0
+      }
+    },
+    {
+      "id": "scene-03-ff-mosquito",
+      "name": "03 Mosquito: o cara minusculo acenando do lado do hidrante",
+      "durationSec": 2.4,
+      "layout": "full",
+      "proceduralBackground": {
+        "preset": "firefly-3d",
+        "shot": "ff-mosquito",
+        "faces": {
+          "cdA": "22.99",
+          "cdB": "43.18"
+        },
+        "talk": [],
+        "beats": [],
+        "speed": 1
+      },
+      "overlays": [],
+      "transition": {
+        "type": "smooth-fade",
+        "durationSec": 0.3,
+        "sfx": "none",
+        "sfxVolume": 0
+      }
+    },
+    {
+      "id": "scene-04-ff-uncle",
+      "name": "04 Gato: o tio na varanda lambendo a mao, Meow!",
+      "durationSec": 4.92,
+      "layout": "full",
+      "proceduralBackground": {
+        "preset": "firefly-3d",
+        "shot": "ff-uncle",
+        "faces": {
+          "cdA": "20.89",
+          "cdB": "41.08"
+        },
+        "talk": [
+          {
+            "who": "uncle",
+            "startSec": 2.566,
+            "endSec": 3.32
+          }
+        ],
+        "beats": [],
+        "speed": 1
+      },
+      "overlays": [],
+      "transition": {
+        "type": "smooth-fade",
+        "durationSec": 0.3,
+        "sfx": "none",
+        "sfxVolume": 0
+      }
+    },
+    {
+      "id": "scene-05-ff-park",
+      "name": "05 Parque ao entardecer, vagalumes; um pousa na mao do Leo",
+      "durationSec": 2.82,
+      "layout": "full",
+      "proceduralBackground": {
+        "preset": "firefly-3d",
+        "shot": "ff-park",
+        "faces": {
+          "cdA": "16.27",
+          "cdB": "36.46"
+        },
+        "talk": [],
+        "beats": [
+          3.12,
+          3.52
+        ],
+        "speed": 1
+      },
+      "overlays": [],
+      "transition": {
+        "type": "smooth-fade",
+        "durationSec": 0.3,
+        "sfx": "none",
+        "sfxVolume": 0
+      }
+    },
+    {
+      "id": "scene-06-ff-bite",
+      "name": "06 Close: a mordida, Ow!",
+      "durationSec": 2,
+      "layout": "full",
+      "proceduralBackground": {
+        "preset": "firefly-3d",
+        "shot": "ff-bite",
+        "faces": {
+          "cdA": "13.75",
+          "cdB": "33.94"
+        },
+        "talk": [
+          {
+            "who": "leo",
+            "startSec": 0.74,
+            "endSec": 1.46
+          }
+        ],
+        "beats": [
+          -0.1,
+          0.6
+        ],
+        "speed": 1
+      },
+      "overlays": [],
+      "transition": {
+        "type": "smooth-fade",
+        "durationSec": 0.3,
+        "sfx": "none",
+        "sfxVolume": 0
+      }
+    },
+    {
+      "id": "scene-07-ff-eyes",
+      "name": "07 Dia seguinte: brilho azul em volta dos olhos, 10 segundos",
+      "durationSec": 2.82,
+      "layout": "full",
+      "proceduralBackground": {
+        "preset": "firefly-3d",
+        "shot": "ff-eyes",
+        "faces": {
+          "cdA": "12.05",
+          "cdB": "32.24"
+        },
+        "talk": [],
+        "beats": [],
+        "speed": 1
+      },
+      "overlays": [],
+      "transition": {
+        "type": "smooth-fade",
+        "durationSec": 0.3,
+        "sfx": "none",
+        "sfxVolume": 0
+      }
+    },
+    {
+      "id": "scene-08-ff-cone-vision",
+      "name": "08 VISAO: a bola de sorvete cai e espatifa",
+      "durationSec": 1.9,
+      "layout": "full",
+      "proceduralBackground": {
+        "preset": "firefly-3d",
+        "shot": "ff-cone-vision",
+        "faces": {
+          "cdA": "9.53",
+          "cdB": "29.72"
+        },
+        "talk": [],
+        "beats": [
+          0.6
+        ],
+        "speed": 1
+      },
+      "overlays": [],
+      "transition": {
+        "type": "smooth-fade",
+        "durationSec": 0.3,
+        "sfx": "none",
+        "sfxVolume": 0
+      }
+    },
+    {
+      "id": "scene-09-ff-cone-real",
+      "name": "09 Real: ele pega a bola com a casquinha, Nice!",
+      "durationSec": 2.43,
+      "layout": "full",
+      "proceduralBackground": {
+        "preset": "firefly-3d",
+        "shot": "ff-cone-real",
+        "faces": {
+          "cdA": "7.93",
+          "cdB": "28.12"
+        },
+        "talk": [
+          {
+            "who": "leo",
+            "startSec": 1.27,
+            "endSec": 2.03
+          }
+        ],
+        "beats": [
+          0.55
+        ],
+        "speed": 1
+      },
+      "overlays": [],
+      "transition": {
+        "type": "smooth-fade",
+        "durationSec": 0.3,
+        "sfx": "none",
+        "sfxVolume": 0
+      }
+    },
+    {
+      "id": "scene-10-ff-ball",
+      "name": "10 Desvia da bola de futebol, Best power ever",
+      "durationSec": 2.6,
+      "layout": "full",
+      "proceduralBackground": {
+        "preset": "firefly-3d",
+        "shot": "ff-ball",
+        "faces": {
+          "cdA": "5.8",
+          "cdB": "25.99"
+        },
+        "talk": [],
+        "beats": [
+          0.3
+        ],
+        "speed": 1
+      },
+      "overlays": [],
+      "transition": {
+        "type": "smooth-fade",
+        "durationSec": 0.3,
+        "sfx": "none",
+        "sfxVolume": 0
+      }
+    },
+    {
+      "id": "scene-11-ff-vision-cross",
+      "name": "11 VISAO: faixa no escuro, a patinete sem farol vem, tela preta",
+      "durationSec": 3.5,
+      "layout": "full",
+      "proceduralBackground": {
+        "preset": "firefly-3d",
+        "shot": "ff-vision-cross",
+        "faces": {
+          "cdA": "3.5",
+          "cdB": "23.69"
+        },
+        "talk": [],
+        "beats": [
+          3.05
+        ],
+        "speed": 1
+      },
+      "overlays": [],
+      "transition": {
+        "type": "smooth-fade",
+        "durationSec": 0.3,
+        "sfx": "none",
+        "sfxVolume": 0
+      }
+    },
+    {
+      "id": "scene-12-ff-panic",
+      "name": "12 Corte seco: Leo na calcada, No no no, contador 10",
+      "durationSec": 2,
+      "layout": "full",
+      "proceduralBackground": {
+        "preset": "firefly-3d",
+        "shot": "ff-panic",
+        "faces": {
+          "cdA": "0",
+          "cdB": "20.19"
+        },
+        "talk": [
+          {
+            "who": "leo",
+            "startSec": 0.33,
+            "endSec": 0.61
+          },
+          {
+            "who": "leo",
+            "startSec": 0.65,
+            "endSec": 0.85
+          },
+          {
+            "who": "leo",
+            "startSec": 0.89,
+            "endSec": 1.49
+          }
+        ],
+        "beats": [],
+        "speed": 1
+      },
+      "overlays": [],
+      "transition": {
+        "type": "cut",
+        "durationSec": 0,
+        "sfx": "none",
+        "sfxVolume": 0
+      }
+    },
+    {
+      "id": "scene-13-ff-turn",
+      "name": "13 Okay. Don't go to the crosswalk: vira e corre",
+      "durationSec": 3.375,
+      "layout": "full",
+      "proceduralBackground": {
+        "preset": "firefly-3d",
+        "shot": "ff-turn",
+        "faces": {
+          "cdA": "-1.7",
+          "cdB": "18.49"
+        },
+        "talk": [],
+        "beats": [
+          2.5
+        ],
+        "speed": 1
+      },
+      "overlays": [],
+      "transition": {
+        "type": "smooth-fade",
+        "durationSec": 0.3,
+        "sfx": "none",
+        "sfxVolume": 0
+      }
+    },
+    {
+      "id": "scene-14-ff-alley-run",
+      "name": "14 Beco: corrida com o cenario passando (gato, poca, escada)",
+      "durationSec": 1.925,
+      "layout": "full",
+      "proceduralBackground": {
+        "preset": "firefly-3d",
+        "shot": "ff-alley-run",
+        "faces": {
+          "cdA": "-4.725",
+          "cdB": "15.465"
+        },
+        "talk": [],
+        "beats": [],
+        "speed": 1
+      },
+      "overlays": [],
+      "transition": {
+        "type": "whip-right",
+        "durationSec": 0.35,
+        "sfx": "none",
+        "sfxVolume": 0
+      }
+    },
+    {
+      "id": "scene-15-ff-alley-vision",
+      "name": "15 VISAO: a patinete entra no beco na frente dele",
+      "durationSec": 1.7,
+      "layout": "full",
+      "proceduralBackground": {
+        "preset": "firefly-3d",
+        "shot": "ff-alley-vision",
+        "faces": {
+          "cdA": "-6.35",
+          "cdB": "13.84"
+        },
+        "talk": [],
+        "beats": [],
+        "speed": 1
+      },
+      "overlays": [],
+      "transition": {
+        "type": "smooth-fade",
+        "durationSec": 0.3,
+        "sfx": "none",
+        "sfxVolume": 0
+      }
+    },
+    {
+      "id": "scene-16-ff-alley-stop",
+      "name": "16 Ele derrapa: What?!",
+      "durationSec": 1.7,
+      "layout": "full",
+      "proceduralBackground": {
+        "preset": "firefly-3d",
+        "shot": "ff-alley-stop",
+        "faces": {
+          "cdA": "-7.75",
+          "cdB": "12.44"
+        },
+        "talk": [
+          {
+            "who": "leo",
+            "startSec": 0.53,
+            "endSec": 1.25
+          }
+        ],
+        "beats": [],
+        "speed": 1
+      },
+      "overlays": [],
+      "transition": {
+        "type": "smooth-fade",
+        "durationSec": 0.3,
+        "sfx": "none",
+        "sfxVolume": 0
+      }
+    },
+    {
+      "id": "scene-17-ff-hide",
+      "name": "17 Escondido atras do carro, ofegante; Then I noticed",
+      "durationSec": 4.65,
+      "layout": "full",
+      "proceduralBackground": {
+        "preset": "firefly-3d",
+        "shot": "ff-hide",
+        "faces": {
+          "cdA": "-9.15",
+          "cdB": "11.04"
+        },
+        "talk": [],
+        "beats": [
+          3.65
+        ],
+        "speed": 1
+      },
+      "overlays": [],
+      "transition": {
+        "type": "smooth-fade",
+        "durationSec": 0.3,
+        "sfx": "none",
+        "sfxVolume": 0
+      }
+    },
+    {
+      "id": "scene-18-ff-rider",
+      "name": "18 VISAO de novo: poste apagado, o cara olhando o celular, sem farol",
+      "durationSec": 4.35,
+      "layout": "full",
+      "proceduralBackground": {
+        "preset": "firefly-3d",
+        "shot": "ff-rider",
+        "faces": {
+          "cdA": "-13.5",
+          "cdB": "6.69"
+        },
+        "talk": [],
+        "beats": [],
+        "speed": 1
+      },
+      "overlays": [],
+      "transition": {
+        "type": "smooth-fade",
+        "durationSec": 0.3,
+        "sfx": "none",
+        "sfxVolume": 0
+      }
+    },
+    {
+      "id": "scene-19-ff-stand",
+      "name": "19 Fireflies don't run: ele sai e para no meio da faixa",
+      "durationSec": 2.175,
+      "layout": "full",
+      "proceduralBackground": {
+        "preset": "firefly-3d",
+        "shot": "ff-stand",
+        "faces": {
+          "cdA": "-17.55",
+          "cdB": "2.64"
+        },
+        "talk": [],
+        "beats": [],
+        "speed": 1
+      },
+      "overlays": [],
+      "transition": {
+        "type": "smooth-fade",
+        "durationSec": 0.3,
+        "sfx": "none",
+        "sfxVolume": 0
+      }
+    },
+    {
+      "id": "scene-20-ff-shine",
+      "name": "20 They shine: braços abertos, o corpo inteiro acende",
+      "durationSec": 2.055,
+      "layout": "full",
+      "proceduralBackground": {
+        "preset": "firefly-3d",
+        "shot": "ff-shine",
+        "faces": {
+          "cdA": "-19.475",
+          "cdB": "0.715"
+        },
+        "talk": [],
+        "beats": [
+          0.715
+        ],
+        "speed": 1
+      },
+      "overlays": [],
+      "transition": {
+        "type": "flash",
+        "durationSec": 0.25,
+        "sfx": "none",
+        "sfxVolume": 0
+      }
+    },
+    {
+      "id": "scene-21-ff-brake",
+      "name": "21 Silencio: a patinete freia a centimetros, o cara larga o celular",
+      "durationSec": 2.9,
+      "layout": "full",
+      "proceduralBackground": {
+        "preset": "firefly-3d",
+        "shot": "ff-brake",
+        "faces": {
+          "cdA": "-21.23",
+          "cdB": "-1.04"
+        },
+        "talk": [],
+        "beats": [
+          0.6
+        ],
+        "speed": 1
+      },
+      "overlays": [],
+      "transition": {
+        "type": "smooth-fade",
+        "durationSec": 0.3,
+        "sfx": "none",
+        "sfxVolume": 0
+      }
+    },
+    {
+      "id": "scene-22-ff-room",
+      "name": "22 Quarto: relogio 11:59, o vagalume no pote",
+      "durationSec": 2.74,
+      "layout": "full",
+      "proceduralBackground": {
+        "preset": "firefly-3d",
+        "shot": "ff-room",
+        "faces": {
+          "cdA": "-23.83",
+          "cdB": "-3.64"
+        },
+        "talk": [],
+        "beats": [],
+        "speed": 1
+      },
+      "overlays": [],
+      "transition": {
+        "type": "smooth-fade",
+        "durationSec": 0.3,
+        "sfx": "none",
+        "sfxVolume": 0
+      }
+    },
+    {
+      "id": "scene-23-ff-window",
+      "name": "23 VISAO: um olho gigante se abre na janela",
+      "durationSec": 3.44,
+      "layout": "full",
+      "proceduralBackground": {
+        "preset": "firefly-3d",
+        "shot": "ff-window",
+        "faces": {
+          "cdA": "-26.27",
+          "cdB": "-6.08"
+        },
+        "talk": [],
+        "beats": [
+          2.481
+        ],
+        "speed": 1
+      },
+      "overlays": [],
+      "transition": {
+        "type": "smooth-fade",
+        "durationSec": 0.3,
+        "sfx": "none",
+        "sfxVolume": 0
+      }
+    },
+    {
+      "id": "scene-24-ff-eye",
+      "name": "24 VISAO: close no olho piscando; silencio; CTA",
+      "durationSec": 4.9,
+      "layout": "full",
+      "proceduralBackground": {
+        "preset": "firefly-3d",
+        "shot": "ff-eye",
+        "faces": {
+          "cdA": "-29.41",
+          "cdB": "-9.22"
+        },
+        "talk": [],
+        "beats": [],
+        "speed": 1
+      },
+      "overlays": [
+        {
+          "type": "cta",
+          "position": "upper-third",
+          "eyebrow": "IN THIS WORLD",
+          "title": "What did he see at 11:59?",
+          "highlightWord": "11:59?",
+          "subtitle": "Comment what you think 👁️",
+          "buttonText": "PART 2?",
+          "sfx": "none",
+          "animation": "pop",
+          "startSec": 1.3,
+          "durationSec": 3.6
+        }
+      ],
+      "transition": {
+        "type": "smooth-fade",
+        "durationSec": 0.3,
+        "sfx": "none",
+        "sfxVolume": 0
+      }
+    }
+  ],
+  "captions": {
+    "enabled": true,
+    "style": "hormozi",
+    "position": "bottom",
+    "maxWordsPerGroup": 3,
+    "highlightColor": "#FACC15",
+    "words": [
+      {
+        "text": "In",
+        "startSec": 0.342,
+        "endSec": 0.36,
+        "emphasis": false
+      },
+      {
+        "text": "this",
+        "startSec": 0.44,
+        "endSec": 0.52,
+        "emphasis": true
+      },
+      {
+        "text": "world,",
+        "startSec": 0.6,
+        "endSec": 1.04,
+        "emphasis": true
+      },
+      {
+        "text": "if",
+        "startSec": 1.16,
+        "endSec": 1.24,
+        "emphasis": false
+      },
+      {
+        "text": "an",
+        "startSec": 1.32,
+        "endSec": 1.4,
+        "emphasis": false
+      },
+      {
+        "text": "animal",
+        "startSec": 1.48,
+        "endSec": 1.72,
+        "emphasis": true
+      },
+      {
+        "text": "bites",
+        "startSec": 1.8,
+        "endSec": 2.04,
+        "emphasis": false
+      },
+      {
+        "text": "you,",
+        "startSec": 2.12,
+        "endSec": 2.36,
+        "emphasis": false
+      },
+      {
+        "text": "you",
+        "startSec": 2.52,
+        "endSec": 2.6,
+        "emphasis": false
+      },
+      {
+        "text": "get",
+        "startSec": 2.68,
+        "endSec": 2.76,
+        "emphasis": false
+      },
+      {
+        "text": "its",
+        "startSec": 2.84,
+        "endSec": 2.92,
+        "emphasis": false
+      },
+      {
+        "text": "power.",
+        "startSec": 3,
+        "endSec": 3.5,
+        "emphasis": true
+      },
+      {
+        "text": "For",
+        "startSec": 3.87,
+        "endSec": 3.95,
+        "emphasis": false
+      },
+      {
+        "text": "one",
+        "startSec": 4.03,
+        "endSec": 4.19,
+        "emphasis": false
+      },
+      {
+        "text": "day.",
+        "startSec": 4.51,
+        "endSec": 4.75,
+        "emphasis": false
+      },
+      {
+        "text": "A",
+        "startSec": 5.26,
+        "endSec": 5.3,
+        "emphasis": false
+      },
+      {
+        "text": "lion",
+        "startSec": 5.34,
+        "endSec": 5.58,
+        "emphasis": true
+      },
+      {
+        "text": "bite?",
+        "startSec": 5.7,
+        "endSec": 6.02,
+        "emphasis": false
+      },
+      {
+        "text": "Super",
+        "startSec": 6.22,
+        "endSec": 6.38,
+        "emphasis": false
+      },
+      {
+        "text": "strength.",
+        "startSec": 6.54,
+        "endSec": 6.9,
+        "emphasis": true
+      },
+      {
+        "text": "A",
+        "startSec": 7.45,
+        "endSec": 7.49,
+        "emphasis": false
+      },
+      {
+        "text": "mosquito?",
+        "startSec": 7.53,
+        "endSec": 8.13,
+        "emphasis": true
+      },
+      {
+        "text": "You",
+        "startSec": 8.33,
+        "endSec": 8.41,
+        "emphasis": false
+      },
+      {
+        "text": "shrink.",
+        "startSec": 8.49,
+        "endSec": 9,
+        "emphasis": true
+      },
+      {
+        "text": "My",
+        "startSec": 9.54,
+        "endSec": 9.7,
+        "emphasis": false
+      },
+      {
+        "text": "uncle",
+        "startSec": 9.78,
+        "endSec": 9.94,
+        "emphasis": false
+      },
+      {
+        "text": "got",
+        "startSec": 10.02,
+        "endSec": 10.18,
+        "emphasis": false
+      },
+      {
+        "text": "bitten",
+        "startSec": 10.26,
+        "endSec": 10.42,
+        "emphasis": false
+      },
+      {
+        "text": "by",
+        "startSec": 10.46,
+        "endSec": 10.5,
+        "emphasis": false
+      },
+      {
+        "text": "a",
+        "startSec": 10.66,
+        "endSec": 10.7,
+        "emphasis": false
+      },
+      {
+        "text": "cat.",
+        "startSec": 10.74,
+        "endSec": 11.3,
+        "emphasis": true
+      },
+      {
+        "text": "“Meow!”",
+        "startSec": 11.566,
+        "endSec": 12.32,
+        "emphasis": true
+      },
+      {
+        "text": "It's",
+        "startSec": 12.523,
+        "endSec": 12.63,
+        "emphasis": false
+      },
+      {
+        "text": "been",
+        "startSec": 12.71,
+        "endSec": 12.79,
+        "emphasis": false
+      },
+      {
+        "text": "a",
+        "startSec": 12.87,
+        "endSec": 12.95,
+        "emphasis": false
+      },
+      {
+        "text": "week.",
+        "startSec": 13.07,
+        "endSec": 13.39,
+        "emphasis": true
+      },
+      {
+        "text": "Last",
+        "startSec": 14.37,
+        "endSec": 14.61,
+        "emphasis": false
+      },
+      {
+        "text": "night,",
+        "startSec": 14.69,
+        "endSec": 14.97,
+        "emphasis": false
+      },
+      {
+        "text": "a",
+        "startSec": 15.09,
+        "endSec": 15.197,
+        "emphasis": false
+      },
+      {
+        "text": "firefly",
+        "startSec": 15.303,
+        "endSec": 15.65,
+        "emphasis": true
+      },
+      {
+        "text": "bit",
+        "startSec": 15.73,
+        "endSec": 15.81,
+        "emphasis": false
+      },
+      {
+        "text": "me.",
+        "startSec": 16.01,
+        "endSec": 16.19,
+        "emphasis": false
+      },
+      {
+        "text": "“Ow!”",
+        "startSec": 16.88,
+        "endSec": 17.6,
+        "emphasis": true
+      },
+      {
+        "text": "Now",
+        "startSec": 18.407,
+        "endSec": 18.46,
+        "emphasis": false
+      },
+      {
+        "text": "I",
+        "startSec": 18.54,
+        "endSec": 18.58,
+        "emphasis": false
+      },
+      {
+        "text": "see",
+        "startSec": 18.62,
+        "endSec": 18.78,
+        "emphasis": false
+      },
+      {
+        "text": "10",
+        "startSec": 18.9,
+        "endSec": 19.02,
+        "emphasis": true
+      },
+      {
+        "text": "seconds",
+        "startSec": 19.18,
+        "endSec": 19.34,
+        "emphasis": false
+      },
+      {
+        "text": "into",
+        "startSec": 19.42,
+        "endSec": 19.5,
+        "emphasis": false
+      },
+      {
+        "text": "the",
+        "startSec": 19.58,
+        "endSec": 19.66,
+        "emphasis": false
+      },
+      {
+        "text": "future.",
+        "startSec": 19.98,
+        "endSec": 20.21,
+        "emphasis": true
+      },
+      {
+        "text": "“Nice!”",
+        "startSec": 23.23,
+        "endSec": 23.99,
+        "emphasis": true
+      },
+      {
+        "text": "Best",
+        "startSec": 24.94,
+        "endSec": 25.02,
+        "emphasis": true
+      },
+      {
+        "text": "power",
+        "startSec": 25.1,
+        "endSec": 25.5,
+        "emphasis": true
+      },
+      {
+        "text": "ever.",
+        "startSec": 25.58,
+        "endSec": 26.18,
+        "emphasis": false
+      },
+      {
+        "text": "Then",
+        "startSec": 27.33,
+        "endSec": 27.41,
+        "emphasis": false
+      },
+      {
+        "text": "I",
+        "startSec": 27.65,
+        "endSec": 27.677,
+        "emphasis": false
+      },
+      {
+        "text": "saw",
+        "startSec": 27.703,
+        "endSec": 27.89,
+        "emphasis": false
+      },
+      {
+        "text": "this.",
+        "startSec": 27.97,
+        "endSec": 28.69,
+        "emphasis": true
+      },
+      {
+        "text": "“No,",
+        "startSec": 30.22,
+        "endSec": 30.5,
+        "emphasis": false
+      },
+      {
+        "text": "no,",
+        "startSec": 30.54,
+        "endSec": 30.74,
+        "emphasis": false
+      },
+      {
+        "text": "no...”",
+        "startSec": 30.78,
+        "endSec": 31.38,
+        "emphasis": false
+      },
+      {
+        "text": "Okay.",
+        "startSec": 32.11,
+        "endSec": 32.67,
+        "emphasis": false
+      },
+      {
+        "text": "Don't",
+        "startSec": 32.71,
+        "endSec": 32.74,
+        "emphasis": false
+      },
+      {
+        "text": "go",
+        "startSec": 33,
+        "endSec": 33.04,
+        "emphasis": false
+      },
+      {
+        "text": "to",
+        "startSec": 33.08,
+        "endSec": 33.12,
+        "emphasis": false
+      },
+      {
+        "text": "the",
+        "startSec": 33.2,
+        "endSec": 33.28,
+        "emphasis": false
+      },
+      {
+        "text": "crosswalk.",
+        "startSec": 33.4,
+        "endSec": 34.04,
+        "emphasis": true
+      },
+      {
+        "text": "“What?!”",
+        "startSec": 38.17,
+        "endSec": 38.89,
+        "emphasis": true
+      },
+      {
+        "text": "Every",
+        "startSec": 39.82,
+        "endSec": 40.06,
+        "emphasis": true
+      },
+      {
+        "text": "way",
+        "startSec": 40.14,
+        "endSec": 40.22,
+        "emphasis": false
+      },
+      {
+        "text": "I",
+        "startSec": 40.38,
+        "endSec": 40.42,
+        "emphasis": false
+      },
+      {
+        "text": "run,",
+        "startSec": 40.46,
+        "endSec": 40.74,
+        "emphasis": false
+      },
+      {
+        "text": "it",
+        "startSec": 40.78,
+        "endSec": 40.94,
+        "emphasis": false
+      },
+      {
+        "text": "finds",
+        "startSec": 41.06,
+        "endSec": 41.26,
+        "emphasis": true
+      },
+      {
+        "text": "me.",
+        "startSec": 41.34,
+        "endSec": 41.9,
+        "emphasis": false
+      },
+      {
+        "text": "Then",
+        "startSec": 42.13,
+        "endSec": 42.29,
+        "emphasis": false
+      },
+      {
+        "text": "I",
+        "startSec": 42.37,
+        "endSec": 42.45,
+        "emphasis": false
+      },
+      {
+        "text": "noticed.",
+        "startSec": 42.69,
+        "endSec": 43.33,
+        "emphasis": false
+      },
+      {
+        "text": "In",
+        "startSec": 43.86,
+        "endSec": 43.94,
+        "emphasis": false
+      },
+      {
+        "text": "every",
+        "startSec": 44.02,
+        "endSec": 44.26,
+        "emphasis": true
+      },
+      {
+        "text": "vision,",
+        "startSec": 44.34,
+        "endSec": 44.9,
+        "emphasis": true
+      },
+      {
+        "text": "it's",
+        "startSec": 44.98,
+        "endSec": 45.14,
+        "emphasis": false
+      },
+      {
+        "text": "dark.",
+        "startSec": 45.22,
+        "endSec": 45.94,
+        "emphasis": true
+      },
+      {
+        "text": "He",
+        "startSec": 46.12,
+        "endSec": 46.2,
+        "emphasis": false
+      },
+      {
+        "text": "never",
+        "startSec": 46.36,
+        "endSec": 46.52,
+        "emphasis": true
+      },
+      {
+        "text": "sees",
+        "startSec": 46.56,
+        "endSec": 46.76,
+        "emphasis": false
+      },
+      {
+        "text": "me.",
+        "startSec": 46.84,
+        "endSec": 47.39,
+        "emphasis": false
+      },
+      {
+        "text": "Fireflies",
+        "startSec": 48.02,
+        "endSec": 48.46,
+        "emphasis": true
+      },
+      {
+        "text": "don't",
+        "startSec": 48.5,
+        "endSec": 48.7,
+        "emphasis": false
+      },
+      {
+        "text": "run.",
+        "startSec": 48.78,
+        "endSec": 49.34,
+        "emphasis": false
+      },
+      {
+        "text": "They",
+        "startSec": 49.76,
+        "endSec": 49.88,
+        "emphasis": false
+      },
+      {
+        "text": "shine.",
+        "startSec": 50.08,
+        "endSec": 50.68,
+        "emphasis": true
+      },
+      {
+        "text": "The",
+        "startSec": 54.401,
+        "endSec": 54.481,
+        "emphasis": false
+      },
+      {
+        "text": "power",
+        "startSec": 54.641,
+        "endSec": 54.801,
+        "emphasis": true
+      },
+      {
+        "text": "ends",
+        "startSec": 54.881,
+        "endSec": 55.121,
+        "emphasis": false
+      },
+      {
+        "text": "at",
+        "startSec": 55.201,
+        "endSec": 55.281,
+        "emphasis": false
+      },
+      {
+        "text": "midnight.",
+        "startSec": 55.361,
+        "endSec": 56.081,
+        "emphasis": true
+      },
+      {
+        "text": "At",
+        "startSec": 56.661,
+        "endSec": 56.741,
+        "emphasis": false
+      },
+      {
+        "text": "11:59,",
+        "startSec": 56.821,
+        "endSec": 57.861,
+        "emphasis": true
+      },
+      {
+        "text": "I",
+        "startSec": 57.941,
+        "endSec": 58.021,
+        "emphasis": false
+      },
+      {
+        "text": "saw",
+        "startSec": 58.101,
+        "endSec": 58.261,
+        "emphasis": false
+      },
+      {
+        "text": "one",
+        "startSec": 58.341,
+        "endSec": 58.421,
+        "emphasis": false
+      },
+      {
+        "text": "more",
+        "startSec": 58.501,
+        "endSec": 58.661,
+        "emphasis": false
+      },
+      {
+        "text": "vision.",
+        "startSec": 58.741,
+        "endSec": 59.3,
+        "emphasis": true
+      }
+    ]
+  },
+  "audio": {
+    "voiceover": [
+      {
+        "src": "voz/fb-leo.mp3",
+        "startSec": 0.3,
+        "trimStartSec": 0.1,
+        "durationSec": 3.2,
+        "volume": 1,
+        "playbackRate": 1,
+        "fadeInSec": 0.02,
+        "fadeOutSec": 0.04
+      },
+      {
+        "src": "voz/fb-leo.mp3",
+        "startSec": 3.65,
+        "trimStartSec": 3.3,
+        "durationSec": 1.1,
+        "volume": 1,
+        "playbackRate": 1,
+        "fadeInSec": 0.02,
+        "fadeOutSec": 0.04
+      },
+      {
+        "src": "voz/fb-leo.mp3",
+        "startSec": 5.15,
+        "trimStartSec": 4.45,
+        "durationSec": 1.75,
+        "volume": 1,
+        "playbackRate": 1,
+        "fadeInSec": 0.02,
+        "fadeOutSec": 0.04
+      },
+      {
+        "src": "voz/fb-leo.mp3",
+        "startSec": 7.3,
+        "trimStartSec": 6.25,
+        "durationSec": 1.7,
+        "volume": 1,
+        "playbackRate": 1,
+        "fadeInSec": 0.02,
+        "fadeOutSec": 0.04
+      },
+      {
+        "src": "voz/fb-leo.mp3",
+        "startSec": 9.4,
+        "trimStartSec": 8.1,
+        "durationSec": 1.9,
+        "volume": 1,
+        "playbackRate": 1,
+        "fadeInSec": 0.02,
+        "fadeOutSec": 0.04
+      },
+      {
+        "src": "voz/fb-uncle.mp3",
+        "startSec": 11.5,
+        "trimStartSec": 0.3,
+        "durationSec": 0.82,
+        "volume": 1.1,
+        "playbackRate": 1,
+        "fadeInSec": 0.02,
+        "fadeOutSec": 0.04
+      },
+      {
+        "src": "voz/fb-leo.mp3",
+        "startSec": 12.52,
+        "trimStartSec": 10.05,
+        "durationSec": 0.9,
+        "volume": 1,
+        "playbackRate": 1,
+        "fadeInSec": 0.02,
+        "fadeOutSec": 0.04
+      },
+      {
+        "src": "voz/fb-leo.mp3",
+        "startSec": 14.17,
+        "trimStartSec": 11,
+        "durationSec": 2.02,
+        "volume": 1,
+        "playbackRate": 1,
+        "fadeInSec": 0.02,
+        "fadeOutSec": 0.04
+      },
+      {
+        "src": "voz/fb-leo-say.mp3",
+        "startSec": 16.76,
+        "trimStartSec": 0.12,
+        "durationSec": 0.93,
+        "volume": 1,
+        "playbackRate": 1,
+        "fadeInSec": 0.02,
+        "fadeOutSec": 0.04
+      },
+      {
+        "src": "voz/fb-leo.mp3",
+        "startSec": 18.29,
+        "trimStartSec": 13.03,
+        "durationSec": 1.92,
+        "volume": 1,
+        "playbackRate": 1,
+        "fadeInSec": 0.02,
+        "fadeOutSec": 0.04
+      },
+      {
+        "src": "voz/fb-leo-say.mp3",
+        "startSec": 23.11,
+        "trimStartSec": 1.72,
+        "durationSec": 0.98,
+        "volume": 1,
+        "playbackRate": 1,
+        "fadeInSec": 0.02,
+        "fadeOutSec": 0.04
+      },
+      {
+        "src": "voz/fb-leo.mp3",
+        "startSec": 24.74,
+        "trimStartSec": 15,
+        "durationSec": 1.5,
+        "volume": 1,
+        "playbackRate": 1,
+        "fadeInSec": 0.02,
+        "fadeOutSec": 0.04
+      },
+      {
+        "src": "voz/fb-leo.mp3",
+        "startSec": 26.89,
+        "trimStartSec": 16.6,
+        "durationSec": 1.8,
+        "volume": 1,
+        "playbackRate": 1,
+        "fadeInSec": 0.02,
+        "fadeOutSec": 0.04
+      },
+      {
+        "src": "voz/fb-leo-say.mp3",
+        "startSec": 30.14,
+        "trimStartSec": 2.8,
+        "durationSec": 1.4,
+        "volume": 1,
+        "playbackRate": 1,
+        "fadeInSec": 0.02,
+        "fadeOutSec": 0.04
+      },
+      {
+        "src": "voz/fb-leo.mp3",
+        "startSec": 31.99,
+        "trimStartSec": 18.6,
+        "durationSec": 0.75,
+        "volume": 1,
+        "playbackRate": 1,
+        "fadeInSec": 0.02,
+        "fadeOutSec": 0.04
+      },
+      {
+        "src": "voz/fb-leo.mp3",
+        "startSec": 32.79,
+        "trimStartSec": 19.35,
+        "durationSec": 1.25,
+        "volume": 1,
+        "playbackRate": 1,
+        "fadeInSec": 0.02,
+        "fadeOutSec": 0.04
+      },
+      {
+        "src": "voz/fb-leo-say.mp3",
+        "startSec": 38.09,
+        "trimStartSec": 4.32,
+        "durationSec": 0.8,
+        "volume": 1,
+        "playbackRate": 1,
+        "fadeInSec": 0.02,
+        "fadeOutSec": 0.04
+      },
+      {
+        "src": "voz/fb-leo.mp3",
+        "startSec": 39.54,
+        "trimStartSec": 20.6,
+        "durationSec": 2.4,
+        "volume": 1,
+        "playbackRate": 1,
+        "fadeInSec": 0.02,
+        "fadeOutSec": 0.04
+      },
+      {
+        "src": "voz/fb-leo.mp3",
+        "startSec": 42.09,
+        "trimStartSec": 23,
+        "durationSec": 1.3,
+        "volume": 1,
+        "playbackRate": 1,
+        "fadeInSec": 0.02,
+        "fadeOutSec": 0.04
+      },
+      {
+        "src": "voz/fb-leo.mp3",
+        "startSec": 43.84,
+        "trimStartSec": 24.3,
+        "durationSec": 2.1,
+        "volume": 1,
+        "playbackRate": 1,
+        "fadeInSec": 0.02,
+        "fadeOutSec": 0.04
+      },
+      {
+        "src": "voz/fb-leo.mp3",
+        "startSec": 46.04,
+        "trimStartSec": 26.4,
+        "durationSec": 1.35,
+        "volume": 1,
+        "playbackRate": 1,
+        "fadeInSec": 0.02,
+        "fadeOutSec": 0.04
+      },
+      {
+        "src": "voz/fb-leo.mp3",
+        "startSec": 47.89,
+        "trimStartSec": 27.75,
+        "durationSec": 1.45,
+        "volume": 1,
+        "playbackRate": 1,
+        "fadeInSec": 0.02,
+        "fadeOutSec": 0.04
+      },
+      {
+        "src": "voz/fb-leo.mp3",
+        "startSec": 49.64,
+        "trimStartSec": 29.2,
+        "durationSec": 1.08,
+        "volume": 1,
+        "playbackRate": 1,
+        "fadeInSec": 0.02,
+        "fadeOutSec": 0.04
+      },
+      {
+        "src": "voz/fb-leo.mp3",
+        "startSec": 54.37,
+        "trimStartSec": 30.29,
+        "durationSec": 1.74,
+        "volume": 1,
+        "playbackRate": 1,
+        "fadeInSec": 0.02,
+        "fadeOutSec": 0.04
+      },
+      {
+        "src": "voz/fb-leo.mp3",
+        "startSec": 56.61,
+        "trimStartSec": 32.03,
+        "durationSec": 2.69,
+        "volume": 1,
+        "playbackRate": 1,
+        "fadeInSec": 0.02,
+        "fadeOutSec": 0.04
+      }
+    ],
+    "music": {
+      "src": "music/firefly-trilha.wav",
+      "startSec": 0,
+      "trimStartSec": 0,
+      "volume": 0.9,
+      "loop": false,
+      "fadeInSec": 0.2,
+      "fadeOutSec": 0.6,
+      "ducking": {
+        "enabled": true,
+        "duckToVolume": 0.55,
+        "attackSec": 0.12,
+        "releaseSec": 0.3
+      }
+    },
+    "sfx": []
+  }
+}

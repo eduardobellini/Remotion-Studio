@@ -269,7 +269,7 @@ const RAIN_BASE = (() => {
   const rnd = mulberry32(4242);
   return Array.from({ length: RAIN_N }, () => [rnd(), rnd(), rnd(), 0.7 + rnd() * 0.6] as const);
 })();
-const Rain: React.FC<{ center: THREE.Vector3; t: number; size?: [number, number, number]; opacity?: number }> = ({ center, t, size = [12, 9, 14], opacity = 0.42 }) => {
+export const Rain: React.FC<{ center: THREE.Vector3; t: number; size?: [number, number, number]; opacity?: number }> = ({ center, t, size = [12, 9, 14], opacity = 0.42 }) => {
   const [sx, sy, sz] = size;
   const geo = React.useMemo(() => {
     const arr = new Float32Array(RAIN_N * 6);

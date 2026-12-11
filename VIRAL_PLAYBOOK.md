@@ -100,6 +100,9 @@ Aprendizados consolidados da produção dos vídeos animados virais (7 e 8 de de
 - **Caminho da Área de Trabalho neste PC:** `C:\Users\eduar\OneDrive\Desktop\...` (OneDrive — `~/Desktop` não aponta para o local real).
 - **Nomes de arquivo limpos:** sempre sem acento nem caractere especial (ex.: `pacoca-3d.json`, `Pacoca.mp4`).
 - **Áudio & Volume final:** alvo de **−14 LUFS**, AAC `160k`, música de fundo baixinha com **auto-ducking** (`audio.music.ducking.enabled: true`) sob a narração.
+- **Instagram (11/12/2026: o usuário não conseguiu postar a V4):** o render sai em `yuvj420p` (faixa de cor "JPEG"), sem cor bt709 e a 60 fps, e o Instagram recusa ou trava. Antes de entregar, gere sempre a cópia `out/<Nome>-Insta.mp4`:
+  `npx remotion ffmpeg -i out/<Nome>.mp4 -vf "scale=in_range=full:out_range=tv,format=yuv420p" -c:v libx264 -profile:v high -level 4.2 -crf 18 -maxrate 12M -bufsize 24M -r 30 -color_primaries bt709 -color_trc bt709 -colorspace bt709 -color_range tv -c:a aac -b:a 160k -ar 48000 -movflags +faststart out/<Nome>-Insta.mp4`
+  Confira com `ffprobe` (`pix_fmt=yuv420p`, `bt709`, 30 fps) e abra um quadro para ver se a cor não mudou.
 - **Bitrate / limite de 25 MB (quando precisar enviar por chat/nuvem):** calcular `bitrate = (22 * 8192 / duração) - 200 kbps`, H.264 `veryfast`.
 - **Aplicação direta no Remotion Studio (`projects/*.json`):**
   - Usar `fps: 60` e `flow.enabled: true` (`cameraDrift: 0.45–0.65`, transições fluidas `0.75s–1.0s`: `morph-zoom`, `cross-blur`, `whip-left`, `smooth-fade`).
@@ -458,7 +461,9 @@ Reação do usuário ao "Everything Comes Back" final: **"ficou incrível… iss
 Tudo abaixo saiu das 6 versões do "Everything Comes Back", com o feedback do usuário em cada uma. Vale junto com as regras de história (10.10: regra do mundo, 1 mistério aberto) e de cenário/ação (10.12).
 
 **Personagens e atuação**
-- Use `src/components/three/ToonChar.tsx` (via `Person`), não o `RobloxChar`: gola e pescoço, manga sobre o braço, quadril unindo as pernas, tênis, cabelo arredondado (`short`, `long`, `bun`), jaqueta, capuz e boné com aba que não tapa os olhos.
+- **Estilo Roblox (pedido do usuário, 11/12/2026): use `src/components/three/RobloxR6.tsx`** (via `Person`; mesmas props do `ToonChar`). Corpo R6 de 6 blocos lisos, roupa pintada, cabeça direto no tronco, chão liso com textura de material (sem studs). O `ToonChar` (gola, pescoço, punhos) ficou com cara de Lego. Detalhes na 10.16.
+- **Movimento vivo (feedback de 11/12/2026: "deixar os movimentos mais humanos"):** personagem parado nunca fica duro. O `RobloxR6` já faz, com `idle` (0 a 1) e `seed` diferente por pessoa: respiração, troca de peso no quadril, cabeça olhando em volta devagar, aceno de cabeça enquanto fala, braços levemente afastados do corpo e balançando, e ombros girando com a passada na caminhada. Quem está congelado (ou `t={0}`) recebe `idle={0}`. Isso é só movimento, sem acrescentar traços humanos ao boneco (mãos, dedos etc.).
+- Gesto de contato precisa de corpo junto: no abraço, os dois se inclinam um para o outro (`tiltX`) e os braços envolvem na altura do ombro e das costas, não esticados retos para a frente.
 - Acessórios fazem sentido: toalha sobre os ombros, sacola com alça na mão, o pé que derruba é a própria perna.
 - Objeto com tela fica virado para quem usa (`HeldPhone` + `PHONE_ARM_L/R`): primeiro um plano de 3/4 com ele olhando o celular, depois corte para o ponto de vista dele (`hideHead`), com a tela legível.
 - Contato físico de verdade: no resgate ele segura a jaqueta, os dois recuam e só então o caminhão passa (objeto perigoso amarrado ao `beat`).
@@ -505,7 +510,11 @@ Tudo abaixo saiu das 6 versões do "Everything Comes Back", com o feedback do us
   - chave de `canvasTex` que não inclui tudo o que muda;
   - texto maior que a textura;
   - letreiro atrás do texto do gancho;
-  - cenas acima de 4,5 s (divida em plano geral + close).
+  - cenas acima de 4,5 s (divida em plano geral + close);
+  - **cabeça separada do corpo:** a base arredondada da cabeça só encostava no centro e deixava um vão na borda. A borda da cabeça tem de ficar rente ao topo do tronco, e quando a cabeça inclina ela sobe o quanto a borda afundaria (`RobloxR6` já faz);
+  - **objeto flutuando:** ao trocar o modelo de personagem, recalcule tudo o que fica apoiado nele (pombo na cabeça, guarda-chuva, mochila, contador no peito). Altura nova = topo da cabeça × escala. Feche um close em cada um desses apoios antes do render;
+  - painel com cantos arredondados em textura sem `transparent` (triângulos pretos nos cantos);
+  - legenda em cima de um número importante: a câmera mira abaixo dele, para ele ficar acima da faixa da legenda.
 
 **Reprovado: não repetir**
 - Balões de quadrinho.
@@ -515,3 +524,48 @@ Tudo abaixo saiu das 6 versões do "Everything Comes Back", com o feedback do us
 - Chiado de ambiente alto.
 - Whoosh em transição.
 - Mais de 3 transições marcadas.
+
+### 10.16 Décimo episódio: "In This World: 1,000,000 Steps" (10/12/2026, inglês, regra do mundo + emoção, receita 10.15)
+Arquivos: `projects/one-million-steps.json`, `out/OneMillionSteps.mp4` (~59 s, 23 cenas), `scripts/build-million.mjs`, `scripts/mix-million.mjs`, `src/components/three/MillionScene3D.tsx` (preset `million-3d`).
+- **Regra do mundo:** todo mundo nasce com 1.000.000 de passos, mostrados num contador no peito. No zero a pessoa não morre: fica congelada para sempre no lugar. Fica um mistério só (o que os congelados sentem / "PART 2?").
+- **Vozes (384 créditos):** Theo = Chase (`6AeMEyThQGg0j3LDTqnQ`), um mp3 só com pensamento + falas; avó = Grandma Maria (`A0g6t0RQc9zkMPsGNEIG`).
+- **Contador no peito:** plano em z ≥ 0,17 (a faixa do `jacketOver` vai até 0,165 e tapava o número). Fonte = `min(100, floor(285/(len*0.6)))` para "1,000,000" caber. Cor: ciano > 5, âmbar ≤ 5, cinza no 0.
+- **Relógio de caminhada compartilhado:** vários planos seguidos (`ms-walk` → `ms-hug` → `ms-frozen` → `ms-frozen-end`) usam `tw = t − beats[0]`, então os passos, a contagem e o figurante continuam do mesmo ponto em cada corte. Som de passo + blip no mesmo instante do pouso (+0,47 s).
+- **Âncoras com número de ocorrência:** `cut("nobody",3)` / `at("Zero",3)`: a palavra aparece mais de uma vez, e a primeira ocorrência (às vezes com maiúscula) cai no lugar errado.
+- **QA pegou (corrigido):** grade da esteira rolante escondendo as pessoas (câmera acima da grade); hidrante na frente do homem congelado; close do contador com a legenda em cima do número (mire a câmera abaixo do contador, para ele ficar acima do centro); plano final de 8,8 s (dividido em dois).
+- **Legenda do post (EN):** "Some people spend their whole life walking toward you. 👣 Send this to who you'd spend your last step on."
+- **Feedback do usuário (11/12/2026): "tá muito Lego, não tá Roblox" + cantos pretos no contador.** Corrigido na V2 (`out/OneMillionStepsV2.mp4`):
+  - **O que entregava "Lego":** pinos (studs) em todo chão e calçada, pele amarela de bonequinho, pescoço com gola redonda, tronco estreito com mangas e punhos saltados, mãos separadas.
+  - **Visual Roblox = `src/components/three/RobloxR6.tsx`** (mesmas props do `ToonChar`, é só trocar o componente): corpo R6 clássico de 6 blocos com 1 stud = 0,36 m; pernas 1×2×1, tronco 2×2×1 largo, braços 1×2×1 colados no tronco, cabeça cilíndrica arredondada direto no tronco (sem pescoço); roupa "pintada" em blocos rentes (manga, cinto, sapato), nada saltado; tons de pele variados (não amarelo).
+  - **Chão Roblox = liso com textura de material** (`surfMat` em `MillionScene3D.tsx`: grama com fiapos, concreto em placas, asfalto granulado), nunca `studsMat`. A chave do `canvasTex` precisa incluir o `repeat`, senão materiais com repetições diferentes dividem a mesma textura.
+  - **Painel com cantos arredondados em textura:** canvas com `clearRect` + material `transparent: true, alphaTest`. Sem isso, os cantos fora do retângulo arredondado aparecem como triângulos pretos.
+  - **Fonte de UI Roblox:** sans pesada (`Arial Black`) com contorno preto, no lugar da monoespaçada.
+  - Corpo R6 é mais largo: afaste personagens lado a lado (banco) e confira de novo os closes no peito, porque o contador mudou de altura. A câmera mira abaixo do contador, para ele ficar acima da legenda.
+- **Feedback sobre a V2 (11/12/2026): "melhorou bastante, ficou muito bom"**, mas com 3 cuidados, corrigidos na V3 (`out/OneMillionStepsV3.mp4`):
+  - cabeças um pouco separadas do corpo;
+  - pombo flutuando acima da cabeça do homem congelado (a altura dele ainda era a do boneco antigo);
+  - movimentos duros. Agora o `RobloxR6` tem movimento vivo (`idle`/`seed`), e o abraço é com inclinação e braços envolvendo.
+  As regras gerais estão na receita 10.15 (Personagens e QA).
+- **Bebê (pedido de 11/12/2026: "o bebê tá meio ruinzinho"), corrigido na V4 final (`out/OneMillionStepsV4.mp4`):** o bebê era uma bola com 2 pontinhos dentro de uma caixa azul. Agora é o `BabyPram` em `MillionScene3D.tsx`, um bebê Roblox de verdade:
+  - cabeça cilíndrica arredondada no mesmo formato do R6, com rosto próprio de bebê (olhos grandes com brilho, bochecha rosada, sorriso aberto);
+  - cachinho de cabelo deitado na testa (de pé, parece argola);
+  - macacão, um bracinho acenando e o outro sacudindo um chocalho, cobertor e cabeça mexendo;
+  - carrinho com capota listrada, alça e rodas com calota.
+  Regra geral: personagem secundário que aparece em close (bebê, animal) merece o mesmo cuidado do protagonista: rosto próprio e movimento. Nunca deixe uma forma básica com pontinhos.
+- **V4 aprovada pelo usuário (11/12/2026): "ficou top demais".** Estilo Roblox (`RobloxR6` + chão liso + movimento vivo) é o padrão visual das próximas historinhas.
+
+### 10.17 Décimo primeiro episódio: "In This World: Animal Bites Give You Powers" (o vagalume, 11/12/2026, inglês, receita 10.15)
+Arquivos: `projects/firefly-bite.json`, `out/FireflyBite.mp4` (~64 s, 24 cenas), `scripts/build-firefly.mjs`, `scripts/mix-firefly.mjs`, `src/components/three/FireflyScene3D.tsx` (preset `firefly-3d`).
+- **Regra do mundo:** a mordida de um animal dá o poder dele por um dia, até a meia-noite. Vagalume = ver 10 s no futuro. Em toda visão está escuro (poste quebrado, patinete sem farol, o motoqueiro olhando o celular): por isso fugir não adianta. A virada é o próprio poder do animal: *"Fireflies don't run. They shine."* Mistério aberto: o olho gigante na janela às 11:59.
+- **Final do usuário ajustado:** a ideia original ("não consegue mudar nada, só assistir") acabava sem sentido. A virada nova mantém o "não dá pra fugir", mas se explica pelas pistas plantadas (escuro, celular, farol morto).
+- **Vozes (358 créditos):** Leo = Zeko (pensamento num mp3, reações "Ow!", "Nice!", "No, no, no…", "What?!" em outro); tio = Nick ("Meow!").
+- **Visões com linguagem fixa:** tom azul + vinheta + selo "+10s" (HUD preso à câmera: grupo na posição da câmera com o `quaternion` de `Matrix4.lookAt`, planos a 0,3 m com `depthTest: false`). Toda visão começa com o mesmo brilho sonoro. O público aprende a regra na 1ª visão (o sorvete) antes da visão que importa.
+- **Contador na tela (10 → 1) sem gastar fala:** `faces.cdA`/`faces.cdB` = segundos da cena em que ele vale 10 e 1; o valor é contínuo entre cortes. Tique só quando o número muda e só nos planos em que ele aparece.
+- **Corte seco com sentido:** a visão da faixa termina em tela preta (plano preto no HUD) e o corte seco volta para o Leo: "No, no, no…".
+- **QA pegou (corrigido):**
+  1. **Parede sem vão:** a janela era só moldura na frente de uma parede inteira; o céu e o olho ficavam atrás dela. Janela = parede em 4 peças em volta do buraco.
+  2. **Mullion na pupila:** a barra do meio da janela cobria exatamente a pupila do olho. Confira o que está no centro do quadro.
+  3. **Personagem minúsculo sem escala:** com a câmera rente ao chão, o homem do mosquito parecia de tamanho normal. Precisa de referência gigante no quadro (sapato/perna de um adulto, moeda, hidrante).
+  4. **Contador em cima do rosto/boné:** HUD a 0,33 da altura acima do centro e câmera mirando mais alto, para a cabeça ficar abaixo dele.
+  5. **Câmera colada no personagem sentado:** as pernas para a frente viram dois blocos brancos enormes. Filme de 3/4.
+  6. **Desviar de bola inclinando o corpo** parecia que ele voava: troque por um passo para o lado.

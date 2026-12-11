@@ -28,20 +28,20 @@ const SHOULDER_Y = 1.31;
 const NECK_Y = 1.45;
 
 /** open cylinder wall around the head; angles in radians from the face direction */
-const HeadShell: React.FC<{ r: number; top: number; bottom: number; from: number; to: number; color: string }> = ({ r, top, bottom, from, to, color }) => (
+export const HeadShell: React.FC<{ r: number; top: number; bottom: number; from: number; to: number; color: string }> = ({ r, top, bottom, from, to, color }) => (
   <mesh position={[0, (top + bottom) / 2, 0]}>
     <cylinderGeometry args={[r, r, top - bottom, 36, 1, true, from, to - from]} />
     <meshStandardMaterial color={color} roughness={0.6} side={THREE.DoubleSide} />
   </mesh>
 );
 
-const Dome: React.FC<{ r: number; h: number; y: number; color: string }> = ({ r, h, y, color }) => (
+export const Dome: React.FC<{ r: number; h: number; y: number; color: string }> = ({ r, h, y, color }) => (
   <mesh position={[0, y, 0]} scale={[1, h / r, 1]} material={plastic(color)}>
     <sphereGeometry args={[r, 36, 16, 0, Math.PI * 2, 0, Math.PI / 2]} />
   </mesh>
 );
 
-const Cap: React.FC<{ color: string }> = ({ color }) => {
+export const Cap: React.FC<{ color: string }> = ({ color }) => {
   const brim = `#${new THREE.Color(color).multiplyScalar(0.62).getHexString()}`;
   return (
     <group position={[0, 0.05, 0]}>
@@ -64,7 +64,7 @@ const Cap: React.FC<{ color: string }> = ({ color }) => {
   );
 };
 
-const Hair: React.FC<{ color: string; style: "short" | "long" | "bun"; capped: boolean }> = ({ color, style, capped }) => {
+export const Hair: React.FC<{ color: string; style: "short" | "long" | "bun"; capped: boolean }> = ({ color, style, capped }) => {
   const side = Math.PI * 0.4;
   return (
     <group>
