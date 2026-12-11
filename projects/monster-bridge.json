@@ -117,7 +117,7 @@
     {
       "id": "scene-04-mb-board",
       "name": "04 Painel de sorteio girando as letras ate L-I-L-Y",
-      "durationSec": 2.105,
+      "durationSec": 2.355,
       "layout": "full",
       "proceduralBackground": {
         "preset": "monster-3d",
@@ -890,692 +890,692 @@
       },
       {
         "text": "they",
-        "startSec": 13.04,
-        "endSec": 13.12,
+        "startSec": 13.29,
+        "endSec": 13.37,
         "emphasis": false
       },
       {
         "text": "picked",
-        "startSec": 13.24,
-        "endSec": 13.36,
+        "startSec": 13.49,
+        "endSec": 13.61,
         "emphasis": false
       },
       {
         "text": "me.",
-        "startSec": 13.52,
-        "endSec": 13.96,
+        "startSec": 13.77,
+        "endSec": 14.21,
         "emphasis": true
       },
       {
         "text": "Nobody",
-        "startSec": 14.39,
-        "endSec": 14.71,
+        "startSec": 14.64,
+        "endSec": 14.96,
         "emphasis": true
       },
       {
         "text": "has",
-        "startSec": 14.79,
-        "endSec": 15.03,
+        "startSec": 15.04,
+        "endSec": 15.28,
         "emphasis": false
       },
       {
         "text": "ever",
-        "startSec": 15.19,
-        "endSec": 15.35,
+        "startSec": 15.44,
+        "endSec": 15.6,
         "emphasis": false
       },
       {
         "text": "won.",
-        "startSec": 15.47,
-        "endSec": 15.72,
+        "startSec": 15.72,
+        "endSec": 15.97,
         "emphasis": true
       },
       {
         "text": "Last",
-        "startSec": 16.21,
-        "endSec": 16.37,
+        "startSec": 16.46,
+        "endSec": 16.62,
         "emphasis": false
       },
       {
         "text": "year,",
-        "startSec": 16.45,
-        "endSec": 16.69,
+        "startSec": 16.7,
+        "endSec": 16.94,
         "emphasis": false
       },
       {
         "text": "Tom",
-        "startSec": 16.81,
-        "endSec": 16.93,
+        "startSec": 17.06,
+        "endSec": 17.18,
         "emphasis": true
       },
       {
         "text": "asked",
-        "startSec": 17.01,
-        "endSec": 17.25,
+        "startSec": 17.26,
+        "endSec": 17.5,
         "emphasis": false
       },
       {
         "text": "the",
-        "startSec": 17.33,
-        "endSec": 17.41,
+        "startSec": 17.58,
+        "endSec": 17.66,
         "emphasis": false
       },
       {
         "text": "hardest",
-        "startSec": 17.49,
-        "endSec": 17.81,
+        "startSec": 17.74,
+        "endSec": 18.06,
         "emphasis": true
       },
       {
         "text": "math",
-        "startSec": 17.89,
-        "endSec": 18.05,
+        "startSec": 18.14,
+        "endSec": 18.3,
         "emphasis": false
       },
       {
         "text": "he",
-        "startSec": 18.13,
-        "endSec": 18.21,
+        "startSec": 18.38,
+        "endSec": 18.46,
         "emphasis": false
       },
       {
         "text": "knew.",
-        "startSec": 18.29,
-        "endSec": 18.85,
+        "startSec": 18.54,
+        "endSec": 19.1,
         "emphasis": false
       },
       {
         "text": "“What's",
-        "startSec": 19.24,
-        "endSec": 19.48,
+        "startSec": 19.49,
+        "endSec": 19.73,
         "emphasis": false
       },
       {
         "text": "7,382",
-        "startSec": 19.56,
-        "endSec": 21.48,
+        "startSec": 19.81,
+        "endSec": 21.73,
         "emphasis": true
       },
       {
         "text": "times",
-        "startSec": 21.68,
-        "endSec": 21.88,
+        "startSec": 21.93,
+        "endSec": 22.13,
         "emphasis": false
       },
       {
         "text": "41?”",
-        "startSec": 21.96,
-        "endSec": 22.76,
+        "startSec": 22.21,
+        "endSec": 23.01,
         "emphasis": true
       },
       {
         "text": "“302,662.”",
-        "startSec": 23.47,
-        "endSec": 26.91,
+        "startSec": 23.72,
+        "endSec": 27.16,
         "emphasis": true
       },
       {
         "text": "Gone.",
-        "startSec": 27.644,
-        "endSec": 28.29,
+        "startSec": 27.894,
+        "endSec": 28.54,
         "emphasis": true
       },
       {
         "text": "And",
-        "startSec": 28.53,
-        "endSec": 28.61,
+        "startSec": 28.78,
+        "endSec": 28.86,
         "emphasis": false
       },
       {
         "text": "that",
-        "startSec": 28.69,
-        "endSec": 28.77,
+        "startSec": 28.94,
+        "endSec": 29.02,
         "emphasis": false
       },
       {
         "text": "was",
-        "startSec": 28.85,
-        "endSec": 28.93,
+        "startSec": 29.1,
+        "endSec": 29.18,
         "emphasis": false
       },
       {
         "text": "our",
-        "startSec": 29.01,
-        "endSec": 29.09,
+        "startSec": 29.26,
+        "endSec": 29.34,
         "emphasis": false
       },
       {
         "text": "teacher's",
-        "startSec": 29.17,
-        "endSec": 29.57,
+        "startSec": 29.42,
+        "endSec": 29.82,
         "emphasis": false
       },
       {
         "text": "voice.",
-        "startSec": 29.65,
-        "endSec": 30.37,
+        "startSec": 29.9,
+        "endSec": 30.62,
         "emphasis": true
       },
       {
         "text": "Old",
-        "startSec": 30.75,
-        "endSec": 30.91,
+        "startSec": 31,
+        "endSec": 31.16,
         "emphasis": false
       },
       {
         "text": "Joe",
-        "startSec": 30.99,
-        "endSec": 31.23,
+        "startSec": 31.24,
+        "endSec": 31.48,
         "emphasis": true
       },
       {
         "text": "didn't",
-        "startSec": 31.31,
-        "endSec": 31.47,
+        "startSec": 31.56,
+        "endSec": 31.72,
         "emphasis": false
       },
       {
         "text": "even",
-        "startSec": 31.63,
-        "endSec": 31.79,
+        "startSec": 31.88,
+        "endSec": 32.04,
         "emphasis": false
       },
       {
         "text": "try",
-        "startSec": 31.91,
-        "endSec": 32.03,
+        "startSec": 32.16,
+        "endSec": 32.28,
         "emphasis": false
       },
       {
         "text": "to",
-        "startSec": 32.11,
-        "endSec": 32.19,
+        "startSec": 32.36,
+        "endSec": 32.44,
         "emphasis": false
       },
       {
         "text": "win.",
-        "startSec": 32.31,
-        "endSec": 32.83,
+        "startSec": 32.56,
+        "endSec": 33.08,
         "emphasis": false
       },
       {
         "text": "He",
-        "startSec": 33.06,
-        "endSec": 33.14,
+        "startSec": 33.31,
+        "endSec": 33.39,
         "emphasis": false
       },
       {
         "text": "asked",
-        "startSec": 33.22,
-        "endSec": 33.46,
+        "startSec": 33.47,
+        "endSec": 33.71,
         "emphasis": false
       },
       {
         "text": "for",
-        "startSec": 33.5,
-        "endSec": 33.54,
+        "startSec": 33.75,
+        "endSec": 33.79,
         "emphasis": false
       },
       {
         "text": "his",
-        "startSec": 33.66,
-        "endSec": 33.78,
+        "startSec": 33.91,
+        "endSec": 34.03,
         "emphasis": false
       },
       {
         "text": "wife's",
-        "startSec": 33.9,
-        "endSec": 34.1,
+        "startSec": 34.15,
+        "endSec": 34.35,
         "emphasis": false
       },
       {
         "text": "last",
-        "startSec": 34.26,
-        "endSec": 34.42,
+        "startSec": 34.51,
+        "endSec": 34.67,
         "emphasis": false
       },
       {
         "text": "words.",
-        "startSec": 34.5,
-        "endSec": 35.3,
+        "startSec": 34.75,
+        "endSec": 35.55,
         "emphasis": false
       },
       {
         "text": "“Take",
-        "startSec": 35.97,
-        "endSec": 36.21,
+        "startSec": 36.22,
+        "endSec": 36.46,
         "emphasis": false
       },
       {
         "text": "your",
-        "startSec": 36.29,
-        "endSec": 36.37,
+        "startSec": 36.54,
+        "endSec": 36.62,
         "emphasis": false
       },
       {
         "text": "umbrella,",
-        "startSec": 36.49,
-        "endSec": 36.93,
+        "startSec": 36.74,
+        "endSec": 37.18,
         "emphasis": true
       },
       {
         "text": "Joe.”",
-        "startSec": 37.01,
-        "endSec": 37.73,
+        "startSec": 37.26,
+        "endSec": 37.98,
         "emphasis": true
       },
       {
         "text": "He",
-        "startSec": 38.214,
-        "endSec": 38.23,
+        "startSec": 38.464,
+        "endSec": 38.48,
         "emphasis": false
       },
       {
         "text": "smiled.",
-        "startSec": 38.31,
-        "endSec": 39.27,
+        "startSec": 38.56,
+        "endSec": 39.52,
         "emphasis": true
       },
       {
         "text": "Then",
-        "startSec": 39.35,
-        "endSec": 39.43,
+        "startSec": 39.6,
+        "endSec": 39.68,
         "emphasis": false
       },
       {
         "text": "he",
-        "startSec": 39.51,
-        "endSec": 39.59,
+        "startSec": 39.76,
+        "endSec": 39.84,
         "emphasis": false
       },
       {
         "text": "was",
-        "startSec": 39.67,
-        "endSec": 39.83,
+        "startSec": 39.92,
+        "endSec": 40.08,
         "emphasis": false
       },
       {
         "text": "gone",
-        "startSec": 39.95,
-        "endSec": 40.07,
+        "startSec": 40.2,
+        "endSec": 40.32,
         "emphasis": true
       },
       {
         "text": "too.",
-        "startSec": 40.15,
-        "endSec": 40.71,
+        "startSec": 40.4,
+        "endSec": 40.96,
         "emphasis": false
       },
       {
         "text": "That's",
-        "startSec": 41.04,
-        "endSec": 41.28,
+        "startSec": 41.29,
+        "endSec": 41.53,
         "emphasis": false
       },
       {
         "text": "when",
-        "startSec": 41.32,
-        "endSec": 41.36,
+        "startSec": 41.57,
+        "endSec": 41.61,
         "emphasis": false
       },
       {
         "text": "I",
-        "startSec": 41.6,
-        "endSec": 41.68,
+        "startSec": 41.85,
+        "endSec": 41.93,
         "emphasis": false
       },
       {
         "text": "got",
-        "startSec": 41.76,
-        "endSec": 41.84,
+        "startSec": 42.01,
+        "endSec": 42.09,
         "emphasis": false
       },
       {
         "text": "it.",
-        "startSec": 41.92,
-        "endSec": 42.32,
+        "startSec": 42.17,
+        "endSec": 42.57,
         "emphasis": false
       },
       {
         "text": "It",
-        "startSec": 42.44,
-        "endSec": 42.56,
+        "startSec": 42.69,
+        "endSec": 42.81,
         "emphasis": false
       },
       {
         "text": "never",
-        "startSec": 42.68,
-        "endSec": 42.8,
+        "startSec": 42.93,
+        "endSec": 43.05,
         "emphasis": true
       },
       {
         "text": "uses",
-        "startSec": 42.88,
-        "endSec": 43.12,
+        "startSec": 43.13,
+        "endSec": 43.37,
         "emphasis": false
       },
       {
         "text": "its",
-        "startSec": 43.24,
-        "endSec": 43.36,
+        "startSec": 43.49,
+        "endSec": 43.61,
         "emphasis": false
       },
       {
         "text": "own",
-        "startSec": 43.44,
-        "endSec": 43.6,
+        "startSec": 43.69,
+        "endSec": 43.85,
         "emphasis": true
       },
       {
         "text": "voice.",
-        "startSec": 43.68,
-        "endSec": 44.06,
+        "startSec": 43.93,
+        "endSec": 44.31,
         "emphasis": true
       },
       {
         "text": "It",
-        "startSec": 44.47,
-        "endSec": 44.55,
+        "startSec": 44.72,
+        "endSec": 44.8,
         "emphasis": false
       },
       {
         "text": "only",
-        "startSec": 44.63,
-        "endSec": 44.87,
+        "startSec": 44.88,
+        "endSec": 45.12,
         "emphasis": false
       },
       {
         "text": "knows",
-        "startSec": 44.95,
-        "endSec": 45.11,
+        "startSec": 45.2,
+        "endSec": 45.36,
         "emphasis": false
       },
       {
         "text": "what",
-        "startSec": 45.19,
-        "endSec": 45.27,
+        "startSec": 45.44,
+        "endSec": 45.52,
         "emphasis": false
       },
       {
         "text": "someone",
-        "startSec": 45.39,
-        "endSec": 45.51,
+        "startSec": 45.64,
+        "endSec": 45.76,
         "emphasis": false
       },
       {
         "text": "has",
-        "startSec": 45.59,
-        "endSec": 45.67,
+        "startSec": 45.84,
+        "endSec": 45.92,
         "emphasis": false
       },
       {
         "text": "already",
-        "startSec": 45.75,
-        "endSec": 46.15,
+        "startSec": 46,
+        "endSec": 46.4,
         "emphasis": false
       },
       {
         "text": "said",
-        "startSec": 46.23,
-        "endSec": 46.31,
+        "startSec": 46.48,
+        "endSec": 46.56,
         "emphasis": false
       },
       {
         "text": "out",
-        "startSec": 46.39,
-        "endSec": 46.47,
+        "startSec": 46.64,
+        "endSec": 46.72,
         "emphasis": false
       },
       {
         "text": "loud.",
-        "startSec": 46.55,
-        "endSec": 47.16,
+        "startSec": 46.8,
+        "endSec": 47.41,
         "emphasis": true
       },
       {
         "text": "So",
-        "startSec": 47.42,
-        "endSec": 47.58,
+        "startSec": 47.67,
+        "endSec": 47.83,
         "emphasis": false
       },
       {
         "text": "I",
-        "startSec": 47.74,
-        "endSec": 47.78,
+        "startSec": 47.99,
+        "endSec": 48.03,
         "emphasis": false
       },
       {
         "text": "need",
-        "startSec": 47.82,
-        "endSec": 47.9,
+        "startSec": 48.07,
+        "endSec": 48.15,
         "emphasis": false
       },
       {
         "text": "a",
-        "startSec": 47.98,
-        "endSec": 48.02,
+        "startSec": 48.23,
+        "endSec": 48.27,
         "emphasis": false
       },
       {
         "text": "question",
-        "startSec": 48.06,
-        "endSec": 48.46,
+        "startSec": 48.31,
+        "endSec": 48.71,
         "emphasis": true
       },
       {
         "text": "nobody",
-        "startSec": 48.62,
-        "endSec": 48.94,
+        "startSec": 48.87,
+        "endSec": 49.19,
         "emphasis": true
       },
       {
         "text": "here",
-        "startSec": 49.02,
-        "endSec": 49.18,
+        "startSec": 49.27,
+        "endSec": 49.43,
         "emphasis": false
       },
       {
         "text": "has",
-        "startSec": 49.26,
-        "endSec": 49.42,
+        "startSec": 49.51,
+        "endSec": 49.67,
         "emphasis": false
       },
       {
         "text": "ever",
-        "startSec": 49.5,
-        "endSec": 49.66,
+        "startSec": 49.75,
+        "endSec": 49.91,
         "emphasis": false
       },
       {
         "text": "answered.",
-        "startSec": 49.82,
-        "endSec": 50.54,
+        "startSec": 50.07,
+        "endSec": 50.79,
         "emphasis": false
       },
       {
         "text": "“What's...",
-        "startSec": 51.43,
-        "endSec": 52.23,
+        "startSec": 51.68,
+        "endSec": 52.48,
         "emphasis": false
       },
       {
         "text": "your",
-        "startSec": 52.55,
-        "endSec": 52.79,
+        "startSec": 52.8,
+        "endSec": 53.04,
         "emphasis": false
       },
       {
         "text": "name?”",
-        "startSec": 52.87,
-        "endSec": 53.59,
+        "startSec": 53.12,
+        "endSec": 53.84,
         "emphasis": true
       },
       {
         "text": "Nothing.",
-        "startSec": 55.3,
-        "endSec": 55.76,
+        "startSec": 55.55,
+        "endSec": 56.01,
         "emphasis": true
       },
       {
         "text": "Nobody",
-        "startSec": 55.96,
-        "endSec": 56.16,
+        "startSec": 56.21,
+        "endSec": 56.41,
         "emphasis": true
       },
       {
         "text": "in",
-        "startSec": 56.2,
-        "endSec": 56.24,
+        "startSec": 56.45,
+        "endSec": 56.49,
         "emphasis": false
       },
       {
         "text": "this",
-        "startSec": 56.32,
-        "endSec": 56.48,
+        "startSec": 56.57,
+        "endSec": 56.73,
         "emphasis": false
       },
       {
         "text": "town",
-        "startSec": 56.64,
-        "endSec": 56.8,
+        "startSec": 56.89,
+        "endSec": 57.05,
         "emphasis": false
       },
       {
         "text": "ever",
-        "startSec": 56.88,
-        "endSec": 57.12,
+        "startSec": 57.13,
+        "endSec": 57.37,
         "emphasis": false
       },
       {
         "text": "asked",
-        "startSec": 57.2,
-        "endSec": 57.44,
+        "startSec": 57.45,
+        "endSec": 57.69,
         "emphasis": false
       },
       {
         "text": "it.",
-        "startSec": 57.52,
-        "endSec": 57.8,
+        "startSec": 57.77,
+        "endSec": 58.05,
         "emphasis": false
       },
       {
         "text": "So",
-        "startSec": 58.15,
-        "endSec": 58.31,
+        "startSec": 58.4,
+        "endSec": 58.56,
         "emphasis": false
       },
       {
         "text": "nobody",
-        "startSec": 58.39,
-        "endSec": 58.71,
+        "startSec": 58.64,
+        "endSec": 58.96,
         "emphasis": true
       },
       {
         "text": "ever",
-        "startSec": 58.79,
-        "endSec": 59.03,
+        "startSec": 59.04,
+        "endSec": 59.28,
         "emphasis": false
       },
       {
         "text": "told",
-        "startSec": 59.07,
-        "endSec": 59.35,
+        "startSec": 59.32,
+        "endSec": 59.6,
         "emphasis": true
       },
       {
         "text": "it.",
-        "startSec": 59.59,
-        "endSec": 59.845,
+        "startSec": 59.84,
+        "endSec": 60.095,
         "emphasis": false
       },
       {
         "text": "And",
-        "startSec": 60.125,
-        "endSec": 60.14,
+        "startSec": 60.375,
+        "endSec": 60.39,
         "emphasis": false
       },
       {
         "text": "now...",
-        "startSec": 60.22,
-        "endSec": 60.82,
+        "startSec": 60.47,
+        "endSec": 61.07,
         "emphasis": false
       },
       {
         "text": "it's",
-        "startSec": 60.86,
-        "endSec": 61.02,
+        "startSec": 61.11,
+        "endSec": 61.27,
         "emphasis": false
       },
       {
         "text": "crying.",
-        "startSec": 61.1,
-        "endSec": 61.82,
+        "startSec": 61.35,
+        "endSec": 62.07,
         "emphasis": true
       },
       {
         "text": "Give",
-        "startSec": 63.467,
-        "endSec": 63.48,
+        "startSec": 63.717,
+        "endSec": 63.73,
         "emphasis": false
       },
       {
         "text": "it",
-        "startSec": 63.56,
-        "endSec": 63.6,
+        "startSec": 63.81,
+        "endSec": 63.85,
         "emphasis": false
       },
       {
         "text": "a",
-        "startSec": 63.64,
-        "endSec": 63.68,
+        "startSec": 63.89,
+        "endSec": 63.93,
         "emphasis": false
       },
       {
         "text": "name",
-        "startSec": 63.72,
-        "endSec": 63.88,
+        "startSec": 63.97,
+        "endSec": 64.13,
         "emphasis": true
       },
       {
         "text": "in",
-        "startSec": 63.92,
-        "endSec": 63.96,
+        "startSec": 64.17,
+        "endSec": 64.21,
         "emphasis": false
       },
       {
         "text": "the",
-        "startSec": 64,
-        "endSec": 64.04,
+        "startSec": 64.25,
+        "endSec": 64.29,
         "emphasis": false
       },
       {
         "text": "comments.",
-        "startSec": 64.12,
-        "endSec": 64.84,
+        "startSec": 64.37,
+        "endSec": 65.09,
         "emphasis": false
       },
       {
         "text": "Tomorrow,",
-        "startSec": 65.08,
-        "endSec": 65.56,
+        "startSec": 65.33,
+        "endSec": 65.81,
         "emphasis": false
       },
       {
         "text": "I'll",
-        "startSec": 65.613,
-        "endSec": 65.72,
+        "startSec": 65.863,
+        "endSec": 65.97,
         "emphasis": false
       },
       {
         "text": "tell",
-        "startSec": 65.8,
-        "endSec": 65.88,
+        "startSec": 66.05,
+        "endSec": 66.13,
         "emphasis": false
       },
       {
         "text": "it.",
-        "startSec": 65.96,
-        "endSec": 66.28,
+        "startSec": 66.21,
+        "endSec": 66.53,
         "emphasis": false
       }
     ]
@@ -1624,7 +1624,7 @@
       },
       {
         "src": "voz/mb-lily.mp3",
-        "startSec": 12.93,
+        "startSec": 13.18,
         "trimStartSec": 11.33,
         "durationSec": 1.14,
         "volume": 1,
@@ -1634,7 +1634,7 @@
       },
       {
         "src": "voz/mb-lily.mp3",
-        "startSec": 14.22,
+        "startSec": 14.47,
         "trimStartSec": 12.47,
         "durationSec": 1.5,
         "volume": 1,
@@ -1644,7 +1644,7 @@
       },
       {
         "src": "voz/mb-lily.mp3",
-        "startSec": 16.02,
+        "startSec": 16.27,
         "trimStartSec": 14.21,
         "durationSec": 2.84,
         "volume": 1,
@@ -1654,7 +1654,7 @@
       },
       {
         "src": "voz/mb-tom.mp3",
-        "startSec": 19.16,
+        "startSec": 19.41,
         "trimStartSec": 0,
         "durationSec": 3.6,
         "volume": 1,
@@ -1664,7 +1664,7 @@
       },
       {
         "src": "voz/mb-teacher.mp3",
-        "startSec": 23.36,
+        "startSec": 23.61,
         "trimStartSec": 0.05,
         "durationSec": 3.55,
         "volume": 1,
@@ -1674,7 +1674,7 @@
       },
       {
         "src": "voz/mb-lily.mp3",
-        "startSec": 27.51,
+        "startSec": 27.76,
         "trimStartSec": 17.05,
         "durationSec": 0.78,
         "volume": 1,
@@ -1684,7 +1684,7 @@
       },
       {
         "src": "voz/mb-lily.mp3",
-        "startSec": 28.44,
+        "startSec": 28.69,
         "trimStartSec": 17.83,
         "durationSec": 1.96,
         "volume": 1,
@@ -1694,7 +1694,7 @@
       },
       {
         "src": "voz/mb-lily.mp3",
-        "startSec": 30.7,
+        "startSec": 30.95,
         "trimStartSec": 19.79,
         "durationSec": 2.14,
         "volume": 1,
@@ -1704,7 +1704,7 @@
       },
       {
         "src": "voz/mb-lily.mp3",
-        "startSec": 32.99,
+        "startSec": 33.24,
         "trimStartSec": 21.93,
         "durationSec": 2.37,
         "volume": 1,
@@ -1714,7 +1714,7 @@
       },
       {
         "src": "voz/mb-wife.mp3",
-        "startSec": 35.86,
+        "startSec": 36.11,
         "trimStartSec": 0.05,
         "durationSec": 1.87,
         "volume": 1.1,
@@ -1724,7 +1724,7 @@
       },
       {
         "src": "voz/mb-lily.mp3",
-        "startSec": 38.13,
+        "startSec": 38.38,
         "trimStartSec": 24.3,
         "durationSec": 2.6,
         "volume": 1,
@@ -1734,7 +1734,7 @@
       },
       {
         "src": "voz/mb-lily.mp3",
-        "startSec": 40.98,
+        "startSec": 41.23,
         "trimStartSec": 26.9,
         "durationSec": 3.08,
         "volume": 1,
@@ -1744,7 +1744,7 @@
       },
       {
         "src": "voz/mb-lily.mp3",
-        "startSec": 44.21,
+        "startSec": 44.46,
         "trimStartSec": 29.98,
         "durationSec": 2.95,
         "volume": 1,
@@ -1754,7 +1754,7 @@
       },
       {
         "src": "voz/mb-lily.mp3",
-        "startSec": 47.31,
+        "startSec": 47.56,
         "trimStartSec": 32.93,
         "durationSec": 3.25,
         "volume": 1,
@@ -1764,7 +1764,7 @@
       },
       {
         "src": "voz/mb-lily-say.mp3",
-        "startSec": 51.26,
+        "startSec": 51.51,
         "trimStartSec": 0.15,
         "durationSec": 2.33,
         "volume": 1.05,
@@ -1774,7 +1774,7 @@
       },
       {
         "src": "voz/mb-lily.mp3",
-        "startSec": 55.24,
+        "startSec": 55.49,
         "trimStartSec": 36.52,
         "durationSec": 2.56,
         "volume": 1,
@@ -1784,7 +1784,7 @@
       },
       {
         "src": "voz/mb-lily.mp3",
-        "startSec": 57.95,
+        "startSec": 58.2,
         "trimStartSec": 39.08,
         "durationSec": 1.91,
         "volume": 1,
@@ -1794,7 +1794,7 @@
       },
       {
         "src": "voz/mb-lily.mp3",
-        "startSec": 60.01,
+        "startSec": 60.26,
         "trimStartSec": 40.99,
         "durationSec": 1.81,
         "volume": 1,
@@ -1804,7 +1804,7 @@
       },
       {
         "src": "voz/mb-lily.mp3",
-        "startSec": 63.32,
+        "startSec": 63.57,
         "trimStartSec": 42.88,
         "durationSec": 2.96,
         "volume": 1,

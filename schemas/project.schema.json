@@ -587,7 +587,8 @@
                   "clock-town-3d",
                   "comeback-3d",
                   "million-3d",
-                  "firefly-3d"
+                  "firefly-3d",
+                  "monster-3d"
                 ]
               },
               "shot": {
@@ -898,7 +899,31 @@
                   "ff-brake",
                   "ff-room",
                   "ff-window",
-                  "ff-eye"
+                  "ff-eye",
+                  "mb-hook",
+                  "mb-square",
+                  "mb-wall",
+                  "mb-board",
+                  "mb-picked",
+                  "mb-crowd",
+                  "mb-tom",
+                  "mb-tom-ask",
+                  "mb-tom-answer",
+                  "mb-tom-vanish",
+                  "mb-teacher",
+                  "mb-joe",
+                  "mb-joe-photo",
+                  "mb-joe-answer",
+                  "mb-joe-vanish",
+                  "mb-walk",
+                  "mb-high",
+                  "mb-rail",
+                  "mb-ask",
+                  "mb-eyes",
+                  "mb-level",
+                  "mb-cry",
+                  "mb-reach",
+                  "mb-final"
                 ]
               },
               "faces": {

@@ -9,6 +9,7 @@ Siga a seção 10 de `VIRAL_PLAYBOOK.md` e o guia `docs/guia-reels-animacao-vira
    - narração = **pensamento** do personagem, em 1ª pessoa, voz limpa e sem eco;
    - num mp3 separado, com a mesma voz, as **falas de verdade**: só reações curtas (dor, susto, desculpa, chamar alguém), 5 a 8 por vídeo;
    - salve em `public/voz/<slug>.mp3` e os tempos em `public/voz/words/<slug>.json`.
+   - antes de montar, meça a energia do áudio (janelas de 20 ms) em volta de cada ponto de corte e corte só no silêncio: os tempos do scribe às vezes pegam a respiração ou a palavra seguinte (10.20). Pausas de 0,05–0,15 s entre trechos bastam; mire 45–60 s.
 3. **Montagem (receita 10.15):**
    - Personagens no estilo Roblox com `RobloxR6` (via `Person`), chão liso com textura (sem studs) e movimento vivo (`idle`/`seed`: respiração, peso, cabeça olhando em volta; `idle={0}` em quem está congelado). A boca só mexe nas falas (`talk`); no pensamento fica fechada, e o susto usa `wide-shut`. Fala tem legenda entre aspas e rosto visível.
    - Não narre o que a imagem mostra: nos tombos e resgates, ação e som primeiro, reação falada depois.
@@ -20,7 +21,7 @@ Siga a seção 10 de `VIRAL_PLAYBOOK.md` e o guia `docs/guia-reels-animacao-vira
    - CTA: sempre defina `buttonText` (senão aparece "Subscribe & Follow").
 4. **QA e entrega:**
    - `npm run lint` se mexeu em `src/`, depois `validate`;
-   - prévia de cada cena (e antes/durante/depois dos beats de ação), lida com Read via `scripts/contact-sheet.ps1`, e um close em resolução cheia de cada personagem. Confira o encaixe cabeça/tronco, objetos apoiados em personagens (nada flutuando), se a legenda ou um HUD cobre algum número ou rosto, se janelas/portas têm vão de verdade na parede e se personagem pequeno/grande tem referência de escala no quadro;
+   - prévia de cada cena (e antes/durante/depois dos beats de ação), lida com Read via `scripts/contact-sheet.ps1`, e um close em resolução cheia de cada personagem. Confira o encaixe cabeça/tronco, objetos apoiados em personagens (nada flutuando), se a legenda ou um HUD cobre algum número ou rosto, se janelas/portas têm vão de verdade na parede e se personagem pequeno/grande tem referência de escala no quadro. Antes da prévia, calcule se o corpo cabe na largura do 9:16 (`2·d·tan(hfov/2)`, travelling de corpo inteiro a ≥ 5,5 m) e trace a linha câmera → rosto passando por braços, figurantes e corrimãos;
    - checklist da base de animação (seção 11.4): silhueta legível no 9:16 fora das zonas de UI, peso e física críveis (antecipação, pouso, nada linear), personagem separado do fundo (contraluz/cor), movimento já no 1º quadro, final que convida a rever ou compartilhar; confira cada pose NO PICO da ação;
    - render em `out/<Nome>.mp4` (sem acento), depois `node scripts/loudness.mjs out/<Nome>.mp4` (−14 LUFS) e confira quadros do MP4 final;
    - gere também `out/<Nome>-Insta.mp4` (yuv420p, bt709, 30 fps; comando na seção 7 do playbook).

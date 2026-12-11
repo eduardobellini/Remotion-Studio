@@ -19,6 +19,7 @@ import { ClockTownScene3D, type ClockTownShot } from "../three/ClockTownScene3D"
 import { ComebackScene3D, type ComebackShot } from "../three/ComebackScene3D";
 import { MillionScene3D, type MillionShot } from "../three/MillionScene3D";
 import { FireflyScene3D, type FireflyShot } from "../three/FireflyScene3D";
+import { MonsterScene3D, type MonsterShot } from "../three/MonsterScene3D";
 
 interface ProceduralBackgroundProps {
   config?: ProceduralBgConfig;
@@ -312,6 +313,9 @@ export const ProceduralBackground: React.FC<ProceduralBackgroundProps> = ({
     return <ComebackScene3D shot={(config.shot ?? "cb-school") as ComebackShot} durationInFrames={durationInFrames} faces={config.faces} beats={config.beats} talk={config.talk} />;
   }
 
+  if (config?.preset === "monster-3d") {
+    return <MonsterScene3D shot={(config.shot ?? "mb-hook") as MonsterShot} durationInFrames={durationInFrames} faces={config.faces} beats={config.beats} talk={config.talk} />;
+  }
   if (config?.preset === "firefly-3d") {
     return <FireflyScene3D shot={(config.shot ?? "ff-hook") as FireflyShot} durationInFrames={durationInFrames} faces={config.faces} beats={config.beats} talk={config.talk} />;
   }

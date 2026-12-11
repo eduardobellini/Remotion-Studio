@@ -526,6 +526,15 @@ Tudo abaixo saiu das 6 versões do "Everything Comes Back", com o feedback do us
   - **andar sem sair do lugar (moonwalk):** se as pernas fazem passada, a posição muda junto (`x = velocidade × t`).
   - **pose conferida só no começo do plano:** depois de dar ação forte (recuo, salto, inclinação), gere a prévia NO PICO da ação: o rosto pode sair do quadro, as pernas podem virar para a câmera, o corpo pode entrar na frente do assunto;
   - **movimento atuado feito com seno contínuo:** parece flutuante e mecânico. Use poses-chave com pausa (`keyed`, 10.19); seno só para respirar, vento e ciclos de andar/correr.
+  - **personagem cortado no 9:16:** um corpo R6 é largo, e a largura que cabe no quadro é `2 · d · tan(hfov/2)`, com `hfov = 2 · atan(tan(fov/2) · 9/16)`. Com fov 42, uma criança (escala 0,8) a 3,3 m ocupa 80% da largura, e o `cameraDrift` do editor ainda corta ~5% das bordas. Em travelling de corpo inteiro, deixe ≥ 5,5 m. Vale também para texto no cenário: uma palavra de 2,8 m precisa de ~8 m de distância com fov 46;
+  - **figurante entre a câmera e o assunto:** em cena de multidão, suba a câmera acima das cabeças (y ≥ 2,5) ou confira a linha até o assunto passando por cada posição da multidão;
+  - **braço erguido tapando o rosto:** o braço do lado da câmera é o que tapa. Ponha a câmera do lado do braço que está baixo; e quando o gesto precisa aparecer (estender a mão, apontar), use o braço do lado da câmera;
+  - **mão na boca de bloco R6 cobre metade do rosto:** para susto, use as duas mãos erguidas na altura do peito;
+  - **close de algo seguro no peito (foto, carta):** esconda a cabeça (`hideHead`) e ponha a câmera onde ela estava, olhando para baixo. Por cima do ombro, o boné e o ombro entram na frente;
+  - **olhar para trás só com a cabeça:** girar a cabeça 2 rad vira coruja. Gire o corpo (~1,2 rad) e a cabeça (~1,0), com a cabeça chegando depois;
+  - **braços "segurando a alça" na caminhada:** o R6 não tem cotovelo, então o braço reto para a frente parece zumbi. Deixe o balanço natural do andar;
+  - **nome ou revelação escrita no cenário:** fica legível ≥ 0,6 s antes do corte;
+  - **quadro de conferência dentro de uma transição:** mostra o plano seguinte em fusão ("fantasma"). Escolha os quadros de QA fora das sobreposições.
 
 **Reprovado: não repetir**
 - Balões de quadrinho.
@@ -613,6 +622,38 @@ Antes de animar, pense como diretor e não só como editor. Para cada plano, res
 - **Ambiente vivo:** árvores com vento, carro passando na rua, vapor de bueiro, letreiro "OPEN 24/7" falhando, gota fazendo ondas na poça, cortina mexendo.
 - **Câmera com motivo:** aproximação lenta na descoberta (olhos), câmera alta olhando para baixo no "every way I go", câmera baixa olhando para cima no "shine", câmera na mão no pânico e na corrida.
 - **Erros desta rodada (já na lista da 10.15):** ação forte empurrou o rosto para fora do quadro ("Ow!"): confira o enquadramento NO PICO da ação, não no começo do plano; inclinação maior levou as pernas sentadas do tio para a câmera: plano de 3/4; personagem recuando entrou na linha câmera → olho da janela: câmera mais alta, por cima do ombro.
+
+### 10.20 Décimo segundo episódio: "In This World: The Monster Under the Bridge" (11/12/2026, inglês, ideia original do usuário)
+Arquivos: `projects/monster-bridge.json`, `out/MonsterBridge.mp4` (~68 s, 24 cenas), `scripts/build-monster.mjs`, `scripts/mix-monster.mjs`, `src/components/three/MonsterScene3D.tsx` (preset `monster-3d`).
+- **Regra do mundo:** uma vez por ano a cidade sorteia alguém para fazer UMA pergunta ao monstro da ponte velha; se ele acertar, a pessoa some. Ele nunca usa a própria voz: só sabe o que alguém já disse em voz alta, e responde com a voz de quem disse. A Lily pergunta o nome dele, que ninguém nunca disse. Ele não consegue responder e chora. **Mistério aberto:** qual vai ser o nome (o CTA pede nos comentários; "o mais curtido vira a Parte 2").
+- **Vozes (530 créditos):**
+  - Lily: Clara (`pabHCu8H1xbiAPTlGaft`), um mp3 de pensamento e um de fala;
+  - Tom: Chase (`6AeMEyThQGg0j3LDTqnQ`);
+  - o monstro com a voz do professor: Nick (`i7oCeRHIZbW2A6cmVWY9`);
+  - o monstro com a voz da esposa do Joe: Grandma Maria (`A0g6t0RQc9zkMPsGNEIG`).
+- **Voz "emprestada":** cada voz que o monstro imita é um mp3 próprio com a voz da pessoa de verdade. No build, a fonte tem `who: "monster"`, então quem mexe a boca é o monstro e a legenda vai entre aspas.
+- **Números na legenda:** a voz fala por extenso, e a fonte do build sobrescreve as palavras (`raw([["7,382", 0.4, 2.32], ...])`), então a legenda mostra "7,382 × 41" e "302,662".
+- **Pontos de corte medidos na energia do áudio:** os tempos do scribe às vezes se sobrepõem ou pegam a respiração (ex.: "won." terminava em 14,24 e "Last" começava em 14,24 por energia). Antes de montar, decodifique o mp3 para wav e meça a energia em janelas de 20 ms em volta de cada corte. Corte só onde a energia está perto de zero.
+- **Duração:** 5 vozes e 2 silêncios obrigatórios somam ~60 s de áudio. Pausas de 0,05–0,15 s entre os trechos bastam; com 0,25–0,6 s o vídeo foi a 71 s.
+- **Flashback no mesmo enquadramento:** o plano por cima do ombro de quem pergunta é o mesmo para o Tom (sépia, de dia), para o Joe (sépia com chuva) e para a Lily (azul da noite). Só a luz muda, com o HUD sépia (tinta + vinheta) nos flashbacks.
+- **Roteiro de cor:** praça de manhã quente → rua ao pôr do sol → ponte azul da noite → flashbacks em sépia → olhos do monstro passando de azul-frio para âmbar no plano na altura dos olhos dele (`warm`).
+- **Peças novas no `MonsterScene3D.tsx`:**
+  - `Monster`, com os parâmetros `open`, `mouth`, `warm`, `cry`, `bow`, `fwd`, `flare`, `tremble` e `look`. As pupilas seguem quem pergunta, e a boca abre para baixo;
+  - `VanishFx` (brilho + faíscas subindo do volume do corpo), `Umbrella` (aberto 0..1), `FlipBoard` (letras girando até "LILY"), mural dos sumidos com retratos (`portraitTex`) e `Backpack` (via `chest` do R6);
+  - arco de pedra = `Shape` com furo + `ExtrudeGeometry`. O UV sai em metros, então a textura de pedra usa repeat ~0,28.
+- **Funções reaproveitáveis exportadas do `FireflyScene3D.tsx`:** `surfMat`, `glowMat`, `signTex`, `windowsTex`, `Hud`, `hudMat` e `SwayTree`.
+- **Criatura de pedra escura dentro do arco escuro:** clareie a cor base e ponha uma luz de preenchimento do lado da água e uma de contorno por cima. Senão sobram só os olhos boiando no preto.
+- **QA pegou (corrigido; regras gerais na lista da 10.15):**
+  - figurante tapando o painel e o close da Lily;
+  - braço do Tom na frente do rosto;
+  - mão do professor cobrindo o rosto;
+  - câmera dentro do boné do Joe no close da foto;
+  - Lily cortada no travelling;
+  - corrimão na frente da câmera;
+  - braço que estende a mão do lado escondido;
+  - olhar para trás de coruja;
+  - "LILY" na tela só 0,4 s.
+- **Legenda do post (EN):** "It knows every answer… except one. 🌉 Give it a name 👇 the most liked one is Part 2."
 
 ---
 
