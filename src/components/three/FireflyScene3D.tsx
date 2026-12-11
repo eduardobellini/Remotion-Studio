@@ -10,6 +10,27 @@ import { Bench, Bin, Car, Hydrant, Tree } from "./RobloxLurkerV3Scene3D";
 import { ToonOutfit } from "./ToonChar";
 import { RobloxR6, r6HandTip } from "./RobloxR6";
 import { hop } from "./CartoonFx";
+import { handheld, jumpCycle, key1, keyed, settle } from "./animKeys";
+
+/** a tree whose crown sways in the wind (ambient layer: the world moves without the characters) */
+const SwayTree: React.FC<{ p: V3; s?: number; t: number }> = ({ p, s = 1, t }) => (
+  <group position={p} rotation={[Math.sin(t * 0.9 + p[2]) * 0.015, 0, Math.sin(t * 1.3 + p[0]) * 0.025]}>
+    <Tree p={[0, 0, 0]} s={s} />
+  </group>
+);
+/** steam rising from a manhole: soft puffs that grow and fade */
+const Steam: React.FC<{ p: V3; t: number }> = ({ p, t }) => (
+  <group position={p}>
+    {Array.from({ length: 7 }).map((_, i) => {
+      const u = ((t * 0.45 + i / 7) % 1 + 1) % 1;
+      return (
+        <mesh key={i} position={[Math.sin(i * 2.1 + t) * 0.12 * u, 0.1 + u * 1.6, Math.cos(i * 1.7) * 0.1 * u]} scale={0.18 + u * 0.45} material={glowMat("#c9d6ea", 0.22 * Math.sin(u * Math.PI))}>
+          <planeGeometry args={[1, 1]} />
+        </mesh>
+      );
+    })}
+  </group>
+);
 
 /**
  * "In This World: animal bites give you powers" — validated recipe VIRAL_PLAYBOOK 10.15 (Roblox R6, living motion).
@@ -327,8 +348,9 @@ const Person: React.FC<{
   lean?: number;
   handL?: React.ReactNode;
   handR?: React.ReactNode;
+  squash?: number;
   children?: React.ReactNode;
-}> = ({ c, p, rotY = 0, s = 0.92, face = "relief", t, talk = 0, walk = 0, phase = 7, sweat = false, armL, armR, head, tiltX = 0, legL, legR, gasp, idle = 1, lean = 0, handL, handR, children }) => (
+}> = ({ c, p, rotY = 0, s = 0.92, face = "relief", t, talk = 0, walk = 0, phase = 7, sweat = false, armL, armR, head, tiltX = 0, legL, legR, gasp, idle = 1, lean = 0, handL, handR, squash = 0, children }) => (
   <group position={p} rotation={[0, rotY, 0]}>
     <group rotation={[tiltX, 0, 0]} scale={[s, s, s]}>
       <RobloxR6
@@ -349,6 +371,7 @@ const Person: React.FC<{
         bodyLean={lean}
         handL={handL}
         handR={handR}
+        squash={squash}
       />
       {children}
     </group>
@@ -498,14 +521,48 @@ const Mosquito: React.FC<{ p: V3; t: number }> = ({ p, t }) => (
   </group>
 );
 
-const LoreStreet: React.FC<{ t: number; uncleTalk: number }> = ({ t, uncleTalk }) => {
-  // lion: arms pump the car; the car underside (0.23 above its origin) sits on the arm tips
+/** the lion guy's press, pose to pose: hold on top → crouch to gather (anticipation) → strain → explode up past the mark → settle */
+const LIFT_P = 2.4;
+const liftPose = (u: number): number[] =>
+  // [squash, arm angle]
+  keyed(u, [
+    [0, [0, -3.02]],
+    [0.55, [0, -3.02]],
+    [0.95, [0.14, -2.78], "io"],
+    [1.2, [0.15, -2.8]],
+    [1.42, [-0.06, -3.1], "back"],
+    [1.75, [0, -3.02], "io"],
+    [LIFT_P, [0, -3.02]],
+  ]);
+const LoreStreet: React.FC<{ t: number; uncleTalk: number; uncleWin: [number, number] | null }> = ({ t, uncleTalk, uncleWin }) => {
+  // lion: the car underside (0.23 above its origin) sits on the arm tips; the right arm runs 0.07 s late (no twinning)
   const LS = 0.95;
-  const pump = Math.sin(t * 3.2);
-  const liftArmL: V3 = [-2.95 + pump * 0.12, 0, -0.16];
-  const liftArmR: V3 = [-2.95 + pump * 0.12, 0, 0.16];
-  const tipY = Math.max(r6HandTip(-1, liftArmL)[1], r6HandTip(1, liftArmR)[1]) * LS;
-  const lift = tipY - 0.23;
+  const u = (t + 0.3) % LIFT_P;
+  const [sqL, aL] = liftPose(u);
+  const [sqR, aR] = liftPose((u - 0.07 + LIFT_P) % LIFT_P);
+  const strain = u > 1.0 && u < 1.25 ? Math.sin(t * 60) * 0.012 : 0;
+  const sq = (sqL + sqR) / 2;
+  const liftArmL: V3 = [aL + strain, 0, -0.16];
+  const liftArmR: V3 = [aR * 0.99 - strain, 0, 0.18];
+  const yL = r6HandTip(-1, liftArmL)[1] * LS * (1 - sq);
+  const yR = r6HandTip(1, liftArmR)[1] * LS * (1 - sq);
+  const lift = (yL + yR) / 2 - 0.23;
+  const carRoll = Math.atan2(yR - yL, 1.03 * LS);
+  const [hp] = liftPose((u - 0.12 + LIFT_P) % LIFT_P); // the head follows the body 0.12 s late (overlap)
+  // bystander jumping with anticipation and landing squash
+  const j = jumpCycle(t % 1.15, 0.28);
+  const jm = jumpCycle((t + 0.3) % 0.72, 0.035, 0.3);
+  // the uncle: leans back to gather (anticipation), then lunges into the "Meow" past the mark and settles
+  const lean = uncleWin
+    ? key1(t, [
+        [uncleWin[0] - 0.35, 0.05],
+        [uncleWin[0] - 0.05, -0.12, "io"],
+        [uncleWin[0] + 0.18, 0.34, "back"],
+        [uncleWin[1], 0.28],
+        [uncleWin[1] + 0.5, 0.05, "io"],
+      ])
+    : 0.05;
+  const carZ = -32 + ((t * 6) % 48);
   return (
     <group position={[LX, 0, 0]}>
       <mesh position={[0, -0.01, -4]} rotation={[-Math.PI / 2, 0, 0]} material={surfMat("asphalt", "#4a5160", 12, 30)}>
@@ -520,21 +577,24 @@ const LoreStreet: React.FC<{ t: number; uncleTalk: number }> = ({ t, uncleTalk }
       <Shop p={[7.1, 0, -4]} rotY={-Math.PI / 2} w={6} wall="#bde0fe" name="PET SHOP" bg="#1d3557" fg="#f1faee" seed={2} lit={false} />
       <Shop p={[7.1, 0, -11]} rotY={-Math.PI / 2} w={6} wall="#ffc8dd" name="CAFE" bg="#3f1d0b" fg="#fde68a" seed={3} lit={false} awning={["#2f9e44", "#f8f9fa"]} />
       <Building p={[-7.6, 0, -8]} rotY={Math.PI / 2} w={8} h={9} d={5} wall="#cdb4db" lit={false} seed={4} />
-      <Tree p={[4.6, 0.14, 6.5]} s={0.9} />
-      <Tree p={[-4.6, 0.14, -4]} s={0.9} />
+      <SwayTree p={[4.6, 0.14, 6.5]} s={0.9} t={t} />
+      <SwayTree p={[-4.6, 0.14, -4]} s={0.9} t={t} />
       <Hydrant p={[4.95, 0.14, 1.9]} />
       <Bin p={[4.4, 0.14, -1.2]} c="#334155" />
-      <Car p={[-2.2, 0, -8]} body="#1d4ed8" roof="#1e40af" />
+      {/* ambient: traffic keeps going in the far lane */}
+      <Car p={[-2.2, 0, carZ]} body="#1d4ed8" roof="#1e40af" />
       {/* lion bite: super strength, the car goes up */}
-      <Person c={{ skin: "#c68642", torso: "#fab005", pants: "#343a40", hair: "#e8590c", hairStyle: "long", shoes: "#f8f9fa" }} p={[1.2, 0, -1]} s={LS} t={t} idle={0} face="relief" armL={liftArmL} armR={liftArmR} legL={[0, 0, -0.14]} legR={[0, 0, 0.14]} head={[-0.15 + pump * 0.05, Math.sin(t * 0.9) * 0.3, 0]} />
-      <group position={[1.2, lift, -1]} rotation={[0, Math.PI / 2, 0]}>
-        <Car p={[0, 0, 0]} body="#e03131" roof="#c92a2a" />
+      <Person c={{ skin: "#c68642", torso: "#fab005", pants: "#343a40", hair: "#e8590c", hairStyle: "long", shoes: "#f8f9fa" }} p={[1.2, 0, -1]} s={LS} t={t} idle={0} face="relief" squash={sq} armL={liftArmL} armR={liftArmR} legL={[0, 0, -0.14 - sq * 0.4]} legR={[0, 0, 0.14 + sq * 0.4]} head={[-0.1 - hp * 1.6 + (hp < 0 ? 0.25 * hp : 0), Math.sin(t * 0.9) * 0.18, 0]} />
+      <group position={[1.2, lift, -1]} rotation={[0, 0, carRoll]}>
+        <group rotation={[0, Math.PI / 2, 0]}>
+          <Car p={[0, 0, 0]} body="#e03131" roof="#c92a2a" />
+        </group>
       </group>
-      {/* people staring */}
-      <Person c={{ skin: "#f1c7a1", torso: "#5c7cfa", pants: "#212529", hair: "#c9a227", shoes: "#5b3a24" }} p={[4.2, 0.14 + hop(t % 1.1, 0.1, 0.5, 0.25), 1.0]} rotY={-2.4} s={0.9} t={t} face="shocked" head={[-0.35, 0, 0]} armL={[-2.8, 0, -0.3]} armR={[-2.8, 0, 0.3]} />
-      <Person c={{ skin: "#8d5524", torso: "#f783ac", pants: "#343a40", hair: "#111111", hairStyle: "long", shoes: "#f8f9fa" }} p={[-2.2, 0, 1.8]} rotY={2.6} s={0.88} t={t} face="shocked" head={[-0.3, 0, 0]} armL={[-2.65, 0, 0.62]} armR={[-2.65, 0, -0.62]} lean={-0.12} />
-      {/* mosquito bite: you shrink. He's waving from next to the hydrant */}
-      <Person c={{ skin: "#eac086", torso: "#20c997", pants: "#495057", hair: "#6b4423", shoes: "#f8f9fa" }} p={[4.42, 0.14 + hop(t % 0.7, 0.05, 0.4, 0.03), 2.25]} rotY={0.25} s={0.11} t={t} face="nervous" armL={[-2.7 + Math.sin(t * 9 + 1) * 0.3, 0, -0.35]} armR={[-2.6 + Math.sin(t * 9) * 0.35, 0, 0.35]} />
+      {/* people staring: one jumps (crouch → take-off → land → settle), one grabs her head and steps back */}
+      <Person c={{ skin: "#f1c7a1", torso: "#5c7cfa", pants: "#212529", hair: "#c9a227", shoes: "#5b3a24" }} p={[4.2, 0.14 + j.y, 1.0]} rotY={-2.4} s={0.9} t={t} face="shocked" squash={j.sq} head={[-0.35 + j.sq, 0, 0]} armL={[-0.4 - 2.45 * j.arms, 0, -0.3 * j.arms]} armR={[-0.4 - 2.4 * jumpCycle((t - 0.05 + 1.15) % 1.15, 0.28).arms, 0, 0.3]} />
+      <Person c={{ skin: "#8d5524", torso: "#f783ac", pants: "#343a40", hair: "#111111", hairStyle: "long", shoes: "#f8f9fa" }} p={[-2.2 + key1(t % 3, [[0, 0], [1.2, 0], [1.5, 0.12, "back"], [2.6, 0.12], [3, 0, "io"]]), 0, 1.8]} rotY={2.6} s={0.88} t={t} face="shocked" head={[-0.3, Math.sin(t * 0.7) * 0.2, 0]} armL={[-2.95, 0, 0.42]} armR={[-2.85, 0, -0.5]} lean={-0.12 - key1(t % 3, [[0, 0], [1.2, 0], [1.4, 0.08, "back"], [2.6, 0.08], [3, 0, "io"]])} />
+      {/* mosquito bite: you shrink. He jumps and waves from next to the hydrant */}
+      <Person c={{ skin: "#eac086", torso: "#20c997", pants: "#495057", hair: "#6b4423", shoes: "#f8f9fa" }} p={[4.42, 0.14 + jm.y, 2.25]} rotY={0.25} s={0.11} t={t} face="nervous" squash={jm.sq} armL={[-2.7 + Math.sin(t * 9 + 1) * 0.3, 0, -0.35]} armR={[-2.6 + Math.sin(t * 9) * 0.35, 0, 0.35]} />
       <Person c={{ skin: "#f1c7a1", torso: "#e64980", pants: "#364fc7", hair: "#6b4423", shoes: "#212529" }} p={[4.62, 0.14, 1.75]} rotY={-0.4} s={0.92} t={t} face="relief" />
       <mesh position={[4.2, 0.15, 2.45]} rotation={[-Math.PI / 2, 0, 0]} material={plastic("#f2c94c", "#000000", 0, 0.25)}>
         <circleGeometry args={[0.035, 20]} />
@@ -547,7 +607,7 @@ const LoreStreet: React.FC<{ t: number; uncleTalk: number }> = ({ t, uncleTalk }
         <Plane w={2.0} h={1.1} m={basic("ff_porchwin", windowsTex("porch", 2, 1, 9, "#fff3bf", false))} p={[-1.6, 2.2, 0.02]} />
         <RB s={[4.6, 0.36, 1.6]} r={0.03} m={plastic("#b08968")} p={[0, 0.18, 0.8]} />
         <RB s={[1.6, 0.18, 0.45]} r={0.02} m={plastic("#9c7a58")} p={[0, 0.09, 1.82]} />
-        <Person c={{ skin: "#f1c7a1", torso: "#868e96", pants: "#5c940d", hair: "#adb5bd", shoes: "#3b2a1d" }} p={[-0.2, -0.06, 0.95]} s={0.95} t={t} idle={0.25} face="relief" talk={uncleTalk} lean={uncleTalk > 0 ? 0.28 : 0.05} legL={[-1.5, 0, 0]} legR={[-1.5, 0, 0]} armL={[-0.3, 0, -0.05]} armR={[-2.55 + Math.sin(t * 8) * 0.1, 0, 0.55]} head={[0.12 + Math.sin(t * 8) * 0.04, 0, 0.18]}>
+        <Person c={{ skin: "#f1c7a1", torso: "#868e96", pants: "#5c940d", hair: "#adb5bd", shoes: "#3b2a1d" }} p={[-0.2, -0.06, 0.95]} s={0.95} t={t} idle={0.25} face="relief" talk={uncleTalk} lean={lean} legL={[-1.5, 0, 0]} legR={[-1.5, 0, 0]} armL={[-0.3, 0, -0.05]} armR={[-2.55 + Math.sin(t * 8) * 0.1, 0, 0.55]} head={[0.12 + Math.sin(t * 8) * 0.04, 0, 0.18]}>
           {[-1, 1].map((k) => (
             <mesh key={k} position={[k * 0.13, 1.97, 0]} rotation={[0, 0, -k * 0.25]} material={plastic("#868e96")}>
               <coneGeometry args={[0.07, 0.14, 4]} />
@@ -583,9 +643,9 @@ const ParkDusk: React.FC<{ t: number }> = ({ t }) => (
     <RB s={[24, 0.05, 1.6]} r={0.02} m={surfMat("concrete", "#a39882", 24, 2)} p={[0, 0.02, 1.4]} />
     <Bench p={[0, 0, 0]} />
     <Lamp p={[2.0, 0, 0.6]} on />
-    <Tree p={[-2.8, 0, -1.6]} s={1.1} />
-    <Tree p={[3.6, 0, -3.5]} s={1.0} />
-    <Tree p={[-5.5, 0, -6]} s={1.2} />
+    <SwayTree p={[-2.8, 0, -1.6]} s={1.1} t={t} />
+    <SwayTree p={[3.6, 0, -3.5]} s={1.0} t={t} />
+    <SwayTree p={[-5.5, 0, -6]} s={1.2} t={t} />
     <Bin p={[-1.4, 0, 0.3]} c="#1f5c3a" />
     {/* a pond far back catching the last light */}
     <mesh position={[1.5, 0.01, -8]} rotation={[-Math.PI / 2, 0, 0]} material={clay("#6c5fa3", "#4c3f8a", 0.25, 0.15)}>
@@ -628,7 +688,7 @@ const IceSidewalk: React.FC<{ t: number; ballT: number; bonk: number }> = ({ t, 
       </mesh>
     </group>
     <Bench p={[-3.2, 0.14, -1.6]} />
-    <Tree p={[3.4, 0.14, 0.9]} s={0.85} />
+    <SwayTree p={[3.4, 0.14, 0.9]} s={0.85} t={t} />
     <group position={[3.0 , 0.14, -1.7]} rotation={[0, 0, bonk > 0 ? Math.sin(bonk * 30) * Math.exp(-bonk * 5) * 0.2 : 0]}>
       <Bin p={[0, 0, 0]} c="#1971c2" />
     </group>
@@ -690,6 +750,10 @@ const CrossNight: React.FC<{ t: number; dark: number }> = ({ t, dark }) => (
     <Hydrant p={[3.2, 0.14, 4.1]} />
     <Bin p={[-6.6, 0.14, 4.2]} c="#1f5c3a" />
     <pointLight position={[0, 2.2, -3.8]} color="#7fb2ff" intensity={2.2} distance={7} />
+    {/* ambient layers: steam from a manhole, the 24/7 sign buzzing */}
+    <RB s={[0.7, 0.02, 0.7]} r={0.01} m={plastic("#2b2f36")} p={[-3.4, 0.012, -1.9]} />
+    <Steam p={[-3.4, 0, -1.9]} t={t} />
+    <pointLight position={[0, 3.2, -5.9]} color="#ffe066" intensity={Math.sin(t * 31) > 0.92 || Math.sin(t * 3.1) > 0.97 ? 0.4 : 2.4} distance={6} />
   </group>
 );
 
@@ -754,6 +818,15 @@ const Alley: React.FC<{ t: number; leoZ: number }> = ({ t, leoZ }) => {
       <mesh position={[0.25, 0.012, AZ - 7]} rotation={[-Math.PI / 2, 0, 0]} material={clay("#5a6f99", "#3b5bdb", 0.25, 0.05)}>
         <circleGeometry args={[0.6, 20]} />
       </mesh>
+      {/* ambient: a drip from the fire escape keeps rippling the puddle */}
+      {[0, 0.6].map((o) => {
+        const u = ((t + o) % 1.2) / 1.2;
+        return (
+          <mesh key={o} position={[0.15, 0.016, AZ - 7.1]} rotation={[-Math.PI / 2, 0, 0]} scale={0.05 + u * 0.5} material={glowMat("#c5d7ff", 0.45 * (1 - u))}>
+            <ringGeometry args={[0.8, 1, 24]} />
+          </mesh>
+        );
+      })}
       {splash > 0 && splash < 0.7
         ? Array.from({ length: 8 }).map((_, i) => {
             const a = (i / 8) * Math.PI * 2;
@@ -803,8 +876,13 @@ const Bedroom: React.FC<{ t: number; eye: number }> = ({ t, eye }) => (
       <RB s={[1.7, 0.12, 0.22]} r={0.02} m={plastic("#f1f3f5")} p={[0, -0.68, 0]} />
       <RB s={[0.12, 1.4, 0.22]} r={0.02} m={plastic("#f1f3f5")} p={[0.8, 0, 0]} />
       <RB s={[0.12, 1.4, 0.22]} r={0.02} m={plastic("#f1f3f5")} p={[-0.8, 0, 0]} />
-      <RB s={[0.45, 1.6, 0.06]} r={0.03} m={plastic("#ffd43b")} p={[-1.05, 0, 0.1]} />
-      <RB s={[0.45, 1.6, 0.06]} r={0.03} m={plastic("#ffd43b")} p={[1.05, 0, 0.1]} />
+      {/* curtains breathing with the night wind (pivot at the rod) */}
+      <group position={[-1.05, 0.8, 0.1]} rotation={[Math.sin(t * 1.1) * 0.06 - 0.03, 0, Math.sin(t * 0.7 + 1) * 0.03]}>
+        <RB s={[0.45, 1.6, 0.06]} r={0.03} m={plastic("#ffd43b")} p={[0, -0.8, 0]} />
+      </group>
+      <group position={[1.05, 0.8, 0.1]} rotation={[Math.sin(t * 1.1 + 0.6) * 0.06 - 0.03, 0, Math.sin(t * 0.7) * 0.03]}>
+        <RB s={[0.45, 1.6, 0.06]} r={0.03} m={plastic("#ffd43b")} p={[0, -0.8, 0]} />
+      </group>
     </group>
     {/* clock: 11:59 */}
     <group position={[1.3, 2.25, -2.98]}>
@@ -897,13 +975,14 @@ function getCam(shot: FireflyShot, p: number, t: number, s: Record<string, numbe
     case "ff-mosquito":
       return lerpCam([v(LX + 3.95, 0.42, 3.35), v(LX + 4.5, 0.3, 2.2), 48], [v(LX + 4.0, 0.36, 3.15), v(LX + 4.5, 0.28, 2.2), 46], e);
     case "ff-uncle":
-      return lerpCam([v(LX - 2.9, 1.35, 1.6), v(LX - 6.5, 0.95, 3.0), 50], [v(LX - 3.2, 1.3, 1.8), v(LX - 6.5, 0.95, 3.0), 48], e);
+      return lerpCam([v(LX - 3.5, 1.45, 0.3), v(LX - 6.6, 1.0, 3.0), 50], [v(LX - 3.75, 1.4, 0.5), v(LX - 6.6, 1.0, 3.0), 48], e);
     case "ff-park":
       return lerpCam([v(PX + 3.3, 1.6, 1.9), v(PX - 0.1, 0.95, 0.1), 46], [v(PX + 2.9, 1.55, 1.6), v(PX - 0.15, 0.98, 0.1), 44], e);
     case "ff-bite":
-      return lerpCam([v(PX + 1.5, 1.45, 1.45), v(PX - 0.25, 1.12, 0.3), 42], [v(PX + 1.4, 1.42, 1.3), v(PX - 0.25, 1.14, 0.3), 40], e);
+      return lerpCam([v(PX + 1.8, 1.55, 2.3), v(PX - 0.2, 1.05, 0.2), 44], [v(PX + 1.65, 1.5, 2.1), v(PX - 0.2, 1.08, 0.2), 42], e);
     case "ff-eyes":
-      return lerpCam([v(0.3, 1.2, SZ + 2.2), v(0.2, 1.3, SZ), 38], [v(0.28, 1.3, SZ + 1.85), v(0.2, 1.32, SZ), 36], e);
+      // slow push-in on the discovery
+      return lerpCam([v(0.32, 1.22, SZ + 2.4), v(0.2, 1.3, SZ), 40], [v(0.26, 1.3, SZ + 1.75), v(0.2, 1.33, SZ), 34], Easing.in(Easing.sin)(p));
     case "ff-cone-vision":
     case "ff-cone-real":
       return lerpCam([v(1.1, 1.15, SZ + 2.6), v(0.3, 0.72, SZ + 0.2), 52], [v(1.05, 1.12, SZ + 2.4), v(0.3, 0.7, SZ + 0.2), 50], e);
@@ -922,7 +1001,8 @@ function getCam(shot: FireflyShot, p: number, t: number, s: Record<string, numbe
     case "ff-alley-stop":
       return lerpCam([v(0.45, 1.2, AZ - 1.2), v(0, 1.05, AZ - 3.1), 44], [v(0.4, 1.2, AZ - 1.4), v(0, 1.08, AZ - 3.1), 40], e);
     case "ff-hide":
-      return lerpCam([v(-2.3, 1.0, 6.1), v(-4.3, 0.95, 4.0), 46], [v(-2.5, 0.98, 5.8), v(-4.3, 0.97, 4.0), 44], e);
+      // high angle: he feels small and cornered ("every way I go…")
+      return lerpCam([v(-2.6, 2.5, 5.9), v(-4.3, 0.75, 4.0), 46], [v(-2.8, 2.35, 5.7), v(-4.3, 0.78, 4.0), 44], e);
     case "ff-rider": {
       const k = Easing.inOut(Easing.cubic)(interpolate(p, [0.1, 0.5], [0, 1], clamp));
       return lerpCam([v(3.4, 1.3, 5.4), v(1.8, 3.4, 3.4), 46], [v(s.riderX + 2.0, 1.55, 3.0), v(s.riderX, 1.35, 1.4), 44], k);
@@ -930,7 +1010,8 @@ function getCam(shot: FireflyShot, p: number, t: number, s: Record<string, numbe
     case "ff-stand":
       return lerpCam([v(2.4, 1.15, -0.4), v(0, 0.95, 2.6), 48], [v(2.2, 1.15, -0.2), v(0, 0.95, 2.0), 46], e);
     case "ff-shine":
-      return lerpCam([v(-2.9, 1.2, 2.6), v(0, 1.0, 1.5), 46], [v(-3.3, 1.25, 2.9), v(0, 1.05, 1.5), 50], e);
+      // low angle: the one heroic moment
+      return lerpCam([v(-2.7, 0.42, 2.7), v(0, 1.2, 1.5), 48], [v(-3.1, 0.38, 3.0), v(0, 1.28, 1.5), 50], e);
     case "ff-brake":
       return lerpCam([v(-0.3, 1.25, 6.6), v(-0.75, 0.85, 1.5), 50], [v(-0.35, 1.2, 6.2), v(-0.7, 0.85, 1.5), 48], e);
     case "ff-room": {
@@ -940,7 +1021,7 @@ function getCam(shot: FireflyShot, p: number, t: number, s: Record<string, numbe
     case "ff-eye":
       return lerpCam([v(RX - 0.66, 1.7, -0.6), v(RX - 0.66, 1.7, -3.3), 44], [v(RX - 0.66, 1.7, -0.9), v(RX - 0.66, 1.7, -3.3), 42], e);
     case "ff-window":
-      return lerpCam([v(RX + 0.25, 1.55, 0.1), v(RX - 0.7, 1.6, -3), 48], [v(RX + 0.2, 1.55, -0.15), v(RX - 0.7, 1.62, -3), 46], e);
+      return lerpCam([v(RX + 0.35, 1.95, 0.15), v(RX - 0.7, 1.62, -3), 48], [v(RX + 0.3, 1.92, -0.1), v(RX - 0.7, 1.64, -3), 46], e);
   }
   return { pos: v(0, 1, 5), look: v(0, 1, 0), fov: 50 };
 }
@@ -984,8 +1065,10 @@ export const FireflyScene3D: React.FC<{
   // crosswalk scooter
   const riderX = shot === "ff-rider" ? -5 + t * 2.6 : 0;
   const cam0 = getCam(shot, p, t, { leoZ, riderX });
-  // cartoon-free shake only on the brake
-  const cam = cam0;
+  // handheld only where the body is in panic: pacing, the burst into the run, the alley run
+  const shakeAmp = shot === "ff-panic" ? 0.025 : shot === "ff-turn" ? (t > b(0, 99) ? 0.04 : 0.02) : shot === "ff-alley-run" ? 0.045 : 0;
+  const hh = handheld(t, shakeAmp, 3);
+  const cam: Cam = shakeAmp ? { ...cam0, pos: new THREE.Vector3(cam0.pos.x + hh[0], cam0.pos.y + hh[1], cam0.pos.z + hh[2]), look: new THREE.Vector3(cam0.look.x + hh[0] * 0.4, cam0.look.y + hh[1] * 0.4, cam0.look.z) } : cam0;
 
   // the glow (they shine) — beats[0] in ff-shine is the word "shine"
   const shineK = shot === "ff-shine" ? ramp(b0 - 0.1, 0.7) : shot === "ff-brake" ? 1 : shot === "ff-room" ? 0.18 : 0;
@@ -1012,7 +1095,7 @@ export const FireflyScene3D: React.FC<{
       <directionalLight position={[14, 12, 20]} intensity={night ? 0.2 : 0.35} color="#dbeafe" />
       <fog attach="fog" args={[bg, fog[0], fog[1]]} />
 
-      {env === "lore" ? <LoreStreet t={t} uncleTalk={uncleTalk} /> : null}
+      {env === "lore" ? <LoreStreet t={t} uncleTalk={uncleTalk} uncleWin={(() => { const w = talk?.find((x) => x.who === "uncle"); return w ? [w.startSec, w.endSec] : null; })()} /> : null}
 
       {env === "park" ? (
         <>
@@ -1021,7 +1104,11 @@ export const FireflyScene3D: React.FC<{
             // beats: [0] firefly lands on the hand, [1] the bite ("Ow!")
             const land = b(0, 1.0);
             const bite = b(1, 1.8);
-            const shakeK = t > bite && t < bite + 0.6 ? Math.sin((t - bite) * 45) * 0.35 * (1 - (t - bite) / 0.6) : 0;
+            // the bite: the hand yanks back past its mark (overshoot), keeps shaking (follow-through), then is held to the chest
+            const yank = key1(t, [[bite, 0], [bite + 0.1, 1.15, "back"], [bite + 0.9, 0.95], [bite + 1.3, 0.7, "io"]]);
+            const shakeK = settle(t, bite + 0.08, 0.32, 26, 4.5) + yank;
+            const recoil = key1(t, [[bite, 0.06], [bite + 0.12, -0.3, "back"], [bite + 0.7, -0.16, "io"]]);
+            const headK = key1(t - 0.08, [[bite, 0], [bite + 0.14, 1, "back"]]); // head arrives late (overlap)
             const armA = 1.5;
             const hand = handAt(-1, armA, LEO_S);
             const handW: V3 = [PX + hand[0], 0.12 + hand[1] + 0.14 + shakeK * 0.05, hand[2]];
@@ -1031,7 +1118,7 @@ export const FireflyScene3D: React.FC<{
             const fp: V3 = [lerp(from[0], handW[0], flyIn) + off * 1.2, lerp(from[1], handW[1], flyIn) + Math.sin(t * 6) * 0.05 * (1 - flyIn) + off * 1.0, lerp(from[2], handW[2], flyIn) - off * 0.6];
             return (
               <>
-                <Person c={LEO} p={[PX, 0.12, 0]} s={LEO_S} t={t} face={t > bite ? "shocked" : "relief"} talk={leoTalk} gasp={t > bite && t < bite + 0.8} legL={[-1.45 + Math.sin(t * 3) * 0.12, 0, 0]} legR={[-1.45 - Math.sin(t * 3) * 0.12, 0, 0]} armL={[-armA + shakeK, 0, 0.05]} armR={[-0.35, 0, 0.05]} head={[0.25 - flyIn * 0.1, 0.5 * (1 - flyIn) + 0.15, 0]} idle={0.5} lean={t > bite ? -0.18 : 0.06} />
+                <Person c={LEO} p={[PX, 0.12, 0]} s={LEO_S} t={t} face={t > bite ? "shocked" : "relief"} talk={leoTalk} gasp={t > bite && t < bite + 0.8} legL={[-1.45 + Math.sin(t * 3) * 0.12, 0, 0]} legR={[-1.45 - Math.sin(t * 3) * 0.12, 0, 0]} armL={[-armA + shakeK, 0, 0.05 + yank * 0.25]} armR={[-0.35 - 0.5 * yank, 0, 0.05]} head={[0.25 - flyIn * 0.1 - 0.35 * headK, (0.5 * (1 - flyIn) + 0.15) * (1 - headK * 0.6), 0.12 * headK]} idle={0.5} lean={recoil} squash={settle(t, bite, 0.1, 20, 6)} />
                 <Firefly p={fp} t={t} rotY={0.6} s={shot === "ff-bite" ? 1.4 : 2.2} />
                 {t > bite && t < bite + 0.25 ? (
                   <mesh position={handW} material={glowMat("#fff3a0", 0.9)}>
@@ -1092,6 +1179,7 @@ export const FireflyScene3D: React.FC<{
                 armL={shot === "ff-ball" ? [-1.9 * duck, 0, -0.5 * duck] : shot === "ff-eyes" ? [-0.5, 0, -0.25] : undefined}
                 handR={coneHeld}
                 lean={shot === "ff-ball" ? -0.25 * duck : catchK * 0.15}
+                squash={shot === "ff-ball" ? duck * 0.12 + settle(t, b0 + 0.9, 0.08, 18, 6) : settle(t, b0 + 0.3, 0.07 * catchK, 18, 6)}
                 idle={holds ? 0.6 : 1}
                 head={shot === "ff-cone-vision" || shot === "ff-cone-real" ? [0.3, 0, 0] : shot === "ff-ball" && ballT < 0 ? [0, 0.6, 0] : shot === "ff-eyes" ? [0, Math.sin(t * 2.6) * 0.45, 0] : undefined}
               />
@@ -1127,56 +1215,85 @@ export const FireflyScene3D: React.FC<{
           if (shot === "ff-vision-cross") {
             // he's on the crossing, the scooter comes out of the dark, no light, eyes on the phone
             const x = scooterX(t, b0, -1.0);
-            els.push(<Person key="leo" c={LEO} p={[0, 0.02, Math.max(CROSS_LEO[2], CROSS_LEO[2] + (b0 - 0.2 - t) * 0.7)]} rotY={Math.PI} s={LEO_S} t={t} walk={t < b0 - 0.2 ? 0.6 : 0} phase={7} face="relief" head={[0, -0.6 * ramp(b0 - 0.7, 0.4), 0]} />);
+            // the head snaps to the scooter past the mark, the body startles a beat later
+            const snap = key1(t, [[b0 - 0.75, 0], [b0 - 0.55, 1, "back"]]);
+            els.push(<Person key="leo" c={LEO} p={[0, 0.02, Math.max(CROSS_LEO[2], CROSS_LEO[2] + (b0 - 0.2 - t) * 0.7)]} rotY={Math.PI} s={LEO_S} t={t} walk={t < b0 - 0.2 ? 0.6 : 0} phase={7} face="relief" head={[0, -0.6 * snap, 0]} squash={settle(t, b0 - 0.5, 0.09, 18, 5)} lean={-0.12 * key1(t - 0.1, [[b0 - 0.75, 0], [b0 - 0.5, 1, "back"]])} />);
             els.push(<Scooter key="sc" p={[x, 0, 1.35]} rotY={Math.PI / 2} t={t} />);
           } else if (shot === "ff-panic" || shot === "ff-turn") {
-            const turn = shot === "ff-turn" ? ramp(b0, 0.45) : 0;
-            const run = shot === "ff-turn" ? Math.max(0, t - b0 - 0.35) : 0;
-            const pace = shot === "ff-panic" ? Math.sin(t * 1.7) : shot === "ff-turn" ? Math.sin(Math.min(t, b0) * 1.7) * (1 - turn) : 0;
+            // panic, pose to pose: walk one way, STOP, snap a look over the shoulder and hold it, walk back, stop, look the other way
+            const P = 3.4;
+            const paceX = (tt: number) =>
+              key1(((tt % P) + P) % P, [[0, -0.4], [0.85, 0.4, "io"], [1.75, 0.4], [2.6, -0.4, "io"], [P, -0.4]]);
+            const lookYaw = key1(t % P, [[0, -0.9], [0.25, 0, "io"], [0.85, 0], [1.05, 0.95, "back"], [1.6, 0.95], [1.9, 0, "io"], [2.6, 0], [2.8, -0.9, "back"], [P, -0.9]]);
+            const tFreeze = shot === "ff-turn" ? Math.min(t, b0) : t;
+            const vel = (paceX(tFreeze + 0.02) - paceX(tFreeze - 0.02)) / 0.04;
+            const turnK = shot === "ff-turn" ? key1(t, [[b0 + 0.05, 0], [b0 + 0.32, 1, "back"]]) : 0;
+            const gather = shot === "ff-turn" ? key1(t, [[b0 - 0.12, 0], [b0 + 0.08, 1, "out"], [b0 + 0.3, 0, "in"]]) : 0; // anticipation before the burst
+            const r = shot === "ff-turn" ? Math.max(0, t - b0 - 0.3) : 0;
+            const runD = r < 0.4 ? (4.2 * r * r) / 0.8 : 4.2 * (r - 0.2); // accelerates into the run
+            const running = r > 0;
             els.push(
               <Person
                 key="leo"
                 c={LEO}
-                p={[pace * 0.35 - run * 4.2, 0.14, 4.6]}
-                rotY={Math.PI + (Math.PI / 2) * turn + Math.cos(t * 1.7) * 0.35 * (1 - turn)}
-                lean={run > 0 ? 0.15 : -0.05}
+                p={[paceX(tFreeze) - runD, 0.14, 4.6]}
+                rotY={Math.PI + Math.max(-0.7, Math.min(0.7, vel * 0.55)) * (1 - turnK) + (Math.PI / 2) * turnK}
+                lean={running ? 0.15 + settle(t, b0 + 0.3, 0.12, 10, 5) : -0.05 - 0.15 * gather}
+                squash={0.1 * gather + (running ? 0 : Math.sin(t * 9) * 0.01)}
                 s={LEO_S}
                 t={t}
                 face="terrified"
                 talk={leoTalk}
                 sweat
-                walk={run > 0 ? 1 : Math.abs(Math.cos(t * 1.7)) * 0.45 * (1 - turn)}
-                phase={run > 0 ? 12 : 8}
-                armL={run > 0 ? undefined : [-3.0 + Math.sin(t * 5) * 0.06, 0, 0.42]}
-                armR={run > 0 ? undefined : [-3.0 + Math.sin(t * 5.3) * 0.06, 0, -0.42]}
-                head={shot === "ff-panic" ? [Math.sin(t * 3) * 0.05, Math.sin(t * 2.2) * 0.25, 0] : undefined}
+                walk={running ? 1 : Math.min(0.55, Math.abs(vel) * 0.7) * (1 - turnK)}
+                phase={running ? 12 : 8}
+                armL={running ? undefined : [-3.0 + Math.sin(t * 5) * 0.06, 0, 0.42]}
+                armR={running ? undefined : [-2.86 + Math.sin(t * 5.3 + 1) * 0.07, 0, -0.5]}
+                head={running ? undefined : [Math.sin(t * 3) * 0.04, lookYaw * (1 - turnK), 0]}
               />,
             );
             els.push(<pointLight key="kl" position={[0.4, 1.6, 3.2]} color="#ffe0b8" intensity={1.4} distance={3} />);
           } else if (shot === "ff-hide") {
-            const look = ramp(b0, 0.5);
+            // hiding: quick peeks over the shoulder (snap, hold, ease back), panting; on "noticed" he jolts and the hand comes up late
+            const look = key1(t, [[b0, 0], [b0 + 0.18, 1, "back"]]);
+            const handUp = key1(t - 0.08, [[b0, 0], [b0 + 0.25, 1, "back"]]);
+            const peek = key1(t % 2.4, [[0, 0], [0.7, 0], [0.85, 1, "back"], [1.4, 1], [1.65, 0, "io"], [2.4, 0]]);
             els.push(
-              <Person key="leo" c={LEO} p={[-4.3, 0.02, 4.0]} s={LEO_S} t={t} face={look > 0.5 ? "wide-shut" : "nervous"} sweat legL={[-1.35 + Math.sin(t * 1.3) * 0.12, 0, -0.1]} legR={[-1.25, 0, 0.12]} armL={look > 0.5 ? [-0.6, 0, 0.2] : [-0.9 + Math.sin(t * 7) * 0.05, 0, 0.3]} armR={look > 0.5 ? [-2.2, 0, -0.25] : [-0.9, 0, -0.3]} head={[-0.35 * look, (1 - look) * (Math.sin(t * 1.4) > 0.3 ? 1.1 : -0.2), 0]} lean={-0.18 + Math.sin(t * 7) * 0.05 * (1 - look)} />,
+              <Person key="leo" c={LEO} p={[-4.3, 0.02, 4.0]} s={LEO_S} t={t} face={look > 0.5 ? "wide-shut" : "nervous"} sweat legL={[-1.35 + Math.sin(t * 1.3) * 0.12, 0, -0.1]} legR={[-1.25, 0, 0.12]} armL={look > 0.5 ? [-0.6, 0, 0.2] : [-0.9 + Math.sin(t * 7) * 0.05, 0, 0.3]} armR={[lerp(-0.9, -2.2, handUp), 0, lerp(-0.3, -0.25, handUp)]} head={[-0.35 * look, (1 - look) * lerp(-0.2, 1.1, peek), 0]} lean={-0.18 + Math.sin(t * 7) * 0.05 * (1 - look)} squash={Math.sin(t * 7) * 0.015 * (1 - look) + settle(t, b0, 0.1, 18, 5)} />,
             );
             els.push(<pointLight key="kl" position={[-3.9, 1.3, 5.0]} color="#ffe0b8" intensity={1.5} distance={3} />);
           } else if (shot === "ff-rider") {
             els.push(<Scooter key="sc" p={[riderX, 0, 1.35]} rotY={Math.PI / 2} t={t} />);
           } else if (shot === "ff-stand") {
-            const k = ramp(0.2, Math.max(0.8, dur - 0.6));
+            // a decided walk: plants his feet on arrival (settle), then turns to face the street with a snap
+            const D = Math.max(0.8, dur - 0.6);
+            const k = ramp(0.2, D);
             const z = lerp(4.6, CROSS_LEO[2], k);
-            const turn = ramp(dur - 0.7, 0.5);
-            els.push(<Person key="leo" c={LEO} p={[0, z > 3.5 ? 0.14 : 0.02, z]} rotY={Math.PI - (Math.PI / 2) * turn} s={LEO_S} t={t} face="nervous" walk={k > 0 && k < 1 ? 0.7 : 0} phase={7} lean={0.08} sweat />);
+            const turn = key1(t, [[dur - 0.75, 0], [dur - 0.45, 1, "back"]]);
+            const walking = k > 0 && k < 1;
+            els.push(<Person key="leo" c={LEO} p={[0, z > 3.5 ? 0.14 : 0.02, z]} rotY={Math.PI - (Math.PI / 2) * turn} s={LEO_S} t={t} face="nervous" walk={walking ? 0.7 : 0} phase={7} lean={walking ? 0.12 : settle(t, 0.2 + D, 0.1, 12, 5)} squash={settle(t, 0.2 + D, 0.08, 16, 6)} sweat />);
             els.push(<pointLight key="kl" position={[1.2, 1.6, 0.6]} color="#ffe0b8" intensity={1.3} distance={3.5} />);
           } else if (shot === "ff-shine" || shot === "ff-brake") {
-            const open = shot === "ff-shine" ? ramp(b0 - 0.5, 0.5) : 1;
+            // "shine": he first closes in on himself (anticipation: arms in, head down, crouched), then opens past the mark and holds
+            const sh = shot === "ff-shine";
+            const gather = sh ? key1(t, [[b0 - 1.0, 0], [b0 - 0.45, 1, "io"], [b0 - 0.25, 1]]) : 0;
+            const open = sh ? key1(t, [[b0 - 0.25, 0], [b0 + 0.12, 1, "back"]]) : 1;
+            const openR = sh ? key1(t - 0.06, [[b0 - 0.25, 0], [b0 + 0.12, 1, "back"]]) : 1; // right arm a beat late
             const bS = shot === "ff-brake" ? b(0, 0.5) : 99;
+            // brake: he flinches when the scooter skids in front of him, then relaxes
+            const flinch = shot === "ff-brake" ? key1(t, [[bS + 0.05, 0], [bS + 0.2, 1, "back"], [bS + 0.95, 1], [bS + 1.4, 0, "io"]]) : 0;
+            const pose = (o: number, side: number): V3 => [
+              lerp(lerp(-0.2, -0.95, gather) * (1 - o) - 0.15 * o, -1.5, flinch),
+              0,
+              lerp(side * (lerp(0.07, -0.45, gather) * (1 - o) + 1.3 * o), -side * 0.2, flinch),
+            ];
             const x = shot === "ff-brake" ? brakeX(t, bS, -1.25) : -40;
             const braking = shot === "ff-brake" ? interpolate(t, [bS, bS + 0.9], [0, 1], clamp) : 0;
             const look = shot === "ff-brake" ? ramp(bS + 0.3, 0.3) : 0;
             const drop = shot === "ff-brake" && t > bS + 0.5 ? t - bS - 0.5 : -1;
             const glowOp = 0.25 + 0.55 * shineK * (0.9 + 0.1 * Math.sin(t * 9));
             els.push(
-              <Person key="leo" c={LEO} p={CROSS_LEO} rotY={-Math.PI / 2} s={LEO_S} t={t} face={shot === "ff-brake" && t > bS + 0.9 ? "relief" : "nervous"} idle={0.7} armL={[-0.15 * open, 0, -1.3 * open]} armR={[-0.15 * open, 0, 1.3 * open]} head={[-0.25 * open, 0, 0]} lean={-0.14 * open} />,
+              <Person key="leo" c={LEO} p={CROSS_LEO} rotY={-Math.PI / 2} s={LEO_S} t={t} face={shot === "ff-brake" && t > bS + 0.9 ? "relief" : "nervous"} idle={0.7} armL={pose(open, -1)} armR={pose(openR, 1)} head={[0.38 * gather * (1 - open) - 0.25 * open + 0.2 * flinch, 0, 0]} lean={0.14 * gather * (1 - open) - 0.14 * open - 0.12 * flinch} squash={0.08 * gather * (1 - open) + settle(t, b0 + 0.05, -0.07, 14, 5) * (sh ? 1 : 0) + 0.07 * flinch} />,
             );
             els.push(
               <group key="glow" position={[CROSS_LEO[0], 0.95, CROSS_LEO[2]]}>
@@ -1225,10 +1342,12 @@ export const FireflyScene3D: React.FC<{
           {shot === "ff-alley-stop" ? (
             (() => {
               const slide = Easing.out(Easing.cubic)(interpolate(t, [0, 0.5], [0, 1], clamp));
-              return <Person c={LEO} p={[0, 0, AZ - 3.6 + 0.5 * slide]} s={LEO_S} t={t} face="shocked" talk={leoTalk} gasp sweat tiltX={-0.28 * (1 - ramp(0.9, 0.5))} armL={[-1.8 + Math.sin(t * 14) * 0.3 * (1 - slide), 0, -0.6]} armR={[-1.8 + Math.cos(t * 14) * 0.3 * (1 - slide), 0, 0.6]} legL={[-0.5 * (1 - slide), 0, 0]} legR={[0.3 * (1 - slide), 0, 0]} />;
+              // skid stop: the feet stop first, the arms and head keep going forward and wobble back (follow-through)
+              const fwd = settle(t, 0.45, 0.45, 10, 4.5);
+              return <Person c={LEO} p={[0, 0, AZ - 3.6 + 0.5 * slide]} s={LEO_S} t={t} face="shocked" talk={leoTalk} gasp sweat tiltX={-0.28 * (1 - ramp(0.9, 0.5))} armL={[-1.8 + Math.sin(t * 14) * 0.3 * (1 - slide) - fwd, 0, -0.6]} armR={[-1.7 + Math.cos(t * 14) * 0.3 * (1 - slide) - settle(t, 0.5, 0.4, 10, 4.5), 0, 0.65]} legL={[-0.5 * (1 - slide), 0, 0]} legR={[0.3 * (1 - slide), 0, 0]} head={[fwd * 0.6, 0, 0]} squash={settle(t, 0.42, 0.1, 18, 6)} />;
             })()
           ) : (
-            <Person c={LEO} p={[0, 0, leoZ]} s={LEO_S} t={t} face="terrified" sweat walk={1} phase={11} head={shot === "ff-alley-run" ? [0, Math.sin(t * 1.5) > 0.7 ? 0.9 : 0, 0] : undefined} />
+            <Person c={LEO} p={[0, 0, leoZ]} s={LEO_S} t={t} face="terrified" sweat walk={1} phase={11} head={shot === "ff-alley-run" ? [0, key1(t % 2.6, [[0, 0], [1.0, 0], [1.15, 0.95, "back"], [1.55, 0.95], [1.8, 0, "io"], [2.6, 0]]), 0] : undefined} />
           )}
           {shot === "ff-alley-vision" ? <Scooter p={[0.2, 0, AZ + 4 - t * 6]} rotY={Math.PI} t={t} /> : null}
           <pointLight position={[0.4, 1.8, leoZ + 1.2]} color="#ffe0b8" intensity={1.4} distance={3} />
@@ -1240,7 +1359,7 @@ export const FireflyScene3D: React.FC<{
           <Bedroom t={t} eye={eye} />
           {shot === "ff-eye" ? null : <Person
             c={LEO}
-            p={shot === "ff-window" ? [RX - 0.2, 0, -1.7 + 0.35 * eye] : [RX - 0.8, 0.6 - 0.54 * LEO_S, -0.55]}
+            p={shot === "ff-window" ? [RX + 0.05, 0, -1.7 + 0.35 * eye] : [RX - 0.8, 0.6 - 0.54 * LEO_S, -0.55]}
             rotY={shot === "ff-window" ? Math.PI : 0.35}
             s={LEO_S}
             t={t}
@@ -1249,8 +1368,9 @@ export const FireflyScene3D: React.FC<{
             legR={shot === "ff-window" ? undefined : [-1.5 - Math.sin(t * 2.4) * 0.2, 0, 0]}
             armL={shot === "ff-window" ? [-2.0 * eye, 0, 0.3 * eye] : [-0.5, 0, 0.1]}
             armR={shot === "ff-window" ? [-2.0 * eye, 0, -0.3 * eye] : [-0.5, 0, -0.1]}
-            lean={shot === "ff-window" ? -0.2 * eye : 0.1}
-            head={shot === "ff-room" ? [0.15, 0.5 + Math.sin(t * 0.9) * 0.25, 0] : [-0.15 * eye, 0, 0]}
+            lean={shot === "ff-window" ? -0.2 * eye + settle(t, b0 + 0.1, -0.12, 11, 5) : 0.1}
+            squash={shot === "ff-window" ? settle(t, b0 + 0.05, 0.1, 18, 5) : 0}
+            head={shot === "ff-room" ? [0.15, 0.5 + Math.sin(t * 0.9) * 0.25, 0] : [-0.15 * key1(t - 0.1, [[b0, 0], [b0 + 0.5, 1, "back"]]), 0, 0]}
             tiltX={shot === "ff-window" ? -0.2 * eye : 0}
           />}
           {shineK > 0 ? (

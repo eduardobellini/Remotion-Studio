@@ -524,6 +524,8 @@ Tudo abaixo saiu das 6 versões do "Everything Comes Back", com o feedback do us
   - **coisa minúscula sem escala:** precisa de referência gigante no quadro (sapato, moeda, hidrante);
   - **HUD em cima do rosto:** contador e selos ficam acima da cabeça; a câmera mira mais alto;
   - **andar sem sair do lugar (moonwalk):** se as pernas fazem passada, a posição muda junto (`x = velocidade × t`).
+  - **pose conferida só no começo do plano:** depois de dar ação forte (recuo, salto, inclinação), gere a prévia NO PICO da ação: o rosto pode sair do quadro, as pernas podem virar para a câmera, o corpo pode entrar na frente do assunto;
+  - **movimento atuado feito com seno contínuo:** parece flutuante e mecânico. Use poses-chave com pausa (`keyed`, 10.19); seno só para respirar, vento e ciclos de andar/correr.
 
 **Reprovado: não repetir**
 - Balões de quadrinho.
@@ -587,3 +589,27 @@ Arquivos: `projects/firefly-bite.json`, `out/FireflyBite.mp4` (~64 s, 24 cenas),
 - **Props novas:** `bodyLean` (inclinar o corpo todo: susto para trás, determinação para a frente, ser jogado no freio), `handL`/`handR` (objeto preso na ponta do braço, acompanha tudo) e `chest` (coisa presa no peito, como o contador do 10.16). Exporta `r6HandTip(lado, rot)` para calcular onde a mão está.
 - **Cada personagem, em cada plano, tem uma ação escrita:** o leão bombeia o carro para cima e para baixo; os figurantes pulam e seguram a cabeça; o homem-mosquito pula acenando; o tio se inclina no "Meow"; o Leo balança as pernas no banco, anda de verdade até a faixa, anda de um lado para o outro com as mãos na cabeça no pânico, ofega e espia por cima do ombro escondido, sai andando determinado e estufa o peito no "shine"; o motoqueiro é jogado para a frente na freada.
 - **Regra:** no storyboard, além de câmera e fala, escreva o VERBO do corpo de cada personagem no plano. Se a coluna estiver vazia, o personagem vai parecer estátua.
+
+### 10.19 Olhar de diretor de animação (checklist pedido pelo usuário em 11/12/2026)
+Antes de animar, pense como diretor e não só como editor. Para cada plano, responda:
+- **Intenção e peso:** o que o personagem quer neste plano e quanto pesa o que ele carrega ou sente? Peso aparece em antecipação (agachar antes de pular, recuar antes de levantar o carro) e em assentamento (o corpo afunda um pouco depois de pousar ou parar).
+- **Pose → movimento → pausa:** movimento bom é pose-chave + transição com easing + segurar a pose (hold). Seno contínuo em tudo parece mecânico ("flutuante"). Use seno só para respiração, ambiente e ciclos (andar, correr).
+- **Sobreposição:** as partes não param juntas. A cabeça e os braços chegam alguns quadros depois do tronco e passam um pouco do ponto (overshoot) antes de assentar.
+- **Assimetria:** braços e pernas nunca fazem o mesmo movimento ao mesmo tempo (twinning). Defase um lado em ~0,1 s ou mude a amplitude.
+- **Silhueta legível:** a pose tem que ser entendida só pelo contorno. Mão tapando o rosto ou braço na frente do objeto importante é erro de staging.
+- **Exagero com medida:** cartoon só nas ações engraçadas (10.15); no drama, exagere a pausa, não o gesto.
+- **Ambiente vivo em camadas:** cada cenário tem pelo menos 2 movimentos que não dependem do personagem (vento nas árvores, letreiro piscando, carro passando, partículas, vapor).
+- **Roteiro de cor:** cada ato com uma temperatura (dia quente → entardecer roxo → noite azul com luz de sódio → visão ciano). A mudança de cor conta a história sem fala.
+- **Câmera com motivo:** empurrar devagar na descoberta, câmera na mão (tremida leve) no pânico, travelling acompanhando a corrida, contra-plongée no momento heroico, plongée quando ele se sente pequeno.
+- **Fluxo:** roteiro → storyboard (com a coluna do verbo do corpo, 10.18) → animatic (prévia em baixa com a voz) → layout (câmera e linha de visão livres) → blocking das poses → transições e polimento → luz → render → legenda e cor → mix.
+- **Aplicado na V3 do vagalume (`out/FireflyBiteV3.mp4`), com `src/components/three/animKeys.ts`:**
+  - `keyed`/`key1`: poses-chave com easing por trecho (`io`, `in`, `out`, `back` = passa do ponto e volta, `lin`) e pausa antes/depois;
+  - `settle`: tremida amortecida depois de um evento (continuação do movimento: cabeça e braços seguem depois que o corpo para);
+  - atraso: amostrar a mesma trilha alguns quadros depois (`key1(t - 0.08, ...)`) para a cabeça ou um braço chegar atrasado;
+  - `jumpCycle`: pulo completo (agacha → estica na saída → ar → amassa no pouso → assenta);
+  - `handheld`: câmera na mão determinística, só no pânico e na corrida;
+  - `RobloxR6` ganhou `squash` (amassa/estica com volume, base nos pés): é o "esmagar e esticar" possível num boneco sem joelho.
+- **O que cada plano ganhou:** o leão agacha, faz força e empurra o carro passando do ponto, com os braços defasados e o carro inclinando junto; o figurante pula com antecipação e pouso; o tio recua antes de avançar no "Meow"; a mão mordida puxa de volta e continua tremendo, com a cabeça chegando depois; o pânico vira anda → para → olha por cima do ombro (segura) → volta; antes de correr ele agacha e só então dispara, acelerando; a freada no beco deixa braços e cabeça seguirem para a frente; no "shine" ele primeiro se fecha (braços para dentro, cabeça baixa) e só então se abre, com um braço atrasado.
+- **Ambiente vivo:** árvores com vento, carro passando na rua, vapor de bueiro, letreiro "OPEN 24/7" falhando, gota fazendo ondas na poça, cortina mexendo.
+- **Câmera com motivo:** aproximação lenta na descoberta (olhos), câmera alta olhando para baixo no "every way I go", câmera baixa olhando para cima no "shine", câmera na mão no pânico e na corrida.
+- **Erros desta rodada (já na lista da 10.15):** ação forte empurrou o rosto para fora do quadro ("Ow!"): confira o enquadramento NO PICO da ação, não no começo do plano; inclinação maior levou as pernas sentadas do tio para a câmera: plano de 3/4; personagem recuando entrou na linha câmera → olho da janela: câmera mais alta, por cima do ombro.

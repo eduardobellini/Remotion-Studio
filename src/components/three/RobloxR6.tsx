@@ -77,6 +77,8 @@ export const RobloxR6: React.FC<
     handR?: React.ReactNode;
     /** things worn on the torso (chest counter, badge): they move with the torso */
     chest?: React.ReactNode;
+    /** squash (+) / stretch (-) of the whole body, volume preserving, pivot at the feet (anticipation, landings) */
+    squash?: number;
   }
 > = ({
   skin,
@@ -108,6 +110,7 @@ export const RobloxR6: React.FC<
   handL,
   handR,
   chest,
+  squash = 0,
 }) => {
   const run = Math.min(1, walkAmp);
   const swing = Math.sin(walkPhase) * walkAmp;
@@ -146,7 +149,7 @@ export const RobloxR6: React.FC<
   const long = Boolean(jacketOver || hood);
   const front = U / 2;
   return (
-    <group>
+    <group scale={[1 + squash * 0.5, 1 - squash, 1 + squash * 0.5]}>
       <Leg x={-U / 2} rot={legL} pants={pants} shoes={shoes} />
       <Leg x={U / 2} rot={legR} pants={pants} shoes={shoes} />
       <group position={[hipX, HIP_Y, 0]} rotation={[pitch, yaw, roll]}>
