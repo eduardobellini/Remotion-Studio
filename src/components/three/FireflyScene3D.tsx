@@ -418,6 +418,7 @@ const Scooter: React.FC<{ p: V3; rotY: number; t: number; braking?: number; ride
         armR={phoneDrop >= 0 ? [-1.25, 0, -0.05] : [-1.7, 0, 0.35]}
         head={[0.42 * (1 - riderLook), 0, 0]}
         tiltX={-0.12 * braking}
+        lean={Math.sin(braking * Math.PI) * 0.5}
       />
       {/* phone in his right hand, screen lighting his face */}
       <group position={[0.18, 1.32 + phoneY, 0.42]} rotation={[-0.9 + (phoneDrop >= 0 ? phoneDrop * 6 : 0), 0, 0]}>
@@ -637,7 +638,7 @@ const IceSidewalk: React.FC<{ t: number; ballT: number; bonk: number }> = ({ t, 
       <Plane w={0.6} h={0.3} m={basic("ff_menu", signTex("menu", "2 SCOOPS", "#343a40", "#ffd43b", 400, 200, 60))} p={[0, 0.7, 0.05]} rot={[-0.15, 0, 0]} />
     </group>
     {/* kid with the soccer ball */}
-    <Person c={{ skin: "#8d5524", torso: "#4dabf7", pants: "#f8f9fa", hair: "#111111", shoes: "#e03131" }} p={[-4.2, 0.14, -0.1]} rotY={Math.PI / 2} s={0.7} t={t} face="relief" legR={ballT > -0.3 && ballT < 0.15 ? [-0.9, 0, 0] : undefined} />
+    <Person c={{ skin: "#8d5524", torso: "#4dabf7", pants: "#f8f9fa", hair: "#111111", shoes: "#e03131" }} p={[-4.2 - Math.max(0, Math.min(0.8, -ballT)) * 1.3, 0.14, -0.1]} rotY={Math.PI / 2} s={0.7} t={t} face="relief" walk={ballT > -0.8 && ballT < -0.05 ? 1 : 0} phase={13} legR={ballT > -0.05 && ballT < 0.25 ? [-1.1, 0, 0] : undefined} armL={ballT > 0.4 ? [-2.8, 0, -0.3] : undefined} armR={ballT > 0.4 ? [-2.8, 0, 0.3] : undefined} />
     {ballT > -99 ? (
       <mesh position={ballT < 0 ? [-3.85, 0.27, -0.1] : ballT < 1.0 ? [-3.85 + ballT * 9, 0.27 + Math.min(1, ballT * 4) * 0.85 - Math.max(0, ballT - 0.55) * 0.9, -0.05] : [3.0, 0.3, -1.25]} rotation={[0, 0, -ballT * 14]}>
         <sphereGeometry args={[0.11, 16, 12]} />
@@ -898,9 +899,9 @@ function getCam(shot: FireflyShot, p: number, t: number, s: Record<string, numbe
     case "ff-uncle":
       return lerpCam([v(LX - 2.9, 1.35, 1.6), v(LX - 6.5, 0.95, 3.0), 50], [v(LX - 3.2, 1.3, 1.8), v(LX - 6.5, 0.95, 3.0), 48], e);
     case "ff-park":
-      return lerpCam([v(PX + 1.4, 1.1, 3.6), v(PX - 0.2, 0.95, 0), 48], [v(PX + 1.1, 1.05, 3.0), v(PX - 0.25, 0.95, 0), 46], e);
+      return lerpCam([v(PX + 3.3, 1.6, 1.9), v(PX - 0.1, 0.95, 0.1), 46], [v(PX + 2.9, 1.55, 1.6), v(PX - 0.15, 0.98, 0.1), 44], e);
     case "ff-bite":
-      return lerpCam([v(PX + 0.75, 1.35, 2.1), v(PX - 0.15, 1.15, 0.3), 42], [v(PX + 0.7, 1.32, 1.9), v(PX - 0.15, 1.17, 0.3), 40], e);
+      return lerpCam([v(PX + 1.5, 1.45, 1.45), v(PX - 0.25, 1.12, 0.3), 42], [v(PX + 1.4, 1.42, 1.3), v(PX - 0.25, 1.14, 0.3), 40], e);
     case "ff-eyes":
       return lerpCam([v(0.3, 1.2, SZ + 2.2), v(0.2, 1.3, SZ), 38], [v(0.28, 1.3, SZ + 1.85), v(0.2, 1.32, SZ), 36], e);
     case "ff-cone-vision":
@@ -1030,7 +1031,7 @@ export const FireflyScene3D: React.FC<{
             const fp: V3 = [lerp(from[0], handW[0], flyIn) + off * 1.2, lerp(from[1], handW[1], flyIn) + Math.sin(t * 6) * 0.05 * (1 - flyIn) + off * 1.0, lerp(from[2], handW[2], flyIn) - off * 0.6];
             return (
               <>
-                <Person c={LEO} p={[PX, 0.12, 0]} s={LEO_S} t={t} face={t > bite ? "shocked" : "relief"} talk={leoTalk} gasp={t > bite && t < bite + 0.8} legL={[-1.5 + Math.sin(t * 3) * 0.22, 0, 0]} legR={[-1.5 - Math.sin(t * 3) * 0.22, 0, 0]} armL={[-armA + shakeK, 0, 0.05]} armR={[-0.35, 0, 0.05]} head={[0.25 - flyIn * 0.1, 0.5 * (1 - flyIn) + 0.15, 0]} idle={0.5} lean={t > bite ? -0.18 : 0.06} />
+                <Person c={LEO} p={[PX, 0.12, 0]} s={LEO_S} t={t} face={t > bite ? "shocked" : "relief"} talk={leoTalk} gasp={t > bite && t < bite + 0.8} legL={[-1.45 + Math.sin(t * 3) * 0.12, 0, 0]} legR={[-1.45 - Math.sin(t * 3) * 0.12, 0, 0]} armL={[-armA + shakeK, 0, 0.05]} armR={[-0.35, 0, 0.05]} head={[0.25 - flyIn * 0.1, 0.5 * (1 - flyIn) + 0.15, 0]} idle={0.5} lean={t > bite ? -0.18 : 0.06} />
                 <Firefly p={fp} t={t} rotY={0.6} s={shot === "ff-bite" ? 1.4 : 2.2} />
                 {t > bite && t < bite + 0.25 ? (
                   <mesh position={handW} material={glowMat("#fff3a0", 0.9)}>
@@ -1053,39 +1054,51 @@ export const FireflyScene3D: React.FC<{
           const cone = shot === "ff-cone-real" || shot === "ff-cone-vision";
           const catchK = real ? ramp(b0 + 0.05, 0.25) : 0;
           const armA = lerp(1.2, 0.8, catchK);
-          const hand = handAt(1, armA, LEO_S);
-          const coneP: V3 = [0.2 + hand[0], 0.14 + hand[1] + 0.1, SZ + hand[2] + 0.02];
-          const coneTop = coneP[1] + 0.1;
+          const armRot: V3 = [-armA, 0, -0.12];
+          const holds = cone || shot === "ff-eyes";
+          // the cone lives IN the hand (handR), counter-rotated to stay upright; the scoop sits on it until it falls
+          const LEO_P: V3 = [0.2, 0.14, SZ];
+          const tip = r6HandTip(1, armRot);
+          // the cone pokes out IN FRONT of the fist (+z): straight above the arm tip is inside the arm block
+          const scoopOnCone: V3 = [LEO_P[0] + tip[0] * LEO_S, LEO_P[1] + (tip[1] + 0.14) * LEO_S, LEO_P[2] + (tip[2] + 0.24) * LEO_S];
           const fall = cone && t > b0 ? t - b0 : 0;
-          const scoopX = coneP[0] + (fall > 0 ? Math.min(0.12, fall * 0.5) * (real ? 1 - catchK : 1) : 0);
-          const fallY = coneTop + 0.04 + 0.12 * Math.min(1, fall * 6) - 4.9 * fall * fall;
-          const scoopY = real ? Math.max(fallY, coneTop + 0.04) : Math.max(fallY, 0.17);
+          const fallY = scoopOnCone[1] + 0.12 * Math.min(1, fall * 6) - 4.9 * fall * fall;
+          const caught = real && fall > 0.12 && fallY <= scoopOnCone[1];
+          const scoopFree = cone && fall > 0 && !caught;
           const splat = !real && fallY <= 0.17;
+          const scoopX = scoopOnCone[0] + Math.min(0.1, fall * 0.4);
           const duck = shot === "ff-ball" ? hop(t, b0 + 0.15, 0.75, 1) : 0;
           const leoFace: Lv2Face = shot === "ff-cone-vision" ? (fall > 0.15 ? "shocked" : "relief") : shot === "ff-eyes" ? "wide-shut" : "relief";
+          const scoop = <mesh position={[0, 0.14, 0.24]} material={plastic("#f783ac")}><sphereGeometry args={[0.065, 16, 12]} /></mesh>;
+          const coneHeld = holds ? (
+            <group rotation={[armA, 0, 0.12]}>
+              <mesh position={[0, 0, 0.24]} rotation={[Math.PI, 0, 0]} material={plastic("#e5a663")}>
+                <coneGeometry args={[0.055, 0.2, 14]} />
+              </mesh>
+              {!cone || fall === 0 || caught ? scoop : null}
+            </group>
+          ) : undefined;
           return (
             <>
               <IceSidewalk t={t} ballT={ballT} bonk={bonk} />
               <Person
                 c={LEO}
-                p={[0.2 - duck * 0.5, 0.14, SZ]}
+                p={[LEO_P[0] - duck * 0.5, LEO_P[1], LEO_P[2]]}
                 s={LEO_S}
                 t={t}
                 face={leoFace}
                 talk={leoTalk}
-                armR={cone || shot === "ff-eyes" ? [-armA, 0, -0.12] : undefined}
-                tiltX={duck * 0.12}
-                head={shot === "ff-cone-vision" || shot === "ff-cone-real" ? [0.3, 0, 0] : shot === "ff-ball" && ballT < 0 ? [0, 0.6, 0] : undefined}
+                armR={holds ? armRot : undefined}
+                armL={shot === "ff-ball" ? [-1.9 * duck, 0, -0.5 * duck] : shot === "ff-eyes" ? [-0.5, 0, -0.25] : undefined}
+                handR={coneHeld}
+                lean={shot === "ff-ball" ? -0.25 * duck : catchK * 0.15}
+                idle={holds ? 0.6 : 1}
+                head={shot === "ff-cone-vision" || shot === "ff-cone-real" ? [0.3, 0, 0] : shot === "ff-ball" && ballT < 0 ? [0, 0.6, 0] : shot === "ff-eyes" ? [0, Math.sin(t * 2.6) * 0.45, 0] : undefined}
               />
-              {cone || shot === "ff-eyes" ? (
-                <>
-                  <mesh position={coneP} rotation={[Math.PI, 0, 0]} material={plastic("#e5a663")}>
-                    <coneGeometry args={[0.055, 0.2, 14]} />
-                  </mesh>
-                  <mesh position={[scoopX, splat ? 0.155 : scoopY, coneP[2] + (splat ? 0.05 : 0)]} scale={splat ? [1.6, 0.25, 1.6] : [1, 1, 1]} material={plastic("#f783ac")}>
-                    <sphereGeometry args={[0.065, 16, 12]} />
-                  </mesh>
-                </>
+              {scoopFree || (cone && splat) ? (
+                <mesh position={[scoopX, splat ? 0.155 : fallY, scoopOnCone[2] + (splat ? 0.05 : 0)]} scale={splat ? [1.6, 0.25, 1.6] : [1, 1, 1]} material={plastic("#f783ac")}>
+                  <sphereGeometry args={[0.065, 16, 12]} />
+                </mesh>
               ) : null}
               {shot === "ff-eyes" ? (
                 <>
@@ -1114,26 +1127,28 @@ export const FireflyScene3D: React.FC<{
           if (shot === "ff-vision-cross") {
             // he's on the crossing, the scooter comes out of the dark, no light, eyes on the phone
             const x = scooterX(t, b0, -1.0);
-            els.push(<Person key="leo" c={LEO} p={CROSS_LEO} rotY={Math.PI} s={LEO_S} t={t} walk={0.5} phase={6} face="relief" />);
+            els.push(<Person key="leo" c={LEO} p={[0, 0.02, Math.max(CROSS_LEO[2], CROSS_LEO[2] + (b0 - 0.2 - t) * 0.7)]} rotY={Math.PI} s={LEO_S} t={t} walk={t < b0 - 0.2 ? 0.6 : 0} phase={7} face="relief" head={[0, -0.6 * ramp(b0 - 0.7, 0.4), 0]} />);
             els.push(<Scooter key="sc" p={[x, 0, 1.35]} rotY={Math.PI / 2} t={t} />);
           } else if (shot === "ff-panic" || shot === "ff-turn") {
             const turn = shot === "ff-turn" ? ramp(b0, 0.45) : 0;
             const run = shot === "ff-turn" ? Math.max(0, t - b0 - 0.35) : 0;
+            const pace = shot === "ff-panic" ? Math.sin(t * 1.7) : shot === "ff-turn" ? Math.sin(Math.min(t, b0) * 1.7) * (1 - turn) : 0;
             els.push(
               <Person
                 key="leo"
                 c={LEO}
-                p={[-run * 3.2, 0.14, 4.6]}
-                rotY={Math.PI + (Math.PI / 2) * turn}
+                p={[pace * 0.35 - run * 4.2, 0.14, 4.6]}
+                rotY={Math.PI + (Math.PI / 2) * turn + Math.cos(t * 1.7) * 0.35 * (1 - turn)}
+                lean={run > 0 ? 0.15 : -0.05}
                 s={LEO_S}
                 t={t}
                 face="terrified"
                 talk={leoTalk}
                 sweat
-                walk={run > 0 ? 1 : 0}
-                phase={11}
-                armL={shot === "ff-panic" ? [-0.4 + Math.sin(t * 28) * 0.04, 0, 0.2] : undefined}
-                armR={shot === "ff-panic" ? [-0.4 + Math.sin(t * 27) * 0.04, 0, -0.2] : undefined}
+                walk={run > 0 ? 1 : Math.abs(Math.cos(t * 1.7)) * 0.45 * (1 - turn)}
+                phase={run > 0 ? 12 : 8}
+                armL={run > 0 ? undefined : [-3.0 + Math.sin(t * 5) * 0.06, 0, 0.42]}
+                armR={run > 0 ? undefined : [-3.0 + Math.sin(t * 5.3) * 0.06, 0, -0.42]}
                 head={shot === "ff-panic" ? [Math.sin(t * 3) * 0.05, Math.sin(t * 2.2) * 0.25, 0] : undefined}
               />,
             );
@@ -1141,7 +1156,7 @@ export const FireflyScene3D: React.FC<{
           } else if (shot === "ff-hide") {
             const look = ramp(b0, 0.5);
             els.push(
-              <Person key="leo" c={LEO} p={[-4.3, 0.02, 4.0]} s={LEO_S} t={t} face={look > 0.5 ? "wide-shut" : "nervous"} sweat legL={[-1.35, 0, -0.1]} legR={[-1.35, 0, 0.1]} armL={[-0.9, 0, 0.3]} armR={[-0.9, 0, -0.3]} head={[-0.35 * look, 0.35 * (1 - look) * Math.sin(t * 2), 0]} tiltX={-0.12} />,
+              <Person key="leo" c={LEO} p={[-4.3, 0.02, 4.0]} s={LEO_S} t={t} face={look > 0.5 ? "wide-shut" : "nervous"} sweat legL={[-1.35 + Math.sin(t * 1.3) * 0.12, 0, -0.1]} legR={[-1.25, 0, 0.12]} armL={look > 0.5 ? [-0.6, 0, 0.2] : [-0.9 + Math.sin(t * 7) * 0.05, 0, 0.3]} armR={look > 0.5 ? [-2.2, 0, -0.25] : [-0.9, 0, -0.3]} head={[-0.35 * look, (1 - look) * (Math.sin(t * 1.4) > 0.3 ? 1.1 : -0.2), 0]} lean={-0.18 + Math.sin(t * 7) * 0.05 * (1 - look)} />,
             );
             els.push(<pointLight key="kl" position={[-3.9, 1.3, 5.0]} color="#ffe0b8" intensity={1.5} distance={3} />);
           } else if (shot === "ff-rider") {
@@ -1150,7 +1165,7 @@ export const FireflyScene3D: React.FC<{
             const k = ramp(0.2, Math.max(0.8, dur - 0.6));
             const z = lerp(4.6, CROSS_LEO[2], k);
             const turn = ramp(dur - 0.7, 0.5);
-            els.push(<Person key="leo" c={LEO} p={[0, z > 3.5 ? 0.14 : 0.02, z]} rotY={Math.PI - (Math.PI / 2) * turn} s={LEO_S} t={t} face="nervous" walk={k > 0 && k < 1 ? 0.55 : 0} phase={6} sweat />);
+            els.push(<Person key="leo" c={LEO} p={[0, z > 3.5 ? 0.14 : 0.02, z]} rotY={Math.PI - (Math.PI / 2) * turn} s={LEO_S} t={t} face="nervous" walk={k > 0 && k < 1 ? 0.7 : 0} phase={7} lean={0.08} sweat />);
             els.push(<pointLight key="kl" position={[1.2, 1.6, 0.6]} color="#ffe0b8" intensity={1.3} distance={3.5} />);
           } else if (shot === "ff-shine" || shot === "ff-brake") {
             const open = shot === "ff-shine" ? ramp(b0 - 0.5, 0.5) : 1;
@@ -1161,7 +1176,7 @@ export const FireflyScene3D: React.FC<{
             const drop = shot === "ff-brake" && t > bS + 0.5 ? t - bS - 0.5 : -1;
             const glowOp = 0.25 + 0.55 * shineK * (0.9 + 0.1 * Math.sin(t * 9));
             els.push(
-              <Person key="leo" c={LEO} p={CROSS_LEO} rotY={-Math.PI / 2} s={LEO_S} t={t} face="nervous" idle={0.6} armL={[0, 0, -1.25 * open]} armR={[0, 0, 1.25 * open]} head={[-0.08 * open, 0, 0]} />,
+              <Person key="leo" c={LEO} p={CROSS_LEO} rotY={-Math.PI / 2} s={LEO_S} t={t} face={shot === "ff-brake" && t > bS + 0.9 ? "relief" : "nervous"} idle={0.7} armL={[-0.15 * open, 0, -1.3 * open]} armR={[-0.15 * open, 0, 1.3 * open]} head={[-0.25 * open, 0, 0]} lean={-0.14 * open} />,
             );
             els.push(
               <group key="glow" position={[CROSS_LEO[0], 0.95, CROSS_LEO[2]]}>
@@ -1225,16 +1240,17 @@ export const FireflyScene3D: React.FC<{
           <Bedroom t={t} eye={eye} />
           {shot === "ff-eye" ? null : <Person
             c={LEO}
-            p={shot === "ff-window" ? [RX - 0.2, 0, -1.7] : [RX - 0.8, 0.6 - 0.54 * LEO_S, -0.55]}
+            p={shot === "ff-window" ? [RX - 0.2, 0, -1.7 + 0.35 * eye] : [RX - 0.8, 0.6 - 0.54 * LEO_S, -0.55]}
             rotY={shot === "ff-window" ? Math.PI : 0.35}
             s={LEO_S}
             t={t}
             face={shot === "ff-window" ? "shocked" : "nervous"}
-            legL={shot === "ff-window" ? undefined : [-1.5, 0, 0]}
-            legR={shot === "ff-window" ? undefined : [-1.5, 0, 0]}
-            armL={[-0.5, 0, 0.1]}
-            armR={[-0.5, 0, -0.1]}
-            head={shot === "ff-room" ? [0, 0.5, 0] : [-0.15 * eye, 0, 0]}
+            legL={shot === "ff-window" ? undefined : [-1.5 + Math.sin(t * 2.4) * 0.2, 0, 0]}
+            legR={shot === "ff-window" ? undefined : [-1.5 - Math.sin(t * 2.4) * 0.2, 0, 0]}
+            armL={shot === "ff-window" ? [-2.0 * eye, 0, 0.3 * eye] : [-0.5, 0, 0.1]}
+            armR={shot === "ff-window" ? [-2.0 * eye, 0, -0.3 * eye] : [-0.5, 0, -0.1]}
+            lean={shot === "ff-window" ? -0.2 * eye : 0.1}
+            head={shot === "ff-room" ? [0.15, 0.5 + Math.sin(t * 0.9) * 0.25, 0] : [-0.15 * eye, 0, 0]}
             tiltX={shot === "ff-window" ? -0.2 * eye : 0}
           />}
           {shineK > 0 ? (

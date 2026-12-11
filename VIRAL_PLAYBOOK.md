@@ -515,6 +515,15 @@ Tudo abaixo saiu das 6 versões do "Everything Comes Back", com o feedback do us
   - **objeto flutuando:** ao trocar o modelo de personagem, recalcule tudo o que fica apoiado nele (pombo na cabeça, guarda-chuva, mochila, contador no peito). Altura nova = topo da cabeça × escala. Feche um close em cada um desses apoios antes do render;
   - painel com cantos arredondados em textura sem `transparent` (triângulos pretos nos cantos);
   - legenda em cima de um número importante: a câmera mira abaixo dele, para ele ficar acima da faixa da legenda.
+  - **objeto segurado flutuando (carro acima das mãos):** nunca chute a altura de algo que o personagem segura ou levanta. Calcule pela ponta da mão (`r6HandTip(lado, rotaçãoDoBraço) × escala`) ou ponha o objeto DENTRO da mão (`handL`/`handR` do `RobloxR6`), e ele acompanha o braço sozinho;
+  - **objeto segurado escondido dentro do braço:** logo acima da ponta da mão fica o próprio bloco do braço. Casquinha, celular ou copo saem para a FRENTE do punho (+z ~0,24);
+  - **personagem parado como estátua:** todo personagem em cena tem uma ação própria do plano (andar de verdade, pular, segurar a cabeça, olhar em volta), não só o `idle`. Ver 10.18;
+  - **pernas de personagem sentado viradas para a câmera:** viram dois blocos enormes na frente. Filme quem está sentado de lado ou de 3/4;
+  - **mãos na cabeça tapando o rosto:** braços quase na vertical (`armX ≈ −3,0`) e pouco fechados (`z ≈ ±0,42`), para as mãos ficarem em cima do boné;
+  - **janela sem buraco na parede:** moldura na frente de parede inteira esconde o que está lá fora. Parede em 4 peças em volta do vão; confira também o que a barra do meio cobre;
+  - **coisa minúscula sem escala:** precisa de referência gigante no quadro (sapato, moeda, hidrante);
+  - **HUD em cima do rosto:** contador e selos ficam acima da cabeça; a câmera mira mais alto;
+  - **andar sem sair do lugar (moonwalk):** se as pernas fazem passada, a posição muda junto (`x = velocidade × t`).
 
 **Reprovado: não repetir**
 - Balões de quadrinho.
@@ -569,3 +578,12 @@ Arquivos: `projects/firefly-bite.json`, `out/FireflyBite.mp4` (~64 s, 24 cenas),
   4. **Contador em cima do rosto/boné:** HUD a 0,33 da altura acima do centro e câmera mirando mais alto, para a cabeça ficar abaixo dele.
   5. **Câmera colada no personagem sentado:** as pernas para a frente viram dois blocos brancos enormes. Filme de 3/4.
   6. **Desviar de bola inclinando o corpo** parecia que ele voava: troque por um passo para o lado.
+
+### 10.18 Movimento livre (feedback de 11/12/2026: "os personagens também são blocos, meio parados")
+> *"A animação é de bloco, mas parece que o jeito dos personagens também são blocos… melhore essa movimentação, como se eles fossem mais livres. E o carro tá flutuando na mão do cara."*
+
+**Os blocos podem ser blocos; o movimento não.** Corrigido na V2 (`out/FireflyBiteV2.mp4`).
+- **`RobloxR6` agora tem camadas de movimento:** passada mais ampla (pernas/braços 1,1×, inclinação na corrida, quique e giro de ombro), quadril trocando o peso (o tronco desliza e rola), respiração, deriva suave do corpo, gestos de mão enquanto fala, um braço que mexe de vez em quando e cabeça que compensa o giro do ombro.
+- **Props novas:** `bodyLean` (inclinar o corpo todo: susto para trás, determinação para a frente, ser jogado no freio), `handL`/`handR` (objeto preso na ponta do braço, acompanha tudo) e `chest` (coisa presa no peito, como o contador do 10.16). Exporta `r6HandTip(lado, rot)` para calcular onde a mão está.
+- **Cada personagem, em cada plano, tem uma ação escrita:** o leão bombeia o carro para cima e para baixo; os figurantes pulam e seguram a cabeça; o homem-mosquito pula acenando; o tio se inclina no "Meow"; o Leo balança as pernas no banco, anda de verdade até a faixa, anda de um lado para o outro com as mãos na cabeça no pânico, ofega e espia por cima do ombro escondido, sai andando determinado e estufa o peito no "shine"; o motoqueiro é jogado para a frente na freada.
+- **Regra:** no storyboard, além de câmera e fala, escreva o VERBO do corpo de cada personagem no plano. Se a coluna estiver vazia, o personagem vai parecer estátua.

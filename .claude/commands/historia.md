@@ -4,7 +4,7 @@ $ARGUMENTS
 
 Siga a seção 10 de `VIRAL_PLAYBOOK.md` e o guia `docs/guia-reels-animacao-viral.md`. **O modelo aprovado é o "Everything Comes Back" (`out/EverythingComesBackV6.mp4`, receita na seção 10.15)**: comece copiando `scripts/build-comeback.mjs`, `scripts/mix-comeback.mjs` e `src/components/three/ComebackScene3D.tsx`.
 
-1. **História:** antes do roteiro, escreva em 1–2 frases a regra do mundo. Gancho de regra absurda em texto gigante (0–3 s), pessoal em < 10 s, uma pergunta nova a cada ~10 s, revelação a ~70% do vídeo e final com "PARTE 2?" ou votação. Pague todo elemento estranho e deixe só 1 mistério aberto (10.10). Planeje 3–5 micro-cenários com props e ação física de verdade (10.12). Mostre roteiro + storyboard ao usuário e espere o OK.
+1. **História:** antes do roteiro, escreva em 1–2 frases a regra do mundo. Gancho de regra absurda em texto gigante (0–3 s), pessoal em < 10 s, uma pergunta nova a cada ~10 s, revelação a ~70% do vídeo e final com "PARTE 2?" ou votação. Pague todo elemento estranho e deixe só 1 mistério aberto (10.10). Planeje 3–5 micro-cenários com props e ação física de verdade (10.12). No storyboard, escreva o verbo do corpo de cada personagem em cada plano (10.18: ninguém fica estátua) e releia a lista "Erros já vistos" da 10.15 antes de produzir. Mostre roteiro + storyboard ao usuário e espere o OK.
 2. **Voz (ElevenLabs `eleven_v4`, `generations_count: 1`, nunca repetir geração):**
    - narração = **pensamento** do personagem, em 1ª pessoa, voz limpa e sem eco;
    - num mp3 separado, com a mesma voz, as **falas de verdade**: só reações curtas (dor, susto, desculpa, chamar alguém), 5 a 8 por vídeo;
